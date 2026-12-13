@@ -74,10 +74,9 @@
         },
         {
           "type": "fill",
-          "prompt": "The word *perro* (dog) is spelled with a double ___, which is trilled.",
+          "prompt": "The word *perro* (dog) is spelled with the two-letter combination ___, which is trilled.",
           "blanks": [
             [
-              "r",
               "rr"
             ]
           ],
@@ -545,12 +544,12 @@
         },
         {
           "type": "mcq",
-          "prompt": "*Los sábados juego al fútbol.* What does this mean?",
+          "prompt": "*Los sábados trabajo en casa.* (*trabajo* = I work) What does this mean?",
           "options": [
-            "This Saturday I'm playing football.",
-            "On Saturdays I play football.",
-            "Last Saturday I played football.",
-            "I don't play football on Saturdays."
+            "This Saturday I'm working at home.",
+            "On Saturdays I work at home.",
+            "Last Saturday I worked at home.",
+            "I don't work at home on Saturdays."
           ],
           "answer": 1,
           "explain": "*Los* + day = a repeated habit ('on Saturdays'). *El sábado* would be one specific Saturday."
@@ -774,11 +773,11 @@
       "options": [
         "I'm hungry",
         "I'm in a hurry",
-        "I have a man",
+        "I'm cold",
         "I'm afraid"
       ],
       "answer": 0,
-      "explain": "Spanish says 'I have hunger'. *Hombre* is man; *prisa* is hurry; *miedo* is fear."
+      "explain": "Spanish says 'I have hunger'. *Tener prisa* is to be in a hurry, *tener frío* to be cold, and *tener miedo* to be afraid."
     },
     {
       "id": "p14",
@@ -851,7 +850,7 @@
       "options": [
         "Dame café.",
         "¿Me pone un café, por favor?",
-        "Yo soy un café.",
+        "Quiero café ya.",
         "Tengo café, por favor."
       ],
       "answer": 1,
