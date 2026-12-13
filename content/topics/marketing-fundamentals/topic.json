@@ -1,0 +1,1026 @@
+{
+  "slug": "marketing-fundamentals",
+  "title": "Marketing Fundamentals",
+  "category": "business",
+  "emoji": "📣",
+  "tier": "A",
+  "tagline": "Pick the right customers, give them a reason to choose you, and measure what works.",
+  "description": "A practical first course in marketing for founders, career-changers and anyone who works alongside a marketing team. You'll research and segment customers, position a product, set prices with the margin math behind them, choose channels, and measure results with the numbers marketers actually use: conversion rate, CAC, LTV and ROAS. Every idea is worked through with concrete examples from three small companies.",
+  "estHours": 5,
+  "levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "prerequisites": [
+    "Basic arithmetic and percentages",
+    "No marketing experience needed"
+  ],
+  "outcomes": [
+    "Explain what marketing does and describe any offer using the 4 Ps",
+    "Research customers and split a market into segments worth targeting",
+    "Write a clear value proposition and positioning statement",
+    "Choose a pricing approach and calculate margin, markup and discount break-even correctly",
+    "Map channels and messages to funnel stages",
+    "Measure results with conversion rate, CAC, LTV and ROAS, and run a fair A/B test"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "What marketing is",
+      "summary": "What marketing actually does, how customers judge value, and the 4 Ps that describe any offer.",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "Marketing is more than ads",
+          "minutes": 5,
+          "objectives": [
+            "Define marketing as choosing customers and creating, communicating and delivering value to them",
+            "Distinguish marketing from advertising and from sales"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Needs, benefits and the value proposition",
+          "minutes": 6,
+          "objectives": [
+            "Tell features from benefits",
+            "Write a one-sentence value proposition"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "The 4 Ps: describing any offer",
+          "minutes": 6,
+          "objectives": [
+            "Name the 4 Ps and sort decisions into them",
+            "Spot a marketing mix whose parts don't fit together"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A bakery owner says: \"We don't do marketing. We just bake good bread and put a sign out front.\" Which of the owner's choices are marketing decisions?",
+          "options": [
+            "Only the sign out front",
+            "None of them, since marketing means paid ads",
+            "The sign, the loaves, the prices and the hours",
+            "Only the bread, since good products sell themselves"
+          ],
+          "answer": 2,
+          "explain": "What to sell, what to charge, when and where it's available, and how people hear about it are all marketing decisions, whether or not anyone calls them that.",
+          "hint": "Think about all four Ps, not just promotion."
+        },
+        {
+          "type": "fill",
+          "prompt": "A feature is what a product has or does; a ___ is what the customer gains from it.",
+          "blanks": [
+            [
+              "benefit"
+            ]
+          ],
+          "explain": "\"1.2-liter reservoir\" is a feature. \"Go away for two weeks without killing your plants\" is the benefit it delivers."
+        },
+        {
+          "type": "multi",
+          "prompt": "Fernway sells self-watering planters online. Which of these are Place decisions?",
+          "options": [
+            "Selling through garden centers as well as online",
+            "Setting a launch price of $40",
+            "Sponsoring a gardening podcast",
+            "Running a stall at a weekend market",
+            "Adding a water-level window to the pot"
+          ],
+          "answers": [
+            0,
+            3
+          ],
+          "explain": "Place is about where and how customers can get the product: garden centers and a market stall. Price is the $40; the podcast is Promotion; the window is Product.",
+          "hint": "Place answers the question \"where can I get it?\""
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is the strongest value proposition for Shiftly, a staff-scheduling app for restaurants?",
+          "options": [
+            "The most innovative, AI-powered scheduling platform on the market",
+            "Build next week's staff schedule in 10 minutes, not 3 hours",
+            "Powerful scheduling with cloud sync and an open API",
+            "Restaurant software made with love by our team"
+          ],
+          "answer": 1,
+          "explain": "It names a specific outcome the customer cares about and makes it measurable. The others are vague claims, feature lists or statements about the company rather than the customer."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Understanding customers",
+      "summary": "Cheap ways to research customers, splitting a market into segments, and choosing who to serve.",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "Market research on a budget",
+          "minutes": 7,
+          "objectives": [
+            "Distinguish primary from secondary and qualitative from quantitative research",
+            "Spot leading survey questions and the gap between what people say and do"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l2",
+          "title": "Segmenting a market",
+          "minutes": 6,
+          "objectives": [
+            "Segment a market using demographic, geographic, psychographic and behavioral variables"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l3",
+          "title": "Choosing a target and building a persona",
+          "minutes": 6,
+          "objectives": [
+            "Evaluate segments on size, reachability, willingness to pay and fit",
+            "Build a persona grounded in research rather than guesswork"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Kettle & Crumb, a café, downloads the city's published pedestrian counts for two streets. What kind of research is this?",
+          "options": [
+            "Primary quantitative",
+            "Secondary quantitative",
+            "Primary qualitative",
+            "Secondary qualitative"
+          ],
+          "answer": 1,
+          "explain": "Someone else collected it (secondary), and it's counts (quantitative).",
+          "hint": "Who collected the data, and is it numbers or words?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which survey question is least likely to bias the answer?",
+          "options": [
+            "How much do you love our new oat latte?",
+            "Don't you agree our prices are fair?",
+            "Most regulars prefer the oat latte. Do you?",
+            "How would you rate the oat latte from 1 to 5?"
+          ],
+          "answer": 3,
+          "explain": "A neutral rating scale doesn't suggest an answer. The others assume love, invite agreement, or apply social pressure."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are behavioral segmentation variables?",
+          "options": [
+            "How often someone buys",
+            "Age",
+            "Whether they've bought from you before",
+            "The city they live in",
+            "The occasion they buy for, such as a gift",
+            "Their values and lifestyle"
+          ],
+          "answers": [
+            0,
+            2,
+            4
+          ],
+          "explain": "Behavioral variables describe what people do: frequency, purchase history, occasion. Age is demographic, city is geographic, values and lifestyle are psychographic.",
+          "hint": "Behavioral = actions, not traits."
+        },
+        {
+          "type": "fill",
+          "prompt": "A fictional but research-based profile of a typical target customer is called a ___.",
+          "blanks": [
+            [
+              "persona",
+              "buyer persona",
+              "customer persona"
+            ]
+          ],
+          "explain": "A persona turns segment data into a specific person the team can picture, such as \"Maya, 29, renting a one-bed apartment\"."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Positioning and brand",
+      "summary": "How to stand for something specific in customers' minds, write it down, and express it consistently.",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "Positioning: owning a place in the mind",
+          "minutes": 6,
+          "objectives": [
+            "Explain positioning relative to competitive alternatives",
+            "Identify alternatives, including doing nothing"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l2",
+          "title": "Writing a positioning statement",
+          "minutes": 6,
+          "objectives": [
+            "Write a positioning statement using a standard template",
+            "Test a statement for specificity and proof"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l3",
+          "title": "Brand: identity, image and voice",
+          "minutes": 5,
+          "objectives": [
+            "Distinguish brand identity from brand image",
+            "Apply a consistent brand voice"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Most of Shiftly's prospects currently plan shifts in a shared spreadsheet. In positioning terms, the spreadsheet is…",
+          "options": [
+            "A competitive alternative Shiftly must beat",
+            "Not a competitor, since it isn't a software company",
+            "Shiftly's target market",
+            "Part of Shiftly's brand image"
+          ],
+          "answer": 0,
+          "explain": "A competitive alternative is whatever customers would use if you didn't exist. For Shiftly, that's mostly spreadsheets, not other apps.",
+          "hint": "What would a restaurant do if Shiftly disappeared tomorrow?"
+        },
+        {
+          "type": "fill",
+          "prompt": "The second sentence of a standard positioning statement begins with the word ___, followed by the main competitive alternative.",
+          "blanks": [
+            [
+              "Unlike"
+            ]
+          ],
+          "explain": "\"Unlike [alternative], [product] [key differentiator].\" It forces you to say what makes you different from the real alternative."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Fernway's style guide says its voice is \"calm, practical, never preachy\". Many reviews call the brand \"a bit smug about sustainability\". Which statement fits?",
+          "options": [
+            "Identity and image match, so there is nothing to fix here",
+            "The style guide is the brand image",
+            "Brand image only matters for large companies",
+            "The image has drifted from the intended identity"
+          ],
+          "answer": 3,
+          "explain": "The style guide sets the identity (what Fernway intends). Reviews reveal the image (what people actually think). The gap tells Fernway which messages to change."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which make a positioning statement stronger?",
+          "options": [
+            "Naming a specific target customer",
+            "Claiming to be the best choice for everyone",
+            "Naming the alternative customers use today",
+            "Stating a differentiator you can prove",
+            "Listing every feature the product has"
+          ],
+          "answers": [
+            0,
+            2,
+            3
+          ],
+          "explain": "Specific target, real alternative, provable difference. \"Best for everyone\" positions you nowhere, and feature lists bury the one difference that matters.",
+          "hint": "Good positioning is a choice, which means leaving things out."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Product, price and place",
+      "summary": "The product life cycle, pricing strategies and the margin math behind them, and how products reach customers.",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "The product life cycle",
+          "minutes": 5,
+          "objectives": [
+            "Name the four life-cycle stages in order",
+            "Match marketing priorities to each stage"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l2",
+          "title": "Pricing strategies",
+          "minutes": 7,
+          "objectives": [
+            "Compare cost-plus, competitive and value-based pricing",
+            "Choose between penetration pricing and price skimming"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l3",
+          "title": "Margin, markup and discounts",
+          "minutes": 7,
+          "objectives": [
+            "Calculate gross margin and markup without confusing them",
+            "Work out how much extra volume a discount needs to break even"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l4",
+          "title": "Distribution: getting it to customers",
+          "minutes": 5,
+          "objectives": [
+            "Compare direct and indirect distribution channels",
+            "Weigh reach against margin when selling through others"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "fill",
+          "prompt": "A product costs $30 to make and sells for $50. Its gross margin is ___%.",
+          "blanks": [
+            [
+              "40",
+              "40%"
+            ]
+          ],
+          "explain": "Gross profit is $50 − $30 = $20. Margin divides by the price: $20 / $50 = 40%.",
+          "hint": "Margin divides profit by price, not by cost."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A product costs $20 to make and sells for $50. What is the markup?",
+          "options": [
+            "60%",
+            "150%",
+            "40%",
+            "250%"
+          ],
+          "answer": 1,
+          "explain": "Profit is $30. Markup divides by cost: $30 / $20 = 150%. 60% is the margin ($30 / $50); 250% is price divided by cost."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A new headphone brand launches at a high price aimed at audio enthusiasts, planning to cut it once rivals catch up. This is…",
+          "options": [
+            "Price skimming",
+            "Penetration pricing",
+            "Cost-plus pricing",
+            "Competitive pricing"
+          ],
+          "answer": 0,
+          "explain": "Skimming starts high to capture buyers who'll pay most, then lowers the price to reach the next group. Penetration does the opposite: starts low to win share fast.",
+          "hint": "Picture skimming the cream off the top of milk."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Sales in a category have flattened, most potential buyers already own one, and brands compete hard on features and price. Which life-cycle stage is this?",
+          "options": [
+            "Introduction",
+            "Growth",
+            "Maturity",
+            "Decline"
+          ],
+          "answer": 2,
+          "explain": "Flat sales, a saturated market and fierce competition for share are the signs of maturity. In decline, sales are actively falling."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are indirect distribution?",
+          "options": [
+            "Selling on your own website",
+            "Selling through a supermarket chain",
+            "Listing on an online marketplace run by another company",
+            "Running your own pop-up shop",
+            "Using a wholesaler that supplies gift shops"
+          ],
+          "answers": [
+            1,
+            2,
+            4
+          ],
+          "explain": "Indirect means an intermediary sits between you and the customer: the supermarket, the marketplace and the wholesaler. Your own website and pop-up are direct."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Promotion and channels",
+      "summary": "The marketing funnel, paid, owned and earned media, and writing messages that move people to act.",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "The marketing funnel",
+          "minutes": 6,
+          "objectives": [
+            "Name the funnel stages in order",
+            "Match tactics to the stage they serve"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l2",
+          "title": "Paid, owned and earned media",
+          "minutes": 6,
+          "objectives": [
+            "Classify channels as paid, owned or earned",
+            "Explain the trade-offs in cost, control and trust"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l3",
+          "title": "Messages that convert",
+          "minutes": 6,
+          "objectives": [
+            "Rewrite a message to lead with a specific benefit and proof",
+            "Write a clear call to action"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A shopper reads three comparison reviews and adds two planter brands to a shortlist. Which funnel stage are they in?",
+          "options": [
+            "Awareness",
+            "Consideration",
+            "Conversion",
+            "Retention"
+          ],
+          "answer": 1,
+          "explain": "They already know the options exist and are now comparing them. That's consideration.",
+          "hint": "They know about the brands but haven't bought yet."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are earned media?",
+          "options": [
+            "A journalist's review of your product",
+            "Your email newsletter",
+            "A customer's unprompted post recommending you",
+            "A post you paid an influencer to make",
+            "Five-star reviews on a marketplace listing"
+          ],
+          "answers": [
+            0,
+            2,
+            4
+          ],
+          "explain": "Earned media is attention you didn't pay for and don't control: press, word of mouth, reviews. The newsletter is owned; the influencer post is paid."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which call to action is strongest for the main button on Shiftly's pricing page?",
+          "options": [
+            "Learn more about our platform and features",
+            "Click here to continue",
+            "Start your free 14-day trial",
+            "Submit"
+          ],
+          "answer": 2,
+          "explain": "It names the action and what the visitor gets, with a clear, low-risk next step. The others are vague about what happens when you click.",
+          "hint": "A good button tells you exactly what you get by clicking it."
+        },
+        {
+          "type": "fill",
+          "prompt": "In the paid, owned and earned model, your company blog counts as ___ media.",
+          "blanks": [
+            [
+              "owned"
+            ]
+          ],
+          "explain": "You control the blog and don't pay per view, so it's owned. It's the same category as your website and email list."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Measuring what works",
+      "summary": "Funnel math, the economics of acquiring customers, fair A/B tests, and a one-page plan that ties it all together.",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "Conversion rates and funnel math",
+          "minutes": 6,
+          "objectives": [
+            "Calculate stage and overall conversion rates",
+            "Find the leak in a funnel that's worth fixing first"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l2",
+          "title": "CAC, LTV and ROAS",
+          "minutes": 8,
+          "objectives": [
+            "Calculate CAC, a simple LTV and ROAS",
+            "Judge whether a channel pays for itself"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l3",
+          "title": "A/B testing basics",
+          "minutes": 6,
+          "objectives": [
+            "Design a fair A/B test",
+            "Avoid stopping early and changing too much at once"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l4",
+          "title": "A one-page marketing plan",
+          "minutes": 6,
+          "objectives": [
+            "Write SMART marketing goals",
+            "Assemble target, positioning, mix and metrics into one plan"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "fill",
+          "prompt": "1,000 people visit a product page and 25 of them buy. The conversion rate is ___%.",
+          "blanks": [
+            [
+              "2.5",
+              "2.5%"
+            ]
+          ],
+          "explain": "25 / 1,000 = 0.025 = 2.5%."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A brand spends $6,000 on marketing in a month and gains 150 new customers. What is its CAC?",
+          "options": [
+            "$25",
+            "$150",
+            "$4",
+            "$40"
+          ],
+          "answer": 3,
+          "explain": "CAC = spend / new customers = $6,000 / 150 = $40.",
+          "hint": "Divide what you spent by the customers it brought in."
+        },
+        {
+          "type": "mcq",
+          "prompt": "$2,000 of ad spend produced $5,000 in revenue from those ads. What is the ROAS?",
+          "options": [
+            "0.4",
+            "2.5",
+            "1.5",
+            "$3,000"
+          ],
+          "answer": 1,
+          "explain": "ROAS = ad revenue / ad spend = $5,000 / $2,000 = 2.5. 0.4 flips the fraction; 1.5 subtracts the spend first; $3,000 is revenue minus spend, not a ratio."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Two days into an A/B test, variant B leads 12 sign-ups to 7. What should you do?",
+          "options": [
+            "Declare B the winner and switch everyone to it",
+            "Stop, because the test has clearly failed",
+            "Keep running to the sample size you planned",
+            "Add five more changes to B to widen the gap"
+          ],
+          "answer": 2,
+          "explain": "Numbers that small swing around by chance. Decide the sample size before you start and don't call the result early.",
+          "hint": "How much would 19 sign-ups prove?"
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these goals are SMART?",
+          "options": [
+            "Get 400 email sign-ups from the spring campaign by April 30",
+            "Grow brand awareness",
+            "Raise repeat-purchase rate from 20% to 25% by December 31",
+            "Become the best planter brand",
+            "Post more on social media"
+          ],
+          "answers": [
+            0,
+            2
+          ],
+          "explain": "Only those two are specific, measurable and time-bound. The others give no number and no deadline, so you can never tell whether you hit them."
+        }
+      ]
+    }
+  ],
+  "placement": [
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which description of marketing is most accurate?",
+      "options": [
+        "Advertising a product once it is built",
+        "Deciding who to serve and what value to offer them",
+        "Persuading people to buy things they didn't need before",
+        "Making a product look attractive"
+      ],
+      "answer": 1,
+      "explain": "Marketing starts before the product exists: choosing customers and shaping, pricing, delivering and communicating value for them. Advertising is just one tool within it.",
+      "hint": "Marketing starts before anything is advertised."
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which line describes a benefit rather than a feature?",
+      "options": [
+        "Built-in 1.2-liter water reservoir",
+        "Recycled polypropylene body",
+        "Clear water-level window",
+        "Holidays without dead plants"
+      ],
+      "answer": 3,
+      "explain": "The other three describe what the planter has. \"Holidays without dead plants\" describes what the owner gets."
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A brand sells $350 luxury handbags. Which decision clashes most with the rest of its marketing mix?",
+      "options": [
+        "Running weekly 50%-off flash sales",
+        "Selling only in its own city-center boutiques",
+        "Using full-grain Italian leather",
+        "Advertising in fashion magazines"
+      ],
+      "answer": 0,
+      "explain": "Constant deep discounts tell buyers the \"real\" price is lower and undercut the exclusivity that the product, place and promotion choices are building.",
+      "hint": "Which choice sends a different message from the other three?"
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "A café owner interviews 8 customers about how they choose where to get coffee. What kind of research is this?",
+      "options": [
+        "Secondary quantitative research",
+        "Primary quantitative research",
+        "Primary qualitative research",
+        "Secondary qualitative research"
+      ],
+      "answer": 2,
+      "explain": "The owner collected it first-hand (primary), and interviews produce words and reasons rather than numbers (qualitative)."
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A planter brand targets \"people who have killed a houseplant in the last year\". Which type of segmentation is this?",
+      "options": [
+        "Demographic",
+        "Geographic",
+        "Psychographic",
+        "Behavioral"
+      ],
+      "answer": 3,
+      "explain": "It's defined by something people did (past behavior with plants), not by age, location or values.",
+      "hint": "Is it about who they are, where they are, what they value, or what they did?"
+    },
+    {
+      "id": "p6",
+      "module": "m2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A segment is large and keen to buy, but no channel you can afford lets you reach it. Which targeting test does it fail?",
+      "options": [
+        "Size",
+        "Reachability",
+        "Willingness to pay",
+        "Fit with your strengths"
+      ],
+      "answer": 1,
+      "explain": "Size and willingness to pay are fine. If you can't get your message in front of these people affordably, the segment isn't reachable for you."
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Positioning is mainly about…",
+      "options": [
+        "Where the product sits on a physical shop shelf",
+        "The logo and color palette",
+        "How customers see you versus alternatives",
+        "Which city you launch in first"
+      ],
+      "answer": 2,
+      "explain": "Positioning is the place you hold in customers' minds compared with the other options they have."
+    },
+    {
+      "id": "p8",
+      "module": "m3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "You're launching a budgeting app. Which competitive alternative matters most for your positioning?",
+      "options": [
+        "Only other apps in the app store's Finance category",
+        "Banks' own budgeting websites",
+        "Big tech companies that might enter later",
+        "Today's habits, even doing nothing"
+      ],
+      "answer": 3,
+      "explain": "Most people who don't budget with an app use a spreadsheet, a notebook or nothing at all. That status quo is the main thing you have to beat.",
+      "hint": "What do most people do about budgeting right now?"
+    },
+    {
+      "id": "p9",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A brand's guidelines describe it as \"playful\". Customer surveys keep calling it \"childish\". This is a gap between…",
+      "options": [
+        "Brand identity and brand image",
+        "Positioning and pricing",
+        "Primary and secondary research",
+        "Features and benefits"
+      ],
+      "answer": 0,
+      "explain": "Identity is what the company intends to project; image is what customers actually perceive. Here they've drifted apart."
+    },
+    {
+      "id": "p10",
+      "module": "m4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "What is the usual order of the product life cycle?",
+      "options": [
+        "Growth, introduction, maturity, decline",
+        "Introduction, growth, maturity, decline",
+        "Introduction, maturity, growth, decline",
+        "Introduction, growth, decline, maturity"
+      ],
+      "answer": 1,
+      "explain": "A category is introduced, grows quickly, levels off at maturity, and eventually declines."
+    },
+    {
+      "id": "p11",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "fill",
+      "prompt": "An item costs $15 to make and sells for $20. Its gross margin is ___%.",
+      "blanks": [
+        [
+          "25",
+          "25%"
+        ]
+      ],
+      "explain": "Gross profit is $5. Margin = $5 / $20 = 25%. (The markup would be $5 / $15 ≈ 33%.)",
+      "hint": "Divide the profit by the selling price."
+    },
+    {
+      "id": "p12",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A product sells for $50 and costs $20. If you cut the price by 20%, how much must unit sales rise to keep the same total gross profit?",
+      "options": [
+        "20%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explain": "Profit per unit falls from $30 to $20 (new price $40 − $20 cost). To earn the same total you need $30 / $20 = 1.5× the units, a 50% rise."
+    },
+    {
+      "id": "p13",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which of these is owned media?",
+      "options": [
+        "Your email newsletter",
+        "A newspaper review of your product",
+        "A banner ad you bought",
+        "A customer's video about you"
+      ],
+      "answer": 0,
+      "explain": "You control the newsletter and the list it goes to. The review and customer video are earned; the banner is paid."
+    },
+    {
+      "id": "p14",
+      "module": "m5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Plenty of people visit your store and add items to their cart, but few finish checking out. Which funnel stage needs work?",
+      "options": [
+        "Awareness",
+        "Consideration",
+        "Conversion",
+        "Retention"
+      ],
+      "answer": 2,
+      "explain": "People are aware and interested enough to add to cart. They're dropping out at the moment of purchase, which is conversion.",
+      "hint": "Where exactly are people dropping out?"
+    },
+    {
+      "id": "p15",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Which ad headline for a self-watering planter best leads with a specific benefit?",
+      "options": [
+        "The ultimate planter for modern living",
+        "Smart self-watering technology",
+        "Two weeks away, zero dead plants",
+        "Premium planters at great prices"
+      ],
+      "answer": 2,
+      "explain": "It names a concrete outcome the buyer cares about. The others are vague superlatives or describe the technology rather than what it does for you."
+    },
+    {
+      "id": "p16",
+      "module": "m6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "400 of 10,000 website visitors make a purchase. What is the conversion rate?",
+      "options": [
+        "0.4%",
+        "4%",
+        "40%",
+        "2.5%"
+      ],
+      "answer": 1,
+      "explain": "400 / 10,000 = 0.04 = 4%."
+    },
+    {
+      "id": "p17",
+      "module": "m6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Customers pay $20 a month, stay 15 months on average, and the gross margin is 75%. What is a simple gross-profit LTV?",
+      "options": [
+        "$300",
+        "$400",
+        "$180",
+        "$225"
+      ],
+      "answer": 3,
+      "explain": "Lifetime revenue is $20 × 15 = $300. Gross profit is 75% of that: $225. $180 counts only 12 months; $400 divides by the margin instead of multiplying.",
+      "hint": "Revenue per customer first, then apply the margin."
+    },
+    {
+      "id": "p18",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A small site tests six headline variants at once and stops the moment one pulls ahead. What's the main risk?",
+      "options": [
+        "The \"winner\" may just be random noise",
+        "Headlines rarely affect conversion, so the test is pointless",
+        "Six variants is too few to learn anything",
+        "Stopping early always favors the original"
+      ],
+      "answer": 0,
+      "explain": "With little traffic split six ways, one variant will lead by chance at some point. Stopping at that moment locks in a fluke."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Value proposition",
+      "definition": "A short statement of the specific outcome a customer gets from your product and why it matters to them."
+    },
+    {
+      "term": "Benefit",
+      "definition": "What the customer gains from a product, as opposed to a feature, which is what the product has or does."
+    },
+    {
+      "term": "Marketing mix (4 Ps)",
+      "definition": "The four groups of decisions that define an offer: Product, Price, Place and Promotion."
+    },
+    {
+      "term": "Primary vs secondary research",
+      "definition": "Primary research is data you collect yourself; secondary research uses data someone else already collected."
+    },
+    {
+      "term": "Qualitative vs quantitative research",
+      "definition": "Qualitative research gathers words and reasons (interviews); quantitative research gathers numbers you can count (surveys, sales data)."
+    },
+    {
+      "term": "Leading question",
+      "definition": "A survey or interview question worded so that it nudges people toward a particular answer."
+    },
+    {
+      "term": "Market segmentation",
+      "definition": "Splitting a market into groups of customers with similar needs or behavior."
+    },
+    {
+      "term": "Psychographics",
+      "definition": "Segmenting by values, attitudes, interests and lifestyle."
+    },
+    {
+      "term": "Target market",
+      "definition": "The segment or segments you choose to serve first."
+    },
+    {
+      "term": "Persona",
+      "definition": "A fictional but research-based profile of a typical customer in your target segment."
+    },
+    {
+      "term": "Positioning",
+      "definition": "The distinct place a product holds in customers' minds compared with the alternatives."
+    },
+    {
+      "term": "Competitive alternative",
+      "definition": "Whatever a customer would use or do if your product didn't exist, including a spreadsheet or nothing at all."
+    },
+    {
+      "term": "Positioning statement",
+      "definition": "An internal sentence naming the target, their need, your category, your key benefit and how you differ from the alternative."
+    },
+    {
+      "term": "Brand identity vs brand image",
+      "definition": "Identity is how a company intends to be seen (name, look, voice); image is how customers actually see it."
+    },
+    {
+      "term": "Product life cycle",
+      "definition": "The typical path of a product category through introduction, growth, maturity and decline."
+    },
+    {
+      "term": "Cost-plus pricing",
+      "definition": "Setting price by adding a fixed markup to what the product costs you."
+    },
+    {
+      "term": "Value-based pricing",
+      "definition": "Setting price according to how much the product is worth to the customer."
+    },
+    {
+      "term": "Penetration pricing",
+      "definition": "Launching at a low price to win customers and market share quickly."
+    },
+    {
+      "term": "Price skimming",
+      "definition": "Launching at a high price for the keenest buyers, then lowering it over time."
+    },
+    {
+      "term": "Gross margin",
+      "definition": "Gross profit as a share of the selling price: (price − cost) / price."
+    },
+    {
+      "term": "Markup",
+      "definition": "Gross profit as a share of the cost: (price − cost) / cost. Always larger than the margin on the same sale."
+    },
+    {
+      "term": "Distribution channel",
+      "definition": "The route a product takes to the customer: direct (your own store or site) or indirect (through retailers, wholesalers or marketplaces)."
+    },
+    {
+      "term": "Marketing funnel",
+      "definition": "A model of the stages people pass through, from awareness to consideration, conversion and retention."
+    },
+    {
+      "term": "Paid, owned and earned media",
+      "definition": "Attention you buy (ads), channels you control (site, email list), and attention others give you (press, reviews, word of mouth)."
+    },
+    {
+      "term": "Call to action (CTA)",
+      "definition": "The specific next step a message asks the reader to take, such as \"Start your free trial\"."
+    },
+    {
+      "term": "Conversion rate",
+      "definition": "The share of people at one stage who take the next desired step, such as visitors who buy."
+    },
+    {
+      "term": "CAC (customer acquisition cost)",
+      "definition": "Marketing and sales spend divided by the number of new customers it brought in."
+    },
+    {
+      "term": "LTV (lifetime value)",
+      "definition": "The gross profit you expect from a customer over the whole relationship."
+    },
+    {
+      "term": "ROAS (return on ad spend)",
+      "definition": "Revenue attributed to ads divided by what the ads cost."
+    },
+    {
+      "term": "A/B test",
+      "definition": "An experiment that randomly splits people between two versions to see which performs better on a metric chosen in advance."
+    }
+  ]
+}
