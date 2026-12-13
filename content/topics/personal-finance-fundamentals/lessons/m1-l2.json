@@ -1,0 +1,121 @@
+{
+  "id": "m1-l2",
+  "title": "Needs, wants and opportunity cost",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Every spending choice falls somewhere between two poles:\n\n- **Needs** — things you must pay for to live and work: housing, basic groceries, utilities, transport to your job, minimum debt payments, essential insurance.\n- **Wants** — things that make life better but you could cut in a pinch: eating out, streaming services, the upgrade from a basic phone to the latest model.\n\nMany purchases mix both. Rent is a need; the extra $300 for a nicer view is a want. Splitting them this way shows you where your flexibility really is."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each expense to the best label.",
+      "pairs": [
+        [
+          "Rent for a modest apartment",
+          "Need"
+        ],
+        [
+          "A third streaming subscription",
+          "Want"
+        ],
+        [
+          "Minimum payment on a student loan",
+          "Need"
+        ],
+        [
+          "Upgrading to the newest phone when yours works",
+          "Want"
+        ]
+      ],
+      "explain": "Minimum debt payments are needs, because missing them has serious consequences. A working phone is a need; the upgrade is a want."
+    },
+    {
+      "type": "text",
+      "md": "Money spent on one thing can't be spent on another. The value of the **best alternative you give up** is called the **opportunity cost**.\n\nThat sounds abstract until you put numbers on it. A $5 coffee on each of about 250 workdays a year costs $1,250. The coffee might be worth it to you, and that's fine. Opportunity cost isn't about guilt; it's about making the trade-off visible so you choose on purpose."
+    },
+    {
+      "type": "example",
+      "problem": "Sam has $1,200. Option A: a new phone. Option B: pay off a $1,200 card balance charging 25% a year. Option C: a savings account paying 4% a year. What's the opportunity cost of buying the phone?",
+      "steps": [
+        "List what each alternative is worth over a year.",
+        "Paying off the card avoids about 25% × 1,200 = $300 of interest.",
+        "Saving earns about 4% × 1,200 = $48.",
+        "The best alternative given up is paying off the card, worth about $300 a year."
+      ],
+      "answer": "The phone's opportunity cost is roughly $300 a year of avoided interest, on top of the $1,200 price itself."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You choose to spend Saturday working a $120 shift instead of going to a $40 concert. What is the opportunity cost of working?",
+      "options": [
+        "$120",
+        "$40",
+        "The concert experience you gave up",
+        "Nothing, because you earned money"
+      ],
+      "answer": 2,
+      "feedback": [
+        "That's what you gained, not what you gave up.",
+        "Close, but the $40 is a cost you avoided. What you gave up is the concert itself.",
+        "Right: the opportunity cost is the best alternative you didn't choose — the concert.",
+        "Every choice has an opportunity cost, even a profitable one."
+      ],
+      "explain": "Opportunity cost is the value of the option you passed up. Here that's the concert, which you valued at least enough to consider paying $40 for.",
+      "hint": "What did you give up by choosing to work?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Needs are what you must pay to live and work; wants are what you could cut.",
+        "Many purchases have a need part and a want part.",
+        "Opportunity cost is the value of the best alternative you give up.",
+        "Putting a yearly number on small habits makes trade-offs visible, not shameful."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "multi",
+      "prompt": "Which of these are usually needs?",
+      "options": [
+        "Electricity bill",
+        "Gym membership with a spa",
+        "Car insurance required to drive to work",
+        "Weekend takeout",
+        "Basic groceries"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Utilities, required insurance and basic food are needs. A spa gym and takeout are wants, even if they're enjoyable ones."
+    },
+    {
+      "type": "fill",
+      "prompt": "A $15 lunch bought 4 times a week for 50 weeks costs $___ a year.",
+      "blanks": [
+        [
+          "3000",
+          "3,000",
+          "$3,000",
+          "$3000"
+        ]
+      ],
+      "explain": "15 × 4 × 50 = $3,000.",
+      "hint": "Multiply the price by how often you buy it."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which statement best describes opportunity cost?",
+      "options": [
+        "The price on the tag",
+        "The value of the best option you didn't choose",
+        "Any money you lose",
+        "The total of all your alternatives"
+      ],
+      "answer": 1,
+      "explain": "It's only the single best alternative, not the sum of every possibility."
+    }
+  ]
+}

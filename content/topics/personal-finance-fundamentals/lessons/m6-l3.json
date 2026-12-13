@@ -1,0 +1,111 @@
+{
+  "id": "m6-l3",
+  "title": "Your money order of operations",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "You now have every piece: budgeting, saving, debt and investing. The hard part is deciding what to do **first** when each extra dollar could go to any of them.\n\nMany educators use a similar \"order of operations\". Its logic is simple: protect yourself from disasters, grab free money, kill expensive debt, then build long-term wealth. Each step makes the next one safer."
+    },
+    {
+      "type": "order",
+      "prompt": "Put this common financial order of operations in order.",
+      "items": [
+        "Budget, and pay essentials and every minimum payment on time",
+        "Build a small starter emergency fund",
+        "Contribute enough to get any full employer match",
+        "Pay off high-interest debt such as credit cards",
+        "Grow the emergency fund to 3–6 months of essential expenses",
+        "Invest more for retirement",
+        "Save and invest for other goals, and pay down low-interest debt"
+      ],
+      "explain": "Essentials first; a starter buffer stops new card debt; the match is an instant return; high-interest debt costs more than investing is likely to earn; then build full safety and long-term wealth."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "This is a framework, not a law. Reasonable people swap some steps, for example paying off very high-interest debt before taking the employer match. What matters is having a reason for your order and following it consistently."
+    },
+    {
+      "type": "example",
+      "problem": "Jordan takes home $3,500 a month. He has $200 in savings, a $2,500 credit card balance at 26% APR and a workplace plan with a 50% match up to 4% of pay. His budget leaves $500 a month spare. Where should the $500 go first?",
+      "steps": [
+        "Step 1 is done: his budget covers essentials and minimums.",
+        "Step 2: build a starter emergency fund, e.g. $1,000. At $500 a month, about two months (he already has $200).",
+        "Step 3: sign up to contribute 4% of pay to get the full match. That trims his take-home pay a little, so his spare money shrinks slightly.",
+        "Step 4: send the remaining spare money at the 26% card until it's gone.",
+        "Then step 5: build the fund toward 3–6 months of essentials."
+      ],
+      "answer": "Starter fund first, then capture the match, then attack the 26% card, then build the full emergency fund."
+    },
+    {
+      "type": "text",
+      "md": "Plans stick better when goals are specific. Turn a vague wish into a **SMART** goal:\n\n- **Specific** — what exactly?\n- **Measurable** — how much?\n- **Achievable** — does it fit your budget?\n- **Relevant** — does it matter to you?\n- **Time-bound** — by when?\n\n\"Save more\" becomes: \"Save $3,600 for my emergency fund by December 31 by automating $300 on the first of each month.\""
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is the most SMART goal?",
+      "options": [
+        "Be better with money",
+        "Pay off debt soon",
+        "Pay off my $1,800 store card in 9 months by paying $200 a month on top of the minimum",
+        "Invest a lot when I can"
+      ],
+      "answer": 2,
+      "feedback": [
+        "No amount, no deadline, no plan.",
+        "Which debt? How soon? How much a month?",
+        "Right: specific debt, measurable amount, monthly plan and a deadline.",
+        "'A lot' and 'when I can' can't be measured or tracked."
+      ],
+      "explain": "SMART goals name an amount, a deadline and the action that gets you there."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Order of operations: essentials → starter fund → full match → high-interest debt → full emergency fund → more investing → other goals.",
+        "Each step protects the next; it's a framework, so adapt it with reasons.",
+        "SMART goals are specific, measurable, achievable, relevant and time-bound.",
+        "Automation turns a good plan into a habit."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "In the common order of operations, why does a starter emergency fund come before aggressively paying off credit card debt?",
+      "options": [
+        "Savings accounts pay more than cards charge",
+        "Without a buffer, the next surprise goes straight back onto the card",
+        "Credit card debt doesn't matter",
+        "Lenders require it"
+      ],
+      "answer": 1,
+      "explain": "A small cash cushion breaks the cycle of paying debt down only to run it up again with the next emergency.",
+      "hint": "What happens when your car breaks down and you have $0 in savings?"
+    },
+    {
+      "type": "fill",
+      "prompt": "To save $2,400 in 8 months, a SMART plan would automate $___ a month.",
+      "blanks": [
+        [
+          "300",
+          "$300"
+        ]
+      ],
+      "explain": "2,400 ÷ 8 = $300 a month.",
+      "hint": "Divide the goal by the months available."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does the employer match usually come before paying off high-interest debt?",
+      "options": [
+        "A 50–100% match is an immediate return that beats even high card interest",
+        "Retirement accounts can be used to pay cards",
+        "Debt interest is tax-deductible",
+        "Employers require it"
+      ],
+      "answer": 0,
+      "explain": "A match adds 50 cents to a dollar (or more) on each contributed dollar right away, more than a year of 25% interest costs."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "m1-l1",
+  "title": "Net worth and cash flow",
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "**This is education, not personal advice.** This course teaches general concepts with made-up numbers. Laws, tax rules, account types and rates differ by country and change over time. For decisions about your own situation, check current official sources or talk to a qualified, fee-transparent professional."
+    },
+    {
+      "type": "text",
+      "md": "Two numbers tell you most of what you need to know about your finances.\n\n**Net worth** is a snapshot: everything you own minus everything you owe.\n\n- **Assets** are things you own with money value: cash, savings, investments, a car, a home.\n- **Liabilities** are what you owe: credit card balances, student loans, car loans, a mortgage.\n\n**Net worth = assets − liabilities.**\n\nIt can be negative. Plenty of people start their working life below zero because of student loans, and that's a starting point, not a verdict."
+    },
+    {
+      "type": "example",
+      "problem": "Maya has $2,400 in checking, $5,000 in savings and a car worth about $9,000. She owes $18,000 in student loans and $1,200 on a credit card. What is her net worth?",
+      "steps": [
+        "Add the assets: 2,400 + 5,000 + 9,000 = $16,400.",
+        "Add the liabilities: 18,000 + 1,200 = $19,200.",
+        "Subtract: 16,400 − 19,200 = −$2,800."
+      ],
+      "answer": "Maya's net worth is −$2,800. Tracking it every few months shows whether she's moving in the right direction."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these count as assets?",
+      "options": [
+        "Money in a savings account",
+        "A credit card balance",
+        "A car you own",
+        "Shares in an index fund",
+        "A student loan"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explain": "Assets are things you own that have value. The card balance and student loan are liabilities: money you owe.",
+      "hint": "Assets are things you own, not things you owe."
+    },
+    {
+      "type": "text",
+      "md": "**Cash flow** is a movie rather than a snapshot: money in minus money out over a period, usually a month.\n\n- **Positive** cash flow: you spend less than you bring in. The surplus can go to savings or debt, so net worth rises.\n- **Negative** cash flow: you spend more than you bring in. The gap comes from savings or new debt, so net worth falls.\n\nCash flow is what *moves* net worth. You can't change last year's snapshot, but you can change this month's flow."
+    },
+    {
+      "type": "slider",
+      "prompt": "Maya takes home $3,200 a month. Drag her monthly spending and watch her cash flow.",
+      "var": {
+        "name": "spend",
+        "min": 2000,
+        "max": 4000,
+        "step": 50,
+        "initial": 3350
+      },
+      "expr": "3200 - spend",
+      "outputLabel": "Monthly cash flow",
+      "unit": "$"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Net worth answers **\"where am I?\"** Cash flow answers **\"which way am I heading?\"** A high earner with negative cash flow is going backwards; a modest earner with steady positive cash flow is moving forward."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Net worth = assets − liabilities; it can be negative, especially early on.",
+        "Assets are what you own; liabilities are what you owe.",
+        "Cash flow = money in − money out over a month.",
+        "Positive cash flow raises net worth over time; negative cash flow lowers it."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "Assets of $45,000 and liabilities of $52,000 give a net worth of $___.",
+      "blanks": [
+        [
+          "-7000",
+          "-7,000",
+          "−7000",
+          "−7,000",
+          "-$7,000",
+          "−$7,000",
+          "-$7000",
+          "−$7000"
+        ]
+      ],
+      "explain": "45,000 − 52,000 = −7,000. Net worth can be negative.",
+      "hint": "Subtract liabilities from assets, and watch the sign."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Jordan earns a high salary but spends $400 more than he takes home every month, using a credit card for the gap. What's happening?",
+      "options": [
+        "Negative cash flow, so his net worth is falling",
+        "Positive cash flow, because his salary is high",
+        "His net worth is unaffected because the card has a high limit",
+        "Nothing, as long as he pays the minimum"
+      ],
+      "answer": 0,
+      "explain": "Spending more than you bring in is negative cash flow; each month's gap adds a liability, so net worth drops regardless of salary."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which number is a snapshot at one moment in time?",
+      "options": [
+        "Net worth",
+        "Cash flow"
+      ],
+      "answer": 0,
+      "explain": "Net worth is measured at a point in time. Cash flow is measured over a period, like a month."
+    }
+  ]
+}

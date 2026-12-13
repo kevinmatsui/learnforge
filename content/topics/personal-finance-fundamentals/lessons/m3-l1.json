@@ -1,0 +1,108 @@
+{
+  "id": "m3-l1",
+  "title": "Pay yourself first",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Most people save like this: get paid, pay bills, spend, then save whatever is left. The trouble is that spending expands to fill whatever's available, so \"whatever is left\" is usually close to nothing.\n\n**Pay yourself first** flips the order. The moment your paycheck arrives, a set amount moves to savings. You then live on the rest. Saving becomes a bill you pay to your future self, not a leftover."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  subgraph last[\"Save what's left\"]\n    A1[\"Paycheck\"] --> B1[\"Bills\"] --> C1[\"Spending\"] --> D1[\"Savings: often $0\"]\n  end\n  subgraph first[\"Pay yourself first\"]\n    A2[\"Paycheck\"] --> D2[\"Savings: automatic\"] --> B2[\"Bills\"] --> C2[\"Spending\"]\n  end",
+      "caption": "Same paycheck, different order. Moving savings to the front makes it happen by default."
+    },
+    {
+      "type": "text",
+      "md": "The secret ingredient is **automation**. Schedule a recurring transfer from checking to savings for payday, or ask your employer to split your direct deposit between two accounts. Once it's set up, saving takes zero willpower.\n\nStart small if you need to. Saving $25 a paycheck automatically beats planning to save $200 and never doing it. Raise the amount each time your pay goes up."
+    },
+    {
+      "type": "example",
+      "problem": "Chris is paid every two weeks and automates a $250 transfer to savings on each payday. How much does he save in a year?",
+      "steps": [
+        "Every two weeks means 52 ÷ 2 = 26 paychecks a year.",
+        "26 × $250 = $6,500."
+      ],
+      "answer": "$6,500 a year, without making a single decision after the first setup."
+    },
+    {
+      "type": "slider",
+      "prompt": "Paid every two weeks: drag the automatic transfer per paycheck to see your yearly savings.",
+      "var": {
+        "name": "transfer",
+        "min": 0,
+        "max": 500,
+        "step": 25,
+        "initial": 100
+      },
+      "expr": "26 * transfer",
+      "outputLabel": "Saved per year",
+      "unit": "$"
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps for setting up pay-yourself-first in order.",
+      "items": [
+        "Decide how much to save per paycheck",
+        "Open or choose a separate savings account",
+        "Schedule an automatic transfer for payday",
+        "Build the rest of your budget around what remains",
+        "Raise the transfer when your income increases"
+      ],
+      "explain": "Decide, choose the destination, automate, then budget the remainder. Increasing the amount with each raise grows savings without feeling a cut."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Keep savings in a **separate** account from everyday spending. Money you can see in your checking balance is money you're tempted to spend."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Saving what's left usually means saving nothing.",
+        "Pay yourself first: savings moves out on payday, before spending.",
+        "Automate it with a scheduled transfer or split deposit.",
+        "Biweekly pay means 26 paychecks a year, not 24."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "Paid twice a month (24 paychecks a year), saving $150 per paycheck adds up to $___ a year.",
+      "blanks": [
+        [
+          "3600",
+          "3,600",
+          "$3,600",
+          "$3600"
+        ]
+      ],
+      "explain": "24 × 150 = $3,600. Twice a month is 24 paychecks; every two weeks would be 26.",
+      "hint": "Count paychecks first: twice a month for 12 months."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What makes pay-yourself-first work for most people?",
+      "options": [
+        "Strong willpower each payday",
+        "Automation, so saving happens before you can spend it",
+        "Keeping savings in the same account as spending",
+        "Saving only at the end of the year"
+      ],
+      "answer": 1,
+      "explain": "Automation removes the monthly decision. Separate accounts reduce temptation."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You can only afford $20 a paycheck right now. What's the best move?",
+      "options": [
+        "Wait until you can save more",
+        "Automate $20 now and raise it later",
+        "Save $200 and use a credit card to cover bills",
+        "Skip saving and focus on spending less"
+      ],
+      "answer": 1,
+      "explain": "Building the habit matters more than the starting amount, and borrowing to save makes no sense."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "m2-l3",
+  "title": "Tracking spending and sinking funds",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A budget is a plan; tracking tells you whether reality matched it. Most people underestimate their spending on small, frequent things like snacks, rides and app purchases.\n\nIt helps to sort expenses into three kinds:\n\n- **Fixed** — the same every month: rent, a loan payment, a phone plan.\n- **Variable** — monthly, but the amount changes: groceries, fuel, electricity.\n- **Irregular** — known costs that don't arrive monthly: annual insurance, car registration, holiday gifts, a yearly subscription."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each expense to its type.",
+      "pairs": [
+        [
+          "Monthly rent of $1,300",
+          "Fixed"
+        ],
+        [
+          "Groceries",
+          "Variable"
+        ],
+        [
+          "Annual car insurance premium",
+          "Irregular"
+        ],
+        [
+          "Electricity bill",
+          "Variable"
+        ],
+        [
+          "Holiday gifts each December",
+          "Irregular"
+        ]
+      ],
+      "explain": "Irregular expenses are the ones that wreck budgets: they're predictable, but people forget them until they arrive."
+    },
+    {
+      "type": "text",
+      "md": "Irregular bills aren't emergencies. You *know* the car registration is coming. The fix is a **sinking fund**: a separate pot you add to every month so the money is waiting when the bill arrives.\n\n**Monthly amount = cost still needed ÷ months until it's due.**\n\nMany banks let you open several savings \"buckets\" or sub-accounts, which makes it easy to keep each sinking fund separate."
+    },
+    {
+      "type": "example",
+      "problem": "Jo's car insurance of $1,200 is due in 8 months, and she wants $600 for holiday gifts in 12 months. How much should she set aside monthly?",
+      "steps": [
+        "Insurance: 1,200 ÷ 8 = $150 a month.",
+        "Gifts: 600 ÷ 12 = $50 a month.",
+        "Total sinking-fund contributions: 150 + 50 = $200 a month."
+      ],
+      "answer": "$200 a month, split $150 and $50 into two labeled pots."
+    },
+    {
+      "type": "slider",
+      "prompt": "A $1,200 bill is due. How much do you need to set aside monthly, depending on how many months away it is?",
+      "var": {
+        "name": "months",
+        "min": 1,
+        "max": 24,
+        "step": 1,
+        "initial": 8
+      },
+      "expr": "round(1200 / months)",
+      "outputLabel": "Monthly sinking-fund amount",
+      "unit": "$"
+    },
+    {
+      "type": "order",
+      "prompt": "Put a simple monthly budget review in order.",
+      "items": [
+        "Gather last month's transactions from your accounts",
+        "Sort each one into a budget category",
+        "Compare actual spending to the plan, category by category",
+        "Adjust next month's plan or habits where you overspent"
+      ],
+      "explain": "Collect, categorize, compare, adjust. Fifteen minutes a month is enough for most people."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Tracking shows whether reality matched your plan.",
+        "Expenses are fixed, variable or irregular.",
+        "Irregular expenses are predictable; fund them ahead with sinking funds.",
+        "Sinking-fund amount = cost still needed ÷ months until due."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "A $480 annual subscription renews in 6 months. The sinking-fund contribution is $___ a month.",
+      "blanks": [
+        [
+          "80",
+          "$80"
+        ]
+      ],
+      "explain": "480 ÷ 6 = $80 a month.",
+      "hint": "Divide the cost by the months remaining."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Your annual car registration is due next month and you haven't saved for it. Why isn't this really an emergency?",
+      "options": [
+        "Because car registration is optional",
+        "Because it was predictable and could have been planned with a sinking fund",
+        "Because emergencies only involve medical bills",
+        "It is an emergency"
+      ],
+      "answer": 1,
+      "explain": "Emergencies are surprises. Known, dated bills belong in a sinking fund."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which expense is variable?",
+      "options": [
+        "A fixed loan payment",
+        "Your monthly grocery bill",
+        "A flat-rate phone plan",
+        "Annual property tax"
+      ],
+      "answer": 1,
+      "explain": "Groceries come every month but the amount changes. The loan and phone plan are fixed; property tax is irregular."
+    }
+  ]
+}

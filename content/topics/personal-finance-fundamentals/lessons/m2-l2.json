@@ -1,0 +1,128 @@
+{
+  "id": "m2-l2",
+  "title": "Two budgeting methods: 50/30/20 and zero-based",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A **budget** is a plan for where your money will go *before* you spend it. There's no single right method. Two popular ones sit at opposite ends: one broad and simple, one detailed and precise.\n\nThe **50/30/20 rule** splits take-home pay into three buckets:\n\n- **50% needs** — housing, groceries, utilities, transport, minimum debt payments.\n- **30% wants** — dining out, hobbies, travel, upgrades.\n- **20% savings and extra debt payments** — emergency fund, investing, paying debts down faster."
+    },
+    {
+      "type": "example",
+      "problem": "Alex takes home $3,700 a month. Split it using 50/30/20.",
+      "steps": [
+        "Needs: 50% × 3,700 = $1,850.",
+        "Wants: 30% × 3,700 = $1,110.",
+        "Savings and extra debt: 20% × 3,700 = $740.",
+        "Check: 1,850 + 1,110 + 740 = $3,700."
+      ],
+      "answer": "$1,850 needs, $1,110 wants, $740 savings and extra debt payments."
+    },
+    {
+      "type": "slider",
+      "prompt": "Drag monthly take-home pay to see the 20% savings slice under 50/30/20.",
+      "var": {
+        "name": "pay",
+        "min": 1500,
+        "max": 8000,
+        "step": 100,
+        "initial": 3700
+      },
+      "expr": "0.2 * pay",
+      "outputLabel": "Savings and extra debt per month",
+      "unit": "$"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "50/30/20 is a starting guideline, not a law. In high-rent cities, needs often exceed 50%. If so, trim wants first and protect at least *some* savings, even 5–10%, rather than abandoning the plan."
+    },
+    {
+      "type": "text",
+      "md": "A **zero-based budget** gives *every* dollar a job until nothing is left unassigned:\n\n**Income − (spending + saving + debt payments) = 0**\n\nZero doesn't mean an empty bank account. Savings is one of the jobs. If $200 is left over, you assign it somewhere, perhaps to the emergency fund.\n\nZero-based takes more effort, but it's powerful when money is tight or when you keep wondering where it all went."
+    },
+    {
+      "type": "fill",
+      "prompt": "Take-home pay is $3,000. You've assigned $1,600 to needs, $500 to wants and $600 to savings. To reach zero, you still need to assign $___.",
+      "blanks": [
+        [
+          "300",
+          "$300"
+        ]
+      ],
+      "explain": "3,000 − (1,600 + 500 + 600) = 3,000 − 2,700 = $300 left to give a job.",
+      "hint": "Add the assigned amounts, then subtract from income."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each budgeting idea to its description.",
+      "pairs": [
+        [
+          "50/30/20",
+          "Three broad percentage buckets"
+        ],
+        [
+          "Zero-based budget",
+          "Every dollar assigned until none is left over"
+        ],
+        [
+          "Needs",
+          "Costs you must pay to live and work"
+        ],
+        [
+          "Savings slice",
+          "Money for your future self or for paying debt down faster"
+        ]
+      ],
+      "explain": "Both methods aim for the same thing: deciding where money goes before it's spent."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A budget is a plan made before spending, built on take-home pay.",
+        "50/30/20: about 50% needs, 30% wants, 20% savings and extra debt payments.",
+        "Zero-based: income minus all assignments equals zero; savings counts as an assignment.",
+        "Pick the method you'll actually stick with, and adjust the percentages to reality."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Take-home pay is $5,000. Under 50/30/20, how much is for needs?",
+      "options": [
+        "$1,000",
+        "$1,500",
+        "$2,500",
+        "$3,000"
+      ],
+      "answer": 2,
+      "explain": "50% × 5,000 = $2,500.",
+      "hint": "Needs are the biggest slice."
+    },
+    {
+      "type": "mcq",
+      "prompt": "At the end of the month, a zero-based budgeter has $150 unassigned. What should they do?",
+      "options": [
+        "Spend it on wants, since the budget is done",
+        "Give it a job, for example savings or an extra debt payment",
+        "Leave it in checking without a plan",
+        "Start a new budget"
+      ],
+      "answer": 1,
+      "explain": "The point of zero-based budgeting is that no dollar is left without a purpose.",
+      "hint": "What does the 'zero' in zero-based refer to?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Your rent alone is 45% of take-home pay. What's the most practical response under 50/30/20?",
+      "options": [
+        "Give up budgeting",
+        "Accept needs above 50% for now and trim wants so savings doesn't disappear",
+        "Stop paying rent",
+        "Put savings to 0% until you move"
+      ],
+      "answer": 1,
+      "explain": "The percentages are guidelines. Adjust them, but protect some savings by cutting wants first."
+    }
+  ]
+}

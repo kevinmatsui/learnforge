@@ -1,0 +1,123 @@
+{
+  "id": "m4-l2",
+  "title": "Credit cards and the minimum-payment trap",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A credit card works in monthly cycles. You make purchases during the **billing cycle**; when it closes, you get a **statement** showing your **statement balance**, a **minimum payment**, and a **due date**.\n\nHere's the key fact: with most cards, if you pay the **full statement balance by the due date** every month, you pay **no interest on purchases**. The gap between the statement and the due date is called the **grace period**.\n\nUsed that way, a card is a free short-term convenience. Carry a balance, and it becomes one of the most expensive debts there is."
+    },
+    {
+      "type": "order",
+      "prompt": "Put one interest-free credit card cycle in order.",
+      "items": [
+        "You make purchases during the billing cycle",
+        "The cycle closes and a statement is issued",
+        "The statement shows the balance, the minimum payment and the due date",
+        "You pay the full statement balance before the due date",
+        "No interest is charged on those purchases"
+      ],
+      "explain": "The grace period only protects you if the full statement balance is paid on time."
+    },
+    {
+      "type": "text",
+      "md": "The **minimum payment** is the smallest amount the lender accepts without a late fee. It's designed to keep your account in good standing, not to get you out of debt.\n\nWhen the minimum barely exceeds the month's interest, almost nothing reaches the principal. Every payment has two parts:\n\n**Payment = interest for the month + principal reduction.**\n\nOnly the principal part actually shrinks what you owe."
+    },
+    {
+      "type": "example",
+      "problem": "Taylor owes $3,000 on a card at 24% APR. Compare paying $60 a month with paying $150 a month (ignore new purchases).",
+      "steps": [
+        "Monthly rate: 24% ÷ 12 = 2%.",
+        "Interest this month: 2% × 3,000 = $60.",
+        "Paying $60: all $60 is interest; $0 goes to principal. The balance stays at $3,000.",
+        "Paying $150: $60 is interest and $90 reduces the principal, leaving $2,910.",
+        "Next month the interest is lower (2% × 2,910 = $58.20), so even more of the $150 goes to principal."
+      ],
+      "answer": "At $60 a month Taylor never makes progress. At $150, the balance starts falling and the fall speeds up each month."
+    },
+    {
+      "type": "slider",
+      "prompt": "Taylor's first month: $60 of interest on $3,000. Drag the payment to see how much actually reduces the debt.",
+      "var": {
+        "name": "payment",
+        "min": 60,
+        "max": 500,
+        "step": 10,
+        "initial": 150
+      },
+      "expr": "payment - 60",
+      "outputLabel": "Goes to principal this month",
+      "unit": "$"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Paying late can trigger a late fee and, on some cards, a higher **penalty APR**. A payment that's 30 or more days late can also be reported to credit bureaus and hurt your credit score. Set up an automatic payment for at least the minimum as a safety net, then pay more manually."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You owe $1,000 at 18% APR and pay $100 this month. Roughly how much of that payment reduces the principal?",
+      "options": [
+        "$100",
+        "$85",
+        "$82",
+        "$15"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Part of every payment goes to interest first.",
+        "Right: interest is 1.5% × 1,000 = $15, so $85 reduces the balance.",
+        "Check the monthly rate: 18% ÷ 12 = 1.5%, not 1.8%.",
+        "$15 is the interest portion, not the principal."
+      ],
+      "explain": "Monthly rate 1.5%; interest $15; principal reduction 100 − 15 = $85.",
+      "hint": "Work out the month's interest first."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Pay the full statement balance by the due date and most cards charge no interest on purchases.",
+        "The minimum payment keeps you in good standing, not out of debt.",
+        "Payment = interest + principal; only principal shrinks the debt.",
+        "Automate at least the minimum to avoid late fees and credit damage."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which habit avoids credit card interest on purchases with most cards?",
+      "options": [
+        "Paying the minimum on time",
+        "Paying the full statement balance by the due date",
+        "Paying whatever you can afford",
+        "Paying once every two months"
+      ],
+      "answer": 1,
+      "explain": "The grace period only applies when the full statement balance is paid on time."
+    },
+    {
+      "type": "fill",
+      "prompt": "A $2,400 balance at 24% APR has about $48 of interest this month. A $200 payment reduces the principal by $___.",
+      "blanks": [
+        [
+          "152",
+          "$152"
+        ]
+      ],
+      "explain": "200 − 48 = $152.",
+      "hint": "Subtract the interest from the payment."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why is paying only the minimum so costly?",
+      "options": [
+        "Minimum payments carry an extra fee",
+        "Most of each payment goes to interest, so the balance shrinks slowly and keeps generating interest",
+        "It lowers your APR",
+        "Minimum payments aren't reported to credit bureaus"
+      ],
+      "answer": 1,
+      "explain": "When most of the payment is interest, the principal barely moves and the debt can last for years."
+    }
+  ]
+}

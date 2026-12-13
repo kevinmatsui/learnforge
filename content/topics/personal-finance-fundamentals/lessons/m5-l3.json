@@ -1,0 +1,112 @@
+{
+  "id": "m5-l3",
+  "title": "Index funds, fees and retirement accounts",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "An **index** is a list of investments that represents a market, such as the largest companies in a country. An **index fund** simply buys everything on the list.\n\nIt doesn't try to pick winners, so it needs no expensive team of analysts. That makes index funds:\n\n- **Diversified** — one purchase can own hundreds or thousands of companies.\n- **Cheap** — many charge a small fraction of a percent a year.\n- **Hard to beat** — many studies have found that most actively managed funds trail their comparable index over long periods, largely because of their higher fees."
+    },
+    {
+      "type": "text",
+      "md": "A fund's yearly fee is its **expense ratio**, a percentage of the money you have invested. It's taken out automatically, so you never see a bill.\n\n0.05% vs 1% sounds like a rounding error. It isn't. The fee comes out every year, and the money it removes would have compounded for you. Over decades, fees can eat a large share of your growth."
+    },
+    {
+      "type": "slider",
+      "prompt": "$10,000 invested for 30 years with 7% yearly growth before fees. Drag the annual fee (in %).",
+      "var": {
+        "name": "fee",
+        "min": 0,
+        "max": 2,
+        "step": 0.05,
+        "initial": 1
+      },
+      "expr": "round(10000 * (1 + (7 - fee) / 100) ^ 30)",
+      "outputLabel": "Value after 30 years",
+      "unit": "$"
+    },
+    {
+      "type": "example",
+      "problem": "Two funds grow 7% a year before fees. Fund A charges almost nothing; Fund B charges 1%, so it nets 6%. You invest $10,000 in each for 30 years. What's the difference?",
+      "steps": [
+        "Fund A: 10,000 × 1.07^30 ≈ 10,000 × 7.612 ≈ $76,123.",
+        "Fund B: 10,000 × 1.06^30 ≈ 10,000 × 5.743 ≈ $57,435.",
+        "Difference: 76,123 − 57,435 ≈ $18,688."
+      ],
+      "answer": "A 1% fee costs about $18,700, roughly a quarter of what you'd otherwise have."
+    },
+    {
+      "type": "text",
+      "md": "Many countries offer **tax-advantaged retirement accounts** (in the US, workplace 401(k) plans and IRAs; in the UK, workplace pensions and ISAs). Two common flavors:\n\n- **Tax-deferred** — contributions reduce your taxable income now; you pay tax when you withdraw in retirement.\n- **Roth-style** — you contribute after-tax money; qualified withdrawals later are tax-free.\n\nThey usually have yearly contribution limits and penalties or restrictions on early withdrawals, and the rules change. Check current official rules before acting."
+    },
+    {
+      "type": "example",
+      "problem": "Morgan earns $50,000. Her employer matches 50% of her retirement contributions, up to 6% of salary. What happens if she contributes 6%? What if she contributes 3%?",
+      "steps": [
+        "At 6%: she contributes 6% × 50,000 = $3,000.",
+        "The employer adds 50% of that: $1,500.",
+        "At 3%: she contributes $1,500 and the employer adds $750.",
+        "Dropping from 6% to 3% gives up $750 a year of free money."
+      ],
+      "answer": "Contributing 6% captures the full $1,500 match, an instant 50% return on those dollars before any investment growth."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which feature mostly explains why index funds tend to beat the average actively managed fund over long periods?",
+      "options": [
+        "Index funds pick better stocks",
+        "Lower costs",
+        "Index funds avoid all market drops",
+        "They're guaranteed by the government"
+      ],
+      "answer": 1,
+      "explain": "Index funds don't try to outsmart the market; they win mainly by keeping much more of the market's return through low fees.",
+      "hint": "What does an index fund NOT have to pay for?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "An index fund buys everything in an index: diversified and cheap.",
+        "Expense ratios compound against you; a 1% fee can cost about a quarter of your 30-year result.",
+        "Tax-advantaged accounts are either tax-deferred or Roth-style; rules and limits vary and change.",
+        "An employer match is free money: contribute at least enough to get all of it, if you can."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Your employer matches 100% of contributions up to 4% of your $40,000 salary. You contribute 4%. How much does the employer add?",
+      "options": [
+        "$400",
+        "$800",
+        "$1,600",
+        "$3,200"
+      ],
+      "answer": 2,
+      "explain": "4% × 40,000 = $1,600 from you, matched dollar-for-dollar: $1,600 from the employer.",
+      "hint": "100% match means the employer adds the same amount you do, up to the cap."
+    },
+    {
+      "type": "mcq",
+      "prompt": "In a Roth-style account, when do you typically pay income tax?",
+      "options": [
+        "On contributions, before the money goes in",
+        "On withdrawals in retirement",
+        "Both",
+        "Never on anything"
+      ],
+      "answer": 0,
+      "explain": "Roth-style: pay tax now, qualified withdrawals later are tax-free. Tax-deferred is the reverse."
+    },
+    {
+      "type": "fill",
+      "prompt": "A fund's yearly fee, shown as a percentage of your investment, is its expense ___.",
+      "blanks": [
+        [
+          "ratio"
+        ]
+      ],
+      "explain": "The expense ratio is deducted automatically from the fund every year."
+    }
+  ]
+}

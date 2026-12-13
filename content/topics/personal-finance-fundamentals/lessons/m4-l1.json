@@ -1,0 +1,117 @@
+{
+  "id": "m4-l1",
+  "title": "How interest on debt works",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "When you borrow, you pay back the **principal** (the amount borrowed) plus **interest** (the price of borrowing).\n\nLenders quote that price as an **APR**, annual percentage rate: the yearly cost as a percentage. For loans, APR can also fold in certain fees, which makes it a better comparison number than the bare interest rate.\n\nDebts are usually billed monthly, so a quick conversion is useful:\n\n**Monthly rate ≈ APR ÷ 12.**\n\nA 24% APR card charges about 2% a month. (Many cards actually calculate interest daily, but the monthly approximation is close enough for planning.)"
+    },
+    {
+      "type": "fill",
+      "prompt": "A loan with an 18% APR charges roughly ___% interest per month.",
+      "blanks": [
+        [
+          "1.5",
+          "1.5%"
+        ]
+      ],
+      "explain": "18 ÷ 12 = 1.5% a month.",
+      "hint": "Divide by the number of months in a year."
+    },
+    {
+      "type": "text",
+      "md": "**Simple interest** is charged only on the original principal:\n\n**Interest = principal × rate × time (in years).**\n\n**Compound interest** is charged on the principal *plus* any interest already added. On debt, that happens when unpaid interest is added to your balance, so next month you pay interest on last month's interest.\n\nMost installment loans (car loans, many personal loans) are paid down on a schedule so interest doesn't pile up. Credit cards are where compounding usually bites."
+    },
+    {
+      "type": "example",
+      "problem": "Work out the interest on two debts. (a) A $5,000, 3-year loan at 6% simple interest. (b) A $1,000 card balance at 24% APR that you ignore for 12 months.",
+      "steps": [
+        "(a) Simple interest: 5,000 × 0.06 × 3 = $900 of interest over three years.",
+        "(b) Monthly rate: 24% ÷ 12 = 2%. Each month the balance is multiplied by 1.02.",
+        "After 12 months: 1,000 × 1.02^12 ≈ $1,268.",
+        "That's about $268 of interest, more than the $240 that simple interest at 24% would give, because interest was charged on interest."
+      ],
+      "answer": "(a) $900 of interest. (b) The $1,000 card balance grows to about $1,268 in a year."
+    },
+    {
+      "type": "slider",
+      "prompt": "A $1,000 card balance at 24% APR (2% a month), with no payments. Drag the months.",
+      "var": {
+        "name": "months",
+        "min": 0,
+        "max": 60,
+        "step": 1,
+        "initial": 12
+      },
+      "expr": "round(1000 * 1.02 ^ months)",
+      "outputLabel": "Balance owed",
+      "unit": "$"
+    },
+    {
+      "type": "mcq",
+      "prompt": "You borrow $2,000 at 10% simple interest for 2 years. How much interest do you pay in total?",
+      "options": [
+        "$200",
+        "$400",
+        "$420",
+        "$2,400"
+      ],
+      "answer": 1,
+      "feedback": [
+        "That's one year's interest. The loan runs two years.",
+        "Right: 2,000 × 0.10 × 2 = $400.",
+        "$420 would come from compounding (2,000 × 1.1² − 2,000). Simple interest doesn't compound.",
+        "That's the total repaid, principal plus interest."
+      ],
+      "explain": "Simple interest = principal × rate × time = 2,000 × 0.10 × 2 = $400."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Principal is what you borrowed; interest is the price of borrowing.",
+        "APR is the yearly cost; monthly rate ≈ APR ÷ 12.",
+        "Simple interest = principal × rate × years.",
+        "Compound interest charges interest on interest; it's why unpaid card balances grow fast."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A card has a 30% APR. Roughly what's the monthly rate?",
+      "options": [
+        "0.3%",
+        "2.5%",
+        "3%",
+        "30%"
+      ],
+      "answer": 1,
+      "explain": "30 ÷ 12 = 2.5% a month.",
+      "hint": "Divide the APR by 12."
+    },
+    {
+      "type": "fill",
+      "prompt": "Simple interest on $3,000 at 5% for 4 years is $___.",
+      "blanks": [
+        [
+          "600",
+          "$600"
+        ]
+      ],
+      "explain": "3,000 × 0.05 × 4 = $600.",
+      "hint": "Principal × rate × years."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does an untouched credit card balance grow faster than simple interest would suggest?",
+      "options": [
+        "Card companies add a penalty each month",
+        "Unpaid interest is added to the balance and then charged interest itself",
+        "APR increases every month",
+        "It doesn't"
+      ],
+      "answer": 1,
+      "explain": "That's compounding: interest on interest."
+    }
+  ]
+}

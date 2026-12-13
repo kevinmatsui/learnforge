@@ -1,0 +1,137 @@
+{
+  "id": "m6-l1",
+  "title": "Insurance basics: premiums and deductibles",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Insurance pools risk. Many people each pay a modest, predictable amount so that the unlucky few don't face a ruinous bill alone.\n\nThe guiding principle: **insure against losses you couldn't afford to absorb**, and cover small ones yourself from your emergency fund. A $40,000 hospital stay or a lawsuit after a car crash can wreck finances for years; a cracked phone screen can't."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Premium",
+          "back": "The regular price of the policy, paid monthly or yearly whether or not you claim."
+        },
+        {
+          "front": "Deductible",
+          "back": "What you pay on a covered claim before the insurer starts paying."
+        },
+        {
+          "front": "Coinsurance",
+          "back": "Your percentage share of the bill after the deductible, such as 20%."
+        },
+        {
+          "front": "Out-of-pocket maximum",
+          "back": "The most you'll pay in a year for covered care; after that, the insurer pays 100% of covered costs. Common in health plans."
+        },
+        {
+          "front": "Claim",
+          "back": "Your request for the insurer to pay for a covered loss."
+        }
+      ]
+    },
+    {
+      "type": "example",
+      "problem": "A health plan has a $1,000 deductible, 20% coinsurance and a $4,000 out-of-pocket maximum. What do you pay on a $6,000 covered bill? On a $30,000 bill?",
+      "steps": [
+        "$6,000 bill: you pay the first $1,000 (deductible).",
+        "Coinsurance on the remaining $5,000: 20% × 5,000 = $1,000.",
+        "Total: 1,000 + 1,000 = $2,000. The insurer pays $4,000.",
+        "$30,000 bill: 1,000 + 20% × 29,000 = $6,800, but that's over the $4,000 maximum.",
+        "So you pay $4,000 and the insurer pays $26,000."
+      ],
+      "answer": "$2,000 on the $6,000 bill; $4,000 (capped) on the $30,000 bill."
+    },
+    {
+      "type": "slider",
+      "prompt": "Same plan ($1,000 deductible, 20% coinsurance, $4,000 out-of-pocket max). Drag the size of a covered bill to see your share.",
+      "var": {
+        "name": "bill",
+        "min": 0,
+        "max": 30000,
+        "step": 500,
+        "initial": 6000
+      },
+      "expr": "min(4000, min(bill, 1000 + 0.2 * max(0, bill - 1000)))",
+      "outputLabel": "You pay",
+      "unit": "$"
+    },
+    {
+      "type": "text",
+      "md": "**Deductibles and premiums trade off.** A higher deductible means you take on more of each claim, so the insurer charges a lower premium.\n\nExample: raising a car policy's deductible from $500 to $1,000 might cut the premium by $180 a year. You'd come out ahead if you go about three years without a claim, since $500 ÷ $180 ≈ 2.8. A higher deductible only makes sense if your emergency fund can comfortably cover it."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each risk to the type of coverage designed for it.",
+      "pairs": [
+        [
+          "You injure someone in a car crash",
+          "Auto liability insurance"
+        ],
+        [
+          "A fire destroys your belongings in a rented apartment",
+          "Renters insurance"
+        ],
+        [
+          "An illness keeps you from working for a year",
+          "Disability insurance"
+        ],
+        [
+          "Your children would lose your income if you died",
+          "Term life insurance"
+        ]
+      ],
+      "explain": "Each policy targets a loss that would be devastating to pay for yourself. Life insurance matters most when others depend on your income."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Insure the losses you can't absorb; self-insure small ones with your emergency fund.",
+        "Premium = regular price; deductible = your share before coverage starts.",
+        "Coinsurance is your percentage after the deductible, capped by the out-of-pocket maximum.",
+        "Higher deductible, lower premium: only sensible if you can cover the deductible."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A plan has a $2,000 deductible and 10% coinsurance. On a covered $5,000 bill (well below the out-of-pocket max), what do you pay?",
+      "options": [
+        "$500",
+        "$2,000",
+        "$2,300",
+        "$2,500"
+      ],
+      "answer": 2,
+      "explain": "$2,000 deductible + 10% × $3,000 = $300. Total $2,300.",
+      "hint": "Deductible first, then coinsurance on the rest."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which change usually lowers your premium?",
+      "options": [
+        "Lowering your deductible",
+        "Raising your deductible",
+        "Adding more coverage",
+        "Filing more claims"
+      ],
+      "answer": 1,
+      "explain": "Taking on more of each claim yourself means the insurer charges you less.",
+      "hint": "Who carries more of each claim when you change the deductible?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is the best example of something many people can reasonably self-insure?",
+      "options": [
+        "Liability for injuring someone in a car crash",
+        "A $150 phone repair",
+        "A major surgery",
+        "Losing your income for a year"
+      ],
+      "answer": 1,
+      "explain": "A small, affordable loss is cheaper to cover from savings than to insure; extended-warranty-style policies on small items often cost more than they pay out on average."
+    }
+  ]
+}

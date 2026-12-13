@@ -1,0 +1,120 @@
+{
+  "id": "m3-l3",
+  "title": "Where to keep your savings",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Savings for emergencies and short-term goals should score well on three things:\n\n- **Safety** — the balance shouldn't drop.\n- **Liquidity** — how quickly and cheaply you can turn it into spendable cash.\n- **Interest** — it should earn something, ideally enough to soften inflation.\n\nNo single account maxes all three, so you match the account to the job. In many countries, bank deposits are protected by a government insurance scheme up to a set limit per person per bank (in the US, the FDIC for banks and the NCUA for credit unions). Check that your account is covered."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each place to keep money with its main trade-off.",
+      "pairs": [
+        [
+          "Checking account",
+          "Instant access, little or no interest"
+        ],
+        [
+          "High-yield savings account",
+          "Insured, access in a day or two, better interest"
+        ],
+        [
+          "Certificate of deposit (CD)",
+          "Fixed rate for a set term; penalty to withdraw early"
+        ],
+        [
+          "Stock market",
+          "Higher long-run growth, but can fall sharply right when you need it"
+        ]
+      ],
+      "explain": "Emergency money usually lives in a high-yield savings account: safe, reachable, and earning something."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n  A[\"When will you need this money?\"] --> B[\"Any day: bills and spending\"]\n  A --> C[\"Unpredictable: emergency fund\"]\n  A --> D[\"Known date within a few years\"]\n  A --> E[\"Many years away\"]\n  B --> B1[\"Checking account\"]\n  C --> C1[\"Insured high-yield savings\"]\n  D --> D1[\"Savings or CDs timed to the date\"]\n  E --> E1[\"Investments (Module 5)\"]",
+      "caption": "Match the account to when you'll need the money. The sooner the need, the more safety and liquidity matter."
+    },
+    {
+      "type": "text",
+      "md": "Savings rates come in two forms:\n\n- The **interest rate** is the yearly rate before compounding.\n- **APY** (annual percentage yield) is what you actually earn in a year, *including* compounding.\n\nIf interest is added monthly, each month's interest starts earning interest too, so the APY is a little higher than the stated rate. When comparing accounts, compare APY to APY. Rates change often, so treat any number you see here as illustrative."
+    },
+    {
+      "type": "example",
+      "problem": "You deposit $5,000 in an account paying 4% interest compounded monthly. Roughly what do you earn in a year, and what's the APY?",
+      "steps": [
+        "Monthly rate: 4% ÷ 12 ≈ 0.333%.",
+        "After 12 months of compounding: 5,000 × (1 + 0.04/12)^12 ≈ 5,000 × 1.0407 ≈ $5,203.71.",
+        "Interest earned: about $203.71, compared with $200 if interest were added only once a year.",
+        "APY = 203.71 ÷ 5,000 ≈ 4.07%."
+      ],
+      "answer": "About $203.71 of interest, an APY of about 4.07%."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bank A offers 3.9% APY. Bank B offers a 3.9% interest rate compounded yearly. Which earns more over a year?",
+      "options": [
+        "Bank A",
+        "Bank B",
+        "They earn the same",
+        "Bank B, because compounding is yearly"
+      ],
+      "answer": 2,
+      "feedback": [
+        "APY already includes compounding, and so does Bank B's figure here.",
+        "Yearly compounding adds no extra boost within the year.",
+        "Right: with yearly compounding, the interest rate and the APY are the same number.",
+        "Yearly compounding means interest is added just once, so there's no interest-on-interest within the year."
+      ],
+      "explain": "When interest compounds once a year, rate and APY match. Both banks pay 3.9% for the year.",
+      "hint": "What does APY already include?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Judge savings on safety, liquidity and interest.",
+        "Keep emergency money in an insured, easy-to-reach savings account.",
+        "The sooner you need money, the less risk it should take.",
+        "APY includes compounding; compare APY to APY."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "You're saving for a house deposit you'll need in 18 months. Which is most suitable?",
+      "options": [
+        "A single tech stock",
+        "A high-yield savings account or a CD that matures before you need it",
+        "A checking account paying nothing",
+        "Cryptocurrency"
+      ],
+      "answer": 1,
+      "explain": "Money needed on a known, near date should be safe. A CD timed to the date or a high-yield savings account fits; volatile assets could fall right before you buy.",
+      "hint": "How much risk can money needed soon afford to take?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "What does liquidity describe?",
+      "options": [
+        "How much interest an account pays",
+        "How quickly and cheaply you can turn something into spendable cash",
+        "How risky an investment is",
+        "How much deposit insurance covers"
+      ],
+      "answer": 1,
+      "explain": "A checking account is highly liquid; a house is not."
+    },
+    {
+      "type": "fill",
+      "prompt": "The rate that includes the effect of compounding is called the ___.",
+      "blanks": [
+        [
+          "APY",
+          "annual percentage yield"
+        ]
+      ],
+      "explain": "APY = annual percentage yield, the real yearly earnings rate including compounding.",
+      "hint": "Three letters, ends in Y."
+    }
+  ]
+}
