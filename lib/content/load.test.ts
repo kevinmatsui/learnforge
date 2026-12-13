@@ -20,6 +20,17 @@ import {
   searchIndex,
 } from './load'
 
+// "Not done" assertions run against a fixture root holding only the golden topic, so they don't break as
+// catalog topics land on main. algebra-foundations is in the catalog but has no folder in the fixture.
+const NOT_DONE = 'algebra-foundations'
+const fixtureRoot = mkdtempSync(join(tmpdir(), 'lf-notdone-'))
+afterAll(() => rmSync(fixtureRoot, { recursive: true, force: true }))
+cpSync(join(process.cwd(), 'content', 'catalog.yaml'), join(fixtureRoot, 'catalog.yaml'))
+cpSync(join(process.cwd(), 'content', 'topics', 'intro-statistics'), join(fixtureRoot, 'topics', 'intro-statistics'), {
+  recursive: true,
+})
+const fixture = createContentLoader(fixtureRoot)
+
 describe('catalog and categories', () => {
   it('reads the catalog with categories and topics', () => {
     const catalog = getCatalog()
@@ -64,7 +75,8 @@ describe('topics', () => {
   })
 
   it('returns undefined for not-done, unknown and unsafe slugs', () => {
-    expect(getTopic('algebra-foundations')).toBeUndefined()
+    expect(getCatalog().topics.some((t) => t.slug === NOT_DONE)).toBe(true)
+    expect(fixture.getTopic(NOT_DONE)).toBeUndefined()
     expect(getTopic('nope')).toBeUndefined()
     expect(getTopic('../catalog')).toBeUndefined()
     expect(getTopicSummary('../catalog')).toBeUndefined()
@@ -96,7 +108,7 @@ describe('lessons', () => {
     expect(getLesson('intro-statistics', 'm2-l1')).toBeUndefined()
     expect(getLesson('intro-statistics', 'm9-l9')).toBeUndefined()
     expect(getLesson('intro-statistics', '../topic')).toBeUndefined()
-    expect(getLesson('algebra-foundations', 'm1-l1')).toBeUndefined()
+    expect(fixture.getLesson(NOT_DONE, 'm1-l1')).toBeUndefined()
   })
 
   it('locates outline-only lessons with prev/next across modules', () => {
@@ -139,7 +151,9 @@ describe('searchIndex', () => {
     const topics = index.filter((e) => e.kind === 'topic')
     expect(topics).toHaveLength(getCatalog().topics.length)
     expect(topics.find((e) => e.topic === 'intro-statistics')).toMatchObject({ done: true, href: '/learn/intro-statistics' })
-    expect(topics.find((e) => e.topic === 'algebra-foundations')).toMatchObject({ done: false, subtitle: 'Math & Data' })
+    const fixtureTopics = fixture.searchIndex().filter((e) => e.kind === 'topic')
+    expect(fixtureTopics).toHaveLength(getCatalog().topics.length)
+    expect(fixtureTopics.find((e) => e.topic === NOT_DONE)).toMatchObject({ done: false, subtitle: 'Math & Data' })
   })
 
   it('includes lessons with objectives as keywords, and marks outline-only ones', () => {
