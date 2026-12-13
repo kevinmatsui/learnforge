@@ -1,0 +1,136 @@
+{
+  "id": "m1-l3",
+  "title": "The molecules of life",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Strip a living thing down to its chemistry and you mostly find water plus four big families of carbon-based molecules. Each is a **polymer**: a long chain built from smaller repeating units called **monomers**, like a necklace built from beads.\n\n- **Carbohydrates** ← simple sugars such as glucose. *Bread, pasta, cotton.*\n- **Proteins** ← amino acids. *Egg white, muscle, hair.*\n- **Nucleic acids** ← nucleotides. *DNA, RNA.*\n- **Lipids** ← mostly fatty acids and glycerol. *Butter, olive oil.*\n\nLipids are the odd one out: they aren't long repeating chains, but they're still assembled from smaller parts."
+    },
+    {
+      "type": "text",
+      "md": "**Carbohydrates** are fast fuel and structure. Glucose powers your cells. Plants store glucose as **starch** (potatoes); animals store it as **glycogen** in liver and muscle. Plants also link glucose into **cellulose**, the tough fiber in their cell walls that humans can't digest.\n\n**Lipids** don't mix with water. Fats store about **9 kcal per gram**, more than twice the roughly 4 kcal per gram of carbohydrates or proteins, which makes fat ideal long-term storage. **Phospholipids** form every cell membrane, and **steroids** such as cholesterol and some hormones are lipids too."
+    },
+    {
+      "type": "text",
+      "md": "**Proteins** are the workers. Twenty kinds of amino acids link into chains that fold into precise 3-D shapes, and the shape decides the job:\n\n- **Enzymes** speed up reactions (amylase in saliva starts digesting starch).\n- **Structure**: keratin in hair, collagen in skin.\n- **Transport**: hemoglobin carries oxygen in blood.\n- **Defense**: antibodies tag invaders.\n\n**Nucleic acids** store and use information. **DNA** holds the instructions; **RNA** helps turn them into proteins. You'll meet both again in Module 4."
+    },
+    {
+      "type": "slider",
+      "prompt": "With 20 amino acids to choose from at each position, how many different protein chains of length n are possible?",
+      "var": {
+        "name": "n",
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "initial": 2
+      },
+      "expr": "20 ^ n",
+      "outputLabel": "Possible sequences",
+      "unit": ""
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Just 10 amino acids long gives over 10 trillion possibilities, and real proteins are often hundreds long. A small alphabet of monomers can build an almost unlimited variety of molecules."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each molecule to its class.",
+      "pairs": [
+        [
+          "Hemoglobin",
+          "Protein"
+        ],
+        [
+          "Cellulose",
+          "Carbohydrate"
+        ],
+        [
+          "Cholesterol",
+          "Lipid"
+        ],
+        [
+          "RNA",
+          "Nucleic acid"
+        ],
+        [
+          "Glycogen",
+          "Carbohydrate"
+        ]
+      ],
+      "explain": "Hemoglobin is a protein that carries oxygen; cellulose and glycogen are glucose chains; cholesterol is a steroid lipid; RNA is a nucleic acid."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A hibernating bear needs to store as much energy as possible in as little body mass as possible. What should it store?",
+      "options": [
+        "Glycogen",
+        "Fat",
+        "Protein",
+        "DNA"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Glycogen is quick to use but holds less than half the energy per gram of fat, and it's stored with lots of water.",
+        "Right. At about 9 kcal per gram, fat is the most compact energy store.",
+        "Protein is mainly for structure and work. Burning it means breaking down muscle.",
+        "DNA stores information, not energy."
+      ],
+      "explain": "Bears build up thick fat layers before winter because fat packs the most energy per gram."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Life's four big molecule classes: carbohydrates, lipids, proteins, nucleic acids.",
+        "Polymers are chains of monomers: sugars → carbohydrates, amino acids → proteins, nucleotides → nucleic acids.",
+        "Carbohydrates are quick fuel and plant structure; lipids store energy densely and build membranes.",
+        "Proteins do most of the work; their folded shape decides their job.",
+        "Nucleic acids (DNA, RNA) store and use genetic information."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which class of molecule makes up enzymes such as amylase?",
+      "options": [
+        "Carbohydrates",
+        "Lipids",
+        "Proteins",
+        "Nucleic acids"
+      ],
+      "answer": 2,
+      "explain": "Almost all enzymes are proteins; their folded shape lets them grab specific molecules.",
+      "hint": "Which class does most of the cell's work?"
+    },
+    {
+      "type": "fill",
+      "prompt": "The monomers that make up DNA are called ___.",
+      "blanks": [
+        [
+          "nucleotides",
+          "nucleotide"
+        ]
+      ],
+      "explain": "Nucleic acids are chains of nucleotides."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these are lipids?",
+      "options": [
+        "Olive oil",
+        "Phospholipids in a cell membrane",
+        "Starch",
+        "Cholesterol",
+        "Keratin"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Oils, phospholipids and steroids like cholesterol are lipids. Starch is a carbohydrate; keratin is a protein.",
+      "hint": "Lipids don't mix with water."
+    }
+  ]
+}

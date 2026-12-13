@@ -1,0 +1,129 @@
+{
+  "id": "m1-l1",
+  "title": "What makes something alive?",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A cat is alive. A rock isn't. Easy. But what about a seed that has sat in a drawer for ten years? Or fire, which grows, \"eats\" fuel and spreads?\n\nBiologists don't define life with one trait. Instead, living things share a **checklist** of characteristics:\n\n1. **Made of cells**: one (a bacterium) or trillions (you).\n2. **Use energy**: they carry out **metabolism**, the chemical reactions that release and use energy.\n3. **Keep conditions steady**: **homeostasis**, like sweating to cool down.\n4. **Grow and develop**.\n5. **Reproduce**.\n6. **Respond to their surroundings**: a plant bending toward light.\n7. **Pass on DNA**: offspring inherit instructions from parents.\n8. **Evolve**: populations change over many generations."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "One trait is never enough. Fire grows and uses energy, but it has no cells and no DNA. Life is the **whole checklist** together."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each observation to the characteristic of life it shows.",
+      "pairs": [
+        [
+          "You shiver on a cold day to stay at 37 °C",
+          "Homeostasis"
+        ],
+        [
+          "A sunflower turns to follow the Sun",
+          "Responds to its surroundings"
+        ],
+        [
+          "A tadpole becomes a frog",
+          "Grows and develops"
+        ],
+        [
+          "Puppies look like their parents",
+          "Passes on DNA"
+        ],
+        [
+          "Yeast breaks down sugar for energy",
+          "Metabolism"
+        ]
+      ],
+      "explain": "Each example shows one item on the checklist. A living thing shows all of them over its life."
+    },
+    {
+      "type": "text",
+      "md": "Now the tricky case: **viruses**. A virus is a tiny package of genetic material (DNA or RNA) in a protein coat.\n\nIt has genes and it evolves, which sounds alive. But a virus:\n\n- is **not a cell**,\n- has **no metabolism** of its own,\n- **can't reproduce alone**: it must hijack a living cell's machinery to make copies.\n\nOutside a cell, a virus is as inactive as a grain of salt. That's why most biologists say viruses sit **on the border of life**, rather than firmly inside it."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which fact is the strongest reason viruses are usually NOT called alive?",
+      "options": [
+        "They are very small",
+        "They cause disease",
+        "They can't reproduce or use energy without a host cell",
+        "They contain genetic material"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Size isn't on the checklist. Many bacteria are tiny and clearly alive.",
+        "Plenty of living bacteria cause disease, and plenty of viruses are harmless.",
+        "Right. With no metabolism and no independent reproduction, viruses fail key items on the checklist.",
+        "Having genes is a point in favor of life, not against it."
+      ],
+      "explain": "Viruses depend entirely on a host cell's machinery. On their own they do nothing."
+    },
+    {
+      "type": "multi",
+      "prompt": "A dry seed in a drawer seems to do nothing. Which facts show it is still alive?",
+      "options": [
+        "Its cells contain DNA it will pass on",
+        "It is made of cells",
+        "It carries out a very slow metabolism",
+        "It will grow into a plant when given water",
+        "It is hard"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explain": "A dormant seed is alive but 'paused': its cells keep a very low metabolism until water triggers growth. Hardness tells you nothing."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Life is defined by a checklist, not a single trait.",
+        "Living things are made of cells, use energy, keep homeostasis, grow, reproduce, respond, pass on DNA and evolve.",
+        "Fire and crystals tick a few boxes but fail most of them.",
+        "Viruses have genes and evolve but can't use energy or reproduce without a host cell, so they sit on the border of life."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Your body temperature stays near 37 °C whether it's snowing or scorching outside. This is an example of…",
+      "options": [
+        "Metabolism",
+        "Homeostasis",
+        "Evolution",
+        "Reproduction"
+      ],
+      "answer": 1,
+      "explain": "Homeostasis means keeping internal conditions steady despite outside changes.",
+      "hint": "'Homeo' means 'same'; 'stasis' means 'standing still'."
+    },
+    {
+      "type": "fill",
+      "prompt": "The sum of all the chemical reactions in a living thing is called its ___.",
+      "blanks": [
+        [
+          "metabolism"
+        ]
+      ],
+      "explain": "Metabolism covers every reaction that builds, breaks down, releases or uses energy."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A car uses fuel, moves and responds to the steering wheel. Why isn't it alive?",
+      "options": [
+        "It doesn't use energy",
+        "It isn't made of cells and can't reproduce or pass on DNA",
+        "It can't move by itself",
+        "It is made of metal"
+      ],
+      "answer": 1,
+      "explain": "A car ticks 'uses energy' and arguably 'responds', but it has no cells, no DNA and makes no offspring.",
+      "hint": "Go down the checklist."
+    }
+  ]
+}

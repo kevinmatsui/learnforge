@@ -1,0 +1,971 @@
+{
+  "slug": "biology-basics",
+  "title": "Biology Basics",
+  "category": "science",
+  "emoji": "🧬",
+  "tier": "A",
+  "tagline": "From cells to ecosystems: how living things work, inherit traits and evolve.",
+  "description": "A friendly first course in biology. You'll start with what counts as alive, zoom into the cell and the chemistry that powers it, follow DNA from gene to protein to offspring, and finish with evolution and ecosystems. No science background needed: every term is explained when it first appears.",
+  "estHours": 5,
+  "levels": [
+    "beginner"
+  ],
+  "prerequisites": [
+    "None: curiosity is enough",
+    "Comfort with simple fractions and percentages helps for genetics and ecology"
+  ],
+  "outcomes": [
+    "Explain what makes something alive and how life is organized from molecules to the biosphere",
+    "Name the main parts of a cell and describe how materials move in and out of it",
+    "Describe how photosynthesis and cellular respiration capture and release energy",
+    "Trace how DNA is copied, read into proteins and passed on, and predict offspring with a Punnett square",
+    "Explain natural selection and the evidence for evolution",
+    "Follow energy and matter through an ecosystem and describe how populations grow"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "What is life?",
+      "summary": "The traits all living things share, how life is organized in levels, and the four big molecules it's built from.",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "What makes something alive?",
+          "minutes": 6,
+          "objectives": [
+            "List the characteristics shared by all living things",
+            "Explain why viruses sit on the border of life"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Levels of organization",
+          "minutes": 5,
+          "objectives": [
+            "Order the levels of organization from atom to biosphere",
+            "Classify an example as a cell, tissue, organ or organ system"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "The molecules of life",
+          "minutes": 7,
+          "objectives": [
+            "Name the four main classes of biological molecules and their building blocks",
+            "Match each class to its main jobs in the body"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A crystal grows larger in a salty solution. Why doesn't that make it alive?",
+          "options": [
+            "Crystals are too small to be alive",
+            "It isn't made of cells, has no metabolism and doesn't reproduce with inherited DNA",
+            "Only things that move can be alive",
+            "Growth is not a characteristic of life"
+          ],
+          "answer": 1,
+          "explain": "Growth alone isn't enough. Living things show the whole set of traits: cells, metabolism, homeostasis, reproduction, heredity, response and evolution.",
+          "hint": "Life is a checklist, not a single trait."
+        },
+        {
+          "type": "mcq",
+          "prompt": "The stomach is made of muscle tissue, nerve tissue and lining tissue working together. The stomach is therefore a(n)…",
+          "options": [
+            "Cell",
+            "Tissue",
+            "Organ",
+            "Organ system"
+          ],
+          "answer": 2,
+          "explain": "Several tissue types working together for one function make an organ. The stomach plus intestines, liver and so on make the digestive organ system."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Starch, glycogen and cellulose are all long chains built from which building block?",
+          "options": [
+            "Amino acids",
+            "Glucose",
+            "Nucleotides",
+            "Fatty acids"
+          ],
+          "answer": 1,
+          "explain": "All three are carbohydrates: chains of glucose linked in different ways. Amino acids build proteins; nucleotides build nucleic acids."
+        },
+        {
+          "type": "fill",
+          "prompt": "Proteins are long chains built from 20 kinds of ___ ___.",
+          "blanks": [
+            [
+              "amino"
+            ],
+            [
+              "acids",
+              "acid"
+            ]
+          ],
+          "explain": "Twenty kinds of amino acids, linked in different orders, make every protein in your body.",
+          "hint": "The same two words appear in 'essential ___ ___' on supplement labels."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Cells",
+      "summary": "Cell theory, the two basic cell designs, the organelles inside, and how the membrane controls traffic.",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "Cell theory: prokaryotes and eukaryotes",
+          "minutes": 6,
+          "objectives": [
+            "State the three ideas of cell theory",
+            "Tell prokaryotic from eukaryotic cells"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l2",
+          "title": "A tour of the eukaryotic cell",
+          "minutes": 8,
+          "objectives": [
+            "Match the main organelles to their jobs",
+            "Compare plant and animal cells"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l3",
+          "title": "The membrane: diffusion, osmosis and active transport",
+          "minutes": 8,
+          "objectives": [
+            "Explain diffusion and osmosis",
+            "Predict what happens to a cell in salty or pure water",
+            "Tell passive from active transport"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A newly discovered single-celled organism has ribosomes and DNA but no nucleus. It is most likely a…",
+          "options": [
+            "Prokaryote, such as a bacterium",
+            "Eukaryote, such as yeast",
+            "Plant cell",
+            "Virus"
+          ],
+          "answer": 0,
+          "explain": "No nucleus is the defining feature of prokaryotes. Viruses have no ribosomes of their own.",
+          "hint": "'Pro' cells came before the nucleus."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which structures would you find in a leaf cell but NOT in a human cheek cell?",
+          "options": [
+            "Cell wall",
+            "Mitochondria",
+            "Chloroplasts",
+            "Large central vacuole",
+            "Ribosomes"
+          ],
+          "answers": [
+            0,
+            2,
+            3
+          ],
+          "explain": "Plants AND animals have mitochondria and ribosomes. The wall, chloroplasts and big central vacuole are plant extras."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A slice of cucumber is left in very salty water. After an hour it is limp. What happened?",
+          "options": [
+            "Salt moved into the cells and dissolved them",
+            "Water left the cells by osmosis, toward the saltier water",
+            "The cell walls were digested",
+            "Water rushed in and the cells burst"
+          ],
+          "answer": 1,
+          "explain": "Water moves across the membrane toward the side with more dissolved solute. The cells lose water and go limp.",
+          "hint": "Water follows salt."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which process needs the cell to spend ATP?",
+          "options": [
+            "Oxygen diffusing into a cell",
+            "Water entering a cell by osmosis",
+            "The sodium-potassium pump moving ions against their gradients",
+            "Carbon dioxide diffusing out of a cell"
+          ],
+          "answer": 2,
+          "explain": "Moving substances from low to high concentration is uphill. That's active transport, and it costs energy."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Energy and metabolism",
+      "summary": "Enzymes that speed up reactions, photosynthesis that stores energy in sugar, and respiration that releases it as ATP.",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "Enzymes: life's catalysts",
+          "minutes": 7,
+          "objectives": [
+            "Explain how an enzyme speeds up a reaction",
+            "Predict how temperature and pH affect enzyme activity"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l2",
+          "title": "Photosynthesis",
+          "minutes": 7,
+          "objectives": [
+            "Write the overall equation for photosynthesis",
+            "Describe what happens in the two stages"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l3",
+          "title": "Cellular respiration and fermentation",
+          "minutes": 8,
+          "objectives": [
+            "Write the overall equation for aerobic respiration",
+            "Order the stages and say where each happens",
+            "Compare aerobic respiration with fermentation"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Pepsin, a stomach enzyme, works best at pH 2. What happens if it's moved to pH 8 in the small intestine?",
+          "options": [
+            "It works faster because the pH is higher",
+            "Its shape changes and it works poorly or stops",
+            "It turns into a different enzyme",
+            "Nothing: pH doesn't affect enzymes"
+          ],
+          "answer": 1,
+          "explain": "Each enzyme has an optimum pH. Far from it, the enzyme's shape distorts and the active site no longer fits its substrate."
+        },
+        {
+          "type": "fill",
+          "prompt": "Photosynthesis takes in carbon dioxide and water and releases glucose and ___.",
+          "blanks": [
+            [
+              "oxygen",
+              "O2",
+              "oxygen gas"
+            ]
+          ],
+          "explain": "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂.",
+          "hint": "It's the gas you're breathing in right now."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where in a eukaryotic cell does glycolysis take place?",
+          "options": [
+            "Cytoplasm",
+            "Mitochondrial matrix",
+            "Inner mitochondrial membrane",
+            "Chloroplast"
+          ],
+          "answer": 0,
+          "explain": "Glycolysis splits glucose in the cytoplasm. The Krebs cycle and electron transport chain follow inside the mitochondrion."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which statements about fermentation are true?",
+          "options": [
+            "It works without oxygen",
+            "It makes far less ATP per glucose than aerobic respiration",
+            "Yeast fermentation releases CO₂ that makes bread rise",
+            "It only happens in plants"
+          ],
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explain": "Fermentation nets about 2 ATP per glucose versus roughly 30 for aerobic respiration. Yeast, bacteria and even your muscle cells can ferment."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "DNA and heredity",
+      "summary": "The structure of DNA, how genes become proteins, how cells divide, and how traits pass from parents to offspring.",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "DNA, genes and chromosomes",
+          "minutes": 7,
+          "objectives": [
+            "Describe the structure of DNA and its base-pairing rules",
+            "Explain how DNA, genes and chromosomes relate"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l2",
+          "title": "From gene to protein",
+          "minutes": 8,
+          "objectives": [
+            "Describe transcription and translation",
+            "Read codons using a codon table",
+            "Explain how a mutation can change a protein"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l3",
+          "title": "Cell division: mitosis and meiosis",
+          "minutes": 8,
+          "objectives": [
+            "Order the phases of mitosis",
+            "Compare mitosis and meiosis"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l4",
+          "title": "Mendel and Punnett squares",
+          "minutes": 8,
+          "objectives": [
+            "Use the terms allele, dominant, recessive, genotype and phenotype",
+            "Predict offspring ratios with a Punnett square"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "fill",
+          "prompt": "A DNA sample is 30% adenine (A). It is therefore ___% thymine (T).",
+          "blanks": [
+            [
+              "30",
+              "30%"
+            ]
+          ],
+          "explain": "A always pairs with T, so they occur in equal amounts.",
+          "hint": "Base pairs come in matched partners."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A DNA template strand reads TAC. What mRNA codon is transcribed from it?",
+          "options": [
+            "ATG",
+            "AUG",
+            "UAC",
+            "TAC"
+          ],
+          "answer": 1,
+          "explain": "T pairs with A, A with U (RNA has uracil, not thymine), C with G: TAC → AUG, the start codon."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A human skin cell with 46 chromosomes divides by mitosis. Each daughter cell has…",
+          "options": [
+            "23 chromosomes, genetically different",
+            "46 chromosomes, genetically identical",
+            "92 chromosomes",
+            "46 chromosomes, genetically different"
+          ],
+          "answer": 1,
+          "explain": "Mitosis makes two identical copies of the parent cell. Halving the number and shuffling genes is meiosis."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Two pea plants, both Tt (T = tall, dominant), are crossed. What fraction of offspring are expected to be short?",
+          "options": [
+            "0",
+            "1/4",
+            "1/2",
+            "3/4"
+          ],
+          "answer": 1,
+          "explain": "Tt × Tt gives TT, Tt, Tt, tt. Only tt is short: 1 in 4.",
+          "hint": "Draw the 2×2 Punnett square."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Evolution and diversity",
+      "summary": "How natural selection works, the evidence that species change over time, and how biologists classify life.",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "Natural selection",
+          "minutes": 7,
+          "objectives": [
+            "List the conditions needed for natural selection",
+            "Explain why populations evolve but individuals don't"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l2",
+          "title": "Evidence for evolution",
+          "minutes": 7,
+          "objectives": [
+            "Describe fossil, anatomical and molecular evidence",
+            "Tell homologous from analogous structures"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l3",
+          "title": "Classifying life",
+          "minutes": 6,
+          "objectives": [
+            "Order the levels of classification",
+            "Write and read a scientific name",
+            "Name the three domains of life"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Which statement about antibiotic resistance is correct?",
+          "options": [
+            "Bacteria decide to become resistant when exposed",
+            "Antibiotics kill susceptible bacteria; rare resistant ones survive and multiply",
+            "Each bacterium slowly toughens up during treatment",
+            "Resistance appears only in people who never take antibiotics"
+          ],
+          "answer": 1,
+          "explain": "The variation already exists. The antibiotic selects which bacteria survive to reproduce.",
+          "hint": "Selection acts on variation that is already there."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A bat's wing and a human arm contain the same set of bones arranged differently. These are…",
+          "options": [
+            "Analogous structures",
+            "Homologous structures",
+            "Vestigial structures",
+            "Unrelated by coincidence"
+          ],
+          "answer": 1,
+          "explain": "Same underlying bones, different uses: inherited from a shared ancestor."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which classification level is broader: family or genus?",
+          "options": [
+            "Family: a family contains several genera",
+            "Genus: a genus contains several families",
+            "They are the same level",
+            "It depends on the species"
+          ],
+          "answer": 0,
+          "explain": "The order is Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species. Each level contains the ones below it.",
+          "hint": "Use the mnemonic: Dear King Philip Came Over For Good Soup."
+        },
+        {
+          "type": "fill",
+          "prompt": "In the name Homo sapiens, 'Homo' is the ___.",
+          "blanks": [
+            [
+              "genus"
+            ]
+          ],
+          "explain": "Scientific names are genus + species epithet. The genus is capitalized."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Ecology",
+      "summary": "How energy flows through food chains, how matter cycles, and how populations and species interact.",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "Food chains and energy flow",
+          "minutes": 7,
+          "objectives": [
+            "Identify producers, consumers and decomposers",
+            "Apply the 10% rule to energy between trophic levels"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l2",
+          "title": "The carbon and nitrogen cycles",
+          "minutes": 7,
+          "objectives": [
+            "Trace carbon through photosynthesis, respiration and combustion",
+            "Explain why nitrogen-fixing bacteria matter"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l3",
+          "title": "Populations and species interactions",
+          "minutes": 7,
+          "objectives": [
+            "Compare exponential and logistic growth",
+            "Classify species interactions such as mutualism and parasitism"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "In a meadow, grass holds 20,000 kcal of energy. Using the 10% rule, about how much reaches the hawks that eat snakes that eat mice that eat the grass?",
+          "options": [
+            "2,000 kcal",
+            "200 kcal",
+            "20 kcal",
+            "2 kcal"
+          ],
+          "answer": 2,
+          "explain": "Grass 20,000 → mice 2,000 → snakes 200 → hawks 20 kcal.",
+          "hint": "Count the arrows and divide by 10 each time."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which processes ADD carbon dioxide to the atmosphere?",
+          "options": [
+            "Photosynthesis",
+            "Cellular respiration",
+            "Burning fossil fuels",
+            "Decomposition by fungi and bacteria"
+          ],
+          "answers": [
+            1,
+            2,
+            3
+          ],
+          "explain": "Respiration, decomposition and combustion all release CO₂. Photosynthesis removes it."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A deer population grows quickly, then levels off at about 500 animals as food runs short. 500 is the…",
+          "options": [
+            "Birth rate",
+            "Carrying capacity",
+            "Exponential limit",
+            "Trophic level"
+          ],
+          "answer": 1,
+          "explain": "Carrying capacity is the largest population the environment can support over time."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Bees get nectar; flowers get pollinated. This interaction is…",
+          "options": [
+            "Parasitism",
+            "Commensalism",
+            "Mutualism",
+            "Competition"
+          ],
+          "answer": 2,
+          "explain": "Both partners benefit, so it's mutualism."
+        }
+      ]
+    }
+  ],
+  "placement": [
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which of these is a characteristic shared by ALL living things?",
+      "options": [
+        "They can move from place to place",
+        "They are made of one or more cells",
+        "They breathe oxygen",
+        "They make their own food"
+      ],
+      "answer": 1,
+      "explain": "Plants don't walk, many bacteria don't use oxygen, and animals can't make their own food. But every living thing is made of cells.",
+      "hint": "Think of something that is alive but can't move, eat or breathe air."
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which list is in the correct order from smallest to largest?",
+      "options": [
+        "Cell, tissue, organ, organ system",
+        "Tissue, cell, organ, organ system",
+        "Cell, organ, tissue, organ system",
+        "Organ, tissue, cell, organ system"
+      ],
+      "answer": 0,
+      "explain": "Cells form tissues, tissues form organs, and organs work together as organ systems."
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Which molecule class stores energy long-term, forms cell membranes and does NOT dissolve in water?",
+      "options": [
+        "Proteins",
+        "Carbohydrates",
+        "Lipids",
+        "Nucleic acids"
+      ],
+      "answer": 2,
+      "explain": "Lipids (fats, oils, phospholipids) are water-repelling. Fat is dense energy storage and phospholipids form membranes."
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which organelle releases energy from food for the cell?",
+      "options": [
+        "Nucleus",
+        "Mitochondrion",
+        "Ribosome",
+        "Cell wall"
+      ],
+      "answer": 1,
+      "explain": "Mitochondria carry out most of cellular respiration, making ATP.",
+      "hint": "It's nicknamed the powerhouse."
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "What is the key difference between prokaryotic and eukaryotic cells?",
+      "options": [
+        "Prokaryotes have no DNA",
+        "Prokaryotes have no nucleus or membrane-bound organelles",
+        "Eukaryotes have no cell membrane",
+        "Only prokaryotes have ribosomes"
+      ],
+      "answer": 1,
+      "explain": "Both have DNA, ribosomes and a membrane. Only eukaryotes wrap their DNA in a nucleus and have organelles like mitochondria."
+    },
+    {
+      "id": "p6",
+      "module": "m2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Red blood cells are placed in pure (distilled) water. What happens?",
+      "options": [
+        "They shrink as water leaves",
+        "Nothing changes",
+        "They swell and may burst as water enters",
+        "They divide"
+      ],
+      "answer": 2,
+      "explain": "The inside of the cell has more dissolved solutes than pure water, so water moves in by osmosis. With no cell wall, they can burst.",
+      "hint": "Water moves toward the side with more dissolved stuff."
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "What do plants use from the air to build sugar during photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Water vapor"
+      ],
+      "answer": 2,
+      "explain": "Plants fix carbon dioxide from the air into glucose, releasing oxygen."
+    },
+    {
+      "id": "p8",
+      "module": "m3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Why does boiling an enzyme usually stop it working, even after it cools down?",
+      "options": [
+        "The enzyme is used up by heat",
+        "Heat permanently changes the enzyme's shape (denaturation)",
+        "Boiling removes the enzyme's water",
+        "Enzymes only work in the cold"
+      ],
+      "answer": 1,
+      "explain": "High heat unravels the protein so the active site no longer fits its substrate. Like a cooked egg, it doesn't go back."
+    },
+    {
+      "id": "p9",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "During a sprint your leg muscles run short of oxygen. What do they do?",
+      "options": [
+        "Stop making ATP completely",
+        "Switch to lactic acid fermentation, making a little ATP fast",
+        "Make alcohol like yeast does",
+        "Start photosynthesis"
+      ],
+      "answer": 1,
+      "explain": "Without enough oxygen, muscle cells keep glycolysis going via lactic acid fermentation: only 2 ATP per glucose, but quickly.",
+      "hint": "Fermentation isn't just for yeast."
+    },
+    {
+      "id": "p10",
+      "module": "m4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "In DNA, adenine (A) always pairs with…",
+      "options": [
+        "Cytosine (C)",
+        "Guanine (G)",
+        "Thymine (T)",
+        "Uracil (U)"
+      ],
+      "answer": 2,
+      "explain": "A–T and C–G. Uracil replaces thymine only in RNA."
+    },
+    {
+      "id": "p11",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which statement about meiosis is true?",
+      "options": [
+        "It makes two identical body cells",
+        "It makes four cells with half the chromosome number, used as sex cells",
+        "It happens in every cell when you grow",
+        "It doubles the chromosome number"
+      ],
+      "answer": 1,
+      "explain": "Meiosis has two divisions, giving four genetically different haploid cells: eggs or sperm."
+    },
+    {
+      "id": "p12",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Brown eyes (B) are dominant to blue (b) in this simplified model. A Bb parent and a bb parent have a child. What's the chance the child has blue eyes?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "answer": 2,
+      "explain": "Bb × bb gives Bb, Bb, bb, bb. Half are bb, so 50%. (Real eye color involves several genes; this is a teaching model.)",
+      "hint": "One parent can only pass on b."
+    },
+    {
+      "id": "p13",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which idea is at the heart of natural selection?",
+      "options": [
+        "Organisms change their bodies on purpose to fit their environment",
+        "Individuals with helpful inherited traits tend to survive and reproduce more",
+        "All individuals in a species are identical",
+        "Traits gained during life are passed to offspring"
+      ],
+      "answer": 1,
+      "explain": "Natural selection acts on inherited variation. Traits acquired during a lifetime, like a weightlifter's muscles, aren't inherited."
+    },
+    {
+      "id": "p14",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A bird wing and a butterfly wing both allow flight but are built completely differently. They are an example of…",
+      "options": [
+        "Homologous structures showing close common ancestry",
+        "Analogous structures from convergent evolution",
+        "Vestigial structures",
+        "Proof that birds evolved from insects"
+      ],
+      "answer": 1,
+      "explain": "Similar function, different construction: they evolved independently. That's analogy, not shared ancestry.",
+      "hint": "Compare what's inside the wings, not what they do."
+    },
+    {
+      "id": "p15",
+      "module": "m6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "In a food chain, what role do mushrooms usually play?",
+      "options": [
+        "Producer",
+        "Primary consumer",
+        "Decomposer",
+        "Top predator"
+      ],
+      "answer": 2,
+      "explain": "Fungi break down dead material and return nutrients to the soil."
+    },
+    {
+      "id": "p16",
+      "module": "m6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Why are there usually far fewer top predators than herbivores in an ecosystem?",
+      "options": [
+        "Predators reproduce more slowly by choice",
+        "Only about 10% of energy passes up each trophic level, so less energy reaches the top",
+        "Herbivores eat the predators",
+        "Predators don't need energy"
+      ],
+      "answer": 1,
+      "explain": "Most energy at each level is used for living or lost as heat, so each level up supports much less life."
+    },
+    {
+      "id": "p17",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Bacteria in a flask double every 20 minutes. Starting from one cell with unlimited food, about how many are there after 2 hours?",
+      "options": [
+        "12",
+        "64",
+        "120",
+        "4,096"
+      ],
+      "answer": 1,
+      "explain": "2 hours = 6 doublings: 2⁶ = 64. That's exponential growth.",
+      "hint": "How many 20-minute periods fit into 2 hours?"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Cell",
+      "definition": "The smallest unit that can carry out all the processes of life."
+    },
+    {
+      "term": "Homeostasis",
+      "definition": "Keeping internal conditions, such as temperature or water balance, steady despite outside changes."
+    },
+    {
+      "term": "Metabolism",
+      "definition": "All the chemical reactions in an organism, including those that release and use energy."
+    },
+    {
+      "term": "Tissue and organ",
+      "definition": "A tissue is a group of similar cells working together (muscle tissue); an organ is several tissues working together for one function (the heart)."
+    },
+    {
+      "term": "Protein",
+      "definition": "A chain of amino acids folded into a shape that does a job: enzymes, muscle fibers, antibodies and more."
+    },
+    {
+      "term": "Prokaryote",
+      "definition": "A single-celled organism with no nucleus or membrane-bound organelles: bacteria and archaea."
+    },
+    {
+      "term": "Eukaryote",
+      "definition": "An organism whose cells keep their DNA inside a nucleus: animals, plants, fungi and protists."
+    },
+    {
+      "term": "Organelle",
+      "definition": "A specialized structure inside a cell, such as a mitochondrion or the nucleus."
+    },
+    {
+      "term": "Mitochondrion",
+      "definition": "The organelle where most cellular respiration happens, releasing energy as ATP."
+    },
+    {
+      "term": "Chloroplast",
+      "definition": "The organelle in plants and algae where photosynthesis happens."
+    },
+    {
+      "term": "Diffusion",
+      "definition": "Net movement of particles from where they are more concentrated to where they are less concentrated."
+    },
+    {
+      "term": "Osmosis",
+      "definition": "Diffusion of water across a selectively permeable membrane, toward the side with more dissolved solute."
+    },
+    {
+      "term": "Active transport",
+      "definition": "Moving a substance across a membrane against its concentration gradient, using energy (ATP)."
+    },
+    {
+      "term": "Enzyme",
+      "definition": "A biological catalyst, usually a protein, that speeds up a specific reaction without being used up."
+    },
+    {
+      "term": "ATP",
+      "definition": "Adenosine triphosphate: the molecule cells use as ready-to-spend energy."
+    },
+    {
+      "term": "Photosynthesis",
+      "definition": "The process by which plants, algae and some bacteria use light to turn CO₂ and water into sugar and oxygen."
+    },
+    {
+      "term": "Cellular respiration",
+      "definition": "The process that breaks down glucose with oxygen to release energy as ATP, giving off CO₂ and water."
+    },
+    {
+      "term": "Fermentation",
+      "definition": "A way of making a little ATP from glucose without oxygen, producing lactic acid or alcohol and CO₂."
+    },
+    {
+      "term": "DNA",
+      "definition": "Deoxyribonucleic acid: the double-helix molecule that stores genetic instructions."
+    },
+    {
+      "term": "Gene",
+      "definition": "A stretch of DNA that carries the instructions for one product, usually a protein."
+    },
+    {
+      "term": "Chromosome",
+      "definition": "A long, tightly packed DNA molecule carrying many genes. Humans have 46 in most cells."
+    },
+    {
+      "term": "Mutation",
+      "definition": "A change in a DNA sequence."
+    },
+    {
+      "term": "Mitosis",
+      "definition": "Cell division that produces two genetically identical cells, used for growth and repair."
+    },
+    {
+      "term": "Meiosis",
+      "definition": "Cell division that produces four genetically different cells with half the chromosomes: eggs and sperm."
+    },
+    {
+      "term": "Allele",
+      "definition": "One version of a gene. A dominant allele shows its trait with one copy; a recessive allele shows only when there are two copies."
+    },
+    {
+      "term": "Genotype and phenotype",
+      "definition": "Genotype is the alleles an organism has (e.g. Pp); phenotype is the trait you observe (e.g. purple flowers)."
+    },
+    {
+      "term": "Natural selection",
+      "definition": "The process where individuals with inherited traits better suited to their environment survive and reproduce more, so those traits become common."
+    },
+    {
+      "term": "Species",
+      "definition": "A group of organisms that can interbreed and produce fertile offspring."
+    },
+    {
+      "term": "Trophic level",
+      "definition": "An organism's position in a food chain: producer, primary consumer, secondary consumer and so on."
+    },
+    {
+      "term": "Carrying capacity",
+      "definition": "The largest population of a species an environment can support over the long term."
+    }
+  ]
+}
