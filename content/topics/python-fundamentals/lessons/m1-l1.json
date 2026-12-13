@@ -3,7 +3,7 @@
   "title": "Your first Python program",
   "blocks": [
     { "type": "text", "md": "A Python program is a list of instructions that Python runs **from top to bottom**, one line at a time. Here is a complete program:\n\n```python\nprint(\"Hello, world!\")\nprint(\"I'm learning Python.\")\n```\n\nIt displays two lines:\n\n```\nHello, world!\nI'm learning Python.\n```\n\n`print()` is a **function**: a named command you run by writing its name followed by parentheses. Whatever you put inside the parentheses gets displayed." },
-    { "type": "callout", "variant": "tip", "md": "To follow along, install Python 3 from python.org (or use any online Python editor). Typing `python3` (or `python` on Windows) in a terminal opens the **interactive shell**, marked by a `>>>` prompt. Type a line, press Enter, and see the result instantly — perfect for experiments." },
+    { "type": "callout", "variant": "tip", "md": "To follow along, install Python 3 from python.org (or use any online Python editor). Typing `python3` (or `python` on Windows) in a terminal (the text window where you type commands: Terminal on macOS, Command Prompt or PowerShell on Windows) opens the **interactive shell**, marked by a `>>>` prompt. Type a line, press Enter, and see the result instantly — perfect for experiments." },
     { "type": "text", "md": "The text in quotes is a **string**: a piece of text. You can use double quotes `\"hi\"` or single quotes `'hi'` — just open and close with the same kind.\n\nNumbers don't need quotes, and Python does math on them before printing:\n\n```python\nprint(2 + 3)      # shows 5\nprint(\"2 + 3\")    # shows 2 + 3\n```\n\nGive `print()` several values separated by commas and it shows them on one line, with a space between each:\n\n```python\nprint(\"Score:\", 10)   # shows Score: 10\n```" },
     { "type": "match", "prompt": "Match each line of code to what it displays.", "pairs": [["print(\"Hi\")", "Hi"], ["print(4 + 4)", "8"], ["print(\"4 + 4\")", "4 + 4"], ["print(\"Lives:\", 3)", "Lives: 3"]], "explain": "Quotes make text that's printed exactly as written. Without quotes, Python evaluates the math first. Commas put a space between values." },
     { "type": "text", "md": "Anything after a `#` on a line is a **comment**. Python ignores it completely — comments are notes for humans reading the code.\n\n```python\n# Greet the user\nprint(\"Welcome!\")  # this part is ignored too\n```\n\nUse comments to explain *why* code does something, not to repeat what it obviously does." },
@@ -13,7 +13,7 @@
   ],
   "check": [
     { "type": "mcq", "prompt": "What does `print(\"10\", 10 * 2)` display?", "options": ["10 20", "10 10 * 2", "1020", "30"], "answer": 0, "explain": "\"10\" is text printed as-is, 10 * 2 is calculated to 20, and the comma adds a space.", "hint": "One value is quoted, the other isn't." },
-    { "type": "fill", "prompt": "In Python, a line starting with the ___ symbol is a comment.", "blanks": [["#", "hash", "pound"]], "explain": "Everything after # on a line is ignored." },
+    { "type": "fill", "prompt": "In Python, a line starting with the ___ symbol is a comment.", "blanks": [["#", "hash", "hashtag", "pound"]], "explain": "Everything after # on a line is ignored." },
     { "type": "mcq", "prompt": "Why does `Print(\"Hi\")` fail?", "options": ["Strings need single quotes", "Python is case-sensitive; the function is print", "print needs two arguments", "Hi must be a number"], "answer": 1, "explain": "Python treats Print and print as completely different names, and Print isn't defined." }
   ]
 }

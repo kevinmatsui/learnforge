@@ -705,11 +705,11 @@
       "prompt": "What is the value of `2 + 3 * 2 ** 2`?",
       "options": [
         "100",
-        "14",
         "20",
-        "38"
+        "38",
+        "14"
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "** first: 2 ** 2 = 4. Then *: 3 * 4 = 12. Then +: 2 + 12 = 14.",
       "hint": "Python follows the same order as school math, with ** at the top."
     },
@@ -721,11 +721,11 @@
       "prompt": "What does `print(\"5\" + str(int(\"5\") + 1))` display?",
       "options": [
         "11",
-        "56",
         "6",
+        "56",
         "A TypeError"
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "int(\"5\") + 1 = 6, str(6) = \"6\", and \"5\" + \"6\" joins the strings into \"56\".",
       "hint": "Work from the innermost parentheses outward and track each value's type."
     },
@@ -799,11 +799,11 @@
       "prompt": "How many times does `for i in range(5): print(i)` print?",
       "options": [
         "4",
-        "5",
         "6",
+        "5",
         "It runs forever"
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "range(5) gives 0, 1, 2, 3, 4: five numbers."
     },
     {
@@ -830,11 +830,11 @@
       "prompt": "`a = [1, 2]`, `b = a`, `b.append(3)`. What is `a`?",
       "options": [
         "[1, 2]",
-        "[1, 2, 3]",
         "[3]",
-        "An error"
+        "An error",
+        "[1, 2, 3]"
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "b = a doesn't copy the list; both names refer to the same list object, so appending through b changes what a sees too.",
       "hint": "Does b = a make a copy, or a second name?"
     },
@@ -853,6 +853,22 @@
       "answer": 0,
       "explain": "pens goes from 3 to 5. get(\"ink\", 0) returns the default 0 instead of raising KeyError, so ink is set to 0 + 1 = 1.",
       "hint": "What does get() do when the key isn't there yet?"
+    },
+    {
+      "id": "p16",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "`fruits = [\"apple\", \"pear\", \"fig\"]`. What is `len(fruits)`?",
+      "options": [
+        "2",
+        "4",
+        "\"fig\"",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "len() counts the items in a list. There are three, so len(fruits) is 3, even though the last index is 2.",
+      "hint": "len counts items; it doesn't give the last index."
     },
     {
       "id": "p12",
@@ -878,13 +894,29 @@
       "prompt": "What does this print?\n\n```python\nx = 10\ndef change():\n    x = 99\nchange()\nprint(x)\n```",
       "options": [
         "99",
-        "10",
         "None",
+        "10",
         "A NameError"
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "The x = 99 inside the function creates a new local variable. The global x is untouched, so 10 prints.",
       "hint": "Does assigning inside a function touch the global variable?"
+    },
+    {
+      "id": "p17",
+      "module": "m6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "What does this print?\n\n```python\ndef double(n):\n    return n * 2\n\nprint(double(4))\n```",
+      "options": [
+        "4",
+        "8",
+        "n * 2",
+        "None"
+      ],
+      "answer": 1,
+      "explain": "Calling double(4) sets n to 4, and return n * 2 sends back 8, which print displays.",
+      "hint": "What value does n get when you call double(4)?"
     },
     {
       "id": "p14",
@@ -910,13 +942,29 @@
       "prompt": "What does this print?\n\n```python\ntry:\n    print(\"A\")\n    x = 1 / 0\n    print(\"B\")\nexcept ZeroDivisionError:\n    print(\"C\")\nprint(\"D\")\n```",
       "options": [
         "A B C D",
-        "A C D",
+        "C D",
         "A D",
-        "C D"
+        "A C D"
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "A prints, then 1 / 0 raises. Python jumps straight to the matching except (skipping B), prints C, then carries on with D.",
       "hint": "Once an error happens, the rest of the try block is skipped."
+    },
+    {
+      "id": "p18",
+      "module": "m7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "In a `try` statement, which keyword starts the block that handles an error?",
+      "options": [
+        "except",
+        "catch",
+        "rescue",
+        "handle"
+      ],
+      "answer": 0,
+      "explain": "Python uses try ... except. catch and rescue are the keywords in some other languages, and handle isn't a keyword at all.",
+      "hint": "It's the word that comes after the try block."
     }
   ],
   "glossary": [
@@ -1038,7 +1086,7 @@
     },
     {
       "term": "Module",
-      "definition": "A file of Python code you can import to reuse its functions, such as math or random."
+      "definition": "A named collection of ready-made code (functions, values) that you load with import, such as math or random. Your own .py files are modules too."
     }
   ]
 }

@@ -48,7 +48,7 @@
     {
       "type": "callout",
       "variant": "warning",
-      "md": "Don't name your own file after a module you import. If you save your script as `random.py`, then `import random` loads *your* file instead of Python's, and you'll get baffling errors like `AttributeError: module 'random' has no attribute 'randint'`. Rename the file (and delete any leftover `__pycache__` folder)."
+      "md": "Don't name your own file after a module you import. If you save your script as `random.py` in the same folder, then `import random` loads *your* file instead of Python's, and you'll get baffling errors like `AttributeError: module 'random' has no attribute 'randint'`. The fix is simply to rename your file."
     },
     {
       "type": "mcq",
@@ -111,15 +111,15 @@
     },
     {
       "type": "mcq",
-      "prompt": "You saved your script as `math.py` and now `import math; math.sqrt(4)` fails. Why?",
+      "prompt": "You saved your script as `random.py`, and now `import random` followed by `random.randint(1, 6)` raises `AttributeError: module 'random' has no attribute 'randint'`. Why?",
       "options": [
-        "Python's math module was removed",
-        "Your file shadows the standard math module",
-        "sqrt needs a float",
-        "You must write from math import *"
+        "Python's random module was removed",
+        "Your file shadows the standard random module",
+        "randint needs float arguments",
+        "You must write from random import *"
       ],
       "answer": 1,
-      "explain": "Python finds your math.py first, and it has no sqrt. Rename your file."
+      "explain": "Python looks in your script's folder first, so `import random` loads your random.py, which has no randint. Rename your file."
     },
     {
       "type": "mcq",

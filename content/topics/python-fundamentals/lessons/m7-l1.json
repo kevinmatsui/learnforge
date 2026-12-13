@@ -56,7 +56,7 @@
     {
       "type": "callout",
       "variant": "tip",
-      "md": "**SyntaxError** and **IndentationError** are different: Python finds them *before* running anything, because the code isn't valid Python — a missing colon, an unclosed quote or bracket, bad indentation. The reported line is where Python noticed the problem; the real mistake is sometimes on the line just before it."
+      "md": "**SyntaxError** and **IndentationError** are different: Python finds them *before* running your file (or, for a module you import, at the moment it's imported), because the code isn't valid Python — a missing colon, an unclosed quote or bracket, bad indentation. The reported line is where Python noticed the problem; the real mistake is sometimes on the line just before it."
     },
     {
       "type": "mcq",

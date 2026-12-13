@@ -30,7 +30,7 @@
     },
     {
       "type": "slider",
-      "prompt": "You save $25 a week toward a goal with `while saved < goal: saved += 25; weeks += 1`. Drag the goal to see how many iterations (weeks) the loop runs.",
+      "prompt": "Starting from `saved = 0` and `weeks = 0`, you save $25 a week toward a goal with `while saved < goal: saved += 25; weeks += 1`. Drag the goal to see how many iterations (weeks) the loop runs.",
       "var": {
         "name": "goal",
         "min": 25,
