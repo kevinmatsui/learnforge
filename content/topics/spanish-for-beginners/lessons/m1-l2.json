@@ -1,0 +1,30 @@
+{
+  "id": "m1-l2",
+  "title": "Consonants that surprise English speakers",
+  "blocks": [
+    { "type": "text", "md": "Most Spanish consonants — b, d, f, l, m, n, p, s, t — sound close enough to English that you'll be understood. A handful behave differently, and they're the ones that give away a beginner.\n\nThe biggest three:\n\n- **h is always silent.** *hola* = OH-lah, *hotel* = o-TEL, *hermano* (brother) = er-MAH-noh.\n- **j is a breathy, throaty h**, like the 'ch' in Scottish 'loch' (softer in many Latin American countries). *jamón* (ham) = hah-MOHN, *José* = hoh-SEH.\n- **ñ is 'ny'**: *niño* (child) = NEE-nyoh." },
+    { "type": "flashcards", "cards": [
+      { "front": "h — hola, hora", "back": "Silent. OH-lah, OH-rah." },
+      { "front": "j — jugo, ojo", "back": "Throaty h. HOO-goh (juice), OH-hoh (eye)." },
+      { "front": "g + e/i — gente, gimnasio", "back": "Same as j: HEN-teh (people), heem-NAH-syoh (gym)." },
+      { "front": "g + a/o/u — gato, gusto", "back": "Hard g, as in 'go': GAH-toh (cat), GOOS-toh." },
+      { "front": "gue / gui — guitarra", "back": "Hard g, u silent: gee-TAH-rrah. Written güe/güi when the u IS pronounced: pingüino." },
+      { "front": "qu — queso, quién", "back": "Always a k sound, u silent: KEH-soh (cheese), kyen (who)." },
+      { "front": "v — vino", "back": "Sounds like Spanish b: BEE-noh. b and v are pronounced the same." },
+      { "front": "ll / y — calle, yo", "back": "Usually like English y: KAH-yeh (street), yoh (I)." }
+    ] },
+    { "type": "text", "md": "Spanish has two **r** sounds, and mixing them up can change the word.\n\n- **Single r** between vowels is a quick **tap** of the tongue — the same sound as the 'tt' in American English 'butter' or 'dd' in 'ladder'. *pero* (but) = PEH-roh.\n- **rr**, and any **r at the start of a word**, is a **trill**: the tongue tip vibrates several times. *perro* (dog), *rojo* (red), *Roma*.\n\nSo *pero* is 'but' and *perro* is 'dog'; *caro* is 'expensive' and *carro* is 'car' in much of Latin America (Spain says *coche*)." },
+    { "type": "callout", "variant": "tip", "md": "Can't trill yet? You're not alone — many learners take weeks. Practice by saying 'butter, butter, butter' fast to find the tap, then hold it with a little more air. Meanwhile, a strong tap is understood almost everywhere." },
+    { "type": "mcq", "prompt": "Someone says *Tengo un PEH-rroh* with a long rolled r. What do they have?", "options": ["A 'but'", "A dog", "A car", "A pear"], "answer": 1, "feedback": ["*Pero* (but) has a single tapped r — and it isn't something you can have.", "Right — the trill means rr: *perro*, dog.", "Car is *carro* or *coche*.", "Pear is *pera*, with a single tapped r."], "explain": "The trill tells you it's rr: *perro* (dog). A single tap would be *pero* (but).", "hint": "A long rolled r means the word is spelled with rr." },
+    { "type": "text", "md": "Two consonants sound different depending on **where** your Spanish comes from. Both versions are correct — pick one and be consistent.\n\n**c (before e/i) and z.** In most of Spain they sound like the 'th' in 'think': *gracias* = GRAH-thyahs, *zapato* (shoe) = thah-PAH-toh. This is called **distinción**. In Latin America and parts of southern Spain they sound like s: GRAH-syahs, sah-PAH-toh. That's **seseo**. It is not a lisp — a Madrileño still pronounces s as s.\n\n**ll and y.** Most speakers pronounce both like English y (**yeísmo**). In Argentina and Uruguay they sound like 'sh' or the 's' in 'measure': *calle* = KAH-sheh, *yo* = shoh." },
+    { "type": "match", "prompt": "Match each word to the rule that explains its pronunciation.", "pairs": [["hielo (ice)", "h is silent"], ["gente (people)", "g before e/i sounds like j"], ["guerra (war)", "gu before e/i: hard g, silent u"], ["queso (cheese)", "qu sounds like k"], ["vaca (cow)", "v sounds like b"]], "explain": "These spelling rules are completely regular: once you know them, the spelling always tells you the sound." },
+    { "type": "fill", "prompt": "In *queso* (cheese), the letters **qu** sound like the English letter ___.", "blanks": [["k"]], "explain": "Spanish qu is always a k sound with a silent u: KEH-soh. Spanish rarely uses the letter k itself." },
+    { "type": "recap", "points": ["h is silent; j (and g before e/i) is a breathy, throaty h.", "qu = k; gue/gui = hard g with a silent u; b and v sound the same.", "Single r between vowels is a tap; rr and word-initial r are trilled.", "c/z: 'th' in most of Spain (distinción), 's' in Latin America (seseo).", "ll and y usually sound like English y; 'sh' in Argentina and Uruguay."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "How do you pronounce *gigante* (giant)?", "options": ["gee-GAHN-teh", "hee-GAHN-teh", "jee-GAHN-teh", "hee-HAHN-teh"], "answer": 1, "explain": "The first g is before i, so it's the throaty h sound. The second g is before a, so it's a hard g: hee-GAHN-teh.", "hint": "Check which vowel follows each g." },
+    { "type": "mcq", "prompt": "A Mexican speaker says *cerveza* (beer). What do you hear?", "options": ["ther-BEH-thah", "ser-BEH-sah", "ker-VEH-kah", "cher-VEH-zah"], "answer": 1, "explain": "Latin America uses seseo: c before e and z both sound like s. v sounds like b. In most of Spain you'd hear ther-BEH-thah." },
+    { "type": "fill", "prompt": "The letter that is always silent in Spanish is ___.", "blanks": [["h"]], "explain": "*hola*, *hotel*, *hermano*: the h is never pronounced." },
+    { "type": "mcq", "prompt": "Which word has a trilled r?", "options": ["pero", "caro", "rosa", "para"], "answer": 2, "explain": "An r at the start of a word is always trilled. The others have a single r between vowels, which is a tap.", "hint": "Look at where the r sits in each word." }
+  ]
+}

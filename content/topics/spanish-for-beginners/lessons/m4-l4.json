@@ -1,0 +1,19 @@
+{
+  "id": "m4-l4",
+  "title": "Regular -er and -ir verbs",
+  "blocks": [
+    { "type": "text", "md": "Same recipe as -ar verbs — stem + ending — but the endings use **e** instead of **a**.\n\n| | **comer** (to eat) | **vivir** (to live) |\n|---|---|---|\n| yo | com**o** | viv**o** |\n| tú | com**es** | viv**es** |\n| él / ella / usted | com**e** | viv**e** |\n| nosotros/as | com**emos** | viv**imos** |\n| vosotros/as | com**éis** | viv**ís** |\n| ellos / ellas / ustedes | com**en** | viv**en** |\n\nLook closely: **-er and -ir verbs share four of their six endings.**" },
+    { "type": "callout", "variant": "key", "md": "Only **nosotros** and **vosotros** give away whether a verb is -er or -ir: the infinitive's vowel comes back.\n\n- *comer* → com**e**mos, com**é**is\n- *vivir* → viv**i**mos, viv**í**s\n\nIf you're in Latin America, where *vosotros* isn't used, that's just **one** form to watch." },
+    { "type": "match", "prompt": "Match each verb to its meaning.", "pairs": [["beber", "to drink"], ["leer", "to read"], ["aprender", "to learn"], ["escribir", "to write"], ["abrir", "to open"], ["vivir", "to live"]], "explain": "Three are -er verbs (beber, leer, aprender) and three are -ir verbs (escribir, abrir, vivir) — all regular in the present tense." },
+    { "type": "example", "problem": "Say 'They write emails' and 'We learn a lot.'", "steps": ["'They write': *escribir* → stem *escrib-*. Ellos ending: *-en* → *escriben*.", "Add the object: *Escriben correos.* (*correo* = email/mail)", "'We learn': *aprender* → stem *aprend-*. Nosotros ending for -er: *-emos* → *aprendemos*.", "Add *mucho*: *Aprendemos mucho.*"], "answer": "Escriben correos. Aprendemos mucho." },
+    { "type": "fill", "prompt": "*Nosotros ___ (vivir) en Lima y ___ (comer) mucho ceviche.*", "blanks": [["vivimos"], ["comemos"]], "explain": "Nosotros of an -ir verb ends in *-imos* (*vivimos*); of an -er verb, in *-emos* (*comemos*).", "hint": "This is exactly the form where -er and -ir differ." },
+    { "type": "multi", "prompt": "Which conjugations are correct?", "options": ["ellos comen", "nosotros vivemos", "tú escribes", "yo bebo", "vosotros aprendís", "usted lee"], "answers": [0, 2, 3, 5], "explain": "*Vivir* is -ir, so nosotros is *vivimos*. *Aprender* is -er, so vosotros is *aprendéis*. The others are right." },
+    { "type": "order", "prompt": "Build the sentence 'My sister doesn't read the newspaper.'", "items": ["Mi hermana", "no", "lee", "el periódico."], "explain": "Subject, then *no* directly before the verb, then the verb (*lee*, from *leer*), then the object." },
+    { "type": "recap", "points": ["-er endings: -o, -es, -e, -emos, -éis, -en.", "-ir endings: -o, -es, -e, -imos, -ís, -en.", "-er and -ir differ only in nosotros and vosotros.", "Common verbs: comer, beber, leer, aprender, vivir, escribir, abrir."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "*¿Dónde ___ (vivir) tú?*", "options": ["vivo", "vives", "vive", "vivís"], "answer": 1, "explain": "Tú form: *-es* → *vives*. (*Vivís* is vosotros.)", "hint": "The tú ending for -er and -ir verbs." },
+    { "type": "mcq", "prompt": "*Mi madre ___ (beber) té todas las mañanas.*", "options": ["bebo", "bebes", "bebe", "beben"], "answer": 2, "explain": "*Mi madre* = ella → *bebe*." },
+    { "type": "fill", "prompt": "*Ustedes ___ (abrir) la tienda a las nueve.*", "blanks": [["abren"]], "explain": "*Ustedes* uses the ellos form: stem *abr-* + *-en* = *abren*." }
+  ]
+}

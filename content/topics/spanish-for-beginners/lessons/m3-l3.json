@@ -1,0 +1,29 @@
+{
+  "id": "m3-l3",
+  "title": "Numbers 0–100",
+  "blocks": [
+    { "type": "text", "md": "The first sixteen numbers simply have to be memorized:\n\n| | | | |\n|---|---|---|---|\n| 0 cero | 4 cuatro | 8 ocho | 12 doce |\n| 1 uno | 5 cinco | 9 nueve | 13 trece |\n| 2 dos | 6 seis | 10 diez | 14 catorce |\n| 3 tres | 7 siete | 11 once | 15 quince |\n\nPronunciation traps: *seis* is SAYS (one syllable), *nueve* is NWEH-beh, *once* is OHN-seh (OHN-theh in most of Spain) — nothing to do with English 'once'." },
+    { "type": "flashcards", "cards": [
+      { "front": "7", "back": "siete (SYEH-teh)" },
+      { "front": "11", "back": "once (OHN-seh)" },
+      { "front": "12", "back": "doce (DOH-seh)" },
+      { "front": "13", "back": "trece (TREH-seh)" },
+      { "front": "14", "back": "catorce (kah-TOR-seh)" },
+      { "front": "15", "back": "quince (KEEN-seh)" },
+      { "front": "6", "back": "seis (SAYS) — one syllable" },
+      { "front": "9", "back": "nueve (NWEH-beh)" }
+    ] },
+    { "type": "text", "md": "From 16 to 29 the numbers are built, then squeezed into one word:\n\n- 16 *dieciséis* (diez y seis), 17 *diecisiete*, 18 *dieciocho*, 19 *diecinueve*\n- 20 *veinte*, 21 *veintiuno*, 22 *veintidós*, 23 *veintitrés*, 26 *veintiséis*, 29 *veintinueve*\n\nThen the tens:\n\n30 *treinta* · 40 *cuarenta* · 50 *cincuenta* · 60 *sesenta* · 70 *setenta* · 80 *ochenta* · 90 *noventa* · 100 *cien*\n\nFrom 31 to 99, numbers are **three separate words**: tens + **y** + units. *treinta y uno* (31), *cuarenta y cinco* (45), *noventa y nueve* (99)." },
+    { "type": "callout", "variant": "warning", "md": "Three tens look different from their units: **siete → setenta** (70), **nueve → noventa** (90), **cinco → cincuenta** (50). Mixing up *sesenta* (60) and *setenta* (70) is the most common number mistake — the **t** in se**t**enta comes from sie**t**e." },
+    { "type": "example", "problem": "Say 76 and 58 in Spanish.", "steps": ["76: the tens part is 70 = *setenta* (from siete).", "Add *y*, then the units: 6 = *seis*. → *setenta y seis*.", "58: 50 = *cincuenta*, then *y*, then 8 = *ocho*. → *cincuenta y ocho*."], "answer": "76 = setenta y seis; 58 = cincuenta y ocho." },
+    { "type": "match", "prompt": "Match the numbers.", "pairs": [["16", "dieciséis"], ["22", "veintidós"], ["60", "sesenta"], ["70", "setenta"], ["83", "ochenta y tres"], ["100", "cien"]], "explain": "16–29 are single words; from 31 on, tens + y + units. Remember: *setenta* (70) has the t of *siete*." },
+    { "type": "order", "prompt": "Put these numbers in order from smallest to largest.", "items": ["doce", "quince", "diecinueve", "treinta y dos", "sesenta", "setenta y uno", "noventa"], "explain": "12, 15, 19, 32, 60, 71, 90." },
+    { "type": "text", "md": "One last detail: **uno** shortens to **un** before a masculine noun, and becomes **una** before a feminine one — just like the article.\n\n- *un café*, *veintiún años* (21 years), *treinta y un euros*\n- *una cerveza*, *veintiuna personas* (21 people)\n\nWhen you're just counting, it stays *uno*: *uno, dos, tres…*" },
+    { "type": "recap", "points": ["Memorize 0–15; 16–29 are one word (dieciséis, veintiuno…).", "From 31 to 99: tens + y + units (cuarenta y cinco).", "Watch setenta (70) vs sesenta (60), and noventa, cincuenta.", "100 is cien.", "uno → un / una before nouns: veintiún años, una cerveza."] }
+  ],
+  "check": [
+    { "type": "fill", "prompt": "Write 99 in words: ___", "blanks": [["noventa y nueve"]], "explain": "90 = *noventa*, + *y* + 9 = *nueve*.", "hint": "Tens + y + units." },
+    { "type": "mcq", "prompt": "What number is *setenta y cuatro*?", "options": ["64", "74", "47", "704"], "answer": 1, "explain": "*Setenta* = 70 (from *siete*), + 4 = 74. 64 would be *sesenta y cuatro*." },
+    { "type": "mcq", "prompt": "How do you say 'I'm 21 years old' (… *años*)?", "options": ["veintiuno años", "veintiún años", "veinte y uno años", "veintiuna años"], "answer": 1, "explain": "*Años* is masculine, so *veintiuno* shortens to *veintiún* before it.", "hint": "What happens to uno before a masculine noun?" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "m6-l2",
+  "title": "At the café and restaurant",
+  "blocks": [
+    { "type": "text", "md": "Ordering is where your Spanish pays for itself. There are several polite patterns — pick one and use it confidently:\n\n- **Quisiera un café, por favor.** — I'd like a coffee, please. (polite anywhere)\n- **Para mí, una cerveza.** — For me, a beer. (when the waiter goes round the table)\n- **¿Me pone un café?** — Literally 'Will you put me a coffee?' The everyday ordering phrase in **Spain**.\n- **¿Me da un café?** / **¿Me trae…?** — 'Will you give / bring me…?' Very common in **Latin America**.\n\n*Quiero un café* ('I want a coffee') is fine in casual settings, as long as you add *por favor*." },
+    { "type": "flashcards", "cards": [
+      { "front": "la carta / el menú", "back": "The menu. In Spain, *el menú (del día)* usually means a fixed-price lunch deal." },
+      { "front": "un café con leche", "back": "Coffee with milk — the classic breakfast order." },
+      { "front": "un café solo", "back": "A black coffee (espresso) in Spain. *Café negro* in much of Latin America; *tinto* in Colombia." },
+      { "front": "agua con gas / sin gas", "back": "Sparkling / still water." },
+      { "front": "un vino tinto / blanco", "back": "A red / white wine. (Red wine is *tinto*, not *rojo*.)" },
+      { "front": "el camarero / la camarera", "back": "Waiter / waitress in Spain. *Mesero/a* in Mexico and much of Latin America; *mozo/a* in Argentina." },
+      { "front": "la cuenta", "back": "The bill / check: *La cuenta, por favor.*" },
+      { "front": "¿Algo más?", "back": "Anything else? — *No, nada más, gracias.*" }
+    ] },
+    { "type": "callout", "variant": "tip", "md": "You'll hear ***un agua*** and ***el agua fría***, even though *agua* is feminine. Feminine nouns that start with a **stressed a-** sound take *el / un* in the singular so the two a's don't run together. The adjective stays feminine: *el agua fría*, and the plural is normal: *las aguas*." },
+    { "type": "order", "prompt": "Put a typical restaurant visit in order.", "items": ["Buenas noches. Una mesa para dos, por favor.", "¿Nos trae la carta, por favor?", "Para mí, el pollo con patatas. Y para ella, la paella.", "¿Algo más? — No, nada más, gracias.", "La cuenta, por favor.", "¡Gracias, muy rico todo!"], "explain": "Table → menu → order → 'anything else?' → bill → thanks. *Muy rico todo* ('it was all delicious') is a lovely way to leave." },
+    { "type": "example", "problem": "In a café in Madrid, order two coffees with milk and a still water for your table.", "steps": ["Greet first — skipping this sounds abrupt: *Hola, buenas.*", "Use the Spain ordering phrase: *¿Me pone…?*", "Two coffees with milk, plural: *dos cafés con leche*.", "Still water: *un agua sin gas* (agua takes *un*).", "Finish with *por favor*."], "answer": "Hola, buenas. ¿Me pone dos cafés con leche y un agua sin gas, por favor?" },
+    { "type": "mcq", "prompt": "The waiter asks *¿Algo más?* You're done. What do you say?", "options": ["Sí, la cuenta.", "No, nada más, gracias.", "Más o menos.", "No me gusta."], "answer": 1, "feedback": ["Sí would mean you want something else — though asking for the bill next is fine.", "Right — 'No, nothing else, thanks.'", "That answers 'how are you?', not 'anything else?'.", "That means 'I don't like it.'"], "explain": "*¿Algo más?* = 'Anything else?' → *No, nada más, gracias.*", "hint": "*Algo* = something; *nada* = nothing." },
+    { "type": "fill", "prompt": "*Una mesa ___ cuatro, por favor.* (A table for four, please.)", "blanks": [["para"]], "explain": "'For' a number of people, or 'for me', is *para*: *una mesa para cuatro*, *para mí*." },
+    { "type": "recap", "points": ["Order with Quisiera…, Para mí…, ¿Me pone…? (Spain) or ¿Me da / trae…? (Latin America).", "Always greet and add por favor.", "Waiter: camarero (Spain), mesero (Mexico and much of Latin America), mozo (Argentina).", "Red wine = vino tinto; still water = agua sin gas; un agua, el agua fría.", "La cuenta, por favor — the bill."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Which is the most polite way to order in any Spanish-speaking country?", "options": ["Dame una cerveza.", "Quisiera una cerveza, por favor.", "Quiero cerveza.", "Una cerveza."], "answer": 1, "explain": "*Quisiera* ('I would like') + *por favor* is polite everywhere. The others range from abrupt to bossy.", "hint": "Look for the conditional-sounding 'I would like'." },
+    { "type": "mcq", "prompt": "You want a glass of red wine. What do you ask for?", "options": ["un vino rojo", "un vino tinto", "un vino negro", "una vino tinta"], "answer": 1, "explain": "Red wine is *vino tinto*. *Vino* is masculine, so *un* and *tinto*." },
+    { "type": "fill", "prompt": "*La ___, por favor.* (The bill, please.)", "blanks": [["cuenta"]], "explain": "*La cuenta* = the bill/check." }
+  ]
+}

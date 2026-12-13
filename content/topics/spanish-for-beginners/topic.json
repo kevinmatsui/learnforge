@@ -1,0 +1,975 @@
+{
+  "slug": "spanish-for-beginners",
+  "title": "Spanish for Beginners",
+  "category": "languages",
+  "emoji": "💃",
+  "tier": "A",
+  "tagline": "Sound right, greet people, and hold simple everyday conversations in Spanish.",
+  "description": "A practical first course in Spanish. You'll learn how Spanish sounds and how to read any word aloud, introduce yourself, build sentences with nouns, adjectives and the most useful verbs, and handle real situations like ordering at a café or asking for directions. Regional differences between Spain and Latin America are flagged as you go.",
+  "estHours": 8,
+  "levels": [
+    "beginner"
+  ],
+  "prerequisites": [
+    "None — just English (or another language) to learn from",
+    "Willingness to say words out loud"
+  ],
+  "outcomes": [
+    "Pronounce any Spanish word from its spelling and place the stress correctly",
+    "Greet people and introduce yourself, choosing tú or usted appropriately",
+    "Use articles, gender, plurals, adjective agreement and numbers 0–100",
+    "Conjugate ser, estar, tener, ir and regular -ar, -er, -ir verbs in the present tense",
+    "Ask and answer everyday questions: likes, plans, time, prices and directions",
+    "Order food and drinks and find your way around in a Spanish-speaking city"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Sounds and spelling",
+      "summary": "The five vowels, the consonants that differ from English, and the rules that tell you which syllable to stress.",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "The five vowels and the Spanish alphabet",
+          "minutes": 6,
+          "objectives": [
+            "Pronounce the five Spanish vowels as short, pure sounds",
+            "Recognize the letter ñ and the inverted marks ¿ and ¡"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Consonants that surprise English speakers",
+          "minutes": 7,
+          "objectives": [
+            "Pronounce h, j, g, c, z, ll, ñ and r/rr correctly",
+            "Recognize the main pronunciation differences between Spain and Latin America"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "Stress and accent marks",
+          "minutes": 7,
+          "objectives": [
+            "Predict which syllable is stressed from a word's spelling",
+            "Explain what a written accent (tilde) tells you"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "How does a native speaker pronounce the word *hotel*?",
+          "options": [
+            "ho-TEL, with an English h",
+            "o-TEL, with a silent h",
+            "HO-tel, stress on the first syllable",
+            "jo-TEL, with a throaty h"
+          ],
+          "answer": 1,
+          "explain": "Spanish h is always silent, and *hotel* ends in l (not a vowel, n or s), so the stress falls on the last syllable: o-TEL."
+        },
+        {
+          "type": "fill",
+          "prompt": "The word *perro* (dog) is spelled with a double ___, which is trilled.",
+          "blanks": [
+            [
+              "r",
+              "rr"
+            ]
+          ],
+          "explain": "Double rr between vowels is a rolled trill. *Pero* with one r means 'but' and has a single quick tap.",
+          "hint": "It's the letter that makes *pero* and *perro* different words."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these words are stressed on the second-to-last syllable, following the default rule? (Accent marks have been left in place.)",
+          "options": [
+            "casa",
+            "hablan",
+            "ciudad",
+            "café",
+            "zapatos"
+          ],
+          "answers": [
+            0,
+            1,
+            4
+          ],
+          "explain": "*Casa*, *hablan* and *zapatos* end in a vowel, n or s, so they're stressed on the second-to-last syllable. *Ciudad* ends in d, so it's stressed on the last (ciu-DAD), and *café* has an accent that puts the stress on the last syllable.",
+          "hint": "Look at the last letter of each word, and watch for written accents."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In most of Spain, *gracias* sounds like GRAH-thyahs. In Latin America it sounds like…",
+          "options": [
+            "GRAH-syahs",
+            "GRAH-kyahs",
+            "GRAH-shyahs",
+            "GRAH-chyahs"
+          ],
+          "answer": 0,
+          "explain": "Latin America (and parts of southern Spain) pronounce c before e/i and z as an s sound. This is called seseo."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Greetings and introductions",
+      "summary": "Saying hello and goodbye at any time of day, choosing between tú and usted, and introducing yourself.",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "Hola, adiós and everything in between",
+          "minutes": 5,
+          "objectives": [
+            "Greet people appropriately for the time of day",
+            "Ask how someone is and answer"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l2",
+          "title": "Tú, usted, vosotros, ustedes",
+          "minutes": 6,
+          "objectives": [
+            "Choose between informal tú and formal usted",
+            "Know who says vosotros, ustedes and vos"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l3",
+          "title": "Introducing yourself",
+          "minutes": 6,
+          "objectives": [
+            "Say your name and where you're from",
+            "Ask someone else's name and origin, formally and informally"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "It's 9 p.m. and you walk into a restaurant. What do you say to the host?",
+          "options": [
+            "Buenos días",
+            "Buenas tardes",
+            "Buenas noches",
+            "Hasta mañana"
+          ],
+          "answer": 2,
+          "explain": "*Buenas noches* is both a hello and a goodbye once it's dark. *Hasta mañana* means 'see you tomorrow'."
+        },
+        {
+          "type": "mcq",
+          "prompt": "You're meeting your partner's grandmother for the first time. Which question fits best?",
+          "options": [
+            "¿Cómo estás?",
+            "¿Cómo está usted?",
+            "¿Qué tal, tío?",
+            "¿Cómo están vosotros?"
+          ],
+          "answer": 1,
+          "explain": "With an older person you've just met, *usted* is the respectful choice. She can always invite you to switch to *tú*.",
+          "hint": "Which pronoun shows respect?"
+        },
+        {
+          "type": "fill",
+          "prompt": "Complete the introduction: Me ___ Carlos. Soy de Chile.",
+          "blanks": [
+            [
+              "llamo"
+            ]
+          ],
+          "explain": "*Me llamo Carlos* literally means 'I call myself Carlos' — the standard way to say 'My name is Carlos'."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these could a woman say right after being introduced to someone?",
+          "options": [
+            "Mucho gusto",
+            "Encantada",
+            "Encantado",
+            "Igualmente",
+            "Hasta luego"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explain": "*Encantada* agrees with the speaker, so a woman says *encantada* and a man *encantado*. *Igualmente* ('likewise') works as a reply. *Hasta luego* is a goodbye."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Nouns, adjectives and numbers",
+      "summary": "Grammatical gender, articles, plurals, making adjectives agree, and counting from 0 to 100.",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "Gender and articles",
+          "minutes": 7,
+          "objectives": [
+            "Pick el, la, un or una for a noun",
+            "Use word endings to guess a noun's gender, and know the common exceptions"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l2",
+          "title": "Plurals and adjective agreement",
+          "minutes": 7,
+          "objectives": [
+            "Make nouns plural with -s or -es",
+            "Make adjectives agree with nouns in gender and number"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l3",
+          "title": "Numbers 0–100",
+          "minutes": 7,
+          "objectives": [
+            "Count from 0 to 20",
+            "Build any number up to 100"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Which article goes with *ciudad* (city)?",
+          "options": [
+            "el",
+            "la",
+            "los",
+            "un"
+          ],
+          "answer": 1,
+          "explain": "Nouns ending in -dad are feminine: *la ciudad*, *la universidad*, *la verdad*.",
+          "hint": "Think about the -dad ending."
+        },
+        {
+          "type": "fill",
+          "prompt": "One red car is *un coche rojo*. Two red cars: *dos coches ___*.",
+          "blanks": [
+            [
+              "rojos"
+            ]
+          ],
+          "explain": "The adjective must match the noun: *coches* is masculine plural, so *rojo* becomes *rojos*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "How do you say 47 in Spanish?",
+          "options": [
+            "cuatro y siete",
+            "cuarenta siete",
+            "cuarenta y siete",
+            "cuatrocientos siete"
+          ],
+          "answer": 2,
+          "explain": "From 31 to 99, it's tens + *y* + units: *cuarenta y siete*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which phrase is correct?",
+          "options": [
+            "la problema difícil",
+            "el problema difícil",
+            "el problema difícila",
+            "los problema difíciles"
+          ],
+          "answer": 1,
+          "explain": "*Problema* is one of the masculine nouns ending in -a (from Greek -ma words). *Difícil* ends in a consonant, so it doesn't change for gender."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Ser, estar and the present tense",
+      "summary": "The two verbs for 'to be', how regular verbs change their endings, and how to make a sentence negative.",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "Ser: who and what you are",
+          "minutes": 6,
+          "objectives": [
+            "Conjugate ser in the present tense",
+            "Use ser for identity, origin, profession and description"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l2",
+          "title": "Estar, and choosing between ser and estar",
+          "minutes": 8,
+          "objectives": [
+            "Conjugate estar in the present tense",
+            "Choose ser or estar using the DOCTOR / PLACE checklists"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l3",
+          "title": "Regular -ar verbs",
+          "minutes": 7,
+          "objectives": [
+            "Find a verb's stem and add present-tense -ar endings",
+            "Make a sentence negative with no"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l4",
+          "title": "Regular -er and -ir verbs",
+          "minutes": 7,
+          "objectives": [
+            "Conjugate regular -er and -ir verbs in the present",
+            "Spot the only two forms where -er and -ir endings differ"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "*El café ___ frío.* (The coffee has gone cold.)",
+          "options": [
+            "es",
+            "está",
+            "son",
+            "están"
+          ],
+          "answer": 1,
+          "explain": "The coffee's temperature is a current condition, not its nature, so use *estar*: *está frío*.",
+          "hint": "Is cold the coffee's permanent nature, or its current state?"
+        },
+        {
+          "type": "fill",
+          "prompt": "*Nosotros ___ (trabajar) en un hospital.*",
+          "blanks": [
+            [
+              "trabajamos"
+            ]
+          ],
+          "explain": "Stem *trabaj-* + the nosotros ending *-amos* = *trabajamos*."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence means 'They don't live in Madrid'?",
+          "options": [
+            "No viven en Madrid.",
+            "Viven no en Madrid.",
+            "No vivimos en Madrid.",
+            "No viven a Madrid."
+          ],
+          "answer": 0,
+          "explain": "*No* goes directly before the verb; *viven* is the ellos/ellas form of *vivir*; 'in a city' is *en*.",
+          "hint": "Where does *no* sit relative to the verb?"
+        },
+        {
+          "type": "multi",
+          "prompt": "Which sentences correctly use *ser*?",
+          "options": [
+            "Soy de Colombia.",
+            "Mi gato es en la cocina.",
+            "Mi madre es médica.",
+            "Somos cansados.",
+            "Son las tres."
+          ],
+          "answers": [
+            0,
+            2,
+            4
+          ],
+          "explain": "Origin, profession and clock time take *ser*. Where something is ('my cat is in the kitchen') and a temporary state ('we're tired') take *estar*: *Mi gato está en la cocina*, *Estamos cansados*."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Questions, plans and likes",
+      "summary": "Question words, the everyday verbs tener and ir, talking about the near future, and saying what you like.",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "Asking questions",
+          "minutes": 6,
+          "objectives": [
+            "Use the question words qué, quién, dónde, cuándo, cómo, cuánto, cuál and por qué",
+            "Turn a statement into a yes/no question"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l2",
+          "title": "Tener: having, age and feelings",
+          "minutes": 7,
+          "objectives": [
+            "Conjugate tener in the present",
+            "Use tener for age, hunger, thirst and other states, and tener que for obligations"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l3",
+          "title": "Ir and the near future",
+          "minutes": 6,
+          "objectives": [
+            "Conjugate ir and use the contractions al and del",
+            "Talk about plans with ir a + infinitive"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l4",
+          "title": "Me gusta: saying what you like",
+          "minutes": 7,
+          "objectives": [
+            "Choose gusta or gustan",
+            "Use me, te, le, nos, os, les with gustar"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "You want to ask a friend 'Where do you live?' Which is right?",
+          "options": [
+            "¿Dónde vives?",
+            "¿Cuándo vives?",
+            "¿Donde vives?",
+            "¿Qué vives?"
+          ],
+          "answer": 0,
+          "explain": "Question words carry an accent: *dónde*. *Cuándo* means 'when' and *qué* 'what'."
+        },
+        {
+          "type": "fill",
+          "prompt": "'I'm 30 years old' = *___ treinta años.*",
+          "blanks": [
+            [
+              "tengo",
+              "yo tengo"
+            ]
+          ],
+          "explain": "Spanish says you *have* years: *Tengo treinta años*. Using *soy* or *estoy* here is a classic beginner mistake.",
+          "hint": "Spanish uses the verb 'to have' for age."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence means 'Tomorrow we're going to visit the museum'?",
+          "options": [
+            "Mañana vamos visitar el museo.",
+            "Mañana vamos a visitar el museo.",
+            "Mañana van a visitar el museo.",
+            "Mañana vamos a visitamos el museo."
+          ],
+          "answer": 1,
+          "explain": "Near future = *ir* (conjugated) + *a* + infinitive. *Vamos* is the nosotros form; the second verb stays as an infinitive."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*A mis padres les ___ los perros.*",
+          "options": [
+            "gusta",
+            "gustan",
+            "gustamos",
+            "gustas"
+          ],
+          "answer": 1,
+          "explain": "*Gustar* agrees with the thing liked, not with the people who like it. *Los perros* is plural, so *gustan*.",
+          "hint": "What is doing the 'pleasing' here?"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Out in the world",
+      "summary": "Telling the time and talking about days, ordering at a café or restaurant, and asking for prices and directions.",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "Telling time and the days of the week",
+          "minutes": 7,
+          "objectives": [
+            "Ask and tell the time, including y cuarto, y media and menos cuarto",
+            "Name the days of the week and say 'on Monday' vs 'on Mondays'"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l2",
+          "title": "At the café and restaurant",
+          "minutes": 7,
+          "objectives": [
+            "Order politely with quisiera, para mí and me pone / me da",
+            "Ask for the bill and handle common restaurant phrases"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l3",
+          "title": "Prices and directions",
+          "minutes": 7,
+          "objectives": [
+            "Ask how much something costs and understand the answer",
+            "Ask where something is and follow simple directions"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "What time is *Son las siete menos cuarto*?",
+          "options": [
+            "7:15",
+            "7:45",
+            "6:45",
+            "6:15"
+          ],
+          "answer": 2,
+          "explain": "*Menos cuarto* means 'minus a quarter': a quarter to seven, 6:45.",
+          "hint": "*Menos* means minus."
+        },
+        {
+          "type": "mcq",
+          "prompt": "*Los sábados juego al fútbol.* What does this mean?",
+          "options": [
+            "This Saturday I'm playing football.",
+            "On Saturdays I play football.",
+            "Last Saturday I played football.",
+            "I don't play football on Saturdays."
+          ],
+          "answer": 1,
+          "explain": "*Los* + day = a repeated habit ('on Saturdays'). *El sábado* would be one specific Saturday."
+        },
+        {
+          "type": "fill",
+          "prompt": "At the end of a meal: *La ___, por favor.*",
+          "blanks": [
+            [
+              "cuenta"
+            ]
+          ],
+          "explain": "*La cuenta, por favor* = 'The bill/check, please.'"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Someone says *Siga todo recto y gire a la izquierda.* What should you do?",
+          "options": [
+            "Turn right, then go straight",
+            "Go straight, then turn left",
+            "Go back, then turn left",
+            "Go straight, then turn right"
+          ],
+          "answer": 1,
+          "explain": "*Todo recto* = straight ahead (Spain; *derecho* in much of Latin America), *izquierda* = left."
+        }
+      ]
+    }
+  ],
+  "placement": [
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "How is the h in *hola* pronounced?",
+      "options": [
+        "Like the h in 'hello'",
+        "It's silent",
+        "Like the ch in Scottish 'loch'",
+        "Like a y"
+      ],
+      "answer": 1,
+      "explain": "Spanish h is always silent: *hola* sounds like OH-lah."
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which syllable is stressed in *hablan* (they speak)?",
+      "options": [
+        "HA-blan (first)",
+        "ha-BLAN (last)",
+        "Both equally",
+        "It depends on the speaker"
+      ],
+      "answer": 0,
+      "explain": "Words ending in a vowel, n or s are stressed on the second-to-last syllable unless a written accent says otherwise.",
+      "hint": "What letter does the word end in?"
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "These words are written WITHOUT their accent marks. Which one actually needs one?",
+      "options": [
+        "casa",
+        "ciudad",
+        "cancion",
+        "zapatos"
+      ],
+      "answer": 2,
+      "explain": "*Canción* ends in n, so by default it would be stressed on the second-to-last syllable (CAN-cion). It's really stressed on the last, so it needs a written accent."
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "What does *Buenos días* mean?",
+      "options": [
+        "Good night",
+        "Good morning",
+        "See you later",
+        "Have a good trip"
+      ],
+      "answer": 1,
+      "explain": "*Buenos días* is the morning greeting, used until around midday or lunchtime."
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "You stop an elderly stranger to ask for help. Which is most appropriate?",
+      "options": [
+        "Perdona, ¿tienes un momento?",
+        "Perdone, ¿tiene usted un momento?",
+        "Oye, ¿tienes un momento?",
+        "Perdonad, ¿tenéis un momento?"
+      ],
+      "answer": 1,
+      "explain": "With an older stranger, use formal *usted* and its verb forms (*perdone*, *tiene*).",
+      "hint": "Formal or informal?"
+    },
+    {
+      "id": "p6",
+      "module": "m2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "In Mexico City you're chatting with two close friends. How do you say 'you all'?",
+      "options": [
+        "vosotros",
+        "ustedes",
+        "usted",
+        "tú"
+      ],
+      "answer": 1,
+      "explain": "Latin America uses *ustedes* for every plural 'you', friendly or formal. *Vosotros* is used mainly in Spain."
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which article goes with *casa* (house)?",
+      "options": [
+        "el",
+        "la",
+        "los",
+        "unos"
+      ],
+      "answer": 1,
+      "explain": "*Casa* ends in -a and is feminine: *la casa*."
+    },
+    {
+      "id": "p8",
+      "module": "m3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "How do you say 'the white houses'?",
+      "options": [
+        "la casas blancas",
+        "las casas blanco",
+        "las casas blancas",
+        "las blancas casas"
+      ],
+      "answer": 2,
+      "explain": "Article, noun and adjective all agree (feminine plural), and color adjectives go after the noun.",
+      "hint": "Every word must match: feminine and plural."
+    },
+    {
+      "id": "p9",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Which is correct for 'the day' and 'the hand'?",
+      "options": [
+        "la día, el mano",
+        "el día, la mano",
+        "el día, el mano",
+        "la día, la mano"
+      ],
+      "answer": 1,
+      "explain": "Two classic exceptions: *día* is masculine despite ending in -a, and *mano* is feminine despite ending in -o."
+    },
+    {
+      "id": "p10",
+      "module": "m4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "*Nosotros ___ español.* (We speak Spanish.)",
+      "options": [
+        "hablo",
+        "hablas",
+        "hablamos",
+        "hablan"
+      ],
+      "answer": 2,
+      "explain": "The nosotros ending for -ar verbs is -amos: *hablamos*."
+    },
+    {
+      "id": "p11",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "*Madrid ___ en España.*",
+      "options": [
+        "es",
+        "está",
+        "son",
+        "hay"
+      ],
+      "answer": 1,
+      "explain": "Location of a person, place or thing uses *estar*: *Madrid está en España*.",
+      "hint": "This sentence is about location."
+    },
+    {
+      "id": "p12",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "What does *Mi profesor es aburrido* mean?",
+      "options": [
+        "My teacher is bored (right now).",
+        "My teacher is boring.",
+        "My teacher is tired.",
+        "My teacher is ready."
+      ],
+      "answer": 1,
+      "explain": "With *ser*, *aburrido* describes a characteristic: boring. *Está aburrido* would mean he's bored at the moment."
+    },
+    {
+      "id": "p13",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "What does *Tengo hambre* mean?",
+      "options": [
+        "I'm hungry",
+        "I'm in a hurry",
+        "I have a man",
+        "I'm afraid"
+      ],
+      "answer": 0,
+      "explain": "Spanish says 'I have hunger'. *Hombre* is man; *prisa* is hurry; *miedo* is fear."
+    },
+    {
+      "id": "p14",
+      "module": "m5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "*Me ___ los tacos.* (I like tacos.)",
+      "options": [
+        "gusta",
+        "gustan",
+        "gusto",
+        "gustas"
+      ],
+      "answer": 1,
+      "explain": "The tacos are what's doing the pleasing, and they're plural, so the verb is *gustan*.",
+      "hint": "The verb agrees with the thing that is liked."
+    },
+    {
+      "id": "p15",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "How do you say 'We're going to go to the market'?",
+      "options": [
+        "Vamos a ir a el mercado.",
+        "Vamos a ir al mercado.",
+        "Vamos ir al mercado.",
+        "Van a ir al mercado."
+      ],
+      "answer": 1,
+      "explain": "*Ir a* + infinitive for the plan, and *a* + *el* must contract to *al*."
+    },
+    {
+      "id": "p16",
+      "module": "m6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which day is *miércoles*?",
+      "options": [
+        "Monday",
+        "Wednesday",
+        "Friday",
+        "Sunday"
+      ],
+      "answer": 1,
+      "explain": "*Lunes* Monday, *martes* Tuesday, *miércoles* Wednesday, *jueves* Thursday, *viernes* Friday."
+    },
+    {
+      "id": "p17",
+      "module": "m6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "It's 3:30. How do you say it?",
+      "options": [
+        "Es la tres y media.",
+        "Son las tres y media.",
+        "Son las tres y cuarto.",
+        "Son las cuatro menos media."
+      ],
+      "answer": 1,
+      "explain": "Any hour except one uses *son las*, and half past is *y media*.",
+      "hint": "Three is plural."
+    },
+    {
+      "id": "p18",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "In a bar in Madrid, which is a natural, polite way to order a coffee?",
+      "options": [
+        "Dame café.",
+        "¿Me pone un café, por favor?",
+        "Yo soy un café.",
+        "Tengo café, por favor."
+      ],
+      "answer": 1,
+      "explain": "*¿Me pone…?* ('Will you put me…?') is the everyday ordering phrase in Spain. In much of Latin America you'll hear *¿Me da…?* or *Quisiera…*."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Tilde",
+      "definition": "The written accent mark (´) over a vowel, as in café. It marks the stressed syllable or tells two words apart (tú vs tu)."
+    },
+    {
+      "term": "Ñ (eñe)",
+      "definition": "A separate letter of the Spanish alphabet, pronounced like the 'ny' in canyon: año, España."
+    },
+    {
+      "term": "Inverted punctuation",
+      "definition": "The ¿ and ¡ marks that open a Spanish question or exclamation: ¿Qué tal? ¡Hola!"
+    },
+    {
+      "term": "Stress",
+      "definition": "The syllable said a little louder and longer. Spanish stress is predictable from spelling and written accents."
+    },
+    {
+      "term": "Seseo",
+      "definition": "Pronouncing c (before e/i) and z as an s sound. Standard throughout Latin America and in parts of southern Spain."
+    },
+    {
+      "term": "Distinción",
+      "definition": "Pronouncing c (before e/i) and z like English 'th' in 'think' while s stays s. Standard in most of Spain."
+    },
+    {
+      "term": "Yeísmo",
+      "definition": "Pronouncing ll and y the same way. Most Spanish speakers today do this."
+    },
+    {
+      "term": "Tú",
+      "definition": "Informal singular 'you', for friends, family, children and peers."
+    },
+    {
+      "term": "Usted",
+      "definition": "Formal singular 'you', for strangers, elders and professional settings. It takes the same verb forms as él/ella."
+    },
+    {
+      "term": "Vosotros",
+      "definition": "Informal plural 'you' (vosotras for an all-female group), used mainly in Spain."
+    },
+    {
+      "term": "Ustedes",
+      "definition": "Plural 'you'. Formal in Spain; used for every group of people in Latin America."
+    },
+    {
+      "term": "Voseo",
+      "definition": "Using vos instead of tú for informal 'you', with its own verb forms (vos sos). Standard in Argentina and Uruguay and common in parts of Central America."
+    },
+    {
+      "term": "Grammatical gender",
+      "definition": "Every Spanish noun is masculine or feminine. It's a grammar category, not about meaning: la mesa (table) is feminine."
+    },
+    {
+      "term": "Definite article",
+      "definition": "Spanish 'the': el, la, los, las."
+    },
+    {
+      "term": "Indefinite article",
+      "definition": "Spanish 'a/an' and 'some': un, una, unos, unas."
+    },
+    {
+      "term": "Agreement",
+      "definition": "Articles and adjectives change their endings to match the noun's gender and number: los gatos negros."
+    },
+    {
+      "term": "Infinitive",
+      "definition": "The dictionary form of a verb, ending in -ar, -er or -ir: hablar, comer, vivir."
+    },
+    {
+      "term": "Stem",
+      "definition": "What's left of a regular verb after removing -ar, -er or -ir: habl-, com-, viv-."
+    },
+    {
+      "term": "Conjugation",
+      "definition": "Changing a verb's ending to show who does the action: hablo (I speak), hablas (you speak)."
+    },
+    {
+      "term": "Subject pronoun",
+      "definition": "yo, tú, él, ella, usted, nosotros, vosotros, ellos, ellas, ustedes. Often dropped because the verb ending already shows who."
+    },
+    {
+      "term": "Ser",
+      "definition": "'To be' for identity, origin, profession, characteristics and time: Soy Ana. Es lunes."
+    },
+    {
+      "term": "Estar",
+      "definition": "'To be' for location and changeable states or feelings: Estoy en casa. Estoy cansado."
+    },
+    {
+      "term": "Tener expression",
+      "definition": "A phrase that uses tener ('to have') where English uses 'to be': tener hambre (to be hungry), tener 20 años (to be 20)."
+    },
+    {
+      "term": "Near future",
+      "definition": "ir a + infinitive, for plans: Voy a comer (I'm going to eat)."
+    },
+    {
+      "term": "Contraction",
+      "definition": "The two compulsory merges in Spanish: a + el = al, de + el = del."
+    },
+    {
+      "term": "Question word",
+      "definition": "qué, quién, dónde, cuándo, cómo, cuánto, cuál, por qué. Always written with an accent when asking."
+    },
+    {
+      "term": "Gustar",
+      "definition": "The verb used for liking. It means 'to please', so it agrees with the thing liked: me gusta el té, me gustan los libros."
+    },
+    {
+      "term": "Indirect object pronoun",
+      "definition": "me, te, le, nos, os, les — 'to me, to you…'. Used with gustar to show who likes something."
+    }
+  ]
+}
