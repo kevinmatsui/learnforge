@@ -1,0 +1,103 @@
+{
+  "id": "m3-l1",
+  "title": "Authentication factors and MFA",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Authentication** is proving you are who you claim to be. Every method falls into one of three **factor** categories:\n\n- **Something you know** — password, PIN, answer to a security question.\n- **Something you have** — phone with an authenticator app, hardware security key, bank card.\n- **Something you are** — fingerprint, face, voice.\n\n**Multi-factor authentication (MFA)** combines factors from *different* categories. A thief who phishes your password still lacks your phone; one who steals your phone still lacks your PIN."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each authenticator to its factor category.",
+      "pairs": [
+        ["The 6-digit PIN for your phone", "Something you know"],
+        ["A USB security key on your keyring", "Something you have"],
+        ["Face recognition on a laptop", "Something you are"],
+        ["Your mother's maiden name", "Something you know"]
+      ],
+      "explain": "Security questions are 'know' factors — and weak ones, since the answers are often findable on social media."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which combination is genuine multi-factor authentication?",
+      "options": [
+        "Password + security question",
+        "Password + code from an authenticator app",
+        "Two different passwords",
+        "Username + password"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Both are things you know — a single fake login page can ask for both.",
+        "Right: something you know plus something you have (the phone holding the app's secret).",
+        "Two of the same category is still single-factor.",
+        "A username identifies you; it isn't secret, so it isn't a factor at all."
+      ],
+      "explain": "MFA is about categories, not the number of steps.",
+      "hint": "Look for two different categories."
+    },
+    {
+      "type": "text",
+      "md": "Not all second factors are equal. Against **phishing**, from weakest to strongest:\n\n- **SMS codes** — better than nothing, but codes can be phished, and attackers sometimes trick phone carriers into moving your number to their SIM (\"SIM swapping\").\n- **Authenticator app codes** — no SIM risk, but a convincing fake site can still ask you to type the code.\n- **Push approvals** — convenient, but vulnerable to **MFA fatigue**: spamming prompts until someone taps Approve. Number matching helps.\n- **Security keys and passkeys** — **phishing-resistant**: the key checks the website's real domain, so it simply won't answer a look-alike site."
+    },
+    {
+      "type": "order",
+      "prompt": "Rank these second factors from LEAST to MOST resistant to phishing.",
+      "items": [
+        "Code sent by SMS",
+        "Code from an authenticator app",
+        "Push approval with number matching",
+        "Hardware security key or passkey"
+      ],
+      "explain": "Typed codes can be relayed by a fake site. Security keys and passkeys are bound to the genuine domain, so there's nothing for the user to be tricked into handing over."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Got an MFA prompt you didn't trigger? **Deny it, then change your password** — someone already has it. Never read an MFA code to a person who calls you, even if they say they're from IT or your bank."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Three factor categories: know, have, are.",
+        "MFA = factors from at least two different categories.",
+        "Any MFA blocks most password-only attacks; SMS is the weakest form.",
+        "Security keys and passkeys resist phishing because they check the real domain.",
+        "Unexpected MFA prompts mean your password is compromised."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why is a passkey resistant to phishing while a 6-digit authenticator code is not?",
+      "options": [
+        "Passkeys are longer",
+        "The passkey only responds to the genuine website's domain, so a look-alike site gets nothing",
+        "Passkeys change every 30 seconds",
+        "Passkeys are stored on a server"
+      ],
+      "answer": 1,
+      "explain": "A person can be fooled into typing a code into a fake page; the passkey's cryptography checks the domain automatically.",
+      "hint": "Who checks the website's address — the person or the device?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "At 2 a.m. your phone shows twelve login approval requests you didn't start. What's happening?",
+      "options": [
+        "A system glitch — approve one to stop them",
+        "Someone has your password and is trying MFA fatigue",
+        "Your phone needs an update",
+        "Your account is being backed up"
+      ],
+      "answer": 1,
+      "explain": "Push spamming is a known tactic. Deny the prompts and change your password right away."
+    },
+    {
+      "type": "fill",
+      "prompt": "A fingerprint scan is the 'something you ___' factor.",
+      "blanks": [["are"]],
+      "explain": "Biometrics are something you are."
+    }
+  ]
+}
