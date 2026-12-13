@@ -1,0 +1,111 @@
+{
+  "id": "m5-l3",
+  "title": "Patching and hardening",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "When a security flaw is found and made public, it gets a **CVE** identifier (like CVE-2021-44228, the 'Log4Shell' flaw in a widely used logging library). Vendors release **patches** to fix it.\n\nThe dangerous window is between the patch release and when *you* install it: attackers study patches to learn what was broken, then scan the internet for anyone who hasn't updated. A **zero-day** is worse — a flaw attackers exploit before any patch exists."
+    },
+    {
+      "type": "text",
+      "md": "Flaws are scored with **CVSS** from 0 to 10:\n\n- **Critical** 9.0–10.0\n- **High** 7.0–8.9\n- **Medium** 4.0–6.9\n- **Low** 0.1–3.9\n\nBut a score describes how bad a flaw *could* be, not how likely it is to be used against *you*. Good prioritization also asks: **Is it being exploited in the wild?** (CISA's Known Exploited Vulnerabilities list tracks this.) **Is the affected system exposed to the internet?** **What would compromise cost?** That's likelihood × impact from module 1."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each CVSS score to its severity rating.",
+      "pairs": [
+        ["9.8", "Critical"],
+        ["7.5", "High"],
+        ["5.3", "Medium"],
+        ["2.1", "Low"]
+      ],
+      "explain": "Critical starts at 9.0, High at 7.0, Medium at 4.0. Severity is one input to priority, not the whole answer."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Rank these for patching. Which goes FIRST?",
+      "options": [
+        "CVSS 9.1 on an isolated lab machine with no network access",
+        "CVSS 8.1, actively exploited, on the internet-facing VPN gateway",
+        "CVSS 6.5 on an internal printer",
+        "CVSS 9.8 in software you already uninstalled last month"
+      ],
+      "answer": 1,
+      "feedback": [
+        "High score, but the machine is unreachable — likelihood is very low.",
+        "Right: active exploitation plus internet exposure on a gateway into the whole network makes this the most urgent.",
+        "Worth patching, but lower severity and internal only.",
+        "Software you no longer run isn't a risk — though do confirm it's really gone everywhere."
+      ],
+      "explain": "Exploited + exposed + high-value beats a slightly higher number on an unreachable system.",
+      "hint": "Think likelihood × impact, not just the score."
+    },
+    {
+      "type": "order",
+      "prompt": "Put a patch management cycle in order.",
+      "items": [
+        "Keep an inventory of every device and piece of software",
+        "Watch vendor advisories and exploited-vulnerability lists",
+        "Prioritize by severity, exploitation and exposure",
+        "Test the patch on a small group of systems",
+        "Deploy widely and confirm it installed"
+      ],
+      "explain": "Inventory comes first — you can't patch what you don't know you have. For actively exploited critical flaws, testing is shortened to hours, not weeks."
+    },
+    {
+      "type": "text",
+      "md": "**Hardening** is reducing a system's attack surface before it goes live. Typical steps:\n\n- Change or disable **default accounts and passwords**.\n- **Remove or disable** services, apps and ports you don't need.\n- Apply all current **updates** before connecting it.\n- Turn on **automatic updates**, disk encryption and logging.\n- Follow a published baseline, such as the free **CIS Benchmarks**, instead of inventing settings from scratch."
+    },
+    {
+      "type": "multi",
+      "prompt": "A new security camera system arrives for the office. Which steps harden it?",
+      "options": [
+        "Replace the default admin/admin login with a unique strong password",
+        "Update its firmware before connecting it to the network",
+        "Expose its web admin page to the internet so you can check it from anywhere",
+        "Put it on a separate network segment from staff laptops",
+        "Disable features you won't use, such as cloud remote access"
+      ],
+      "answers": [0, 1, 3, 4],
+      "explain": "Exposing an admin page to the internet is how many cameras end up in botnets. Use a VPN or the vendor's secured app if remote viewing is needed."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "CVEs name known flaws; patches fix them; zero-days have no patch yet.",
+        "CVSS: Critical 9.0+, High 7.0+, Medium 4.0+, Low below 4.",
+        "Prioritize by exploitation and exposure as well as score.",
+        "Inventory first; you can't patch what you don't know about.",
+        "Harden before go-live: no defaults, minimal services, patched, baseline-driven."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What is a zero-day vulnerability?",
+      "options": [
+        "A flaw being exploited before a patch is available",
+        "A flaw with a CVSS score of 0",
+        "A patch released on the first day of the month",
+        "A flaw that only affects new devices"
+      ],
+      "answer": 0,
+      "explain": "Defenders have had 'zero days' to fix it. Layered defenses matter most here, since patching isn't yet an option."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A CVSS score of 7.2 is rated…",
+      "options": ["Critical", "High", "Medium", "Low"],
+      "answer": 1,
+      "explain": "High covers 7.0–8.9.",
+      "hint": "Critical starts at 9.0."
+    },
+    {
+      "type": "fill",
+      "prompt": "Reducing a system's attack surface by removing defaults and unneeded services before deployment is called ___.",
+      "blanks": [["hardening"]],
+      "explain": "Hardening shrinks the attack surface before attackers ever see the system."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "m5-l1",
+  "title": "Defense in depth and zero trust",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Every control fails sometimes. Filters miss phishing emails, people click, patches arrive late. **Defense in depth** accepts this and stacks **independent layers**, so an attacker must beat all of them, not just one.\n\nA useful picture is slices of Swiss cheese: each slice has holes, but when you stack several, the holes rarely line up all the way through.\n\nTypical layers: **people** (training, reporting), **identity** (MFA, least privilege), **network** (firewalls, segmentation), **devices** (patching, endpoint protection), **applications** (secure coding), **data** (encryption, backups)."
+    },
+    {
+      "type": "slider",
+      "prompt": "Suppose each independent layer stops 70% of attacks, so 30% get through it. Drag the number of layers to see what share of attacks get through ALL of them.",
+      "var": { "name": "layers", "min": 1, "max": 6, "step": 1, "initial": 1 },
+      "expr": "0.3^layers * 100",
+      "outputLabel": "Attacks that get through every layer",
+      "unit": "%"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "The math only works if layers are **truly independent**. Five systems protected by the same reused admin password are one layer, not five — one stolen password opens them all."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each control to the layer it belongs to.",
+      "pairs": [
+        ["Phishing-report button in the mail app", "People"],
+        ["Phishing-resistant MFA for all staff", "Identity"],
+        ["Firewall between the office Wi-Fi and the finance servers", "Network"],
+        ["Automatic OS updates on laptops", "Devices"],
+        ["Encrypted, offline backups", "Data"]
+      ],
+      "explain": "A healthy program has at least one strong control in every layer, so no single failure leads straight to the crown jewels."
+    },
+    {
+      "type": "text",
+      "md": "Older networks worked like a castle: hard outer wall, soft inside. Anyone on the office network was trusted. That collapses the moment one laptop is phished — or when staff work from home and the cloud.\n\n**Zero trust** drops the idea of a trusted inside. Its core principles:\n\n- **Verify explicitly** — check user identity, device health and context on *every* request.\n- **Least privilege** — grant only what's needed, ideally just in time.\n- **Assume breach** — design as if an attacker is already inside: segment, encrypt internally, monitor."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Under zero trust, an employee connects from the office network to the HR system. What happens?",
+      "options": [
+        "Access is granted automatically because they're in the office",
+        "Their identity, device and permission for HR data are checked, just as if they were at home",
+        "They're blocked — zero trust means nobody gets access",
+        "They need to call IT for every request"
+      ],
+      "answer": 1,
+      "feedback": [
+        "That's the castle model zero trust replaces — network location alone earns nothing.",
+        "Right. Location no longer earns trust; each request is evaluated on its own.",
+        "Zero trust means zero *implicit* trust, not zero access. Verified users get what they need.",
+        "Verification is automated by the identity system, not manual."
+      ],
+      "explain": "Zero trust is about where trust comes from — verified identity and device — not about blocking work.",
+      "hint": "Does being physically in the office earn anything extra?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Defense in depth stacks independent layers so one failure isn't a breach.",
+        "Layers: people, identity, network, devices, applications, data.",
+        "Shared weaknesses (like a reused password) collapse layers into one.",
+        "Zero trust: verify explicitly, least privilege, assume breach — no trusted 'inside'."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "If two independent layers each let 10% of attacks through, roughly what share gets through both?",
+      "options": ["20%", "10%", "1%", "0%"],
+      "answer": 2,
+      "explain": "Independent probabilities multiply: 0.1 × 0.1 = 0.01, or 1%.",
+      "hint": "Multiply, don't add."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which phrase is a core principle of zero trust?",
+      "options": ["Trust but verify once", "Assume breach", "Secure the perimeter only", "Trust devices on the corporate Wi-Fi"],
+      "answer": 1,
+      "explain": "Zero trust designs as though attackers are already inside, so internal access is verified and segmented too."
+    },
+    {
+      "type": "fill",
+      "prompt": "Stacking several independent security controls so one failure doesn't cause a breach is called defense in ___.",
+      "blanks": [["depth"]],
+      "explain": "Defense in depth = layered security."
+    }
+  ]
+}

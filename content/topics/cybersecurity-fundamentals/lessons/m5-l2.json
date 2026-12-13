@@ -1,0 +1,97 @@
+{
+  "id": "m5-l2",
+  "title": "Firewalls, segmentation and VPNs",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A **firewall** decides which network connections are allowed, using rules about source, destination and **port** — a number identifying the service. Three you'll meet constantly: **443** (HTTPS websites), **22** (SSH remote administration) and **3389** (Windows Remote Desktop).\n\nTwo habits make firewalls effective:\n\n- **Default deny** — block everything, then allow only what's needed. The last rule is always \"deny all\".\n- **First match wins** — rules are checked top to bottom; the first rule that matches decides."
+    },
+    {
+      "type": "example",
+      "problem": "A web server's firewall has three rules: (1) ALLOW port 443 from anywhere. (2) ALLOW port 22 from the Admin network only. (3) DENY everything else. Decide what happens to three connections: A) port 443 from a home user, B) port 22 from an unknown internet address, C) port 3389 from the Admin network.",
+      "steps": [
+        "A) Port 443 from anywhere matches rule 1 → allowed. That's normal website traffic.",
+        "B) Port 22 doesn't match rule 1 (wrong port). It matches rule 2's port but not its source, so rule 2 doesn't apply. It falls to rule 3 → denied.",
+        "C) Port 3389 matches neither rule 1 nor rule 2, even though it comes from the Admin network. Rule 3 → denied.",
+        "Notice that being on the Admin network only helps for what rule 2 names explicitly."
+      ],
+      "answer": "A allowed, B denied, C denied. Default deny means anything not explicitly allowed is blocked."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Someone adds 'ALLOW everything from anywhere' as the NEW first rule while troubleshooting, and forgets to remove it. What happens?",
+      "options": [
+        "Nothing — the deny rule at the bottom still protects the server",
+        "Every connection now matches the first rule, so the firewall effectively stops blocking",
+        "Only port 22 is opened",
+        "The firewall rejects the rule automatically"
+      ],
+      "answer": 1,
+      "explain": "With first-match-wins, a broad allow at the top overrides everything below it. 'Temporary' firewall changes are a classic cause of exposure.",
+      "hint": "Rules are checked top to bottom, and the first match decides."
+    },
+    {
+      "type": "text",
+      "md": "**Network segmentation** splits a network into zones with firewalls between them. If an attacker phishes a laptop on the staff Wi-Fi, segmentation means they can't simply reach the payroll database: there's no allowed path.\n\nThe attacker's next move after a foothold is **lateral movement** — hopping from machine to machine. Segmentation turns one big open room into a building of locked doors. A common pattern puts public-facing servers in their own zone, often called a **DMZ**, separate from internal systems."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n    I[\"Internet\"] --> F1[\"Firewall\"]\n    F1 -->|443 only| D[\"DMZ: public web server\"]\n    F1 -.->|blocked| S[\"Internal: finance servers\"]\n    W[\"Staff Wi-Fi laptops\"] --> F2[\"Internal firewall\"]\n    F2 -->|finance app only, finance staff only| S\n    D -->|one database port| F2",
+      "caption": "Segmentation: the internet reaches only the DMZ, staff devices reach finance servers only through a narrow, controlled path."
+    },
+    {
+      "type": "text",
+      "md": "A **VPN** (virtual private network) creates an encrypted tunnel between a device and a network. Companies use it so remote staff can reach internal systems as if they were in the office.\n\nKeep two caveats in mind. A VPN protects traffic **between you and the VPN endpoint**, not beyond it. And a VPN account with no MFA is a front door: stolen VPN passwords are a frequent starting point for ransomware. Many organizations are replacing broad VPN access with zero-trust, per-application access."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements about these network controls are true?",
+      "options": [
+        "Default deny blocks anything not explicitly allowed",
+        "Segmentation makes lateral movement harder",
+        "A VPN makes any website you visit safe and trustworthy",
+        "VPN access should require MFA",
+        "Firewall rule order doesn't matter"
+      ],
+      "answers": [0, 1, 3],
+      "explain": "A VPN encrypts the tunnel; it doesn't vet the sites you visit. Rule order matters because the first match wins."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Firewalls allow or block connections by source, destination and port.",
+        "Default deny plus first-match-wins: put specific allows first, deny all last.",
+        "Segmentation and DMZs limit lateral movement after a compromise.",
+        "VPNs encrypt a tunnel to the network; protect them with MFA."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which port is normally used by HTTPS websites?",
+      "options": ["22", "443", "3389", "25"],
+      "answer": 1,
+      "explain": "443 is HTTPS; 22 is SSH, 3389 is Remote Desktop, 25 is email server traffic (SMTP).",
+      "hint": "It's the one the web server rule allowed from anywhere."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What does an attacker do during 'lateral movement'?",
+      "options": [
+        "Moves from the first compromised machine to others inside the network",
+        "Sends phishing emails to new targets",
+        "Floods a website with traffic",
+        "Encrypts traffic with a VPN"
+      ],
+      "answer": 0,
+      "explain": "Lateral movement is spreading inside the network after the initial foothold — exactly what segmentation slows down."
+    },
+    {
+      "type": "fill",
+      "prompt": "A firewall policy that blocks all traffic except what rules explicitly allow is called default ___.",
+      "blanks": [["deny", "block"]],
+      "explain": "Default deny is the safe baseline."
+    }
+  ]
+}
