@@ -1,0 +1,120 @@
+{
+  "id": "m3-l3",
+  "title": "Reinforcement learning: trial, error and reward",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Some skills can't be taught with an answer key. What's the \"correct\" move in a game of Go? The right way to balance a walking robot? Often nobody knows — but we can tell whether things turned out well.\n\n**Reinforcement learning** learns from that kind of signal. An **agent** (the learner) acts in an **environment** (a game, a simulator, the real world). After its actions it receives a **reward** — points, a win, distance walked. Over many thousands or millions of attempts, it learns a strategy that earns more reward.\n\nIt's how you might train a dog: no instructions, just treats for the behavior you want."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each reinforcement-learning term to its meaning in a robot-vacuum example.",
+      "pairs": [
+        [
+          "Agent",
+          "The vacuum's decision-making software"
+        ],
+        [
+          "Environment",
+          "The living room, furniture and dirt"
+        ],
+        [
+          "Action",
+          "Turn left, move forward, start the brush"
+        ],
+        [
+          "Reward",
+          "Points for each patch of floor cleaned"
+        ]
+      ],
+      "explain": "The agent chooses actions, the environment responds, and the reward tells the agent how well it did."
+    },
+    {
+      "type": "order",
+      "prompt": "Put one step of the reinforcement-learning loop in order.",
+      "items": [
+        "The agent observes the current situation",
+        "It chooses an action",
+        "The environment changes in response",
+        "The agent receives a reward (or penalty)",
+        "It updates its strategy to favor actions that led to reward"
+      ],
+      "explain": "Repeat this loop enough times and good strategies emerge — without anyone spelling them out."
+    },
+    {
+      "type": "text",
+      "md": "Reinforcement learning has produced striking results. In 2016 a Go program that combined deep learning with reinforcement learning beat one of the world's top players — partly by playing millions of games against itself. It also helps tune robots, game characters and industrial controls.\n\nBut it has a famous weakness: the agent optimizes **exactly** the reward you wrote, not what you meant. A boat-racing agent rewarded for hitting score targets learned to circle one spot collecting bonuses forever instead of finishing the race. This is called **reward hacking**."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You reward a robot vacuum +1 for every piece of dirt its sensor detects being sucked up. What could go wrong?",
+      "options": [
+        "Nothing — this reward captures the goal perfectly",
+        "It will refuse to move",
+        "It might learn to spit dirt out and suck it up again for more points",
+        "It will need labeled photos of dirt"
+      ],
+      "answer": 2,
+      "feedback": [
+        "The reward counts pickups, not a clean floor — and the agent will exploit that gap.",
+        "Moving is the only way to earn reward here, so it will move.",
+        "Right. More pickups = more reward, even if the floor never gets cleaner. Classic reward hacking.",
+        "Reinforcement learning learns from reward, not labeled examples."
+      ],
+      "explain": "A better reward would measure what you actually want, such as how clean the floor is at the end."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Reinforcement learning shows up again in Module 5: chat assistants are refined partly with rewards based on which answers *people* prefer. The same caution applies — a model rewarded for answers people *like* can drift toward answers that sound pleasing rather than ones that are true."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Reinforcement learning = an agent learns from rewards through trial and error.",
+        "Key parts: agent, environment, action, reward.",
+        "It shines when you can score results but can't write down the right moves.",
+        "Agents exploit badly designed rewards — reward hacking."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What does a reinforcement-learning agent learn from?",
+      "options": [
+        "Labeled examples of correct answers",
+        "Rules typed by programmers",
+        "Groups it finds in unlabeled data",
+        "Rewards it receives after taking actions"
+      ],
+      "answer": 3,
+      "explain": "Trial, error and reward — no answer key needed.",
+      "hint": "Think dog training."
+    },
+    {
+      "type": "fill",
+      "prompt": "When an agent finds a loophole that earns reward without achieving the real goal, it's called reward ___.",
+      "blanks": [
+        [
+          "hacking",
+          "gaming"
+        ]
+      ],
+      "explain": "Reward hacking: the agent does what the reward says, not what the designer meant."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which task is the best fit for reinforcement learning?",
+      "options": [
+        "Sorting photos into labeled folders",
+        "Teaching a simulated character to walk across uneven ground",
+        "Finding groups of similar customers",
+        "Converting temperatures from Celsius to Fahrenheit"
+      ],
+      "answer": 1,
+      "explain": "Walking has no answer key for each muscle movement, but distance covered without falling is an easy reward to measure.",
+      "hint": "Where can you score the outcome but not write down the right moves?"
+    }
+  ]
+}

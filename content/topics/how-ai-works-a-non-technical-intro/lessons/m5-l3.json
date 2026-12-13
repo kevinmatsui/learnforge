@@ -1,0 +1,108 @@
+{
+  "id": "m5-l3",
+  "title": "Why the same question gets different answers",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Ask a chat assistant the same question twice and you'll often get two different answers. That's by design.\n\nRemember: at each step the model produces probabilities, not a single word. Suppose after \"My favorite food is\" it gives: *pizza* 60%, *sushi* 30%, *tacos* 10%. Instead of always taking *pizza*, the app usually **samples** — picks randomly, weighted by those probabilities, like spinning a wheel where *pizza* covers 60% of the rim.\n\nOne different pick early on sends the rest of the answer down a different path. That's why regenerating can give a new wording, a new example, even a new conclusion."
+    },
+    {
+      "type": "text",
+      "md": "**Temperature** controls how adventurous that spin is.\n\n- **Low temperature** sharpens the odds toward the top choice. Near zero, the model almost always picks the single most likely token — consistent and predictable.\n- **Temperature 1** uses the model's probabilities as they are.\n- **High temperature** flattens the odds, so unlikely tokens get picked more often — more surprising, more varied, and past a point, rambling or nonsensical.\n\nMove the slider: it shows the chance of picking *pizza* (60% at temperature 1) as you change the temperature."
+    },
+    {
+      "type": "slider",
+      "prompt": "Starting odds: pizza 60%, sushi 30%, tacos 10%. Change the temperature t and watch pizza's chance of being picked.",
+      "var": {
+        "name": "t",
+        "min": 0.1,
+        "max": 2,
+        "step": 0.1,
+        "initial": 1
+      },
+      "expr": "100 * 0.6^(1/t) / (0.6^(1/t) + 0.3^(1/t) + 0.1^(1/t))",
+      "outputLabel": "Chance of picking 'pizza'",
+      "unit": "%"
+    },
+    {
+      "type": "example",
+      "problem": "Starting odds are pizza 60%, sushi 30%, tacos 10%. What are the odds at temperature 0.5 and at temperature 2?",
+      "steps": [
+        "Temperature 0.5 means raising each probability to the power 1/0.5 = 2 (squaring): 0.36, 0.09, 0.01. They sum to 0.46.",
+        "Rescale so they add to 100%: 0.36/0.46 ≈ 78%, 0.09/0.46 ≈ 20%, 0.01/0.46 ≈ 2%.",
+        "Temperature 2 means raising each to the power 1/2 (square root): about 0.775, 0.548, 0.316. They sum to about 1.639.",
+        "Rescale: 0.775/1.639 ≈ 47%, 0.548/1.639 ≈ 33%, 0.316/1.639 ≈ 19%."
+      ],
+      "answer": "At 0.5: about 78% / 20% / 2% — the favorite dominates. At 2: about 47% / 33% / 19% — much more evenly spread."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which task calls for a low temperature?",
+      "options": [
+        "Brainstorming 30 quirky names for a café",
+        "Writing a surreal short story",
+        "Extracting the invoice number and total from a receipt",
+        "Inventing fantasy creature names"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Brainstorming benefits from variety — a higher temperature helps.",
+        "Surprising word choices are a plus here.",
+        "Right. You want the single most likely reading every time, not creativity.",
+        "Variety is the point, so a higher temperature fits."
+      ],
+      "explain": "Use low temperature for consistency and precise extraction; higher for creative variety."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Temperature changes how the model *chooses* among its options; it doesn't change what the model *knows*. Low temperature makes answers consistent, not correct — a model can repeat the same wrong answer every time. And many apps don't let you set temperature at all; they pick a value for you."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "The model gives probabilities; the app samples one token from them.",
+        "Sampling is why the same question can produce different answers.",
+        "Low temperature → predictable; high temperature → varied, eventually chaotic.",
+        "Temperature affects consistency, not accuracy."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why can regenerating an answer give a completely different response?",
+      "options": [
+        "The model was retrained in between",
+        "The internet changed",
+        "The model forgot the question",
+        "Each token is sampled from probabilities, so early choices can differ and change everything after"
+      ],
+      "answer": 3,
+      "explain": "Random sampling at each step, compounded over hundreds of steps, leads to different paths.",
+      "hint": "Think about the spinning wheel."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What happens to the odds as temperature approaches zero?",
+      "options": [
+        "They become equal for all tokens",
+        "The model refuses to answer",
+        "The most likely token is chosen almost every time",
+        "Unlikely tokens are favored"
+      ],
+      "answer": 2,
+      "explain": "Low temperature sharpens the distribution until the top choice wins nearly always."
+    },
+    {
+      "type": "fill",
+      "prompt": "The setting that controls how random a model's token choices are is called ___.",
+      "blanks": [
+        [
+          "temperature"
+        ]
+      ],
+      "explain": "Low temperature = predictable; high temperature = varied."
+    }
+  ]
+}

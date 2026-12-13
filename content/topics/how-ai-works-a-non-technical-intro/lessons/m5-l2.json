@@ -1,0 +1,116 @@
+{
+  "id": "m5-l2",
+  "title": "From text predictor to helpful assistant",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Building a chat assistant happens in stages.\n\n**1. Pretraining.** The model learns next-token prediction on a vast collection of text — books, websites, code and more. This is the expensive part, and it's self-supervised: the text supplies its own answers. The result is a **base model** that's great at continuing text, but not at being helpful.\n\nAsk a base model \"What's the capital of France?\" and it might reply with \"What's the capital of Germany? What's the capital of Spain?\" — because in its training data, a question is often followed by more questions, like in a quiz."
+    },
+    {
+      "type": "text",
+      "md": "**2. Fine-tuning.** The base model gets extra training on a much smaller set of example conversations, carefully written or selected by people: a request, then a good, helpful answer. Now it learns the *format* of being an assistant.\n\n**3. Learning from human feedback.** People compare pairs of the model's answers and pick the better one — more helpful, more accurate, safer. The model is then trained toward the kinds of answers people preferred, using ideas from reinforcement learning (Module 3). This step also teaches it to decline clearly harmful requests.\n\nVariations exist — some developers use AI-generated feedback guided by written principles — but the overall shape is the same."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the stages of building a chat assistant in order.",
+      "items": [
+        "Pretrain on a huge collection of text",
+        "Fine-tune on example conversations with good answers",
+        "Train toward answers people preferred in side-by-side comparisons",
+        "Deploy the model and answer user prompts"
+      ],
+      "explain": "Knowledge first, then format, then preferences, then use. The last stage is inference: the weights are no longer changing."
+    },
+    {
+      "type": "text",
+      "md": "When you chat, the model sees a **prompt**: everything fed to it for the next reply. That usually includes hidden instructions from the app, the whole conversation so far, any files you attached, and your latest message — all as tokens.\n\nThere's a limit, the **context window**: the maximum number of tokens the model can consider at once. In a very long chat, the earliest parts may be dropped or summarized to fit.\n\nAlso: the model doesn't learn from your chat as it goes. Its weights are frozen. Apps with \"memory\" features work by saving notes and inserting them into the prompt next time."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each term to what it provides.",
+      "pairs": [
+        [
+          "Pretraining",
+          "Broad knowledge of language and the world"
+        ],
+        [
+          "Fine-tuning",
+          "The habit of answering like an assistant"
+        ],
+        [
+          "Human feedback",
+          "A pull toward answers people rate as better"
+        ],
+        [
+          "Context window",
+          "The limit on how much text the model can consider at once"
+        ]
+      ],
+      "explain": "The first three shape the model's weights; the context window is a limit that applies every time you use it."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Three hours into a very long chat, the assistant no longer follows an instruction you gave at the very start. What's the most likely reason?",
+      "options": [
+        "It got tired",
+        "It is learning from the chat and changed its mind",
+        "The early part of the conversation no longer fits in its context window",
+        "Its pretraining was deleted"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Models don't get tired; each reply is computed fresh.",
+        "The weights don't change during a chat. Nothing is being learned.",
+        "Right. Once the conversation exceeds the limit, the oldest tokens may be dropped or compressed, so the model may not 'see' the instruction anymore.",
+        "Pretraining lives in the weights, which stay the same."
+      ],
+      "explain": "Repeating key instructions, or starting a fresh chat with a summary, helps in long sessions."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Pretraining builds a base model that continues text but isn't yet helpful.",
+        "Fine-tuning teaches the assistant format; human feedback steers it toward preferred answers.",
+        "The prompt is everything the model sees; the context window caps its size.",
+        "Weights are frozen while you chat — the model isn't learning from you in real time."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What is a 'base model'?",
+      "options": [
+        "A model after pretraining but before it's tuned to act as an assistant",
+        "The smallest model a company offers",
+        "A model that only does math",
+        "A model running on a phone"
+      ],
+      "answer": 0,
+      "explain": "A base model is good at continuing text, but it hasn't yet been shaped into a helpful conversational partner.",
+      "hint": "It's the foundation the later stages build on."
+    },
+    {
+      "type": "fill",
+      "prompt": "The maximum amount of text, measured in tokens, a model can take into account at once is its ___ window.",
+      "blanks": [
+        [
+          "context"
+        ]
+      ],
+      "explain": "The context window holds the instructions, the conversation, any files and your latest message."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Does a chat assistant permanently learn from what you tell it during a conversation?",
+      "options": [
+        "Not by itself; its weights are frozen during use, though an app may save notes and add them to future prompts",
+        "Yes, its weights update after every message",
+        "Yes, but only on weekends",
+        "Only if you use a high temperature"
+      ],
+      "answer": 0,
+      "explain": "Inference doesn't change the weights. 'Memory' features work by re-inserting saved information into the prompt."
+    }
+  ]
+}

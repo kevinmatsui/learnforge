@@ -1,0 +1,117 @@
+{
+  "id": "m2-l3",
+  "title": "Testing on new data: overfitting",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Two students prepare for an exam using the same 50 practice questions. One memorizes every answer. The other works out *why* each answer is right. On the practice set they both score 100%. On the real exam — new questions on the same topics — only the second does well.\n\nModels face the same trap. What we care about is **generalization**: doing well on examples the model has *never seen*. A model that memorizes its training data, quirks and all, is **overfitting**."
+    },
+    {
+      "type": "text",
+      "md": "The fix is simple and strict: before training, set aside part of your labeled data as a **test set**. The model never learns from it. Only after training do you score the model on it — a final exam with unseen questions.\n\nA common split is 80% for training, 20% for testing. Then compare the two scores:\n\n- **Both high and close** → generalizing well.\n- **Training high, test much lower** → overfitting: memorized, didn't generalize.\n- **Both low** → *underfitting*: the model is too simple to capture the pattern at all."
+    },
+    {
+      "type": "fill",
+      "prompt": "You have 5,000 labeled photos and keep 20% as a test set. That leaves ___ photos for training.",
+      "blanks": [
+        [
+          "4000",
+          "4,000"
+        ]
+      ],
+      "explain": "20% of 5,000 is 1,000 for testing, so 5,000 − 1,000 = 4,000 for training.",
+      "hint": "First work out 20% of 5,000."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each result to its diagnosis.",
+      "pairs": [
+        [
+          "Training accuracy 97%, test accuracy 95%",
+          "Generalizing well"
+        ],
+        [
+          "Training accuracy 99%, test accuracy 61%",
+          "Overfitting"
+        ],
+        [
+          "Training accuracy 56%, test accuracy 54%",
+          "Underfitting"
+        ]
+      ],
+      "explain": "Look at the gap and the level. A big gap means memorizing; low scores on both mean the model hasn't learned the pattern at all."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Overfitting has a sneaky cousin: the **shortcut**. Researchers have found X-ray models that partly detected *which hospital* an image came from — via markers stamped on the scans — rather than the disease itself, because one hospital had sicker patients. The shortcut worked on the original data and failed elsewhere. Testing on data from different sources helps expose it."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A team accidentally lets 500 of its test photos slip into the training data. Their test score jumps from 88% to 94%. What should they conclude?",
+      "options": [
+        "The model genuinely improved by 6 points",
+        "The model is now underfitting",
+        "Test sets don't matter much",
+        "The 94% is probably inflated, since the model saw some test answers"
+      ],
+      "answer": 3,
+      "feedback": [
+        "Some of that gain is just the model recognizing photos it trained on.",
+        "Underfitting means low scores on everything; nothing here suggests that.",
+        "The opposite — this shows exactly why test sets must stay separate.",
+        "Right. Once test data leaks into training, the test no longer measures performance on unseen data."
+      ],
+      "explain": "This mistake is called data leakage. It makes models look better than they'll be in the real world."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Generalization — doing well on unseen data — is the real goal.",
+        "A test set is held back from training and used only for the final score.",
+        "High training score + much lower test score = overfitting.",
+        "Watch for shortcuts and leakage: they make models look better than they are."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which result is the clearest sign of overfitting?",
+      "options": [
+        "Training 60%, test 58%",
+        "Training 92%, test 91%",
+        "Training 99%, test 65%",
+        "Training 70%, test 72%"
+      ],
+      "answer": 2,
+      "explain": "A large gap between training and test performance means the model memorized rather than generalized.",
+      "hint": "Look for the biggest gap."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why is it a mistake to judge a model only by its accuracy on the training data?",
+      "options": [
+        "Training accuracy is always zero",
+        "The model may have memorized those examples, so the score says little about new data",
+        "Training data is always mislabeled",
+        "It takes too long to compute"
+      ],
+      "answer": 1,
+      "explain": "Like the student who memorized practice answers, a model can ace familiar examples and still fail on new ones."
+    },
+    {
+      "type": "fill",
+      "prompt": "Doing well on examples the model has never seen is called ___.",
+      "blanks": [
+        [
+          "generalization",
+          "generalisation",
+          "generalizing",
+          "generalising"
+        ]
+      ],
+      "explain": "Generalization is the whole point of machine learning."
+    }
+  ]
+}

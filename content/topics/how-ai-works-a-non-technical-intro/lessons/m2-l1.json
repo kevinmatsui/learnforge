@@ -1,0 +1,131 @@
+{
+  "id": "m2-l1",
+  "title": "Data, features and labels",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Machine learning starts with a table of examples, called the **training data**. Picture a spreadsheet of past house sales:\n\n| Size (m²) | Bedrooms | Year built | Sale price |\n|---|---|---|---|\n| 80 | 2 | 1995 | $240,000 |\n| 120 | 3 | 2010 | $372,000 |\n\n- Each **row** is one **example** — one house.\n- The columns the model uses as clues are **features**: size, bedrooms, year built.\n- The column you want to predict is the **label**: sale price.\n\nThe model's job: learn how features relate to the label, so it can predict the price of a house it has never seen."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Training data",
+          "The whole collection of examples the model learns from"
+        ],
+        [
+          "Example",
+          "One row: a single house, email or photo"
+        ],
+        [
+          "Feature",
+          "A clue the model uses, like size or sender"
+        ],
+        [
+          "Label",
+          "The correct answer attached to an example"
+        ],
+        [
+          "Model",
+          "The learned pattern-matcher that makes predictions"
+        ]
+      ],
+      "explain": "Features go in, a prediction comes out, and during training the label tells the model what it should have said."
+    },
+    {
+      "type": "text",
+      "md": "Features and labels aren't only numbers in spreadsheets:\n\n- **Photo sorter:** features = the pixels of the photo; label = \"cat\", \"dog\" or \"neither\".\n- **Spam filter:** features = sender, words, links; label = spam or not spam.\n- **Speech-to-text:** features = the audio; label = the words actually spoken.\n\nWhere do labels come from? Usually people. Someone tagged the photos, people clicked \"report spam\", doctors marked which scans showed disease. Labeling is slow, costly human work — and it quietly shapes everything the model learns."
+    },
+    {
+      "type": "multi",
+      "prompt": "A streaming company wants to predict which subscribers will cancel next month. Which of these are features (not the label)?",
+      "options": [
+        "Whether the customer cancelled",
+        "Hours watched last month",
+        "The model's accuracy score",
+        "Months the customer has been subscribed",
+        "Number of support complaints they've made"
+      ],
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explain": "Whether they cancelled is the label — the thing to predict. Accuracy is a measure of the model, not information about a customer.",
+      "hint": "Features describe the customer; the label is the outcome you're trying to forecast."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "**Garbage in, garbage out.** If 1 in 5 of your spam labels are wrong, the model learns from those mistakes too. If your house data only covers city apartments, don't expect good predictions for farmhouses. A model can only be as good as the examples it learned from."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A hospital trains a model to flag skin cancer from photos. What is the label for each photo?",
+      "options": [
+        "The photo's pixels",
+        "The patient's age",
+        "Whether a specialist confirmed cancer",
+        "The camera model used"
+      ],
+      "answer": 2,
+      "feedback": [
+        "The pixels are the main feature — the input the model looks at.",
+        "Age could be an extra feature, but it's not what we're predicting.",
+        "Right. The confirmed diagnosis is the answer the model learns to predict.",
+        "That's information about the photo, not the answer we want."
+      ],
+      "explain": "The label is the outcome you want predicted for new cases — here, the diagnosis."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Training data = a collection of examples.",
+        "Features are the clues; the label is the answer to predict.",
+        "Labels usually come from people, so their quality and coverage matter.",
+        "Garbage in, garbage out: a model can't beat its data."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "In a dataset used to predict whether an email is spam, \"spam / not spam\" is the ___.",
+      "blanks": [
+        [
+          "label",
+          "labels",
+          "target"
+        ]
+      ],
+      "explain": "It's the answer attached to each training email.",
+      "hint": "It's the answer, not a clue."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is a feature in a model that predicts a used car's price?",
+      "options": [
+        "The car's sale price",
+        "The model's error",
+        "The car's mileage",
+        "The number of training examples"
+      ],
+      "answer": 2,
+      "explain": "Mileage is a clue about the car. The sale price is the label."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A face-recognition model was trained almost entirely on photos taken in bright daylight. What should you expect?",
+      "options": [
+        "It may perform worse on dim, nighttime photos",
+        "It works equally well at night",
+        "It will refuse to run at night",
+        "It will produce higher accuracy at night"
+      ],
+      "answer": 0,
+      "explain": "A model learns from what it's shown. Conditions missing from the training data are where it tends to fail.",
+      "hint": "Garbage in, garbage out — or here, nothing in, nothing out."
+    }
+  ]
+}
