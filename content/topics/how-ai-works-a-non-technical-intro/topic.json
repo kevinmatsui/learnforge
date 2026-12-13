@@ -854,7 +854,7 @@
     },
     {
       "term": "Narrow AI",
-      "definition": "An AI system built for a specific kind of task. Every AI system in use today is narrow in this sense."
+      "definition": "An AI system built for a specific kind of task, such as face unlock or spam filtering. Most AI in everyday use is narrow."
     },
     {
       "term": "General AI (AGI)",
