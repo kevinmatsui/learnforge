@@ -1,7 +1,8 @@
 ---
 name: curriculum-author
 description: Writes complete course content for a batch of catalog topics as validated JSON, and opens one content PR. Use once per content batch.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch
+tools: Read, Write, Edit, Glob, Grep, Bash
+disallowedTools: WebFetch, WebSearch
 model: opus
 isolation: worktree
 ---
@@ -31,7 +32,7 @@ golden example content/topics/intro-statistics/ (topic.json and every lesson). M
       include safety callouts. Health/finance/legal topics: add a "This is education, not personal advice" callout in m1-l1.
    e. Double-check every answer index, every fill accepted-answer list, every worked-example number. Recompute math.
    f. Run `node scripts/validate-content.mjs <slug>` (and `pnpm validate:content` if package.json exists). Fix until clean.
-4. Never copy text from any source; you may WebFetch reputable sources only to verify facts.
+4. Write from your own knowledge. Never fetch or browse websites. If you are not confident a fact is correct, cut it or flag it in the PR body.
 5. Commit per topic ("content: <slug>"), push, open ONE PR titled "content: <slug-1>, <slug-2>, …" with labels `bot`, `content`.
    PR body: per topic — module list, lesson count authored, placement count, and anything you were unsure about.
 6. Don't touch app code, catalog.yaml, or other topics.

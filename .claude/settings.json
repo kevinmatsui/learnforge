@@ -5,7 +5,6 @@
       "Read",
       "Edit",
       "Write",
-      "WebFetch",
       "Bash(git status*)",
       "Bash(git diff*)",
       "Bash(git log*)",
@@ -54,7 +53,9 @@
       "Bash(fly *)",
       "Bash(stripe *)",
       "Bash(curl*)",
-      "Bash(wget*)"
+      "Bash(wget*)",
+      "WebFetch",
+      "WebSearch"
     ]
   }
 }
