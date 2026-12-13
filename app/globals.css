@@ -2,14 +2,20 @@
 @import 'tw-animate-css';
 
 /*
- * Base tokens (shadcn/ui CSS-variable convention). Neutral zinc base + one indigo-violet brand accent
- * (docs/DESIGN.md). A03 (design system) owns the full token set: fonts, per-category hues, type scale,
- * motion, and a persisted light/dark toggle. Until then dark mode follows the OS preference.
+ * LearnForge design tokens (docs/DESIGN.md). shadcn/ui CSS-variable convention.
+ * - Neutral zinc base, one indigo-violet brand accent, semantic success / danger (gentle) / warning (hint, review).
+ * - Per-category hues: set `--cat-h` (lib/design/categories.ts -> categoryVars) with the `cat-scope` class, then use
+ *   bg-cat, bg-cat-soft, text-cat-fg, border-cat.
+ * - Themes: class-based (`.light` / `.dark` on <html>, set before paint by lib/theme). Any element can force a theme
+ *   for its subtree with the same classes (used by the /design gallery to show both themes side by side).
+ * - Type scale 12/14/16/18/22/28/36/48 (text-xs .. text-4xl), 4px spacing grid, radius, elevation and motion tokens.
+ * JS mirrors live in lib/design/tokens.ts.
  */
-@custom-variant dark (@media (prefers-color-scheme: dark));
+@custom-variant dark (&:where(.dark, .dark *):not(:where(.dark .light, .dark .light *)));
 
-:root {
-  --radius: 0.875rem;
+:root,
+.light {
+  color-scheme: light;
   --background: oklch(0.99 0.002 286);
   --foreground: oklch(0.21 0.006 286);
   --card: oklch(1 0 0);
@@ -24,45 +30,204 @@
   --muted-foreground: oklch(0.5 0.014 286);
   --accent: oklch(0.955 0.025 280);
   --accent-foreground: oklch(0.4 0.18 277);
-  --destructive: oklch(0.577 0.245 27);
-  --success: oklch(0.6 0.15 155);
-  --warning: oklch(0.75 0.16 75);
   --border: oklch(0.92 0.004 286);
-  --input: oklch(0.92 0.004 286);
+  --input: oklch(0.88 0.006 286);
   --ring: oklch(0.51 0.23 277);
+
+  /* Semantic. "Danger" is used gently: soft background + readable text, never an alarm-red slab. */
+  --success: oklch(0.6 0.15 155);
+  --success-soft: oklch(0.96 0.04 155);
+  --success-foreground: oklch(0.4 0.11 155);
+  --danger: oklch(0.6 0.2 25);
+  --danger-soft: oklch(0.965 0.025 25);
+  --danger-foreground: oklch(0.47 0.17 25);
+  --destructive: oklch(0.577 0.245 27);
+  --warning: oklch(0.75 0.16 75);
+  --warning-soft: oklch(0.97 0.045 85);
+  --warning-foreground: oklch(0.47 0.11 65);
+  --streak: oklch(0.7 0.19 48);
+  --xp: oklch(0.72 0.16 80);
+
+  /* Category colour recipe: lightness / chroma per theme; hue per element (--cat-h). */
+  --cat-l: 0.6;
+  --cat-c: 0.15;
+  --cat-soft-l: 0.955;
+  --cat-soft-c: 0.03;
+  --cat-fg-l: 0.45;
+  --cat-fg-c: 0.13;
+
+  /* Elevation: soft shadows in light mode. */
+  --elev-1: 0 1px 2px oklch(0.21 0.02 286 / 0.04), 0 1px 3px oklch(0.21 0.02 286 / 0.06);
+  --elev-2: 0 2px 4px oklch(0.21 0.02 286 / 0.04), 0 8px 24px -6px oklch(0.21 0.02 286 / 0.12);
+  --elev-3: 0 4px 8px oklch(0.21 0.02 286 / 0.05), 0 24px 48px -12px oklch(0.21 0.02 286 / 0.22);
+
+  --radius: 0.875rem;
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 250ms;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: oklch(0.16 0.005 286);
-    --foreground: oklch(0.97 0.002 286);
-    --card: oklch(0.2 0.006 286);
-    --card-foreground: oklch(0.97 0.002 286);
-    --popover: oklch(0.2 0.006 286);
-    --popover-foreground: oklch(0.97 0.002 286);
-    --primary: oklch(0.68 0.17 277);
-    --primary-foreground: oklch(0.16 0.02 277);
-    --secondary: oklch(0.27 0.006 286);
-    --secondary-foreground: oklch(0.97 0.002 286);
-    --muted: oklch(0.27 0.006 286);
-    --muted-foreground: oklch(0.72 0.012 286);
-    --accent: oklch(0.3 0.06 280);
-    --accent-foreground: oklch(0.88 0.06 280);
-    --destructive: oklch(0.7 0.19 22);
-    --success: oklch(0.72 0.15 155);
-    --warning: oklch(0.8 0.15 75);
-    --border: oklch(1 0 0 / 10%);
-    --input: oklch(1 0 0 / 15%);
-    --ring: oklch(0.68 0.17 277);
-    color-scheme: dark;
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.16 0.005 286);
+  --foreground: oklch(0.97 0.002 286);
+  --card: oklch(0.2 0.006 286);
+  --card-foreground: oklch(0.97 0.002 286);
+  --popover: oklch(0.22 0.006 286);
+  --popover-foreground: oklch(0.97 0.002 286);
+  --primary: oklch(0.68 0.17 277);
+  --primary-foreground: oklch(0.16 0.02 277);
+  --secondary: oklch(0.27 0.006 286);
+  --secondary-foreground: oklch(0.97 0.002 286);
+  --muted: oklch(0.25 0.006 286);
+  --muted-foreground: oklch(0.72 0.012 286);
+  --accent: oklch(0.3 0.06 280);
+  --accent-foreground: oklch(0.88 0.06 280);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.68 0.17 277);
+
+  --success: oklch(0.72 0.15 155);
+  --success-soft: oklch(0.3 0.06 155 / 0.55);
+  --success-foreground: oklch(0.85 0.12 155);
+  --danger: oklch(0.7 0.17 22);
+  --danger-soft: oklch(0.3 0.07 22 / 0.55);
+  --danger-foreground: oklch(0.85 0.09 22);
+  --destructive: oklch(0.7 0.19 22);
+  --warning: oklch(0.8 0.15 75);
+  --warning-soft: oklch(0.32 0.06 75 / 0.55);
+  --warning-foreground: oklch(0.88 0.11 85);
+  --streak: oklch(0.76 0.17 55);
+  --xp: oklch(0.82 0.14 85);
+
+  --cat-l: 0.72;
+  --cat-c: 0.13;
+  --cat-soft-l: 0.3;
+  --cat-soft-c: 0.05;
+  --cat-fg-l: 0.86;
+  --cat-fg-c: 0.08;
+
+  /* Dark mode leans on subtle borders; shadows only for overlays. */
+  --elev-1: 0 0 #0000;
+  --elev-2: 0 0 #0000;
+  --elev-3: 0 16px 48px -8px oklch(0 0 0 / 0.6);
+}
+
+.cat-scope {
+  --cat-h: 277;
+  --cat: oklch(var(--cat-l) var(--cat-c) var(--cat-h));
+  --cat-soft: oklch(var(--cat-soft-l) var(--cat-soft-c) var(--cat-h));
+  --cat-fg: oklch(var(--cat-fg-l) var(--cat-fg-c) var(--cat-h));
+}
+
+@theme {
+  /* Type scale (px): 12/14/16/18/22/28/36/48. */
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl: 1.375rem;
+  --text-xl--line-height: 1.875rem;
+  --text-2xl: 1.75rem;
+  --text-2xl--line-height: 2.25rem;
+  --text-3xl: 2.25rem;
+  --text-3xl--line-height: 2.625rem;
+  --text-4xl: 3rem;
+  --text-4xl--line-height: 1.1;
+
+  /* Motion: 150-250ms ease-out; a gentle spring for flips and drag. */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: linear(
+    0,
+    0.081,
+    0.268,
+    0.493,
+    0.708,
+    0.885,
+    1.011,
+    1.087,
+    1.122,
+    1.124,
+    1.108,
+    1.081,
+    1.053,
+    1.027,
+    1.007,
+    0.994,
+    0.987,
+    0.984,
+    0.985,
+    0.988,
+    0.991,
+    0.995,
+    0.998,
+    1,
+    1
+  );
+
+  --animate-pop-in: pop-in 250ms var(--ease-spring) both;
+  --animate-fade-up: fade-up 250ms var(--ease-out) both;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-flame: flame 2.4s ease-in-out infinite;
+
+  @keyframes pop-in {
+    from {
+      opacity: 0;
+      transform: scale(0.92);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+  @keyframes flame {
+    0%,
+    100% {
+      transform: scale(1) rotate(0deg);
+    }
+    50% {
+      transform: scale(1.06) rotate(-2deg);
+    }
   }
 }
 
 @theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), ui-serif, Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
   --radius-sm: calc(var(--radius) - 6px);
   --radius-md: calc(var(--radius) - 4px);
   --radius-lg: calc(var(--radius) - 2px);
   --radius-xl: calc(var(--radius) + 2px);
+  --radius-2xl: calc(var(--radius) + 6px);
+
+  --shadow-card: var(--elev-1);
+  --shadow-raised: var(--elev-2);
+  --shadow-overlay: var(--elev-3);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -79,7 +244,19 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
   --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-foreground: var(--success-foreground);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-foreground: var(--danger-foreground);
   --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-streak: var(--streak);
+  --color-xp: var(--xp);
+  --color-cat: var(--cat);
+  --color-cat-soft: var(--cat-soft);
+  --color-cat-fg: var(--cat-fg);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
@@ -89,9 +266,23 @@
   * {
     @apply border-border outline-ring/50;
   }
-  body {
-    @apply bg-background text-foreground antialiased;
+  html {
+    -webkit-tap-highlight-color: transparent;
   }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+  /* Themed subtrees (e.g. the /design gallery panes) paint their own surface. */
+  .light,
+  .dark {
+    color: var(--foreground);
+  }
+}
+
+/* Long-form lesson copy: 65-75ch measure, generous line-height (docs/DESIGN.md "Content first"). */
+@utility prose-measure {
+  max-width: 68ch;
+  line-height: 1.7;
 }
 
 @media (prefers-reduced-motion: reduce) {

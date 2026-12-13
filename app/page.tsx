@@ -6,6 +6,7 @@ export default function HomePage() {
   const topics = listDoneTopics().map((t) => ({
     slug: t.slug,
     title: t.title,
+    category: t.category,
     emoji: t.emoji,
     tagline: t.tagline,
     categoryName: getCategoryName(t.category),
@@ -18,12 +19,12 @@ export default function HomePage() {
     <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
       <section className="max-w-2xl">
         <p className="text-sm font-medium text-primary">Ready-made courses, not a blank chat box</p>
-        <h1 className="mt-3 text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
+        <h1 className="mt-3 font-serif text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
           Learn almost anything, one clear step at a time.
         </h1>
         <p className="mt-4 text-lg text-pretty text-muted-foreground">
-          Take a short placement check, skip what you already know, and work through bite-size lessons with practice
-          in every one.
+          Take a short placement check, skip what you already know, and work through bite-size lessons with practice in
+          every one.
         </p>
       </section>
 
