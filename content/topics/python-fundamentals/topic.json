@@ -836,15 +836,15 @@
       "module": "m5",
       "difficulty": 3,
       "type": "mcq",
-      "prompt": "`ages = {\"Ana\": 31, \"Ben\": 27}`. Which expression gives a list of names sorted by age, youngest first?",
+      "prompt": "What is `inventory` after this runs?\n\n```python\ninventory = {\"pens\": 3}\ninventory[\"pens\"] += 2\ninventory[\"ink\"] = inventory.get(\"ink\", 0) + 1\n```",
       "options": [
-        "sorted(ages)",
-        "sorted(ages, key=ages.get)",
-        "ages.sort()",
-        "sorted(ages.values())"
+        "{\"pens\": 5, \"ink\": 1}",
+        "A KeyError on the last line, because \"ink\" doesn't exist yet",
+        "{\"pens\": 3, \"ink\": 1}",
+        "{\"pens\": 5, \"ink\": 0}"
       ],
-      "answer": 1,
-      "explain": "Looping over a dict gives its keys; key=ages.get sorts those keys by their values, giving ['Ben', 'Ana']. sorted(ages) sorts names alphabetically, sorted(ages.values()) loses the names, and dicts have no sort() method."
+      "answer": 0,
+      "explain": "pens goes from 3 to 5. get(\"ink\", 0) returns the default 0 instead of raising KeyError, so ink is set to 0 + 1 = 1."
     },
     {
       "id": "p12",
