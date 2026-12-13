@@ -28,6 +28,26 @@ describe('Button', () => {
     expect(link.getAttribute('type')).toBeNull()
   })
 
+  it('destructive is soft by default; destructive-solid is the loud confirm', () => {
+    render(
+      <>
+        <Button variant="destructive">Reset progress</Button>
+        <Button variant="destructive-solid">Yes, reset</Button>
+      </>,
+    )
+    const soft = screen.getByRole('button', { name: 'Reset progress' }).className
+    expect(soft).toContain('bg-danger-soft')
+    expect(soft).not.toMatch(/(^|\s)bg-destructive(\s|$)/)
+    expect(screen.getByRole('button', { name: 'Yes, reset' }).className).toMatch(/(^|\s)bg-destructive(\s|$)/)
+  })
+
+  it('disabled buttons drop the shadow and are desaturated in dark, so they never read as Soft', () => {
+    render(<Button disabled>Disabled</Button>)
+    const cls = screen.getByRole('button', { name: 'Disabled' }).className
+    expect(cls).toContain('disabled:shadow-none')
+    expect(cls).toContain('dark:disabled:saturate-0')
+  })
+
   it('IconButton requires and exposes a label', () => {
     render(<IconButton label="Add note" icon={<Plus aria-hidden />} />)
     const btn = screen.getByRole('button', { name: 'Add note' })

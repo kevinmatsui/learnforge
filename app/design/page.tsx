@@ -116,7 +116,7 @@ export default function DesignPage() {
   const coverSamples = catalog.categories.map((c) => catalog.topics.find((t) => t.category === c.id)).filter((t) => !!t)
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14">
+    <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-14">
       <header className="max-w-3xl">
         <Badge variant="brand">Internal</Badge>
         <h1 className="mt-4 font-serif text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
@@ -132,7 +132,11 @@ export default function DesignPage() {
         </div>
       </header>
 
-      <nav aria-label="Sections" className="mt-10 -mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+      {/* On mobile the chips scroll sideways; the edge fade hints there is more. */}
+      <nav
+        aria-label="Sections"
+        className="mt-10 -mx-4 overflow-x-auto px-4 [mask-image:linear-gradient(to_right,transparent,black_1rem,black_calc(100%-2.5rem),transparent)] sm:mx-0 sm:px-0 sm:[mask-image:none]"
+      >
         <ul className="flex gap-2 sm:flex-wrap">
           {SECTIONS.map(([id, label]) => (
             <li key={id}>
@@ -273,6 +277,7 @@ export default function DesignPage() {
               Check answer
             </Button>
             <Button variant="destructive">Reset progress</Button>
+            <Button variant="destructive-solid">Yes, reset</Button>
             <Button disabled>Disabled</Button>
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -420,6 +425,11 @@ export default function DesignPage() {
               variant="plain"
               title="You're offline"
               description="Saved lessons still work. We'll sync when you're back."
+              action={
+                <Button size="sm" variant="outline">
+                  Open saved lessons
+                </Button>
+              }
             />
             <div aria-busy="true" aria-label="Loading" className="space-y-4 rounded-2xl border bg-card p-5">
               <div className="flex items-center gap-3">
@@ -460,7 +470,7 @@ export default function DesignPage() {
                 body: 'The median depends on the middle position, not on how extreme the largest value is.',
               }}
               footer={
-                <Button>
+                <Button size="xl" className="w-full @md:w-auto">
                   Continue
                   <ArrowRight aria-hidden />
                 </Button>
@@ -483,6 +493,7 @@ export default function DesignPage() {
             </BlockShell>
             <BlockShell
               type="fill"
+              position="4 of 9"
               feedback={{
                 status: 'incorrect',
                 title: 'Not quite',
@@ -493,6 +504,7 @@ export default function DesignPage() {
             </BlockShell>
             <BlockShell
               type="slider"
+              position="5 of 9"
               feedback={{ status: 'hint', title: 'Hint', body: 'Watch what happens to the mean as you drag past 50.' }}
             >
               <p>Drag the outlier and compare the two measures.</p>

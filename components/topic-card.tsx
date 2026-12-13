@@ -165,7 +165,13 @@ export function TopicCard({ topic, size = 'md', href = `/learn/${topic.slug}`, c
             )}
           </span>
           {hasProgress && (
-            <ProgressBar value={topic.progress!} label={`${topic.title} progress`} size="sm" className="mt-2" />
+            <ProgressBar
+              value={topic.progress!}
+              label={`${topic.title} progress`}
+              size="sm"
+              tone="category"
+              className="mt-2"
+            />
           )}
         </span>
         {!topic.comingSoon && (

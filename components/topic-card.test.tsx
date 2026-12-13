@@ -35,6 +35,12 @@ describe('TopicCard', () => {
     ).toBe('40')
   })
 
+  it.each(['sm', 'md', 'lg'] as const)('%s progress uses the category hue', (size) => {
+    render(<TopicCard topic={{ ...stats, progress: 0.4 }} size={size} />)
+    const bar = screen.getByRole('progressbar', { name: 'Intro to Statistics progress' })
+    expect(bar.querySelector('.bg-cat')).toBeTruthy()
+  })
+
   it('lg has a CTA that switches to Continue', () => {
     const { rerender } = render(<TopicCard topic={stats} size="lg" />)
     expect(screen.getByText('Start learning')).toBeTruthy()

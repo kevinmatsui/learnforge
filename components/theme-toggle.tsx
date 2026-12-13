@@ -1,6 +1,7 @@
 'use client'
 
 import { Monitor, Moon, Sun } from 'lucide-react'
+import { useId } from 'react'
 
 import { IconButton } from '@/components/ui/icon-button'
 import { type ThemePreference } from '@/lib/theme'
@@ -36,10 +37,13 @@ const OPTIONS: { value: ThemePreference; label: string; icon: typeof Sun }[] = [
 /** Settings control: Light / Dark / System (default). A radio group, arrow keys move between options. */
 export function ThemeSelect({ className }: { className?: string }) {
   const { preference, ready, setPreference } = useTheme()
+  // Unique per instance, so two selects on one page never share element ids.
+  const idPrefix = useId()
+  const optionId = (value: ThemePreference) => `${idPrefix}-theme-${value}`
   const select = (i: number) => {
     const opt = OPTIONS[(i + OPTIONS.length) % OPTIONS.length]!
     setPreference(opt.value)
-    document.getElementById(`theme-opt-${opt.value}`)?.focus()
+    document.getElementById(optionId(opt.value))?.focus()
   }
   return (
     <div
@@ -53,7 +57,7 @@ export function ThemeSelect({ className }: { className?: string }) {
         return (
           <button
             key={o.value}
-            id={`theme-opt-${o.value}`}
+            id={optionId(o.value)}
             type="button"
             role="radio"
             aria-checked={checked}

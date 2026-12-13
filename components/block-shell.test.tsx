@@ -27,7 +27,11 @@ describe('BlockShell', () => {
         type="mcq"
         title="Which measure resists outliers?"
         position="3 of 8"
-        feedback={{ status: 'correct', title: 'Correct!', body: 'The median ignores extreme values.' }}
+        feedback={{
+          status: 'correct',
+          title: 'Correct!',
+          body: 'The median ignores extreme values.',
+        }}
         footer={<button>Continue</button>}
       >
         <p>Options here</p>
@@ -40,6 +44,31 @@ describe('BlockShell', () => {
     expect(status.textContent).toContain('Correct!')
     expect(status.querySelector('[data-status="correct"]')).toBeTruthy()
     expect(screen.getByRole('button', { name: 'Continue' })).toBeTruthy()
+  })
+
+  it('renders the live region before any feedback, without hiding it', () => {
+    const { rerender } = render(
+      <BlockShell type="mcq" feedback={null}>
+        <p>Options here</p>
+      </BlockShell>,
+    )
+    const status = screen.getByRole('status')
+    expect(status.getAttribute('aria-live')).toBe('polite')
+    expect(status.textContent).toBe('')
+    // No display:none / visibility utilities and not hidden from the accessibility tree.
+    expect(status.className).not.toMatch(/(^|\s|:)(hidden|invisible|sr-only)(\s|$)/)
+    expect(status.hasAttribute('hidden')).toBe(false)
+    expect(status.getAttribute('aria-hidden')).toBeNull()
+    expect(window.getComputedStyle(status).display).not.toBe('none')
+
+    rerender(
+      <BlockShell type="mcq" feedback={{ status: 'incorrect', title: 'Not quite' }}>
+        <p>Options here</p>
+      </BlockShell>,
+    )
+    // Same node is updated in place, so the announcement fires.
+    expect(screen.getByRole('status')).toBe(status)
+    expect(status.textContent).toContain('Not quite')
   })
 
   it('accepts a label override and unknown block types', () => {

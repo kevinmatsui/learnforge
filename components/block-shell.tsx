@@ -90,7 +90,9 @@ export function BlockShell({ type, title, label, children, feedback, footer, pos
         <h3 className="mt-4 font-serif text-xl leading-snug font-semibold text-balance sm:text-2xl">{title}</h3>
       )}
       <div className="mt-4 max-w-[68ch] text-base leading-relaxed">{children}</div>
-      <div role="status" aria-live="polite" className="empty:hidden">
+      {/* Always rendered and never display:none, so screen readers register the live region before feedback
+          arrives. It takes no space while empty: the top margin lives on BlockFeedback. */}
+      <div role="status" aria-live="polite" data-slot="block-feedback-region">
         {feedback && <BlockFeedback className="mt-5" {...feedback} />}
       </div>
       {footer && <div className="mt-6 flex flex-wrap items-center gap-3">{footer}</div>}

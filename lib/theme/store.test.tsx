@@ -65,6 +65,56 @@ describe('ThemeSelect', () => {
   })
 })
 
+describe('ThemeSelect: blocked storage and multiple instances', () => {
+  it('still applies and reflects the choice when localStorage is blocked', () => {
+    const blocked = () => {
+      throw new Error('SecurityError')
+    }
+    const spies = [
+      vi.spyOn(Storage.prototype, 'getItem').mockImplementation(blocked),
+      vi.spyOn(Storage.prototype, 'setItem').mockImplementation(blocked),
+      vi.spyOn(Storage.prototype, 'removeItem').mockImplementation(blocked),
+    ]
+    try {
+      render(<ThemeSelect />)
+      const root = document.documentElement
+      fireEvent.click(screen.getByRole('radio', { name: 'Dark' }))
+      expect(root.classList.contains('dark')).toBe(true)
+      expect(root.classList.contains('light')).toBe(false)
+      expect(root.style.colorScheme).toBe('dark')
+      expect(screen.getByRole('radio', { name: 'Dark' }).getAttribute('aria-checked')).toBe('true')
+
+      fireEvent.click(screen.getByRole('radio', { name: 'Light' }))
+      expect(root.classList.contains('dark')).toBe(false)
+      expect(root.classList.contains('light')).toBe(true)
+      expect(root.style.colorScheme).toBe('light')
+      expect(screen.getByRole('radio', { name: 'Light' }).getAttribute('aria-checked')).toBe('true')
+
+      fireEvent.click(screen.getByRole('radio', { name: 'System' }))
+      expect(screen.getByRole('radio', { name: 'System' }).getAttribute('aria-checked')).toBe('true')
+    } finally {
+      spies.forEach((s) => s.mockRestore())
+    }
+  })
+
+  it('gives each instance unique option ids and keeps arrow-key focus inside its own group', () => {
+    render(
+      <>
+        <ThemeSelect />
+        <ThemeSelect />
+      </>,
+    )
+    const ids = screen.getAllByRole('radio').map((r) => r.id)
+    expect(ids.every(Boolean)).toBe(true)
+    expect(new Set(ids).size).toBe(ids.length)
+
+    const [, second] = screen.getAllByRole('radiogroup')
+    const secondSystem = second!.querySelectorAll<HTMLElement>('[role="radio"]')[2]!
+    fireEvent.keyDown(secondSystem, { key: 'ArrowRight' })
+    expect(document.activeElement).toBe(second!.querySelectorAll('[role="radio"]')[0])
+  })
+})
+
 describe('ThemeToggle', () => {
   it('flips the resolved theme and saves it', () => {
     systemDark = true

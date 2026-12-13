@@ -23,8 +23,8 @@ export function resolveTheme(pref: ThemePreference, systemPrefersDark: boolean):
 }
 
 /**
- * Runs before first paint (inlined into <head> by `themeInitScript`) and again whenever the theme changes.
- * Must stay self-contained: it is serialised with Function.prototype.toString, so no imports or closures.
+ * Applies the stored (or system) theme to <html>. Runs whenever the theme changes; `themeInitScript` below is the
+ * hand-written pre-paint equivalent and must stay in sync with it (both are covered by tests).
  */
 export function applyThemeToDocument(storageKey: string, disableTransitions: boolean): void {
   let pref = 'system'
@@ -53,5 +53,13 @@ export function applyThemeToDocument(storageKey: string, disableTransitions: boo
   }
 }
 
-/** Inline script for <head>. Built from our own constant function, never from content. */
-export const themeInitScript = `(${applyThemeToDocument.toString()})(${JSON.stringify(THEME_STORAGE_KEY)},false)`
+/**
+ * Inline script for <head>, run before first paint so there is no flash of the wrong theme. A hand-written string
+ * constant (never built from content or from Function.prototype.toString, which bundlers/instrumenters may rewrite).
+ * Same logic as `applyThemeToDocument(THEME_STORAGE_KEY, false)`.
+ */
+export const themeInitScript = `(function(){try{var p='system';try{var s=window.localStorage.getItem(${JSON.stringify(
+  THEME_STORAGE_KEY,
+)});if(s==='light'||s==='dark')p=s}catch(e){}var d=p==='dark'||(p==='system'&&window.matchMedia(${JSON.stringify(
+  DARK_QUERY,
+)}).matches);var r=document.documentElement;r.classList.toggle('dark',d);r.classList.toggle('light',!d);r.style.colorScheme=d?'dark':'light'}catch(e){}})()`
