@@ -1,0 +1,86 @@
+{
+  "id": "m6-l3",
+  "title": "Security programs and frameworks",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "You've now met dozens of controls. A **security program** organizes them so nothing important is forgotten and effort goes where risk is highest. Frameworks give that structure a shared vocabulary.\n\nThe **NIST Cybersecurity Framework (CSF) 2.0** groups everything into six **functions**:\n\n- **Govern** — strategy, roles, policies, risk decisions.\n- **Identify** — know your assets, data and risks.\n- **Protect** — safeguards like MFA, patching, training, encryption.\n- **Detect** — logging, monitoring, alerts.\n- **Respond** — act on incidents.\n- **Recover** — restore and get back to normal."
+    },
+    {
+      "type": "match",
+      "prompt": "Map each control from this course to its CSF function.",
+      "pairs": [
+        ["Keeping an inventory of every laptop and server", "Identify"],
+        ["Rolling out phishing-resistant MFA", "Protect"],
+        ["A SIEM rule for new mailbox-forwarding rules", "Detect"],
+        ["Isolating an infected laptop", "Respond"],
+        ["Restoring files from immutable backups", "Recover"],
+        ["The leadership team formally accepting a documented risk", "Govern"]
+      ],
+      "explain": "Govern sits over the other five: it decides who owns risk and how much is acceptable — the risk responses from module 1."
+    },
+    {
+      "type": "text",
+      "md": "Other frameworks you'll hear about:\n\n- **ISO/IEC 27001** — an international standard for an information security management system. Organizations can be **certified** against it, which customers often ask for.\n- **CIS Critical Security Controls** — a prioritized list of practical safeguards, grouped so small organizations know what to do first.\n\nFrameworks overlap heavily. Pick one to organize your work; don't try to collect them all."
+    },
+    {
+      "type": "multi",
+      "prompt": "A 40-person company has no security program. Which are sensible first steps?",
+      "options": [
+        "Build an inventory of devices, accounts and important data",
+        "Turn on MFA for email and remote access",
+        "Set up tested 3-2-1 backups",
+        "Buy the most expensive security product available before knowing what's at risk",
+        "Write a one-page incident plan with key contacts"
+      ],
+      "answers": [0, 1, 2, 4],
+      "explain": "Know what you have, protect the most-attacked doors, make sure you can recover, and know who to call. Buying tools before understanding risk usually wastes money.",
+      "hint": "Which options follow from knowing your risks first?"
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "CIA triad", "back": "Confidentiality, integrity, availability — what security protects." },
+        { "front": "Risk", "back": "Likelihood × impact. Respond by reducing, transferring, avoiding or accepting." },
+        { "front": "Least privilege", "back": "Only the access a job needs — limits what an attacker inherits." },
+        { "front": "Data treated as code", "back": "The root of injection and XSS; fixed by parameterized queries and output encoding." },
+        { "front": "Defense in depth", "back": "Independent layers so one failure isn't a breach." },
+        { "front": "3-2-1", "back": "Three copies, two media, one offsite — plus one offline or immutable." },
+        { "front": "IR lifecycle", "back": "Preparation, identification, containment, eradication, recovery, lessons learned." },
+        { "front": "NIST CSF 2.0 functions", "back": "Govern, Identify, Protect, Detect, Respond, Recover." }
+      ]
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A security program organizes controls around risk.",
+        "NIST CSF 2.0: Govern, Identify, Protect, Detect, Respond, Recover.",
+        "ISO/IEC 27001 is certifiable; CIS Controls give a prioritized to-do list.",
+        "Start with inventory, MFA, backups and an incident plan."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which NIST CSF 2.0 function was added in version 2.0 to cover strategy, roles and policy?",
+      "options": ["Identify", "Govern", "Protect", "Recover"],
+      "answer": 1,
+      "explain": "CSF 2.0 added Govern alongside the original five functions.",
+      "hint": "It's the one about decisions and ownership rather than technical controls."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Security awareness training for staff belongs mainly to which function?",
+      "options": ["Protect", "Detect", "Respond", "Recover"],
+      "answer": 0,
+      "explain": "Training is a safeguard that reduces the chance of incidents — a Protect activity."
+    },
+    {
+      "type": "fill",
+      "prompt": "The international standard organizations can be certified against for an information security management system is ISO/IEC ___.",
+      "blanks": [["27001"]],
+      "explain": "ISO/IEC 27001 defines requirements for an information security management system (ISMS)."
+    }
+  ]
+}

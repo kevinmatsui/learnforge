@@ -10,10 +10,22 @@
       "type": "match",
       "prompt": "Match each authenticator to its factor category.",
       "pairs": [
-        ["The 6-digit PIN for your phone", "Something you know"],
-        ["A USB security key on your keyring", "Something you have"],
-        ["Face recognition on a laptop", "Something you are"],
-        ["Your mother's maiden name", "Something you know"]
+        [
+          "The 6-digit PIN for your phone",
+          "Something you know"
+        ],
+        [
+          "A USB security key on your keyring",
+          "Something you have"
+        ],
+        [
+          "Face recognition on a laptop",
+          "Something you are"
+        ],
+        [
+          "Your mother's maiden name",
+          "Something you know"
+        ]
       ],
       "explain": "Security questions are 'know' factors — and weak ones, since the answers are often findable on social media."
     },
@@ -42,14 +54,13 @@
     },
     {
       "type": "order",
-      "prompt": "Rank these second factors from LEAST to MOST resistant to phishing.",
+      "prompt": "Rank these second factors from WEAKEST to STRONGEST overall.",
       "items": [
         "Code sent by SMS",
         "Code from an authenticator app",
-        "Push approval with number matching",
         "Hardware security key or passkey"
       ],
-      "explain": "Typed codes can be relayed by a fake site. Security keys and passkeys are bound to the genuine domain, so there's nothing for the user to be tricked into handing over."
+      "explain": "SMS codes can be phished and are exposed to SIM swapping. App codes avoid SIM swapping but can still be typed into a fake site. Security keys and passkeys are bound to the genuine domain, so there's nothing for the user to be tricked into handing over."
     },
     {
       "type": "callout",
@@ -96,7 +107,11 @@
     {
       "type": "fill",
       "prompt": "A fingerprint scan is the 'something you ___' factor.",
-      "blanks": [["are"]],
+      "blanks": [
+        [
+          "are"
+        ]
+      ],
       "explain": "Biometrics are something you are."
     }
   ]

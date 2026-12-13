@@ -72,7 +72,8 @@
             "Non-repudiation"
           ],
           "answer": 2,
-          "explain": "The records weren't necessarily read or altered in meaning — the people who need them simply couldn't use them. That's availability."
+          "explain": "The records weren't necessarily read or altered in meaning — the people who need them simply couldn't use them. That's availability.",
+          "hint": "Was the data seen, changed, or made unreachable?"
         },
         {
           "type": "mcq",
@@ -166,7 +167,8 @@
             "Partly — it would take hours to crack"
           ],
           "answer": 2,
-          "explain": "Base64 is encoding: a public, keyless format change. Decoding it takes one function call."
+          "explain": "Base64 is encoding: a public, keyless format change. Decoding it takes one function call.",
+          "hint": "Does decoding Base64 need any secret?"
         },
         {
           "type": "mcq",
@@ -385,7 +387,8 @@
             "Requiring longer passwords"
           ],
           "answer": 1,
-          "explain": "Parameterized queries send input as pure data, so it can never be interpreted as part of the command. Hiding errors only makes attacks slightly slower."
+          "explain": "Parameterized queries send input as pure data, so it can never be interpreted as part of the command. Hiding errors only makes attacks slightly slower.",
+          "hint": "The bug is input being treated as part of the command."
         },
         {
           "type": "mcq",
@@ -458,7 +461,8 @@
             "Encrypt all files at rest"
           ],
           "answer": 1,
-          "explain": "Zero trust drops the idea that being 'inside' the network earns trust. Each access request is checked on its own merits."
+          "explain": "Zero trust drops the idea that being 'inside' the network earns trust. Each access request is checked on its own merits.",
+          "hint": "Does being on the office network count for anything?"
         },
         {
           "type": "mcq",
@@ -550,7 +554,8 @@
             "True negative"
           ],
           "answer": 1,
-          "explain": "The alert fired (positive) but nothing bad happened (false). Too many of these cause alert fatigue."
+          "explain": "The alert fired (positive) but nothing bad happened (false). Too many of these cause alert fatigue.",
+          "hint": "Did the alert fire? Was anything actually wrong?"
         },
         {
           "type": "mcq",
@@ -637,7 +642,8 @@
         "Negligence"
       ],
       "answer": 2,
-      "explain": "Accepting a risk is a legitimate, documented choice when controls would cost more than the expected loss. Ignoring it without analysis would be negligence."
+      "explain": "Accepting a risk is a legitimate, documented choice when controls would cost more than the expected loss. Ignoring it without analysis would be negligence.",
+      "hint": "The shop chose this on purpose after weighing costs."
     },
     {
       "id": "p4",
@@ -652,7 +658,8 @@
         "ZIP compression"
       ],
       "answer": 2,
-      "explain": "Hashes are one-way fingerprints. Encoding and compression reverse without a key; encryption reverses with the key."
+      "explain": "Hashes are one-way fingerprints. Encoding and compression reverse without a key; encryption reverses with the key.",
+      "hint": "Which one has no key and no way back?"
     },
     {
       "id": "p5",
@@ -683,7 +690,8 @@
         "The site uses a padlock image on its homepage"
       ],
       "answer": 1,
-      "explain": "Trust chains back to root certificates built into your browser or OS. The CA's signature vouches that the public key belongs to that domain."
+      "explain": "Trust chains back to root certificates built into your browser or OS. The CA's signature vouches that the public key belongs to that domain.",
+      "hint": "Trust has to come from somewhere other than the site itself."
     },
     {
       "id": "p7",
@@ -729,7 +737,8 @@
         "In plain text, but in a hidden database table"
       ],
       "answer": 2,
-      "explain": "Slow, salted hashing makes each guess expensive and stops precomputed lookups. Encryption with a co-located key falls the moment the server does; fast unsalted hashes crack quickly."
+      "explain": "Slow, salted hashing makes each guess expensive and stops precomputed lookups. Encryption with a co-located key falls the moment the server does; fast unsalted hashes crack quickly.",
+      "hint": "Look for the option that makes each guess expensive and every hash unique."
     },
     {
       "id": "p10",
@@ -775,7 +784,8 @@
         "Clearing your browser history"
       ],
       "answer": 1,
-      "explain": "In a man-in-the-middle position the attacker sees traffic. TLS encrypts it and certificate checks stop the attacker impersonating the site."
+      "explain": "In a man-in-the-middle position the attacker sees traffic. TLS encrypts it and certificate checks stop the attacker impersonating the site.",
+      "hint": "Which control protects data while it crosses an untrusted network?"
     },
     {
       "id": "p13",
@@ -790,7 +800,8 @@
         "Log traffic but never block it"
       ],
       "answer": 1,
-      "explain": "Default deny means only explicitly allowed traffic gets through — the safer starting point."
+      "explain": "Default deny means only explicitly allowed traffic gets through — the safer starting point.",
+      "hint": "'Default' describes what happens when no rule matches."
     },
     {
       "id": "p14",
@@ -836,7 +847,8 @@
         "True negative"
       ],
       "answer": 1,
-      "explain": "Something bad happened (it should have been positive) but the system said nothing — a false negative, the most dangerous miss."
+      "explain": "Something bad happened (it should have been positive) but the system said nothing — a false negative, the most dangerous miss.",
+      "hint": "An attack happened, but the system said 'negative'."
     },
     {
       "id": "p17",
@@ -851,7 +863,8 @@
         "Identification"
       ],
       "answer": 2,
-      "explain": "The post-incident review turns what happened into concrete improvements, feeding back into preparation."
+      "explain": "The post-incident review turns what happened into concrete improvements, feeding back into preparation.",
+      "hint": "The incident is over — what's left to do?"
     }
   ],
   "glossary": [

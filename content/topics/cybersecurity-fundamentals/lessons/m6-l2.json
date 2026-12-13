@@ -1,0 +1,126 @@
+{
+  "id": "m6-l2",
+  "title": "The incident response lifecycle",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "An **incident** is an event that actually harms, or threatens, the confidentiality, integrity or availability of your systems. **Incident response (IR)** is the rehearsed plan for handling one, so people don't improvise under stress.\n\nNIST's long-standing guide groups it into four phases; many teams use this six-step breakdown of the same idea:\n\n1. **Preparation** — plans, contacts, tools, backups, practice.\n2. **Identification** — confirm it's real and gauge scope.\n3. **Containment** — stop it spreading.\n4. **Eradication** — remove the attacker's access and the root cause.\n5. **Recovery** — restore and monitor.\n6. **Lessons learned** — improve."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n    P[\"Preparation\"] --> I[\"Identification\"]\n    I --> C[\"Containment\"]\n    C --> E[\"Eradication\"]\n    E --> R[\"Recovery\"]\n    R --> L[\"Lessons learned\"]\n    L -->|improves| P",
+      "caption": "The incident response cycle. Lessons learned feed back into preparation, so each incident makes the next one easier."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each action to its phase.",
+      "pairs": [
+        [
+          "Running a tabletop exercise of a ransomware scenario",
+          "Preparation"
+        ],
+        [
+          "Confirming that strange logins came from an attacker, not a traveling employee",
+          "Identification"
+        ],
+        [
+          "Disconnecting an infected laptop from the network",
+          "Containment"
+        ],
+        [
+          "Resetting all passwords the attacker may have stolen and closing the hole they used",
+          "Eradication"
+        ],
+        [
+          "Restoring the file server from clean backups and watching it closely",
+          "Recovery"
+        ]
+      ],
+      "explain": "Eradication removes the cause before recovery; restoring while the attacker still has access just invites them back."
+    },
+    {
+      "type": "example",
+      "problem": "Monday 10:14: the SIEM alerts that Sam in Sales signed in from another country minutes after signing in from the office, and a new mail-forwarding rule appeared on Sam's mailbox. Walk through the response.",
+      "steps": [
+        "Identification: confirm with Sam by phone (not email) that it wasn't him. Check sign-in logs for the session's details and when it started.",
+        "Containment: disable Sam's active sessions, reset his password, and remove the forwarding rule. Export logs before changing anything else.",
+        "Scope: search for the same attacker sign-in source on other accounts and look for phishing emails sent from Sam's mailbox.",
+        "Eradication: find how the password was stolen (a phishing email last Friday), block the phishing domain, and enroll Sam in phishing-resistant MFA.",
+        "Recovery: return Sam's account to normal use with extra monitoring for two weeks; warn any customers who received mail from the attacker.",
+        "Lessons learned: the forwarding-rule alert worked well; MFA rollout to Sales is moved up from Q3 to this month."
+      ],
+      "answer": "Contained within the hour, root cause fixed, and one concrete improvement made. That's a successful response."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "In a serious incident: **preserve evidence** (don't wipe machines before collecting what you need), **communicate out-of-band** if email or chat may be compromised, and involve **legal counsel early** — many jurisdictions require notifying regulators or affected people within strict deadlines after a personal-data breach."
+    },
+    {
+      "type": "mcq",
+      "prompt": "During an active ransomware outbreak, an engineer wants to restore the file server from backup immediately. What's the risk of doing that before eradication?",
+      "options": [
+        "None — restoring quickly is always best",
+        "If the attacker still has access, they can encrypt the restored data again",
+        "Backups can only be restored once",
+        "Restoring deletes the logs needed for compliance"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Speed matters, but restoring into an environment the attacker still controls wastes the backup.",
+        "Right. Contain and eradicate first, so the clean restore stays clean.",
+        "Backups can be restored many times; that's not the issue.",
+        "Restoring a file server doesn't remove central logs, though evidence preservation does matter."
+      ],
+      "explain": "The order matters: contain, remove the attacker's foothold, then restore.",
+      "hint": "What happens if the person who caused the outbreak is still inside?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Six steps: preparation, identification, containment, eradication, recovery, lessons learned.",
+        "Contain fast, but preserve evidence and scope the incident.",
+        "Eradicate before you restore, or the attacker returns.",
+        "Communicate out-of-band and involve legal counsel early.",
+        "Lessons learned feed back into preparation."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Writing the incident response plan and keeping an offline contact list for key people belongs to which phase?",
+      "options": [
+        "Preparation",
+        "Containment",
+        "Recovery",
+        "Lessons learned"
+      ],
+      "answer": 0,
+      "explain": "Preparation happens before any incident, and largely decides how well the rest goes."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why should responders avoid emailing each other about an incident on the company's own email system?",
+      "options": [
+        "Email is too slow",
+        "The attacker may have access to email and could read the response plans",
+        "Email isn't allowed during incidents by law",
+        "It uses too much bandwidth"
+      ],
+      "answer": 1,
+      "explain": "If email is compromised, the attacker can watch defenders and adapt. Use a pre-agreed out-of-band channel.",
+      "hint": "Who else might be reading the mailbox?"
+    },
+    {
+      "type": "fill",
+      "prompt": "Isolating an infected machine to stop an attack spreading happens in the ___ phase.",
+      "blanks": [
+        [
+          "containment"
+        ]
+      ],
+      "explain": "Containment limits the damage while you investigate."
+    }
+  ]
+}
