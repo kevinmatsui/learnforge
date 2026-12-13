@@ -1,0 +1,993 @@
+{
+  "slug": "cybersecurity-fundamentals",
+  "title": "Cybersecurity Fundamentals",
+  "category": "cybersecurity",
+  "emoji": "🛡️",
+  "tier": "A",
+  "tagline": "Think like a defender: how attacks work, and the controls that stop them.",
+  "description": "A defender's first course in security. You'll learn to reason about risk, see what cryptography really protects, lock down accounts with strong authentication and least privilege, and recognize how phishing, malware and web attacks work at a concept level. You finish with the layered defenses, backups, monitoring and incident response that real security teams rely on.",
+  "estHours": 8,
+  "levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "prerequisites": [
+    "Everyday computer and web use (email, browsers, logging in)",
+    "No networking background needed",
+    "No programming needed: a little JavaScript helps with a few optional code exercises, but each one only asks you to change a value or a string"
+  ],
+  "outcomes": [
+    "Describe any security problem in terms of confidentiality, integrity, availability and risk",
+    "Explain what hashing, encryption, signatures and HTTPS do and don't protect",
+    "Design sign-in and permission rules using MFA, strong password storage and least privilege",
+    "Recognize phishing, malware, injection and network attacks and name the controls that stop them",
+    "Plan layered defenses, patching and 3-2-1 backups for a small organization",
+    "Walk through an incident from first alert to lessons learned"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Security foundations",
+      "summary": "What security protects, how to think about risk, and who attacks and why.",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "The CIA triad: what security protects",
+          "minutes": 6,
+          "objectives": [
+            "Define confidentiality, integrity and availability",
+            "Classify an incident by which property it breaks"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Threats, vulnerabilities and risk",
+          "minutes": 7,
+          "objectives": [
+            "Tell a threat, a vulnerability and a risk apart",
+            "Rank risks by likelihood and impact",
+            "Choose a risk response: reduce, transfer, avoid or accept"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "Attackers and the attack surface",
+          "minutes": 6,
+          "objectives": [
+            "Match common threat actors to their motives",
+            "Identify and shrink an attack surface"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A hospital's patient records are encrypted by ransomware and doctors can't open them for two days. Which property was hit hardest?",
+          "options": [
+            "Confidentiality",
+            "Integrity",
+            "Availability",
+            "Non-repudiation"
+          ],
+          "answer": 2,
+          "explain": "The records weren't necessarily read or altered in meaning — the people who need them simply couldn't use them. That's availability.",
+          "hint": "Was the data seen, changed, or made unreachable?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "An unpatched web server is running on the company network. In risk language, the missing patch is a…",
+          "options": [
+            "Threat",
+            "Vulnerability",
+            "Risk",
+            "Control"
+          ],
+          "answer": 1,
+          "explain": "A vulnerability is a weakness. The threat is whoever might exploit it; the risk is the chance and cost of that happening.",
+          "hint": "Is it the weakness, the danger, or the combination?"
+        },
+        {
+          "type": "multi",
+          "prompt": "Which actions shrink a company's attack surface?",
+          "options": [
+            "Turning off a forgotten test server that faces the internet",
+            "Removing accounts of people who left the company",
+            "Buying cyber insurance",
+            "Uninstalling unused browser plugins on staff laptops",
+            "Writing a longer privacy policy"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explain": "Each removed server, account or plugin is one less way in. Insurance transfers risk but leaves every entry point open; a policy document changes nothing technical."
+        },
+        {
+          "type": "fill",
+          "prompt": "A risk response where you buy insurance so someone else pays for the damage is called risk ___.",
+          "blanks": [
+            [
+              "transfer",
+              "transference",
+              "sharing"
+            ]
+          ],
+          "explain": "Transferring risk moves the financial impact to a third party; the event can still happen."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Cryptography essentials",
+      "summary": "Encoding vs hashing vs encryption, symmetric and public-key crypto, and how signatures and certificates make HTTPS work.",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "Encoding, hashing and encryption",
+          "minutes": 7,
+          "objectives": [
+            "Tell encoding, hashing and encryption apart",
+            "Explain why a hash can't be reversed but can be checked"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l2",
+          "title": "Symmetric and public-key encryption",
+          "minutes": 8,
+          "objectives": [
+            "Contrast symmetric and asymmetric encryption",
+            "Explain why real systems combine both"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l3",
+          "title": "Signatures, certificates and HTTPS",
+          "minutes": 7,
+          "objectives": [
+            "Explain what a digital signature proves",
+            "Describe how a certificate lets a browser trust a site",
+            "State what the HTTPS padlock does and doesn't guarantee"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A config file stores a database password as `cGFzc3dvcmQxMjM=` (Base64). How well is the password protected?",
+          "options": [
+            "Well — it's encrypted",
+            "Well — it's hashed",
+            "Not at all — anyone can decode Base64 without a key",
+            "Partly — it would take hours to crack"
+          ],
+          "answer": 2,
+          "explain": "Base64 is encoding: a public, keyless format change. Decoding it takes one function call.",
+          "hint": "Does decoding Base64 need any secret?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Alice wants to send Bob a secret message using public-key encryption. Which key should she encrypt with?",
+          "options": [
+            "Alice's private key",
+            "Alice's public key",
+            "Bob's public key",
+            "Bob's private key"
+          ],
+          "answer": 2,
+          "explain": "Anything locked with Bob's public key can only be unlocked with Bob's private key, which only Bob holds.",
+          "hint": "Who should be the only person able to decrypt it?"
+        },
+        {
+          "type": "multi",
+          "prompt": "A site shows a valid HTTPS padlock. What does that guarantee?",
+          "options": [
+            "Traffic between you and the server is encrypted",
+            "The site is run by an honest business",
+            "The server proved it controls the domain name in the address bar",
+            "The site has no malware",
+            "Data in transit can't be silently altered"
+          ],
+          "answers": [
+            0,
+            2,
+            4
+          ],
+          "explain": "HTTPS protects the connection: confidentiality, integrity and proof of the domain. A phishing site can get a padlock for its own look-alike domain."
+        },
+        {
+          "type": "fill",
+          "prompt": "A digital signature is created with the signer's ___ key and checked with their public key.",
+          "blanks": [
+            [
+              "private",
+              "secret"
+            ]
+          ],
+          "explain": "Only the signer holds the private key, so only they can produce a signature that their public key verifies."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Identity and access",
+      "summary": "Proving who you are with MFA and strong passwords, storing passwords safely, and limiting what each account can do.",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "Authentication factors and MFA",
+          "minutes": 7,
+          "objectives": [
+            "Sort authenticators into know / have / are factors",
+            "Rank MFA methods by resistance to phishing"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l2",
+          "title": "Password strength and safe storage",
+          "minutes": 8,
+          "objectives": [
+            "Estimate password strength in bits of entropy",
+            "Explain how salted, slow hashing protects stored passwords"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l3",
+          "title": "Authorization and least privilege",
+          "minutes": 6,
+          "objectives": [
+            "Distinguish authentication from authorization",
+            "Apply least privilege and role-based access control"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A login asks for a password and then a security question ('first pet's name'). Is this multi-factor authentication?",
+          "options": [
+            "Yes — there are two steps",
+            "No — both are something you know",
+            "Yes — the security question is something you have",
+            "No — MFA requires biometrics"
+          ],
+          "answer": 1,
+          "explain": "MFA needs factors from different categories. Two 'know' factors are just two passwords; one phishing page can collect both.",
+          "hint": "Count categories, not steps."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which password is strongest against guessing?",
+          "options": [
+            "P@ssw0rd!",
+            "Summer2024",
+            "cobalt-violin-tundra-pickle-orbit",
+            "Tr0ub4dor"
+          ],
+          "answer": 2,
+          "explain": "Five randomly chosen words give far more entropy than short words with predictable substitutions, which cracking tools try first."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why does a site add a unique random salt to each password before hashing it?",
+          "options": [
+            "To make the hash reversible for support staff",
+            "So identical passwords produce different hashes and precomputed tables are useless",
+            "To compress the stored password",
+            "So the password can be emailed back to the user"
+          ],
+          "answer": 1,
+          "explain": "With unique salts, attackers can't look hashes up in a precomputed table or crack all users who share a password at once."
+        },
+        {
+          "type": "fill",
+          "prompt": "Giving each account only the permissions it needs for its job, and nothing more, is the principle of least ___.",
+          "blanks": [
+            [
+              "privilege",
+              "privileges"
+            ]
+          ],
+          "explain": "Least privilege limits how much damage a stolen or misused account can do."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "How attacks work",
+      "summary": "Concept-level tours of social engineering, malware, web application attacks and network attacks, each paired with its defenses.",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "Social engineering and phishing",
+          "minutes": 8,
+          "objectives": [
+            "Spot the warning signs of a phishing message",
+            "Name the main social engineering techniques"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l2",
+          "title": "Malware and ransomware",
+          "minutes": 7,
+          "objectives": [
+            "Tell viruses, worms, trojans and ransomware apart",
+            "Describe the stages of a ransomware attack and where each can be stopped"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l3",
+          "title": "Web application attacks",
+          "minutes": 8,
+          "objectives": [
+            "Explain injection and cross-site scripting as 'data treated as code'",
+            "Name the standard defenses: parameterized queries and output encoding"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l4",
+          "title": "Network attacks: eavesdropping, interception and denial of service",
+          "minutes": 6,
+          "objectives": [
+            "Explain man-in-the-middle and denial-of-service attacks",
+            "Match each network attack to the control that blunts it"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "multi",
+          "prompt": "An email from 'IT Support' says your mailbox will be deleted in 1 hour unless you log in via the link. Which features are classic phishing signals?",
+          "options": [
+            "An urgent deadline",
+            "A threat of losing something",
+            "A link asking you to sign in",
+            "It arrived on a weekday",
+            "It's addressed to you by first name"
+          ],
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explain": "Urgency, fear and a credential-collecting link are the core pattern. Weekdays and first names prove nothing — attackers easily get names."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which malware spreads from machine to machine on its own, without anyone opening a file?",
+          "options": [
+            "Virus",
+            "Worm",
+            "Trojan",
+            "Spyware"
+          ],
+          "answer": 1,
+          "explain": "A worm self-propagates across networks, usually through an unpatched vulnerability. A virus needs a host file to be run; a trojan needs to be installed by someone fooled into it.",
+          "hint": "Which one needs no human help to move?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the primary defense against SQL injection?",
+          "options": [
+            "Hiding error messages",
+            "Parameterized queries that keep user input separate from the SQL command",
+            "Using HTTPS",
+            "Requiring longer passwords"
+          ],
+          "answer": 1,
+          "explain": "Parameterized queries send input as pure data, so it can never be interpreted as part of the command. Hiding errors only makes attacks slightly slower.",
+          "hint": "The bug is input being treated as part of the command."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A website is knocked offline by floods of traffic from thousands of hijacked home devices. This is a…",
+          "options": [
+            "Man-in-the-middle attack",
+            "Distributed denial-of-service (DDoS) attack",
+            "Phishing attack",
+            "SQL injection"
+          ],
+          "answer": 1,
+          "explain": "Many sources (a botnet) overwhelming one target is a DDoS — an attack on availability."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Building defenses",
+      "summary": "Layered security and zero trust, network controls, patching and hardening, and backups that survive ransomware.",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "Defense in depth and zero trust",
+          "minutes": 6,
+          "objectives": [
+            "Explain why layered controls beat a single strong wall",
+            "Describe the core ideas of zero trust"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l2",
+          "title": "Firewalls, segmentation and VPNs",
+          "minutes": 7,
+          "objectives": [
+            "Read a simple default-deny firewall rule set",
+            "Explain how segmentation limits an attacker's movement"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l3",
+          "title": "Patching and hardening",
+          "minutes": 7,
+          "objectives": [
+            "Prioritize patches using severity and active exploitation",
+            "List common hardening steps for a new system"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l4",
+          "title": "Backups and recovery",
+          "minutes": 6,
+          "objectives": [
+            "Apply the 3-2-1 backup rule",
+            "Explain why backups must be offline or immutable and regularly tested"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Zero trust is best summarized as…",
+          "options": [
+            "Trust nothing on the internet, trust everything on the office network",
+            "Verify every request based on identity and device, wherever it comes from",
+            "Never let employees use the internet",
+            "Encrypt all files at rest"
+          ],
+          "answer": 1,
+          "explain": "Zero trust drops the idea that being 'inside' the network earns trust. Each access request is checked on its own merits.",
+          "hint": "Does being on the office network count for anything?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Two patches are waiting. Patch A: CVSS 9.8, no known exploitation. Patch B: CVSS 7.5, actively exploited in the wild against internet-facing servers like yours. Which usually goes first?",
+          "options": [
+            "A — the higher score always wins",
+            "B — active exploitation on exposed systems makes it more urgent",
+            "Neither — wait for the monthly window",
+            "Whichever is smaller to install"
+          ],
+          "answer": 1,
+          "explain": "Severity scores describe how bad a flaw could be. Evidence that attackers are using it right now against systems like yours raises real-world likelihood sharply.",
+          "hint": "Risk = likelihood × impact. Which one has much higher likelihood?"
+        },
+        {
+          "type": "fill",
+          "prompt": "The 3-2-1 rule: keep ___ copies of your data, on 2 different types of storage, with 1 copy offsite.",
+          "blanks": [
+            [
+              "3",
+              "three"
+            ]
+          ],
+          "explain": "Three copies (the original plus two backups) means two independent failures are needed before data is lost."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which are hardening steps for a new server?",
+          "options": [
+            "Change or disable default accounts and passwords",
+            "Turn off services that aren't needed",
+            "Enable every optional feature in case it's useful later",
+            "Apply current security updates before putting it online",
+            "Share one admin password among the whole team"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explain": "Hardening removes defaults and unnecessary features and patches known flaws. Extra features and shared admin passwords widen the attack surface."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Detection and response",
+      "summary": "Logging and alerting, handling an incident end to end, and organizing it all into a security program.",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "Logging, monitoring and alerts",
+          "minutes": 7,
+          "objectives": [
+            "Explain what logs and a SIEM are for",
+            "Weigh false positives against false negatives when tuning alerts"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l2",
+          "title": "The incident response lifecycle",
+          "minutes": 7,
+          "objectives": [
+            "Order the phases of incident response",
+            "Choose sensible containment and evidence-preserving actions"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l3",
+          "title": "Security programs and frameworks",
+          "minutes": 6,
+          "objectives": [
+            "Name the six functions of the NIST Cybersecurity Framework 2.0",
+            "Map everyday controls to the function they serve"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A detection rule fires on a harmless nightly backup job every night. That's a…",
+          "options": [
+            "True positive",
+            "False positive",
+            "False negative",
+            "True negative"
+          ],
+          "answer": 1,
+          "explain": "The alert fired (positive) but nothing bad happened (false). Too many of these cause alert fatigue.",
+          "hint": "Did the alert fire? Was anything actually wrong?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "You confirm a laptop is infected and communicating with an attacker's server. What's the best first move?",
+          "options": [
+            "Wipe and reinstall it immediately",
+            "Isolate it from the network while preserving its state for investigation",
+            "Email all staff the details",
+            "Ignore it until the weekly meeting"
+          ],
+          "answer": 1,
+          "explain": "Containment stops the spread; preserving state keeps evidence you need to learn how far the attacker got. Wiping first destroys that evidence.",
+          "hint": "Stop the bleeding, but don't destroy the clues."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which incident response phase comes right after containment?",
+          "options": [
+            "Preparation",
+            "Identification",
+            "Eradication — removing the attacker's foothold and the root cause",
+            "Lessons learned"
+          ],
+          "answer": 2,
+          "explain": "The common sequence is preparation, identification, containment, eradication, recovery, lessons learned. Once the spread is stopped, you remove the cause before restoring service.",
+          "hint": "You've stopped the spread. What must happen before you can safely restore?"
+        },
+        {
+          "type": "fill",
+          "prompt": "The NIST CSF 2.0 function that covers backups, restoring systems and getting back to normal is called ___.",
+          "blanks": [
+            [
+              "Recover",
+              "recovery"
+            ]
+          ],
+          "explain": "Recover is about restoring capabilities after an incident. Respond covers acting on it while it's happening."
+        }
+      ]
+    }
+  ],
+  "placement": [
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Someone changes the amount on an online bank transfer from $50 to $5,000 before it's processed. Which security property was violated?",
+      "options": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "Anonymity"
+      ],
+      "answer": 1,
+      "explain": "Integrity means data hasn't been altered without authorization. Changing the amount breaks it.",
+      "hint": "Was the data seen, changed, or made unreachable?"
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Risk A: likelihood 4/5, impact 2/5. Risk B: likelihood 2/5, impact 5/5. Using risk = likelihood × impact, which is higher?",
+      "options": [
+        "A (8)",
+        "B (10)",
+        "They're equal",
+        "Can't compare without dollar amounts"
+      ],
+      "answer": 1,
+      "explain": "A = 4 × 2 = 8; B = 2 × 5 = 10. B scores higher even though it's less likely."
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A small shop decides a rare risk costs less to absorb than to defend against, and documents that decision. That response is…",
+      "options": [
+        "Risk avoidance",
+        "Risk transfer",
+        "Risk acceptance",
+        "Negligence"
+      ],
+      "answer": 2,
+      "explain": "Accepting a risk is a legitimate, documented choice when controls would cost more than the expected loss. Ignoring it without analysis would be negligence.",
+      "hint": "The shop chose this on purpose after weighing costs."
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which of these is designed to be one-way — impossible to turn back into the original input?",
+      "options": [
+        "Base64 encoding",
+        "AES encryption",
+        "A SHA-256 hash",
+        "ZIP compression"
+      ],
+      "answer": 2,
+      "explain": "Hashes are one-way fingerprints. Encoding and compression reverse without a key; encryption reverses with the key.",
+      "hint": "Which one has no key and no way back?"
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Why does HTTPS use public-key crypto only at the start of a connection and then switch to symmetric encryption?",
+      "options": [
+        "Symmetric encryption is much faster for bulk data",
+        "Public-key encryption is less secure",
+        "Browsers can't do public-key math for long",
+        "Symmetric keys never need to be exchanged"
+      ],
+      "answer": 0,
+      "explain": "Public-key operations are slow but solve the key-sharing problem; once both sides agree on a shared key, fast symmetric encryption carries the data.",
+      "hint": "Think about speed versus the key-sharing problem."
+    },
+    {
+      "id": "p6",
+      "module": "m2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Your browser trusts a site's certificate because…",
+      "options": [
+        "The site's server says it is trustworthy",
+        "A certificate authority your browser already trusts has signed it, and it matches the domain",
+        "The certificate is encrypted with AES",
+        "The site uses a padlock image on its homepage"
+      ],
+      "answer": 1,
+      "explain": "Trust chains back to root certificates built into your browser or OS. The CA's signature vouches that the public key belongs to that domain.",
+      "hint": "Trust has to come from somewhere other than the site itself."
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "A hardware security key you plug into your laptop is which authentication factor?",
+      "options": [
+        "Something you know",
+        "Something you have",
+        "Something you are",
+        "Somewhere you are"
+      ],
+      "answer": 1,
+      "explain": "It's a physical object in your possession."
+    },
+    {
+      "id": "p8",
+      "module": "m3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A random password uses 10 characters drawn from 64 possible symbols. How many bits of entropy does it have?",
+      "options": [
+        "16",
+        "60",
+        "64",
+        "640"
+      ],
+      "answer": 1,
+      "explain": "64 = 2⁶, so each character adds 6 bits. 10 × 6 = 60 bits.",
+      "hint": "How many bits does one character from 64 options carry?"
+    },
+    {
+      "id": "p9",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Which is the best way for a website to store user passwords?",
+      "options": [
+        "Encrypted with AES, key stored on the same server",
+        "Hashed with SHA-256, no salt",
+        "Hashed with a slow password-hashing function like Argon2 or bcrypt, with a unique salt per user",
+        "In plain text, but in a hidden database table"
+      ],
+      "answer": 2,
+      "explain": "Slow, salted hashing makes each guess expensive and stops precomputed lookups. Encryption with a co-located key falls the moment the server does; fast unsalted hashes crack quickly.",
+      "hint": "Look for the option that makes each guess expensive and every hash unique."
+    },
+    {
+      "id": "p10",
+      "module": "m4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "A text message claims to be from your delivery company and asks you to pay a $1.99 redelivery fee via a link. This is most likely…",
+      "options": [
+        "Smishing (SMS phishing)",
+        "A worm",
+        "A denial-of-service attack",
+        "Legitimate — the fee is small"
+      ],
+      "answer": 0,
+      "explain": "A small fee and a link are a common lure to collect card details. Check through the carrier's official app or site instead."
+    },
+    {
+      "id": "p11",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A comment box displays whatever users type. Someone posts text containing a `<script>` tag and it runs in other visitors' browsers. What's the core fix?",
+      "options": [
+        "Encode user content as text when outputting it to the page",
+        "Delete the attacker's account and the comment that contains the script",
+        "Serve the comment page over HTTPS",
+        "Store comments encrypted in the database"
+      ],
+      "answer": 0,
+      "explain": "This is cross-site scripting. Output encoding turns characters like < into harmless text so the browser displays rather than runs them.",
+      "hint": "The bug is that data is being treated as code."
+    },
+    {
+      "id": "p12",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "On a public Wi-Fi network, an attacker positions themselves between you and the router. Which protection most directly keeps your session contents safe?",
+      "options": [
+        "A strong laptop login password",
+        "End-to-end TLS (HTTPS) with valid certificate checks",
+        "Antivirus software",
+        "Clearing your browser history"
+      ],
+      "answer": 1,
+      "explain": "In a man-in-the-middle position the attacker sees traffic. TLS encrypts it and certificate checks stop the attacker impersonating the site.",
+      "hint": "Which control protects data while it crosses an untrusted network?"
+    },
+    {
+      "id": "p13",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "A firewall with a 'default deny' policy will…",
+      "options": [
+        "Allow all traffic unless a rule blocks it",
+        "Block all traffic unless a rule allows it",
+        "Block only traffic from other countries",
+        "Log traffic but never block it"
+      ],
+      "answer": 1,
+      "explain": "Default deny means only explicitly allowed traffic gets through — the safer starting point.",
+      "hint": "'Default' describes what happens when no rule matches."
+    },
+    {
+      "id": "p14",
+      "module": "m5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Ransomware encrypts a company's file server and also the backup drive that was permanently connected to it. What would have prevented losing the backups?",
+      "options": [
+        "Making more backups on the same drive",
+        "An offline or immutable backup copy that the infected server couldn't modify",
+        "A faster backup drive",
+        "Backing up less often"
+      ],
+      "answer": 1,
+      "explain": "If malware can reach the backup, it can encrypt it. Offline, offsite or immutable copies survive.",
+      "hint": "What could the malware reach?"
+    },
+    {
+      "id": "p15",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "An attacker phishes a receptionist's laptop, but can't reach the payroll database. Which design choice most likely stopped them?",
+      "options": [
+        "Network segmentation that separates staff devices from sensitive servers",
+        "Full-disk encryption on the receptionist's laptop",
+        "Using HTTPS on the public website",
+        "Nightly backups of the payroll database"
+      ],
+      "answer": 0,
+      "explain": "Segmentation limits lateral movement: compromising one zone doesn't give a path to another."
+    },
+    {
+      "id": "p16",
+      "module": "m6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A real intrusion happens but no alert fires. In detection terms, that's a…",
+      "options": [
+        "False positive",
+        "False negative",
+        "True positive",
+        "True negative"
+      ],
+      "answer": 1,
+      "explain": "Something bad happened (it should have been positive) but the system said nothing — a false negative, the most dangerous miss.",
+      "hint": "An attack happened, but the system said 'negative'."
+    },
+    {
+      "id": "p17",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "After an incident is resolved, the team meets to review the timeline and update its playbooks. Which phase is this?",
+      "options": [
+        "Containment",
+        "Eradication",
+        "Lessons learned (post-incident activity)",
+        "Identification"
+      ],
+      "answer": 2,
+      "explain": "The post-incident review turns what happened into concrete improvements, feeding back into preparation.",
+      "hint": "The incident is over — what's left to do?"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Confidentiality",
+      "definition": "Only authorized people can read the information."
+    },
+    {
+      "term": "Integrity",
+      "definition": "Information isn't changed without authorization, and changes can be detected."
+    },
+    {
+      "term": "Availability",
+      "definition": "Systems and data are usable by authorized people when needed."
+    },
+    {
+      "term": "Threat",
+      "definition": "Anyone or anything that could cause harm, such as a criminal group, an insider or a flood."
+    },
+    {
+      "term": "Vulnerability",
+      "definition": "A weakness that a threat could exploit, such as a missing patch or a weak password."
+    },
+    {
+      "term": "Risk",
+      "definition": "The combination of how likely a harmful event is and how bad it would be."
+    },
+    {
+      "term": "Attack surface",
+      "definition": "All the points where an attacker could try to get in: exposed services, accounts, devices and people."
+    },
+    {
+      "term": "Encoding",
+      "definition": "Changing data's format (e.g. Base64) for transport. Public and reversible; provides no secrecy."
+    },
+    {
+      "term": "Hash",
+      "definition": "A fixed-length, one-way fingerprint of data. Any change to the input changes the hash."
+    },
+    {
+      "term": "Symmetric encryption",
+      "definition": "Encryption where the same secret key locks and unlocks the data. Fast; AES is the standard."
+    },
+    {
+      "term": "Public-key (asymmetric) encryption",
+      "definition": "Encryption with a key pair: a public key anyone can use and a private key only the owner holds."
+    },
+    {
+      "term": "Digital signature",
+      "definition": "A value made with a private key that proves who signed data and that it hasn't changed since."
+    },
+    {
+      "term": "Certificate",
+      "definition": "A document signed by a certificate authority binding a public key to a domain or identity."
+    },
+    {
+      "term": "TLS / HTTPS",
+      "definition": "The protocol that encrypts and authenticates web connections. HTTPS is HTTP carried over TLS."
+    },
+    {
+      "term": "Multi-factor authentication (MFA)",
+      "definition": "Signing in with factors from at least two categories: something you know, have, or are."
+    },
+    {
+      "term": "Entropy",
+      "definition": "A measure of unpredictability, in bits. Each extra bit doubles the number of guesses needed."
+    },
+    {
+      "term": "Salt",
+      "definition": "A unique random value added to each password before hashing so identical passwords get different hashes."
+    },
+    {
+      "term": "Least privilege",
+      "definition": "Giving each account only the access it needs to do its job."
+    },
+    {
+      "term": "Phishing",
+      "definition": "A deceptive message that tricks people into revealing credentials, paying, or running malware."
+    },
+    {
+      "term": "Ransomware",
+      "definition": "Malware that encrypts or steals data and demands payment to restore or not leak it."
+    },
+    {
+      "term": "Injection",
+      "definition": "An attack where input is interpreted as part of a command, such as SQL injection."
+    },
+    {
+      "term": "Cross-site scripting (XSS)",
+      "definition": "An attack where a site includes attacker-supplied script in pages other users load."
+    },
+    {
+      "term": "Man-in-the-middle (MITM)",
+      "definition": "An attacker secretly relaying or altering traffic between two parties."
+    },
+    {
+      "term": "Denial of service (DoS / DDoS)",
+      "definition": "Overwhelming a system so legitimate users can't use it; distributed when many sources attack at once."
+    },
+    {
+      "term": "Defense in depth",
+      "definition": "Layering independent controls so one failure doesn't lead to a breach."
+    },
+    {
+      "term": "Zero trust",
+      "definition": "A model that verifies every access request instead of trusting anything inside the network."
+    },
+    {
+      "term": "Network segmentation",
+      "definition": "Splitting a network into zones with controlled paths between them to limit an attacker's movement."
+    },
+    {
+      "term": "3-2-1 backup rule",
+      "definition": "Three copies of data, on two kinds of storage, with one copy offsite."
+    },
+    {
+      "term": "SIEM",
+      "definition": "Security information and event management: a system that collects logs and raises alerts."
+    },
+    {
+      "term": "False positive",
+      "definition": "An alert that fires when nothing harmful happened."
+    }
+  ]
+}

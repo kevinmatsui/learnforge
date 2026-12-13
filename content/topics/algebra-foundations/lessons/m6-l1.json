@@ -1,0 +1,107 @@
+{
+  "id": "m6-l1",
+  "title": "What a system of equations is",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "At a café, 1 coffee and 1 bagel cost $7. On another day, 2 coffees and 1 bagel cost $11. What does each item cost?\n\nOne equation can't pin it down: c + b = 7 is true for (5, 2), (4, 3), (3.5, 3.5)… But two facts together can. Let c = coffee price and b = bagel price:\n\n- c + b = 7\n- 2c + b = 11\n\nA pair of equations that must hold **at the same time** is a **system of equations**. Its solution is the pair (c, b) that makes **both** true."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which pair (c, b) solves both c + b = 7 and 2c + b = 11?",
+      "options": [
+        "(3, 4)",
+        "(4, 3)",
+        "(5, 2)",
+        "(2, 5)"
+      ],
+      "answer": 1,
+      "feedback": [
+        "3 + 4 = 7 works, but 2(3) + 4 = 10, not 11.",
+        "Right: 4 + 3 = 7 and 2(4) + 3 = 11. Coffee $4, bagel $3.",
+        "5 + 2 = 7 works, but 2(5) + 2 = 12, not 11.",
+        "2 + 5 = 7 works, but 2(2) + 5 = 9, not 11."
+      ],
+      "explain": "Every option satisfies the first equation. Only (4, 3) also satisfies the second: 8 + 3 = 11.",
+      "hint": "All four options pass the first equation, so test each in the second."
+    },
+    {
+      "type": "text",
+      "md": "Each linear equation in x and y is a line on the coordinate plane. Every point on the line satisfies that equation. So a point that satisfies **both** equations must lie on **both** lines: it's where they **cross**.\n\nTwo lines can relate in three ways:\n\n- **Different slopes** → they cross once → **exactly one solution**.\n- **Same slope, different intercepts** → parallel, never meet → **no solution**.\n- **Same slope, same intercept** → the same line → **infinitely many solutions**."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n  A[\"Write both equations as y = mx + b\"] --> B{\"Same slope?\"}\n  B -->|\"No\"| C[\"Lines cross once: exactly one solution\"]\n  B -->|\"Yes\"| D{\"Same intercept?\"}\n  D -->|\"No\"| E[\"Parallel lines: no solution\"]\n  D -->|\"Yes\"| F[\"Same line: infinitely many solutions\"]",
+      "caption": "Comparing slopes and intercepts tells you how many solutions to expect before you solve."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each system to its number of solutions.",
+      "pairs": [
+        [
+          "y = 2x + 1 and y = −x + 4",
+          "Exactly one"
+        ],
+        [
+          "y = 2x + 1 and y = 2x − 5",
+          "None"
+        ],
+        [
+          "y = 2x + 1 and 2y = 4x + 2",
+          "Infinitely many"
+        ]
+      ],
+      "explain": "Slopes 2 and −1 differ, so the lines cross (at (1, 3)). Slopes 2 and 2 with intercepts 1 and −5 are parallel. Dividing 2y = 4x + 2 by 2 gives y = 2x + 1: the same line."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A system is two (or more) equations that must be true together.",
+        "A solution satisfies every equation; check it in each one.",
+        "Graphically, the solution is where the lines cross.",
+        "Different slopes: one solution. Parallel: none. Same line: infinitely many."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Is (1, 3) a solution of y = 2x + 1 and y = −x + 4?",
+      "options": [
+        "Yes, it satisfies both",
+        "No, it fails the first",
+        "No, it fails the second",
+        "No, it fails both"
+      ],
+      "answer": 0,
+      "explain": "2(1) + 1 = 3 ✓ and −1 + 4 = 3 ✓. It's the crossing point of the two lines."
+    },
+    {
+      "type": "fill",
+      "prompt": "Two parallel lines that never meet form a system with ___ solutions.",
+      "blanks": [
+        [
+          "no",
+          "none",
+          "0",
+          "zero"
+        ]
+      ],
+      "explain": "No point lies on both lines, so nothing satisfies both equations.",
+      "hint": "How many crossing points do parallel lines have?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Two lines on a graph cross at (−2, 5). What is the solution of the system?",
+      "options": [
+        "x = −2, y = 5",
+        "x = 5, y = −2",
+        "x = −2 only",
+        "There isn't enough information"
+      ],
+      "answer": 0,
+      "explain": "The crossing point lies on both lines, so its coordinates satisfy both equations: x = −2, y = 5.",
+      "hint": "A crossing point lies on both lines."
+    }
+  ]
+}

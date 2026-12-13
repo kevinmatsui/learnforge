@@ -1,0 +1,104 @@
+{
+  "id": "m2-l1",
+  "title": "Encoding, hashing and encryption",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Three operations scramble data, and confusing them causes real breaches:\n\n- **Encoding** changes the *format* so data travels safely, e.g. Base64 turns bytes into plain letters for email. Anyone can reverse it — **no key, no secrecy**.\n- **Hashing** turns any input into a fixed-length **fingerprint**. It's **one-way**: you can't get the input back.\n- **Encryption** scrambles data so only someone with the **key** can unscramble it. Reversible, but only with the key.\n\nOf the three, only encryption protects confidentiality, and only hashing lets you check that data hasn't changed without storing a copy of the original. (Digital signatures, later in this module, build on hashing to also prove who sent the data.)"
+    },
+    {
+      "type": "code",
+      "language": "js",
+      "prompt": "A developer 'protected' a database password in a config file by Base64-encoding it. Replace `stored` on the marked line with `atob(stored)` to decode it, and see how much protection encoding gives.",
+      "starter": "// Found in a config file:\nconst stored = 'cGFzc3dvcmQxMjM=';\n\n// Base64 is encoding, not encryption. Decode it:\nconst decoded = stored; // <- change this to atob(stored)\n\nconsole.log(decoded);",
+      "expectedOutput": "password123"
+    },
+    {
+      "type": "text",
+      "md": "A good hash function such as **SHA-256** has three properties defenders rely on:\n\n1. **Same input, same hash** — always.\n2. **Tiny change, totally different hash.** \"hello\" starts `2cf24d…`; \"Hello\" starts `185f8d…`.\n3. **One-way and collision-resistant** — you can't work back to the input, or find two inputs with the same hash.\n\nThat makes hashes perfect for checking **integrity**: compare today's hash with a trusted one, and any tampering shows."
+    },
+    {
+      "type": "example",
+      "problem": "You download a 2 GB installer for a password manager. The vendor's website lists its SHA-256 hash. How do you confirm the file you got is the genuine, untampered one?",
+      "steps": [
+        "Compute the SHA-256 hash of your downloaded file with a built-in tool (e.g. `certutil -hashfile file SHA256` on Windows or `shasum -a 256 file` on macOS).",
+        "Copy the hash published on the vendor's official site — ideally reached by typing the address yourself, not via a link in an email.",
+        "Compare the two values character by character (or paste both into a text search).",
+        "If they match exactly, the file is bit-for-bit what the vendor published. If even one character differs, the file was corrupted or altered — delete it."
+      ],
+      "answer": "Matching hashes prove integrity. They don't prove the vendor is trustworthy — that's what digital signatures add, later in this module."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each operation to the statement that fits it.",
+      "pairs": [
+        ["Encoding (Base64)", "Reversible by anyone; changes format only"],
+        ["Hashing (SHA-256)", "One-way fingerprint of fixed length"],
+        ["Encryption (AES)", "Reversible only with the right key"]
+      ],
+      "explain": "If a tool claims to 'encrypt' data but needs no key to reverse it, it's really encoding."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "**MD5 and SHA-1 are broken** for security: researchers can deliberately create two different files with the same hash. They're still fine for spotting accidental corruption, but use SHA-256 or newer whenever an attacker might be involved."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A colleague says: 'We hashed the customer credit card numbers so we can decrypt them later for refunds.' What's wrong?",
+      "options": [
+        "Nothing — hashing is a type of encryption",
+        "Hashes can't be reversed, so they couldn't get the numbers back; they need encryption",
+        "They should Base64-encode instead",
+        "Hashes are too long to store"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Hashing and encryption are different: encryption has a key and can be reversed; hashing has neither.",
+        "Exactly. If you need the original value back, you need encryption with carefully protected keys.",
+        "Base64 can be reversed by anyone, which would expose every card number.",
+        "SHA-256 hashes are just 32 bytes. Length isn't the issue."
+      ],
+      "explain": "Choose the tool by the need: get it back → encryption; only check it → hashing; just transport it → encoding.",
+      "hint": "Which of the three can be reversed with a key?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Encoding = format change, reversible by anyone, zero secrecy.",
+        "Hashing = one-way fingerprint; tiny input change → completely different hash.",
+        "Encryption = reversible only with the key; the only one that keeps data secret.",
+        "Compare hashes to verify integrity of downloads and files.",
+        "Avoid MD5 and SHA-1 where attackers are involved."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which operation should you use if you need to store data secretly and read it back later?",
+      "options": ["Encoding", "Hashing", "Encryption"],
+      "answer": 2,
+      "explain": "Encryption keeps data confidential and is reversible with the key."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You change one letter in a 100-page document and hash it again with SHA-256. The new hash will…",
+      "options": [
+        "Be identical",
+        "Differ in about one character",
+        "Look completely different",
+        "Be twice as long"
+      ],
+      "answer": 2,
+      "explain": "Good hash functions spread any change across the whole output, and the length stays fixed.",
+      "hint": "Remember the hello / Hello example."
+    },
+    {
+      "type": "fill",
+      "prompt": "Base64 is an example of ___, which provides no secrecy because anyone can reverse it.",
+      "blanks": [["encoding"]],
+      "explain": "Encoding is a public format, not a protection."
+    }
+  ]
+}

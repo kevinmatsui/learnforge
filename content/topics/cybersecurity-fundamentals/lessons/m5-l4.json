@@ -1,0 +1,111 @@
+{
+  "id": "m5-l4",
+  "title": "Backups and recovery",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Backups are the control that turns ransomware, a dead disk or an accidental delete from a disaster into an inconvenience. The classic guideline is the **3-2-1 rule**:\n\n- **3** copies of your data (the original plus two backups)\n- on **2** different types of storage (e.g. a NAS and a cloud service)\n- with **1** copy **offsite**, so a fire or flood can't take everything.\n\nAgainst ransomware, add one more requirement: at least one copy must be **offline or immutable** — something the infected network simply can't change or delete."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A firm keeps its files on a server and backs up nightly to a USB drive that stays plugged into that server. What's the biggest weakness?",
+      "options": [
+        "The USB drive is a different type of storage from the server",
+        "Only one backup copy, in the same place, always reachable by anything that infects the server",
+        "Nightly backups leave up to a day of work unprotected",
+        "USB drives wear out faster than server disks"
+      ],
+      "answer": 1,
+      "feedback": [
+        "That part is actually fine — a different medium satisfies the '2' in 3-2-1.",
+        "Right. Two copies in one building, and the backup is always connected, so ransomware on the server would encrypt both.",
+        "True, and that may or may not suit the business (that's the RPO, next). But a lost day is far less damaging than losing everything — the bigger problem is where the copy lives.",
+        "Drives do fail, but even a brand-new drive here would be encrypted along with the server. Location and connection matter more than wear."
+      ],
+      "explain": "An always-connected backup is effectively part of the server. Add an offsite copy and keep at least one offline or immutable.",
+      "hint": "Count the copies, count the locations, and ask what the malware could reach."
+    },
+    {
+      "type": "text",
+      "md": "Two numbers define what \"recovered\" means for a business:\n\n- **RPO (recovery point objective)** — how much recent data you can afford to lose. Nightly backups mean an RPO of up to 24 hours.\n- **RTO (recovery time objective)** — how long you can afford to be down while restoring.\n\nThese are business decisions, not technical ones. An online shop might need an RPO of minutes; a hobby blog can live with a week."
+    },
+    {
+      "type": "slider",
+      "prompt": "An online shop takes about 40 orders per hour, around the clock. Drag the time between backups to see the worst-case number of orders lost if the database dies just before the next backup.",
+      "var": {
+        "name": "hours",
+        "min": 1,
+        "max": 24,
+        "step": 1,
+        "initial": 24
+      },
+      "expr": "hours * 40",
+      "outputLabel": "Worst-case orders lost",
+      "unit": "orders"
+    },
+    {
+      "type": "example",
+      "problem": "Design a 3-2-1 backup plan for a 12-person accounting firm with one file server and Microsoft 365 email.",
+      "steps": [
+        "Copy 1: the live data on the file server and in Microsoft 365.",
+        "Copy 2: hourly backups of the file server, plus daily backups of Microsoft 365 mail, to a local NAS in the office for fast restores (good for a small RPO and RTO). Microsoft 365 is a cloud service, so this NAS copy is also the one on a different medium from the live mail.",
+        "Copy 3: nightly backups of both the server and Microsoft 365 to a cloud backup service with immutability (no deletions for 30 days). For the file server this is the offsite copy; for email it's a second backup held by a separate provider, independent of the live Microsoft 365 account.",
+        "Protect the backup console with its own admin account and phishing-resistant MFA, separate from everyday logins.",
+        "Each quarter, restore a random folder and one full mailbox to prove the backups work, and time how long it takes."
+      ],
+      "answer": "Both the files and the email now have three copies on two media, with at least one copy offsite: the file server and the NAS are in the office, the cloud backup is offsite; the live mail and cloud backup are offsite, the NAS is local. The immutable cloud copy covers ransomware, and the quarterly test is what turns 'we have backups' into 'we can recover'. Check every data set separately — it's easy to meet 3-2-1 for one system and miss it for another."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "**A backup you've never restored is a hope, not a plan.** Organizations regularly discover during an incident that backups were silently failing for months, or that a full restore takes days. Test restores on a schedule."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "3-2-1: three copies, two media types, one offsite.",
+        "Keep at least one copy offline or immutable so ransomware can't reach it.",
+        "RPO = acceptable data loss; RTO = acceptable downtime.",
+        "Protect backup systems with separate admin accounts and MFA.",
+        "Test restores regularly."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Backups run every 6 hours. What's the worst-case RPO you're actually achieving?",
+      "options": [
+        "6 hours",
+        "12 hours",
+        "1 hour",
+        "24 hours"
+      ],
+      "answer": 0,
+      "explain": "If failure strikes just before the next backup, up to 6 hours of changes are lost.",
+      "hint": "What's the longest gap between two backups?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does an immutable cloud backup help against ransomware?",
+      "options": [
+        "It's faster to restore",
+        "Even an attacker with network or admin access can't delete or encrypt it during the lock period",
+        "It keeps more versions of each file than an ordinary backup",
+        "It encrypts the data so ransomware can't read it"
+      ],
+      "answer": 1,
+      "explain": "Immutability blocks the 'delete the backups' stage of a ransomware attack. Encryption and version history are useful, but neither stops an attacker with admin access from deleting the backup."
+    },
+    {
+      "type": "fill",
+      "prompt": "The maximum acceptable time a system can be down while being restored is its recovery ___ objective.",
+      "blanks": [
+        [
+          "time"
+        ]
+      ],
+      "explain": "RTO = recovery time objective. RPO, the recovery point objective, is about data loss."
+    }
+  ]
+}

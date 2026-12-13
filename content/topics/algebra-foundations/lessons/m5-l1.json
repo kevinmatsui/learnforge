@@ -1,0 +1,18 @@
+{
+  "id": "m5-l1",
+  "title": "The coordinate plane",
+  "blocks": [
+    { "type": "text", "md": "So far everything has lived on one number line. Put a second number line straight up through zero and you get the **coordinate plane**:\n\n- The horizontal line is the **x-axis**.\n- The vertical line is the **y-axis**.\n- They cross at the **origin**, (0, 0).\n\nEvery point gets an **ordered pair (x, y)**: first how far **across** (right is positive, left is negative), then how far **up or down** (up is positive). Think \"along the corridor, then up the stairs\". (3, 5) means 3 right and 5 up. Order matters: (5, 3) is a different spot." },
+    { "type": "text", "md": "The axes cut the plane into four **quadrants**, numbered I to IV counterclockwise starting from the top right:\n\n| Quadrant | Position | Signs (x, y) |\n|---|---|---|\n| I | top right | (+, +) |\n| II | top left | (−, +) |\n| III | bottom left | (−, −) |\n| IV | bottom right | (+, −) |\n\nPoints sitting on an axis aren't in any quadrant. Anything on the x-axis has y = 0; anything on the y-axis has x = 0." },
+    { "type": "match", "prompt": "Match each point to where it lies.", "pairs": [["(3, 5)", "Quadrant I"], ["(−3, 5)", "Quadrant II"], ["(−3, −5)", "Quadrant III"], ["(3, −5)", "Quadrant IV"], ["(0, −5)", "On the y-axis"]], "explain": "Read the signs: x tells you left or right, y tells you up or down. A zero coordinate puts the point on an axis." },
+    { "type": "mcq", "prompt": "Starting at the origin, you move 4 units left and 2 units up. What are the coordinates?", "options": ["(−4, 2)", "(2, −4)", "(4, −2)", "(−2, 4)"], "answer": 0, "feedback": ["Right: left makes x negative, up makes y positive.", "x comes first, and it's the left-right movement.", "Left is negative x, and up is positive y. This has both flipped.", "x is the horizontal move (4 left), y is the vertical one (2 up)."], "explain": "x records the horizontal move (4 left → −4) and y records the vertical move (2 up → +2): (−4, 2)." },
+    { "type": "fill", "prompt": "Every point on the y-axis has an x-coordinate of ___.", "blanks": [["0", "zero"]], "explain": "The y-axis is where you haven't moved left or right at all, so x = 0. For example (0, 7) and (0, −2).", "hint": "How far across do you go to stay on the vertical axis?" },
+    { "type": "callout", "variant": "key", "md": "Why this matters: an equation like y = 2x + 1 describes infinitely many pairs (0, 1), (1, 3), (2, 5)… Plot them and they line up. The coordinate plane turns algebra into pictures you can read at a glance." },
+    { "type": "recap", "points": ["The x-axis runs across, the y-axis runs up; they meet at the origin (0, 0).", "An ordered pair (x, y) means across first, then up or down.", "Quadrants I–IV go counterclockwise from the top right.", "Points on the y-axis have x = 0; points on the x-axis have y = 0."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Where is the point (0, −6)?", "options": ["On the y-axis, below the origin", "On the x-axis, left of the origin", "In quadrant III", "In quadrant IV"], "answer": 0, "explain": "x = 0 means no left-right movement, so it's on the y-axis; y = −6 puts it 6 below the origin." },
+    { "type": "mcq", "prompt": "Are (2, 7) and (7, 2) the same point?", "options": ["Yes, they use the same numbers", "No, the order changes the position"], "answer": 1, "explain": "(2, 7) is 2 across and 7 up; (7, 2) is 7 across and 2 up. Different points.", "hint": "Which number tells you how far across?" },
+    { "type": "fill", "prompt": "To plot (5, −1) from the origin, move 5 right and 1 ___.", "blanks": [["down"]], "explain": "A negative y-coordinate means move down." }
+  ]
+}

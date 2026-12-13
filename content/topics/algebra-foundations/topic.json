@@ -1,0 +1,171 @@
+{
+  "slug": "algebra-foundations",
+  "title": "Algebra Foundations",
+  "category": "math-data",
+  "emoji": "🧮",
+  "tier": "A",
+  "tagline": "Use letters for unknowns, solve equations, and graph lines with confidence.",
+  "description": "A from-scratch course in the algebra you actually use. You'll learn to read and simplify expressions, solve equations and inequalities step by step, turn word problems into math, graph straight lines, and solve two equations at once. Every idea comes with worked examples and plenty of practice.",
+  "estHours": 6,
+  "levels": ["beginner", "intermediate"],
+  "prerequisites": [
+    "Basic arithmetic (add, subtract, multiply, divide)",
+    "Comfort with simple fractions and decimals"
+  ],
+  "outcomes": [
+    "Simplify and evaluate algebraic expressions, including ones with negatives and brackets",
+    "Solve linear equations, including those with variables on both sides",
+    "Translate everyday word problems into equations and interpret the answers",
+    "Solve linear inequalities and show the solutions on a number line",
+    "Find the slope of a line and graph it from y = mx + b",
+    "Solve a system of two linear equations by substitution or elimination"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "The language of algebra",
+      "summary": "Variables and notation, negative numbers, and the order of operations you need to evaluate any expression.",
+      "lessons": [
+        { "id": "m1-l1", "title": "Letters that stand for numbers", "minutes": 5, "objectives": ["Explain what a variable is", "Read algebra notation such as 3x, x/2 and x²", "Tell an expression from an equation"], "authored": true },
+        { "id": "m1-l2", "title": "Working with negative numbers", "minutes": 7, "objectives": ["Add and subtract signed numbers", "Multiply and divide signed numbers"], "authored": true },
+        { "id": "m1-l3", "title": "Order of operations and evaluating expressions", "minutes": 7, "objectives": ["Apply the order of operations", "Evaluate an expression by substituting values"], "authored": true }
+      ],
+      "quiz": [
+        { "type": "mcq", "prompt": "What is the value of 10 − 2 × 3?", "options": ["24", "4", "16", "−4"], "answer": 1, "explain": "Multiply before subtracting: 2 × 3 = 6, then 10 − 6 = 4. Working left to right gives 8 × 3 = 24, which is the classic mistake.", "hint": "Which comes first: multiplication or subtraction?" },
+        { "type": "fill", "prompt": "−5 × (−4) = ___", "blanks": [["20", "+20"]], "explain": "Two negatives multiply to a positive: 5 × 4 = 20." },
+        { "type": "mcq", "prompt": "Evaluate 4 − x² when x = −3.", "options": ["13", "−5", "−2", "10"], "answer": 1, "explain": "(−3)² = 9, so 4 − 9 = −5. Putting −3 in parentheses before squaring keeps the sign straight.", "hint": "Substitute with parentheses: 4 − (−3)²." },
+        { "type": "multi", "prompt": "Which of these are equations (not just expressions)?", "options": ["2x + 7", "y = 3x", "5 = a − 1", "8(n − 2)", "x² + x"], "answers": [1, 2], "explain": "An equation has an equals sign stating two things are equal. The others are expressions: phrases with no claim of equality." }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Working with expressions",
+      "summary": "Combine like terms, expand and factor with the distributive property, and turn words into algebra.",
+      "lessons": [
+        { "id": "m2-l1", "title": "Combining like terms", "minutes": 6, "objectives": ["Identify like terms", "Simplify an expression by combining like terms"], "authored": true },
+        { "id": "m2-l2", "title": "The distributive property", "minutes": 7, "objectives": ["Expand brackets, including a negative in front", "Factor out a common factor"], "authored": true },
+        { "id": "m2-l3", "title": "Translating words into algebra", "minutes": 6, "objectives": ["Translate word phrases into expressions", "Get the order right in phrases like \"less than\""], "authored": true }
+      ],
+      "quiz": [
+        { "type": "mcq", "prompt": "Simplify 3a + 5b − a + 2b.", "options": ["2a + 7b", "9ab", "4a + 7b", "2a + 3b"], "answer": 0, "explain": "a-terms: 3a − a = 2a. b-terms: 5b + 2b = 7b. Unlike terms can't merge into 'ab'." },
+        { "type": "mcq", "prompt": "Expand −4(x − 3).", "options": ["−4x − 12", "−4x + 12", "−4x − 3", "4x − 12"], "answer": 1, "explain": "−4 × x = −4x and −4 × (−3) = +12.", "hint": "Multiply −4 by both terms, signs included." },
+        { "type": "fill", "prompt": "Factor fully: 12x + 18 = ___(2x + 3)", "blanks": [["6"]], "explain": "6 is the largest number dividing both 12 and 18: 6 × 2x = 12x and 6 × 3 = 18." },
+        { "type": "mcq", "prompt": "Which expression means \"8 less than three times a number n\"?", "options": ["8 − 3n", "3n − 8", "3(n − 8)", "3 − 8n"], "answer": 1, "explain": "Start with three times n, then take 8 away: 3n − 8. \"Less than\" reverses the order you read it in.", "hint": "What do you start with before taking 8 away?" }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Solving linear equations",
+      "summary": "Keep the balance, undo operations in reverse order, and use equations to answer real questions.",
+      "lessons": [
+        { "id": "m3-l1", "title": "Equations as balance scales", "minutes": 6, "objectives": ["Check whether a value is a solution", "Solve one-step equations with inverse operations"], "authored": true },
+        { "id": "m3-l2", "title": "Two-step equations", "minutes": 7, "objectives": ["Solve two-step equations by undoing operations in reverse order", "Check a solution by substituting it back"], "authored": true },
+        { "id": "m3-l3", "title": "Variables on both sides and brackets", "minutes": 8, "objectives": ["Solve equations with the variable on both sides", "Solve equations that contain brackets", "Recognize equations with no solution or infinitely many"], "authored": true },
+        { "id": "m3-l4", "title": "Word problems with equations", "minutes": 7, "objectives": ["Turn a word problem into an equation", "Solve it and state the answer in context"], "authored": true }
+      ],
+      "quiz": [
+        { "type": "fill", "prompt": "Solve 4x + 6 = 30. x = ___", "blanks": [["6", "x = 6", "x=6"]], "explain": "Subtract 6: 4x = 24. Divide by 4: x = 6. Check: 4(6) + 6 = 30 ✓." },
+        { "type": "mcq", "prompt": "Solve 2(x − 1) = x + 5.", "options": ["x = 7", "x = 6", "x = 3", "x = 4"], "answer": 0, "explain": "Expand: 2x − 2 = x + 5. Subtract x: x − 2 = 5. Add 2: x = 7. Check: 2(6) = 12 and 7 + 5 = 12 ✓.", "hint": "Expand the bracket first." },
+        { "type": "mcq", "prompt": "What happens when you solve 3x + 4 = 3x − 1?", "options": ["x = 0", "Every x works", "No value of x works", "x = 5"], "answer": 2, "explain": "Subtracting 3x leaves 4 = −1, which is never true, so there is no solution." },
+        { "type": "mcq", "prompt": "A plumber charges a $60 call-out fee plus $45 per hour. A bill is $240. Which equation finds the hours h?", "options": ["60h + 45 = 240", "45h + 60 = 240", "45 + 60 + h = 240", "105h = 240"], "answer": 1, "explain": "The hourly rate multiplies the hours; the fee is added once: 45h + 60 = 240, so h = 4.", "hint": "Which number gets multiplied by the hours?" }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Inequalities",
+      "summary": "Describe ranges of values with <, >, ≤ and ≥, and solve inequalities, including the one rule that's different from equations.",
+      "lessons": [
+        { "id": "m4-l1", "title": "Inequalities and number lines", "minutes": 5, "objectives": ["Read and write inequality symbols", "Show a solution set on a number line"], "authored": true },
+        { "id": "m4-l2", "title": "Solving inequalities", "minutes": 7, "objectives": ["Solve linear inequalities", "Flip the sign when multiplying or dividing by a negative"], "authored": true }
+      ],
+      "quiz": [
+        { "type": "mcq", "prompt": "Solve 3x − 4 < 11.", "options": ["x < 5", "x > 5", "x < 7/3", "x < 15"], "answer": 0, "explain": "Add 4: 3x < 15. Divide by positive 3, so the sign stays: x < 5." },
+        { "type": "mcq", "prompt": "Solve −5x ≥ 20.", "options": ["x ≥ −4", "x ≤ −4", "x ≥ 4", "x ≤ 4"], "answer": 1, "explain": "Dividing by −5 flips the sign: x ≤ −4. Check x = −5: −5 × −5 = 25 ≥ 20 ✓.", "hint": "You're dividing by a negative number." },
+        { "type": "mcq", "prompt": "On a number line, x > 2 is drawn with…", "options": ["A closed dot at 2, shaded right", "An open dot at 2, shaded right", "An open dot at 2, shaded left", "A closed dot at 2, shaded left"], "answer": 1, "explain": "Open dot because 2 itself isn't included; shaded right because the solutions are bigger than 2." },
+        { "type": "fill", "prompt": "A lift holds at most 800 kg. Write the weight limit w as an inequality: w ___ 800", "blanks": [["≤", "<="]], "explain": "\"At most\" means 800 is allowed but nothing above it: w ≤ 800." }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Graphs, functions and slope",
+      "summary": "Plot points, treat rules as functions, measure steepness with slope, and graph lines from y = mx + b.",
+      "lessons": [
+        { "id": "m5-l1", "title": "The coordinate plane", "minutes": 5, "objectives": ["Plot and read ordered pairs", "Name the quadrant a point lies in"], "authored": true },
+        { "id": "m5-l2", "title": "Functions: inputs, outputs and tables", "minutes": 7, "objectives": ["Describe a function as a rule giving one output per input", "Use function notation f(x)", "Build a table of values"], "authored": true },
+        { "id": "m5-l3", "title": "Slope: the rate of change", "minutes": 7, "objectives": ["Calculate slope from two points", "Interpret positive, negative, zero and undefined slope"], "authored": true },
+        { "id": "m5-l4", "title": "Slope-intercept form: y = mx + b", "minutes": 8, "objectives": ["Read the slope and y-intercept from y = mx + b", "Graph a line from its equation", "Write the equation of a line through two points"], "authored": true }
+      ],
+      "quiz": [
+        { "type": "mcq", "prompt": "In which quadrant is the point (−2, −7)?", "options": ["I", "II", "III", "IV"], "answer": 2, "explain": "Both coordinates negative: left and down, which is quadrant III." },
+        { "type": "fill", "prompt": "If f(x) = 3x − 4, then f(5) = ___", "blanks": [["11"]], "explain": "f(5) = 3(5) − 4 = 15 − 4 = 11." },
+        { "type": "mcq", "prompt": "What is the slope of the line through (−1, 4) and (3, −4)?", "options": ["−2", "2", "−1/2", "0"], "answer": 0, "explain": "(−4 − 4) / (3 − (−1)) = −8 / 4 = −2. The line falls as you move right.", "hint": "Rise over run: change in y divided by change in x." },
+        { "type": "mcq", "prompt": "Which line is steepest?", "options": ["y = 2x + 9", "y = −5x + 1", "y = 0.5x", "y = 4"], "answer": 1, "explain": "Steepness is the size of the slope, ignoring sign. |−5| = 5 beats 2, 0.5 and 0." }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Systems of equations",
+      "summary": "Find the values that satisfy two equations at once, by reasoning about graphs, substitution and elimination.",
+      "lessons": [
+        { "id": "m6-l1", "title": "What a system of equations is", "minutes": 6, "objectives": ["Check whether an ordered pair solves a system", "Explain a solution as the point where two lines cross", "Predict one, none or infinitely many solutions"], "authored": true },
+        { "id": "m6-l2", "title": "Solving by substitution", "minutes": 7, "objectives": ["Solve a system by substitution", "Spot when substitution is the easiest method"], "authored": true },
+        { "id": "m6-l3", "title": "Solving by elimination", "minutes": 8, "objectives": ["Solve a system by adding or subtracting equations", "Multiply an equation first to line up coefficients"], "authored": true }
+      ],
+      "quiz": [
+        { "type": "mcq", "prompt": "Solve y = x + 2 and 2x + y = 11.", "options": ["(3, 5)", "(5, 3)", "(4, 6)", "(3, 4)"], "answer": 0, "explain": "Substitute: 2x + (x + 2) = 11, so 3x = 9 and x = 3. Then y = 3 + 2 = 5. Check: 6 + 5 = 11 ✓.", "hint": "y is already isolated in the first equation." },
+        { "type": "mcq", "prompt": "Solve x + y = 12 and x − y = 2.", "options": ["(5, 7)", "(7, 5)", "(10, 2)", "(6, 6)"], "answer": 1, "explain": "Add the equations: 2x = 14, so x = 7. Then 7 + y = 12, so y = 5." },
+        { "type": "mcq", "prompt": "How many solutions does the system y = −3x + 2 and y = −3x + 8 have?", "options": ["Exactly one", "None", "Infinitely many", "Two"], "answer": 1, "explain": "Same slope, different y-intercepts: the lines are parallel and never meet." },
+        { "type": "fill", "prompt": "3 notebooks and 2 pens cost $13; 1 notebook and 2 pens cost $7. A notebook costs $___.", "blanks": [["3", "3.00", "$3"]], "explain": "Subtract the second equation from the first: 2n = 6, so n = 3. Then 3 + 2p = 7 gives p = 2.", "hint": "Both equations contain 2 pens, so subtracting cancels them." }
+      ]
+    }
+  ],
+  "placement": [
+    { "id": "p1", "module": "m1", "difficulty": 1, "type": "mcq", "prompt": "What is the value of 3x + 2 when x = 4?", "options": ["14", "36", "20", "9"], "answer": 0, "explain": "3x means 3 × x: 3 × 4 + 2 = 12 + 2 = 14.", "hint": "3x means 3 times x." },
+    { "id": "p2", "module": "m1", "difficulty": 2, "type": "mcq", "prompt": "What is 2 + 3 × 4²?", "options": ["50", "146", "196", "400"], "answer": 0, "explain": "Exponent first (4² = 16), then multiply (3 × 16 = 48), then add: 2 + 48 = 50." },
+    { "id": "p3", "module": "m1", "difficulty": 2, "type": "mcq", "prompt": "What is −7 − (−3)?", "options": ["−10", "−4", "4", "10"], "answer": 1, "explain": "Subtracting a negative is adding a positive: −7 + 3 = −4.", "hint": "Rewrite \"minus a negative\" as \"plus\"." },
+    { "id": "p4", "module": "m2", "difficulty": 1, "type": "mcq", "prompt": "Simplify 4x + 3 + 2x − 5.", "options": ["6x − 2", "4x", "6x + 8", "2x − 2"], "answer": 0, "explain": "x-terms: 4x + 2x = 6x. Constants: 3 − 5 = −2. Result: 6x − 2." },
+    { "id": "p5", "module": "m2", "difficulty": 2, "type": "mcq", "prompt": "Expand −3(2x − 5).", "options": ["−6x + 15", "−6x − 15", "−6x − 5", "6x + 15"], "answer": 0, "explain": "−3 × 2x = −6x and −3 × (−5) = +15.", "hint": "The −3 multiplies both terms, including the −5." },
+    { "id": "p6", "module": "m2", "difficulty": 3, "type": "mcq", "prompt": "Which expression means \"five less than twice a number n\"?", "options": ["5 − 2n", "2n − 5", "2(n − 5)", "2n + 5"], "answer": 1, "explain": "Start with twice n (2n), then take 5 away: 2n − 5. \"Less than\" flips the reading order." },
+    { "id": "p7", "module": "m3", "difficulty": 1, "type": "mcq", "prompt": "Solve x + 9 = 20.", "options": ["x = 11", "x = 29", "x = −11", "x = 180"], "answer": 0, "explain": "Subtract 9 from both sides: x = 11." },
+    { "id": "p8", "module": "m3", "difficulty": 2, "type": "mcq", "prompt": "Solve 3x − 7 = 14.", "options": ["x = 7", "x = 21", "x = 7/3", "x = 3"], "answer": 0, "explain": "Add 7: 3x = 21. Divide by 3: x = 7. Check: 21 − 7 = 14 ✓.", "hint": "Undo the − 7 first, then the × 3." },
+    { "id": "p9", "module": "m3", "difficulty": 3, "type": "mcq", "prompt": "Solve 5x + 4 = 2x − 11.", "options": ["x = −5", "x = 5", "x = −1", "x = −15"], "answer": 0, "explain": "Subtract 2x: 3x + 4 = −11. Subtract 4: 3x = −15. Divide: x = −5. Check: −25 + 4 = −21 and −10 − 11 = −21 ✓." },
+    { "id": "p10", "module": "m4", "difficulty": 1, "type": "mcq", "prompt": "Which number is a solution of x + 2 ≤ 5?", "options": ["4", "3.5", "3", "7"], "answer": 2, "explain": "x + 2 ≤ 5 means x ≤ 3. Of the options, only 3 fits; 3 + 2 = 5 is allowed because of the \"or equal\" part." },
+    { "id": "p11", "module": "m4", "difficulty": 2, "type": "mcq", "prompt": "Solve −2x > 8.", "options": ["x > −4", "x < −4", "x > 4", "x < 4"], "answer": 1, "explain": "Dividing both sides by −2 reverses the inequality: x < −4. Check x = −5: −2 × −5 = 10 > 8 ✓.", "hint": "What happens to an inequality when you divide by a negative?" },
+    { "id": "p12", "module": "m5", "difficulty": 1, "type": "mcq", "prompt": "What are the slope and y-intercept of y = −2x + 5?", "options": ["Slope −2, y-intercept 5", "Slope 5, y-intercept −2", "Slope 2, y-intercept 5", "Slope −2, y-intercept −5"], "answer": 0, "explain": "In y = mx + b, m is the slope and b is the y-intercept: m = −2, b = 5." },
+    { "id": "p13", "module": "m5", "difficulty": 2, "type": "mcq", "prompt": "What is the slope of the line through (1, 2) and (3, 8)?", "options": ["3", "1/3", "6", "5"], "answer": 0, "explain": "Rise over run: (8 − 2) / (3 − 1) = 6 / 2 = 3.", "hint": "Change in y divided by change in x." },
+    { "id": "p14", "module": "m5", "difficulty": 3, "type": "mcq", "prompt": "Which is the equation of the line through (2, 1) and (4, 7)?", "options": ["y = 3x − 5", "y = 3x + 1", "y = 2x − 3", "y = 3x − 2"], "answer": 0, "explain": "Slope = (7 − 1)/(4 − 2) = 3. Then 1 = 3(2) + b gives b = −5. Check (4, 7): 12 − 5 = 7 ✓." },
+    { "id": "p15", "module": "m6", "difficulty": 1, "type": "mcq", "prompt": "Is (2, 3) a solution of the system x + y = 5 and 2x − y = 1?", "options": ["Yes, it satisfies both", "No, it only satisfies the first", "No, it only satisfies the second", "No, it satisfies neither"], "answer": 0, "explain": "2 + 3 = 5 ✓ and 2(2) − 3 = 1 ✓. A solution must work in both equations, and this one does." },
+    { "id": "p16", "module": "m6", "difficulty": 2, "type": "mcq", "prompt": "Solve x + y = 10 and x − y = 4.", "options": ["(7, 3)", "(3, 7)", "(6, 4)", "(5, 5)"], "answer": 0, "explain": "Add the equations: 2x = 14, so x = 7 and y = 3. Check: 7 − 3 = 4 ✓.", "hint": "Adding the two equations cancels y." },
+    { "id": "p17", "module": "m6", "difficulty": 3, "type": "mcq", "prompt": "How many solutions does the system y = 2x + 1 and y = 2x − 3 have?", "options": ["None", "Exactly one", "Two", "Infinitely many"], "answer": 0, "explain": "Same slope, different intercepts: parallel lines never cross, so no pair (x, y) satisfies both." }
+  ],
+  "glossary": [
+    { "term": "Variable", "definition": "A letter, such as x, that stands for a number that is unknown or can change." },
+    { "term": "Constant", "definition": "A term with no variable, whose value never changes, such as the 7 in 2x + 7." },
+    { "term": "Coefficient", "definition": "The number multiplying a variable, such as the 3 in 3x." },
+    { "term": "Term", "definition": "One piece of an expression, separated from the others by + or − signs, together with its sign." },
+    { "term": "Expression", "definition": "A combination of numbers, variables and operations with no equals sign, such as 4n − 1." },
+    { "term": "Equation", "definition": "A statement that two expressions are equal, such as 2x + 1 = 9." },
+    { "term": "Absolute value", "definition": "A number's distance from zero, ignoring its sign: |−6| = 6." },
+    { "term": "Order of operations", "definition": "The agreed order for calculating: brackets, exponents, multiplication and division, then addition and subtraction." },
+    { "term": "Evaluate", "definition": "Find the value of an expression by substituting numbers for its variables." },
+    { "term": "Like terms", "definition": "Terms with exactly the same variable part, such as 5x and −2x, which can be combined." },
+    { "term": "Distributive property", "definition": "a(b + c) = ab + ac: a number outside brackets multiplies every term inside." },
+    { "term": "Factoring", "definition": "Rewriting an expression as a product, such as 6x + 9 = 3(2x + 3); the reverse of expanding." },
+    { "term": "Solution", "definition": "A value (or pair of values) that makes an equation, inequality or system true." },
+    { "term": "Inverse operation", "definition": "The operation that undoes another: subtraction undoes addition, division undoes multiplication." },
+    { "term": "Inequality", "definition": "A statement using <, >, ≤ or ≥ to compare two expressions." },
+    { "term": "Solution set", "definition": "All the values that make an inequality true, often shown as a shaded part of a number line." },
+    { "term": "Coordinate plane", "definition": "A grid formed by a horizontal x-axis and a vertical y-axis, used to locate points." },
+    { "term": "Ordered pair", "definition": "A point written (x, y): x is how far across, y is how far up or down." },
+    { "term": "Origin", "definition": "The point (0, 0) where the x-axis and y-axis cross." },
+    { "term": "Quadrant", "definition": "One of the four regions the axes split the plane into, numbered I to IV counterclockwise from the top right." },
+    { "term": "Function", "definition": "A rule that gives exactly one output for each input, written like f(x) = 2x + 3." },
+    { "term": "Slope", "definition": "The steepness of a line: rise over run, or change in y divided by change in x." },
+    { "term": "y-intercept", "definition": "The y-value where a line crosses the y-axis, i.e. the value of y when x = 0." },
+    { "term": "Slope-intercept form", "definition": "The equation y = mx + b, where m is the slope and b is the y-intercept." },
+    { "term": "Linear equation", "definition": "An equation whose variables are only to the first power; in two variables its graph is a straight line." },
+    { "term": "System of equations", "definition": "Two or more equations that must be true at the same time." },
+    { "term": "Substitution method", "definition": "Solving a system by isolating one variable and replacing it in the other equation." },
+    { "term": "Elimination method", "definition": "Solving a system by adding or subtracting equations so that one variable cancels out." }
+  ]
+}

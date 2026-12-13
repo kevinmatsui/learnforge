@@ -1,0 +1,99 @@
+{
+  "id": "m4-l4",
+  "title": "Network attacks: eavesdropping, interception and denial of service",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "On a network, data passes through devices you don't control: the café's Wi-Fi router, your internet provider, routers across the world. That creates two classic risks:\n\n- **Eavesdropping** — someone on the path reads unencrypted traffic.\n- **Man-in-the-middle (MITM)** — someone on the path secretly relays, reads or *alters* traffic while each side thinks it's talking directly to the other.\n\nA common setup is an **evil twin**: a fake hotspot named \"Airport_Free_WiFi\" that victims join, putting the attacker in the middle of everything they send."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n    U[\"Your laptop\"] -->|thinks it is talking to the site| M[\"Attacker's fake hotspot\"]\n    M -->|relays and can read or change traffic| S[\"Real website\"]\n    S --> M\n    M --> U",
+      "caption": "A man-in-the-middle sits on the path and relays traffic in both directions. Without encryption and certificate checks, neither side can tell."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You're on an evil-twin hotspot and log into your email over HTTPS. The browser shows no warnings. What can the attacker most likely see?",
+      "options": [
+        "Your email password and messages",
+        "Roughly which sites you connect to, but not the encrypted contents",
+        "Nothing at all — not even that you're online",
+        "Everything, because Wi-Fi breaks HTTPS"
+      ],
+      "answer": 1,
+      "feedback": [
+        "TLS encrypts the login and messages end to end with the real server.",
+        "Right. The connection's contents are protected; metadata such as which servers you contact can still leak.",
+        "They're relaying your traffic, so they can see that it exists and where it goes.",
+        "HTTPS was designed precisely for untrusted networks like this one — as long as certificate checks pass."
+      ],
+      "explain": "This is why the certificate warning from module 2 matters: it's the alarm that fires if the attacker tries to impersonate the site itself.",
+      "hint": "Recall what TLS protects and what the browser's certificate check prevents."
+    },
+    {
+      "type": "text",
+      "md": "**Denial of service (DoS)** attacks **availability**: overwhelm a service so real users can't get through. A **distributed** DoS (**DDoS**) uses a **botnet** — thousands of hijacked devices, often poorly secured cameras and home routers — all sending traffic at once.\n\nDefenses don't try to out-muscle every attack alone. Organizations use **DDoS protection services and CDNs** that absorb and filter traffic across huge networks, plus **rate limiting** and the ability to scale up."
+    },
+    {
+      "type": "slider",
+      "prompt": "A botnet of hijacked home devices each sends 2 Mbps of junk traffic. Drag the botnet size to see the total flood in gigabits per second. A small business connection might handle 1 Gbps.",
+      "var": { "name": "devices", "min": 500, "max": 100000, "step": 500, "initial": 500 },
+      "expr": "devices * 2 / 1000",
+      "outputLabel": "Total attack traffic",
+      "unit": "Gbps"
+    },
+    {
+      "type": "match",
+      "prompt": "Match each network attack to the defense that most directly blunts it.",
+      "pairs": [
+        ["Eavesdropping on unencrypted traffic", "Encrypting traffic with TLS"],
+        ["Impersonating a website in a MITM attack", "Strict certificate validation (and HSTS)"],
+        ["Large-scale DDoS flood", "Upstream DDoS protection or a CDN"],
+        ["One client hammering a login page with requests", "Rate limiting"]
+      ],
+      "explain": "HSTS tells browsers to always use HTTPS for a site, so an attacker can't quietly downgrade you to an unencrypted connection."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Your own devices can become someone else's botnet. Change default passwords on cameras and routers, keep their firmware updated, and don't expose admin panels to the internet. That's attack-surface reduction from module 1, applied at home."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Eavesdropping reads traffic; man-in-the-middle can also alter it.",
+        "TLS plus valid certificate checks protect content even on hostile Wi-Fi.",
+        "DoS and DDoS attack availability; botnets supply the traffic.",
+        "Defenses: TLS, HSTS, DDoS protection/CDNs, rate limiting, and securing your own devices."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which CIA property does a DDoS attack primarily target?",
+      "options": ["Confidentiality", "Integrity", "Availability"],
+      "answer": 2,
+      "explain": "The goal is to make a service unusable for legitimate users."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is a botnet?",
+      "options": [
+        "A network of compromised devices controlled together by an attacker",
+        "A firewall that blocks bots",
+        "A type of encryption",
+        "A search engine's web crawler"
+      ],
+      "answer": 0,
+      "explain": "Botnets are built from infected or poorly secured devices and rented out for DDoS and spam.",
+      "hint": "Think about where all that DDoS traffic comes from."
+    },
+    {
+      "type": "fill",
+      "prompt": "An attack where someone secretly relays and possibly alters traffic between two parties is called man-in-the-___.",
+      "blanks": [["middle"]],
+      "explain": "Man-in-the-middle (sometimes 'on-path') attacks put the attacker between the two endpoints."
+    }
+  ]
+}

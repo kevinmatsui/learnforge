@@ -1,0 +1,93 @@
+{
+  "id": "m2-l2",
+  "title": "Symmetric and public-key encryption",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Symmetric encryption** uses one secret key to lock and unlock. Think of a shared house key: anyone holding a copy can open the door.\n\nThe standard today is **AES**. It's extremely fast — your phone encrypts its whole storage with it without you noticing.\n\nIts weakness is the **key-sharing problem**: before you can talk securely with a website you've never visited, you both need the same secret key. Sending that key over the internet in the clear would let any eavesdropper copy it."
+    },
+    {
+      "type": "text",
+      "md": "A key's strength comes from how many possible keys exist. Each extra bit **doubles** that number. A 128-bit key has 2¹²⁸ possibilities — about 340 undecillion.\n\nHistory shows why size matters: the old DES cipher used 56-bit keys, and in 1998 a purpose-built machine found a DES key by brute force in under three days. Modern AES keys are 128 or 256 bits."
+    },
+    {
+      "type": "slider",
+      "prompt": "Imagine an attacker who can test one trillion keys per second. Drag the key length to see how many years it would take to try every possible key.",
+      "var": { "name": "bits", "min": 56, "max": 128, "step": 8, "initial": 56 },
+      "expr": "2^bits / 1000000000000 / 31536000",
+      "outputLabel": "Years to try every key",
+      "unit": "years"
+    },
+    {
+      "type": "text",
+      "md": "**Public-key (asymmetric) encryption** solves the sharing problem with a **key pair**:\n\n- The **public key** can be handed to anyone. It *locks*.\n- The **private key** never leaves its owner. It's the only thing that *unlocks*.\n\nPicture a mailbox with a slot: anyone can drop a letter in (public key), but only the owner has the key to open the box (private key). Common systems are **RSA** and **elliptic-curve** cryptography. The catch: it's far slower than AES."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Priya wants to send Marco a file only he can read, using public-key encryption. What should she encrypt it with?",
+      "options": ["Priya's private key", "Priya's public key", "Marco's public key", "Marco's private key"],
+      "answer": 2,
+      "feedback": [
+        "Anything locked with Priya's private key can be unlocked with her public key — which everyone has.",
+        "Then only Priya could decrypt it, not Marco.",
+        "Right. Only Marco's private key can open it, and only Marco has that.",
+        "Priya doesn't have Marco's private key — and nobody but Marco ever should."
+      ],
+      "explain": "To send a secret to someone, lock it with *their* public key.",
+      "hint": "Whose private key should be the only one able to unlock it?"
+    },
+    {
+      "type": "diagram",
+      "mermaid": "sequenceDiagram\n    participant B as Your browser\n    participant S as Website\n    B->>S: Hello, here are the ciphers I support\n    S->>B: Certificate with public key\n    B->>S: Key exchange using public-key crypto\n    Note over B,S: Both now share a fresh symmetric session key\n    B->>S: Page requests encrypted with AES\n    S->>B: Responses encrypted with AES",
+      "caption": "Hybrid encryption in a web connection: slow public-key crypto agrees a key once, then fast symmetric encryption carries the data."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps of hybrid encryption in order.",
+      "items": [
+        "Browser receives the server's public key",
+        "Both sides use public-key techniques to agree a fresh secret session key",
+        "All page data is encrypted with fast symmetric encryption using that session key",
+        "The session key is thrown away when the connection closes"
+      ],
+      "explain": "Public-key crypto solves key sharing; symmetric crypto does the heavy lifting. Fresh session keys mean a leaked key exposes only one session."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Symmetric: one shared key, very fast (AES), but the key must be shared safely.",
+        "Each extra key bit doubles the work for a brute-force attacker; 128 bits is out of reach.",
+        "Asymmetric: public key locks, private key unlocks; solves key sharing but is slow.",
+        "Real systems are hybrid: public-key to agree a session key, symmetric for the data."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What is the main problem public-key encryption solves?",
+      "options": [
+        "Encrypting large files quickly",
+        "Agreeing a secret with someone you've never met without an eavesdropper learning it",
+        "Making hashes reversible",
+        "Compressing data"
+      ],
+      "answer": 1,
+      "explain": "Public keys can be shared openly, so two strangers can set up a secret over a public network."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Going from a 64-bit key to a 65-bit key multiplies the number of possible keys by…",
+      "options": ["1.01", "2", "64", "65"],
+      "answer": 1,
+      "explain": "Every additional bit doubles the key space.",
+      "hint": "A bit has two possible values."
+    },
+    {
+      "type": "fill",
+      "prompt": "In public-key encryption, the ___ key must be kept secret by its owner.",
+      "blanks": [["private"]],
+      "explain": "The public key is shared; the private key never leaves its owner."
+    }
+  ]
+}

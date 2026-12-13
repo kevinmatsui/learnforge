@@ -1,0 +1,138 @@
+{
+  "id": "m7-l3",
+  "title": "Importing modules",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Python ships with a big **standard library**: ready-made code for math, randomness, dates, files and much more. It's organized into **modules**, and you load one with `import`:\n\n```python\nimport math\nprint(math.sqrt(16))   # 4.0\nprint(math.pi)         # 3.141592653589793\nprint(math.ceil(4.2))  # 5 — round up\nprint(math.floor(4.8)) # 4 — round down\n```\n\nAfter `import math`, everything in it is reached through the module name and a dot: `math.sqrt`, `math.pi`."
+    },
+    {
+      "type": "text",
+      "md": "Three ways to import, depending on what reads best:\n\n```python\nimport random                 # use as random.randint(1, 6)\nfrom random import randint    # use as randint(1, 6)\nimport statistics as st       # use as st.mean([1, 2, 3])\n```\n\nThe `from` form is handy when you use one or two names a lot; the plain `import` form makes it obvious where each name comes from. Put imports at the top of your file."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each call to what it does.",
+      "pairs": [
+        [
+          "math.sqrt(25)",
+          "Square root: 5.0"
+        ],
+        [
+          "math.ceil(2.1)",
+          "Rounds up: 3"
+        ],
+        [
+          "random.randint(1, 6)",
+          "A random whole number from 1 to 6, inclusive"
+        ],
+        [
+          "random.choice([\"rock\", \"paper\", \"scissors\"])",
+          "One random item from the list"
+        ]
+      ],
+      "explain": "Unlike range(), randint includes both ends, so randint(1, 6) can return 6."
+    },
+    {
+      "type": "example",
+      "problem": "Write a program that rolls two six-sided dice until it gets doubles, then reports how many rolls it took.",
+      "steps": [
+        "Import the module at the top: `import random`.",
+        "Set up a counter before the loop: `rolls = 0`.",
+        "Loop until doubles: `while True:` then roll `d1 = random.randint(1, 6)` and `d2 = random.randint(1, 6)`, and add 1 to rolls.",
+        "Inside the loop, stop when they match: `if d1 == d2: break`.",
+        "After the loop: `print(f\"Doubles after {rolls} rolls!\")`."
+      ],
+      "answer": "The number changes every run, because the dice are random. Doubles come up with probability 1/6 per roll, so over many runs it averages about 6 rolls."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Don't name your own file after a module you import. If you save your script as `random.py` in the same folder, then `import random` loads *your* file instead of Python's, and you'll get baffling errors like `AttributeError: module 'random' has no attribute 'randint'`. The fix is simply to rename your file."
+    },
+    {
+      "type": "mcq",
+      "prompt": "After `from math import sqrt`, which call works?",
+      "options": [
+        "sqrt(9)",
+        "math.sqrt(9)",
+        "math(9)",
+        "import.sqrt(9)"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right — from ... import brings the name sqrt in directly.",
+        "The name math itself wasn't imported, so this raises NameError.",
+        "A module isn't callable.",
+        "import is a keyword, not a module."
+      ],
+      "explain": "from module import name makes name available on its own; the module name isn't defined unless you also import it.",
+      "hint": "What name did the from-import create?"
+    },
+    {
+      "type": "multi",
+      "prompt": "Which values could `random.randint(1, 3)` return?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "1.5"
+      ],
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explain": "randint returns a whole number and includes both endpoints: 1, 2 or 3."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "The standard library is organized into modules you load with import.",
+        "import math → math.sqrt(); from math import sqrt → sqrt(); import x as y renames.",
+        "math has sqrt, pi, ceil, floor; random has randint (inclusive) and choice.",
+        "Never name your file after a module you import, like random.py."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "`import math` then `math.floor(7.9)` returns ___.",
+      "blanks": [
+        [
+          "7",
+          "seven"
+        ]
+      ],
+      "explain": "floor always rounds down to the whole number below.",
+      "hint": "floor means round down."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You saved your script as `random.py`, and now `import random` followed by `random.randint(1, 6)` raises `AttributeError: module 'random' has no attribute 'randint'`. Why?",
+      "options": [
+        "Python's random module was removed",
+        "Your file shadows the standard random module",
+        "randint needs float arguments",
+        "You must write from random import *"
+      ],
+      "answer": 1,
+      "explain": "Python looks in your script's folder first, so `import random` loads your random.py, which has no randint. Rename your file."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which line imports the random module under the short name `rnd`?",
+      "options": [
+        "import random as rnd",
+        "from random import rnd",
+        "import rnd from random",
+        "rnd = import random"
+      ],
+      "answer": 0,
+      "explain": "import module as alias gives the module a shorter name in your file.",
+      "hint": "The syntax is import module as alias."
+    }
+  ]
+}

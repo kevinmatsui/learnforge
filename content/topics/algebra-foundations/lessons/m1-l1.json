@@ -1,0 +1,155 @@
+{
+  "id": "m1-l1",
+  "title": "Letters that stand for numbers",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Algebra is arithmetic with a placeholder. Say your phone plan costs **$20 a month plus $0.10 per text**. Send 50 texts and you pay 20 + 0.10 × 50 = $25. Send 300 and you pay $50. The rule never changes; only the number of texts does.\n\nSo we give that changing number a name, say **t**, and write the rule once:\n\n**cost = 20 + 0.10t**\n\nA letter used this way is a **variable**: it stands for a number that is unknown or can vary. Any letter works. People pick ones that remind them of the meaning: t for texts, h for hours, p for price."
+    },
+    {
+      "type": "text",
+      "md": "Algebra has a few shorthand habits:\n\n- **3x** means 3 × x. We drop the × sign because it looks too much like the letter x.\n- **xy** means x × y.\n- **x/2** (or a fraction bar) means x ÷ 2.\n- **x²** means x × x.\n- **3(x + 1)** means 3 times the whole bracket.\n\nIn 7x − 2, the pieces separated by + or − are called **terms**: 7x and −2. The number stuck to a variable is its **coefficient** (7). A term with no variable is a **constant** (−2)."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each piece of notation to its meaning.",
+      "pairs": [
+        [
+          "4n",
+          "4 times n"
+        ],
+        [
+          "n/4",
+          "n divided by 4"
+        ],
+        [
+          "n + 4",
+          "4 more than n"
+        ],
+        [
+          "n²",
+          "n times n"
+        ],
+        [
+          "4 − n",
+          "n subtracted from 4"
+        ]
+      ],
+      "explain": "Writing a number right next to a letter always means multiply. A small raised 2 means multiply the number by itself."
+    },
+    {
+      "type": "mcq",
+      "prompt": "In the expression 7x − 2, what is the coefficient of x?",
+      "options": [
+        "7",
+        "x",
+        "−2",
+        "5"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right: 7 is the number multiplying x.",
+        "x is the variable itself; the coefficient is the number in front of it.",
+        "−2 is the constant term; it has no variable attached.",
+        "5 would come from doing 7 − 2, but 7x and −2 are separate terms."
+      ],
+      "explain": "The coefficient is the number multiplying the variable. In 7x, that's 7."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "**Expression vs equation.** An *expression* is a phrase: 20 + 0.10t. It has a value but makes no claim. An *equation* is a sentence with an equals sign: 20 + 0.10t = 35. It claims two things are equal, which lets you solve for t (here, 150 texts)."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these are equations?",
+      "options": [
+        "3x + 1 = 10",
+        "5y − 2",
+        "a = 4",
+        "2(x + 3)",
+        "10 = 2b"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Equations contain an equals sign. 5y − 2 and 2(x + 3) are expressions: they describe a value but don't claim it equals anything.",
+      "hint": "Look for the symbol that turns a phrase into a sentence."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Variable",
+          "back": "A letter standing for a number that is unknown or can change, like t for texts."
+        },
+        {
+          "front": "Coefficient",
+          "back": "The number multiplying a variable: the 7 in 7x."
+        },
+        {
+          "front": "Constant",
+          "back": "A term with no variable: the −2 in 7x − 2."
+        },
+        {
+          "front": "Term",
+          "back": "One piece of an expression, separated by + or −, carrying its sign."
+        },
+        {
+          "front": "Expression vs equation",
+          "back": "An expression (4n − 1) has no equals sign; an equation (4n − 1 = 11) does."
+        }
+      ]
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A variable is a letter standing in for a number that is unknown or can change.",
+        "3x means 3 × x, xy means x × y, x² means x × x.",
+        "Terms are separated by + and −; the coefficient is the number on a variable; a constant has no variable.",
+        "An expression has no equals sign; an equation does."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "How many terms are in 5x + 3y − 8?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "The terms are 5x, 3y and −8: three pieces separated by + and −.",
+      "hint": "Count the pieces separated by + or − signs."
+    },
+    {
+      "type": "fill",
+      "prompt": "In the expression 9 + 2k, the constant term is ___.",
+      "blanks": [
+        [
+          "9",
+          "+9",
+          "nine"
+        ]
+      ],
+      "explain": "9 has no variable attached, so it's the constant. 2 is the coefficient of k."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which means the same as 6m?",
+      "options": [
+        "6 + m",
+        "6 × m",
+        "A two-digit number starting with 6",
+        "m ÷ 6"
+      ],
+      "answer": 1,
+      "explain": "A number written next to a variable means multiplication: 6m = 6 × m."
+    }
+  ]
+}

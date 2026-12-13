@@ -1,0 +1,101 @@
+{
+  "id": "m2-l3",
+  "title": "Signatures, certificates and HTTPS",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Key pairs can also run in the other direction. A **digital signature** works like this:\n\n1. The signer hashes the document.\n2. They transform that hash with their **private** key — that's the signature.\n3. Anyone can check it with the signer's **public** key.\n\nIf the check passes, you know two things: the document **hasn't changed** since signing (integrity), and it was signed by **whoever holds that private key** (authenticity). Software updates on your phone are verified this way before they install."
+    },
+    {
+      "type": "mcq",
+      "prompt": "An attacker intercepts a signed software update and changes one byte of the program. What happens when your device checks the signature?",
+      "options": [
+        "It passes — the signature is still attached",
+        "It fails — the file's hash no longer matches what was signed",
+        "It passes if the attacker re-encrypts the file",
+        "The device can't tell"
+      ],
+      "answer": 1,
+      "explain": "The signature covers the original hash. Change the file and the hash changes; the attacker can't make a new valid signature without the vendor's private key.",
+      "hint": "What did the signer actually sign?"
+    },
+    {
+      "type": "text",
+      "md": "Signatures raise a new question: how do you know a public key really belongs to *yourbank.com* and not an impostor?\n\nA **certificate** answers that. It's a small file saying \"this public key belongs to yourbank.com\", **signed by a certificate authority (CA)**. Your browser and operating system ship with a list of trusted root CAs. If a certificate chains back to one of them, matches the domain, and hasn't expired or been revoked, the browser trusts it."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n    R[\"Root CA certificate (built into your browser)\"] -->|signs| I[\"Intermediate CA certificate\"]\n    I -->|signs| L[\"yourbank.com certificate (public key + domain)\"]\n    L -->|presented to| B[\"Your browser checks every signature up the chain\"]",
+      "caption": "A chain of trust: the browser accepts the site's key because each certificate is signed by the one above, ending at a root it already trusts."
+    },
+    {
+      "type": "example",
+      "problem": "You visit https://yourbank.com. Walk through what your browser checks before it shows the padlock.",
+      "steps": [
+        "The server sends its certificate plus any intermediate certificates.",
+        "The browser verifies each signature up the chain until it reaches a root CA in its trusted store.",
+        "It checks the certificate's domain name matches yourbank.com exactly.",
+        "It checks the certificate is within its validity dates and hasn't been revoked.",
+        "It confirms the server holds the matching private key, as part of setting up the encrypted session."
+      ],
+      "answer": "All checks pass → padlock, encrypted connection. Any check fails → a full-page warning. Never click through that warning on a banking or login page."
+    },
+    {
+      "type": "multi",
+      "prompt": "The padlock appears on `https://paypa1-secure-login.com`. Which of these are actually guaranteed?",
+      "options": [
+        "The connection to that server is encrypted",
+        "You are talking to the real PayPal",
+        "The server controls the domain paypa1-secure-login.com",
+        "The site won't steal your password",
+        "Nobody on the Wi-Fi can silently alter the page in transit"
+      ],
+      "answers": [0, 2, 4],
+      "explain": "HTTPS proves you have a private, tamper-proof line to *that domain*. Note the digit 1 in place of the letter l: phishing sites routinely get valid certificates for look-alike names.",
+      "hint": "The padlock vouches for the connection and the domain name — not for the people behind it."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "**The padlock means 'private line', not 'trustworthy business'.** Always read the domain itself. Today most phishing pages use HTTPS too."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A signature is made with a private key and checked with the public key.",
+        "A valid signature proves integrity and who signed.",
+        "Certificates bind a public key to a domain and are signed by trusted CAs.",
+        "Browsers verify the chain, the domain, the dates and revocation before showing the padlock.",
+        "HTTPS guarantees the connection, not the honesty of the site."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which key does a software vendor use to SIGN an update?",
+      "options": ["The vendor's private key", "The vendor's public key", "Your public key", "A shared symmetric key"],
+      "answer": 0,
+      "explain": "Only the vendor holds its private key, so only it can produce signatures that its public key verifies."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Your browser shows a certificate warning on your bank's login page while you're on café Wi-Fi. What's the safest reading?",
+      "options": [
+        "Certificates often glitch; click 'proceed anyway'",
+        "Something may be intercepting the connection; don't log in, and try again on a trusted network",
+        "The bank has been hacked, so change banks",
+        "Clear your cookies and continue"
+      ],
+      "answer": 1,
+      "explain": "A failed certificate check can mean an attacker is impersonating the site. Without a valid certificate, encryption gives no assurance about who's on the other end.",
+      "hint": "What would an attacker in the middle need to fake?"
+    },
+    {
+      "type": "fill",
+      "prompt": "An organization trusted to sign website certificates is called a certificate ___.",
+      "blanks": [["authority", "authority (CA)", "CA"]],
+      "explain": "Certificate authorities vouch that a public key belongs to a domain."
+    }
+  ]
+}

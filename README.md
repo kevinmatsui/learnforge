@@ -19,8 +19,9 @@ content: accuracy + pedagogy against `docs/CONTENT_RUBRIC.md`), then merges itse
 and quality. Rules: `docs/CONTENT_SCHEMA.md`. Check content any time with:
 
 ```bash
-node scripts/validate-content.mjs            # all topics
-node scripts/validate-content.mjs chess-fundamentals
+pnpm validate:content                        # all topics: Zod schema + scripts/validate-content.mjs
+pnpm validate:content chess-fundamentals
+node scripts/validate-content.mjs            # dependency-free subset, no install needed
 ```
 
 ## Owner controls
@@ -55,7 +56,7 @@ pnpm dev                     # http://localhost:3000
 | `pnpm lint` | ESLint (next core-web-vitals + typescript) |
 | `pnpm test` | Vitest unit tests (`**/*.test.ts(x)`; component tests opt into jsdom with `// @vitest-environment jsdom`) |
 | `pnpm e2e` | Playwright smoke tests in `e2e/` (builds, then serves on port 3100; first run: `pnpm exec playwright install chromium`) |
-| `pnpm validate:content` | Validates every topic in `content/` |
+| `pnpm validate:content [slug ...]` | Validates `content/` with the Zod schema (`lib/content/schema.ts`) and `scripts/validate-content.mjs` |
 | `pnpm screens <task-id> <route...>` | Light/dark x 375/1280 screenshots into `docs/screens/<task-id>/` (needs `pnpm start --port 3100` running) |
 
 Run everything CI runs:

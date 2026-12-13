@@ -1,0 +1,116 @@
+{
+  "id": "m5-l3",
+  "title": "Tuples and unpacking",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A **tuple** is an ordered collection written with parentheses:\n\n```python\npoint = (3, 4)\nrgb = (255, 128, 0)\npoint[0]      # 3 — indexing works\nlen(rgb)      # 3\n```\n\nThe difference from a list: tuples are **immutable**. `point[0] = 9` raises a TypeError, and there's no `append`. Use a tuple for a fixed bundle of values that belong together — a coordinate, a date, an RGB color — and a list for a collection that grows and changes."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each feature to the collection it describes.",
+      "pairs": [
+        [
+          "[\"eggs\", \"milk\"] with append()",
+          "List: changeable, can grow"
+        ],
+        [
+          "(52.52, 13.40)",
+          "Tuple: fixed bundle of values"
+        ],
+        [
+          "\"hello\"",
+          "String: immutable sequence of characters"
+        ]
+      ],
+      "explain": "Lists are mutable; tuples and strings are immutable. All three are ordered and support indexing."
+    },
+    {
+      "type": "text",
+      "md": "**Unpacking** assigns each item of a sequence to its own variable in one line:\n\n```python\npoint = (3, 4)\nx, y = point        # x is 3, y is 4\nname, age = [\"Ana\", 31]\n```\n\nThe number of names must match the number of items, or you get a ValueError.\n\nThis makes swapping two variables a one-liner — no temporary variable needed:\n\n```python\na, b = 1, 2\na, b = b, a        # a is 2, b is 1\n```"
+    },
+    {
+      "type": "example",
+      "problem": "A list of tuples stores race results: `results = [(\"Ana\", 51.2), (\"Ben\", 49.8), (\"Cy\", 53.0)]`. Print each runner's name and time.",
+      "steps": [
+        "Each item of the list is a tuple like (\"Ana\", 51.2).",
+        "Unpack it right in the for line: `for name, time in results:`",
+        "Inside, both names are ready to use: `print(f\"{name}: {time}s\")`.",
+        "First line printed: `Ana: 51.2s`."
+      ],
+      "answer": "```python\nfor name, time in results:\n    print(f\"{name}: {time}s\")\n```"
+    },
+    {
+      "type": "fill",
+      "prompt": "After `a, b = 5, 9` and then `a, b = b, a`, the value of a is ___.",
+      "blanks": [
+        [
+          "9",
+          "nine"
+        ]
+      ],
+      "explain": "The right side (b, a) is evaluated first as (9, 5), then unpacked into a and b.",
+      "hint": "The right side is worked out completely before anything is assigned."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "A one-item tuple needs a trailing comma: `(5,)`. Without it, `(5)` is just the number 5 in parentheses. Check with `type((5))` → int versus `type((5,))` → tuple."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Tuples are ordered and indexable like lists, but immutable.",
+        "Use tuples for fixed bundles (coordinates, dates), lists for changing collections.",
+        "Unpacking: x, y = (3, 4) assigns each item to its own name.",
+        "a, b = b, a swaps two variables.",
+        "A one-item tuple needs a trailing comma: (5,)."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "`date = (2026, 12, 13)` then `date[1] = 11`. What happens?",
+      "options": [
+        "date becomes (2026, 11, 13)",
+        "A TypeError, because tuples can't be changed",
+        "date becomes (11, 12, 13)",
+        "Nothing happens"
+      ],
+      "answer": 1,
+      "explain": "Tuples are immutable. Build a new tuple instead, e.g. date = (2026, 11, 13).",
+      "hint": "Is a tuple mutable?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "`x, y, z = (1, 2)`. What happens?",
+      "options": [
+        "z becomes None",
+        "A ValueError: not enough values to unpack",
+        "z becomes 0",
+        "x becomes (1, 2)"
+      ],
+      "answer": 1,
+      "explain": "Unpacking needs exactly one name per item. Three names, two items → ValueError.",
+      "hint": "Count names on the left and items on the right."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which are tuples?",
+      "options": [
+        "(1, 2)",
+        "(7)",
+        "(7,)",
+        "[1, 2]",
+        "()"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "(7) is just 7 in parentheses; [1, 2] is a list; () is the empty tuple."
+    }
+  ]
+}
