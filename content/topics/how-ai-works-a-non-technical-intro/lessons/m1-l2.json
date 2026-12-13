@@ -1,0 +1,119 @@
+{
+  "id": "m1-l2",
+  "title": "Rules vs. learning from examples",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Traditional software follows rules a person wrote down. A thermostat program might say: *if the room is below 19 °C, turn the heat on; if it's above 21 °C, turn it off.* Clear, exact, predictable.\n\nNow try writing rules to spot a cat in a photo. \"Pointy ears\"? So does a fox. \"Whiskers\"? Not visible from behind. \"Four legs\"? Dogs, chairs. Every rule breaks, and the exceptions never end.\n\nPeople recognize cats easily, yet can't explain *how* in rules. Tasks like that are where a different approach shines."
+    },
+    {
+      "type": "text",
+      "md": "**Machine learning** flips the process around.\n\n- **Traditional programming:** a person writes the rules → the computer applies them to data → answers come out.\n- **Machine learning:** a person supplies lots of examples *with the answers* → the computer works out the rules itself.\n\nShow a learning system 50,000 photos labeled \"cat\" or \"not cat\", and it gradually finds the patterns that separate them — patterns no one typed in. The result is called a **model**: a learned pattern-matcher you can then use on new photos."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  subgraph T[\"Traditional programming\"]\n    R1[\"Rules written by a person\"] --> P1[\"Program\"]\n    D1[\"Data\"] --> P1\n    P1 --> A1[\"Answers\"]\n  end\n  subgraph M[\"Machine learning\"]\n    D2[\"Example data\"] --> L[\"Learning process\"]\n    A2[\"Correct answers\"] --> L\n    L --> R2[\"Model: learned rules\"]\n  end",
+      "caption": "Traditional code turns rules into answers. Machine learning turns examples and answers into rules."
+    },
+    {
+      "type": "example",
+      "problem": "You're asked to build a spam filter. Compare the two approaches.",
+      "steps": [
+        "Rule approach: write rules like \"block any email containing FREE MONEY\".",
+        "Spammers adapt within days: \"FR3E M0NEY\", images of text, new phrasings. Your rule list grows endlessly and starts blocking real emails too.",
+        "Learning approach: collect 100,000 emails people have marked spam or not spam.",
+        "The system learns combinations of clues — sender history, odd links, wording — that tend to signal spam.",
+        "When spammers change tactics, retrain on fresh labeled emails instead of rewriting rules by hand."
+      ],
+      "answer": "Learning from examples wins for fuzzy, shifting patterns like spam. Hand-written rules still win when the logic is exact and stable."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which tasks are better suited to learning from examples than to hand-written rules?",
+      "options": [
+        "Calculating a 15% tip",
+        "Transcribing speech with different accents",
+        "Recognizing handwritten addresses on envelopes",
+        "Checking that a password has at least 8 characters",
+        "Recommending songs a listener will enjoy"
+      ],
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explain": "Handwriting, taste in music and accents are fuzzy patterns that people can't fully spell out. Password length and tip calculation are exact formulas — rules are simpler, cheaper and fully predictable there.",
+      "hint": "Could you write the complete rule on a sticky note?"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "There's a trade-off. Hand-written rules are easy to read and explain: you can point to the line that made a decision. Learned models are often harder to explain — the \"rules\" are spread across thousands or millions of numbers."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A city wants software to approve building permits only if a building is under 30 meters tall. Which approach fits best?",
+      "options": [
+        "Machine learning trained on past permits",
+        "A hand-written rule",
+        "Generative AI",
+        "Reinforcement learning"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Overkill — and a learned model might approve a 31 m building by mistake.",
+        "Right. The rule is exact, stable and needs to be explainable.",
+        "Nothing needs to be generated here; it's a yes/no check against a fixed limit.",
+        "There's no trial and error needed — the rule is already known."
+      ],
+      "explain": "When the rule is known and exact, write it down. Learning is for patterns you can't spell out."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Traditional programs follow rules people write; machine learning infers rules from labeled examples.",
+        "The result of machine learning is a model — a learned pattern-matcher.",
+        "Learning wins for fuzzy, changing patterns (spam, speech, images).",
+        "Rules win when the logic is exact, stable and must be easy to explain."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What does a machine learning system need that a traditional rule-based program doesn't?",
+      "options": [
+        "Electricity",
+        "A programmer who knows the rules in advance",
+        "Many examples paired with the correct answers",
+        "An internet connection"
+      ],
+      "answer": 2,
+      "explain": "Learning systems infer rules from examples, so they need lots of labeled data. Rule-based programs need someone who already knows the rules.",
+      "hint": "Where do the rules come from in each approach?"
+    },
+    {
+      "type": "fill",
+      "prompt": "The learned pattern-matcher produced by machine learning is called a ___.",
+      "blanks": [
+        [
+          "model",
+          "trained model"
+        ]
+      ],
+      "explain": "You train a model, then use it on new inputs."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why did the hand-written spam rules in the example keep failing?",
+      "options": [
+        "Spammers kept changing their wording faster than rules could be written",
+        "Computers can't read text",
+        "Rules are always slower than machine learning",
+        "Spam has no patterns"
+      ],
+      "answer": 0,
+      "explain": "Fixed rules can't keep up with patterns that shift. Retraining on new examples can."
+    }
+  ]
+}

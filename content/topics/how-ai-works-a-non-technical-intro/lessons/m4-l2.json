@@ -1,0 +1,100 @@
+{
+  "id": "m4-l2",
+  "title": "Layers: from pixels to ideas",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "One neuron can only weigh a few clues. A **neural network** arranges many neurons in **layers**, where each layer's outputs become the next layer's inputs.\n\n- The **input layer** receives raw data — for a photo, the brightness of each pixel.\n- **Hidden layers** in the middle transform that data step by step.\n- The **output layer** gives the answer — for example, a confidence score for \"cat\", \"dog\" and \"neither\".\n\n**Deep learning** simply means using networks with many hidden layers — often dozens, sometimes hundreds. \"Deep\" describes the stack, not any deep understanding."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  I[\"Input layer: pixel brightness values\"] --> H1[\"Hidden layer 1: edges and color blobs\"]\n  H1 --> H2[\"Hidden layer 2: textures and simple shapes\"]\n  H2 --> H3[\"Hidden layer 3: parts like ears, eyes, whiskers\"]\n  H3 --> O[\"Output layer: cat 94%, dog 5%, neither 1%\"]",
+      "caption": "In an image network, each layer builds on the one before: simple features early, whole objects at the end."
+    },
+    {
+      "type": "text",
+      "md": "Here's the remarkable part: nobody tells layer 1 to look for edges or layer 3 to look for ears. Researchers who peek inside trained image networks find that these feature detectors **emerge on their own**, because they help reduce the loss.\n\nEach layer builds on the last. Edges combine into corners and curves; curves combine into eyes and wheels; parts combine into faces and cars. That's why depth matters: more layers allow more steps of combining simple patterns into complex ones."
+    },
+    {
+      "type": "order",
+      "prompt": "Order what an image network's layers typically detect, from first to last.",
+      "items": [
+        "Raw pixel brightness",
+        "Edges and color blobs",
+        "Textures and simple shapes",
+        "Object parts like eyes or wheels",
+        "Whole objects like a cat or a car"
+      ],
+      "explain": "Simple, local patterns first; complex, whole-object patterns last."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Deep networks are often called **black boxes**. A big network might have millions of neurons, and while researchers can sometimes find what individual parts respond to, explaining exactly *why* it made a particular decision is usually hard. That matters when the decision is a loan, a diagnosis or a parole recommendation."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements about deep neural networks are true?",
+      "options": [
+        "Programmers hand-design what each hidden layer detects",
+        "Later layers combine simpler patterns from earlier layers",
+        "Each layer's outputs feed the next layer as inputs",
+        "A deeper network always understands its task like a person does",
+        "'Deep' refers to having many layers"
+      ],
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explain": "Features emerge from training rather than being hand-designed, and depth gives more steps of combination — not human-style understanding.",
+      "hint": "Two of the false ones credit the network with too much — or the programmers with too much."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A neural network stacks neurons in layers: input, hidden, output.",
+        "Deep learning = many hidden layers.",
+        "Layers build complex patterns from simpler ones, and those patterns emerge from training.",
+        "Deep networks can be hard to explain — the 'black box' problem."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What does a hidden layer receive as its input?",
+      "options": [
+        "The final answer",
+        "Instructions from the programmer",
+        "The outputs of the layer before it",
+        "The test set"
+      ],
+      "answer": 2,
+      "explain": "Information flows layer to layer: each layer transforms what the previous one produced."
+    },
+    {
+      "type": "fill",
+      "prompt": "Machine learning that uses neural networks with many layers is called ___ learning.",
+      "blanks": [
+        [
+          "deep"
+        ]
+      ],
+      "explain": "Deep learning — named for the depth of the layer stack.",
+      "hint": "The opposite of shallow."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why are deep networks sometimes called 'black boxes'?",
+      "options": [
+        "It's hard to explain exactly why they produce a particular answer",
+        "They are physically black",
+        "They can't be trained",
+        "They hide their outputs"
+      ],
+      "answer": 0,
+      "explain": "Their decisions are spread across huge numbers of weights, so a simple human-readable reason is rarely available."
+    }
+  ]
+}
