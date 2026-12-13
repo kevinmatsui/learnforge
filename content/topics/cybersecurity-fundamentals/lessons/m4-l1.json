@@ -1,0 +1,101 @@
+{
+  "id": "m4-l1",
+  "title": "Social engineering and phishing",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Social engineering** attacks people instead of technology. It works because it exploits normal, helpful human instincts: trusting authority, wanting to fix problems fast, fearing trouble.\n\n**Phishing** is its most common form: a message that looks legitimate and pushes you to click a link, open an attachment, hand over a password, or send money. It's how a large share of breaches begin, because one convincing email is cheaper than finding a software flaw."
+    },
+    {
+      "type": "multi",
+      "prompt": "From: \"Microsoft 365 Team\" <alerts@m1crosoft-support.co>. Subject: ACTION REQUIRED: Unusual sign-in. Body: \"Your account will be suspended in 2 hours. Verify your identity here.\" Which red flags are present?",
+      "options": [
+        "The sender's domain isn't Microsoft's real domain",
+        "An artificial deadline creating urgency",
+        "A threat of losing access",
+        "A request to sign in through a link in the email",
+        "The email mentions Microsoft 365, which your company uses"
+      ],
+      "answers": [0, 1, 2, 3],
+      "explain": "Look-alike domain, urgency, fear and a credential-collecting link are the classic pattern. Naming a product you really use is just good targeting — it makes the lure more believable, not more legitimate.",
+      "hint": "Ask what each detail is trying to make you feel or do."
+    },
+    {
+      "type": "text",
+      "md": "Phishing comes in several flavors, and the same tricks work offline too:\n\n- **Spear phishing** — tailored to one person using details from LinkedIn or past leaks.\n- **Whaling** — spear phishing aimed at executives.\n- **Business email compromise (BEC)** — impersonating a boss or supplier to redirect a payment. No malware needed.\n- **Smishing / vishing** — phishing by SMS / by voice call.\n- **Pretexting** — inventing a believable story (\"I'm from the IT help desk…\") to get information.\n- **Tailgating** — following an employee through a secure door."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each scenario to the technique.",
+      "pairs": [
+        ["A text says your parcel is held and asks for a small fee via a link", "Smishing"],
+        ["An email 'from the CEO' asks finance to urgently wire $48,000 to a new supplier", "Business email compromise"],
+        ["A caller claims to be from IT and asks you to read out an MFA code", "Vishing"],
+        ["Someone carrying boxes asks you to hold the badge-controlled door", "Tailgating"]
+      ],
+      "explain": "Different channels, same recipe: a believable pretext plus pressure to act before thinking."
+    },
+    {
+      "type": "example",
+      "problem": "You work in accounts. An email from a long-time supplier says: \"We've changed banks — please send this month's $23,500 payment to the new account below.\" How do you handle it safely?",
+      "steps": [
+        "Don't reply to the email and don't use any phone number in it — if the supplier's mailbox is compromised, the attacker is the one answering.",
+        "Look up the supplier's phone number from your own records (an old invoice or your contract) and call them.",
+        "Ask your known contact to confirm the change verbally and in detail.",
+        "Follow your company's change process: a second person approves any change to payment details.",
+        "If the supplier didn't send it, report the email to your security team so they can warn others and check for compromise."
+      ],
+      "answer": "Verify payment changes out-of-band using contact details you already had. This one habit defeats most business email compromise."
+    },
+    {
+      "type": "slider",
+      "prompt": "Suppose each employee has a 3% chance of clicking a well-crafted phishing email. Drag the number of employees who receive it and see the chance that at least one person clicks.",
+      "var": { "name": "people", "min": 1, "max": 150, "step": 1, "initial": 10 },
+      "expr": "round((1 - 0.97^people) * 100)",
+      "outputLabel": "Chance at least one person clicks",
+      "unit": "%"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "With 50 recipients it's already about 78%. Someone **will** eventually click, so don't build your defenses on nobody ever making a mistake. Pair training with email filtering, phishing-resistant MFA, least privilege and a **blame-free way to report** mistakes fast — a click reported in two minutes is a minor event; one hidden for two weeks can become a breach."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Social engineering exploits trust, urgency and fear rather than software bugs.",
+        "Red flags: look-alike senders, deadlines, threats, unexpected links or payment changes.",
+        "Verify unusual requests through a channel you already trust.",
+        "Assume someone will click; layer technical controls and encourage fast, blame-free reporting."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Your 'CEO' texts asking you to buy $500 of gift cards for a client and send the codes, urgently and confidentially. Best response?",
+      "options": [
+        "Buy them — it's the CEO",
+        "Reply to the text asking if it's really them",
+        "Verify through a known channel, such as calling the CEO's number from the company directory",
+        "Buy half to be safe"
+      ],
+      "answer": 2,
+      "explain": "Gift-card requests with urgency and secrecy are a classic scam. Replying to the same number reaches the scammer.",
+      "hint": "Who would answer if you replied to that same text?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "A phishing email targeted at one specific finance manager, mentioning her real colleagues and projects, is called…",
+      "options": ["Spear phishing", "Smishing", "Tailgating", "A worm"],
+      "answer": 0,
+      "explain": "Spear phishing is personalized to a specific target."
+    },
+    {
+      "type": "fill",
+      "prompt": "Phishing carried out over voice phone calls is called ___.",
+      "blanks": [["vishing"]],
+      "explain": "Voice + phishing = vishing. SMS phishing is smishing."
+    }
+  ]
+}

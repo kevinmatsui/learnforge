@@ -1,0 +1,100 @@
+{
+  "id": "m4-l3",
+  "title": "Web application attacks",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Most serious web flaws share one root cause: **data gets treated as code**.\n\nA web app constantly mixes trusted instructions it wrote (a database query, an HTML page) with untrusted text from users (a search term, a comment). If the app glues them together carelessly, specially crafted input can stop being *data* and start being *instructions*.\n\nTwo famous examples:\n\n- **SQL injection** — user input changes the meaning of a database query.\n- **Cross-site scripting (XSS)** — user input becomes script that runs in other visitors' browsers."
+    },
+    {
+      "type": "text",
+      "md": "**SQL injection, conceptually.** Imagine a login check built by pasting the typed username straight into a sentence of SQL. If the input contains SQL's own punctuation, such as a quote mark, it can close the data early and add new conditions — turning \"find this user\" into \"find any user\". In the worst cases attackers read or delete entire databases.\n\n**The fix: parameterized queries** (also called prepared statements). The query is sent with placeholders, and user input travels *separately* as pure data. The database never parses it as SQL, no matter what characters it contains."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why do parameterized queries stop SQL injection even when input contains quotes and SQL keywords?",
+      "options": [
+        "They delete all quote characters",
+        "The input is passed separately as data and is never parsed as part of the SQL command",
+        "They encrypt the database",
+        "They only allow numeric input"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Stripping characters is fragile and breaks legitimate names like O'Brien. Parameterization keeps them intact.",
+        "Exactly — code and data travel on separate channels.",
+        "Encryption at rest doesn't change how queries are interpreted.",
+        "They accept any input type; they just never execute it."
+      ],
+      "explain": "Separating code from data removes the whole class of bug, instead of trying to spot every dangerous input.",
+      "hint": "Think 'data treated as code' — what does parameterization change?"
+    },
+    {
+      "type": "text",
+      "md": "**Cross-site scripting** follows the same pattern in the browser. A forum displays comments exactly as typed. If someone posts text containing HTML script tags, every visitor's browser runs it — with access to their session on that site.\n\n**The fix: output encoding.** Before inserting user text into a page, convert HTML's special characters into harmless display versions: `<` becomes `&lt;`, `>` becomes `&gt;`, `\"` becomes `&quot;`, `&` becomes `&amp;`. The browser then *shows* the characters instead of *obeying* them. Modern frameworks like React do this by default."
+    },
+    {
+      "type": "code",
+      "language": "js",
+      "prompt": "This output-encoding function handles `&` and `<` but not `>` or `\"`. Add the two missing `.replaceAll` calls so the comment is displayed safely as text.",
+      "starter": "function escapeHtml(text) {\n  return text\n    .replaceAll('&', '&amp;')   // must be first!\n    .replaceAll('<', '&lt;');\n    // TODO: also replace '>' with '&gt;' and '\"' with '&quot;'\n}\n\nconst comment = 'Great post! <b>\"Loved it\"</b> & more';\nconsole.log(escapeHtml(comment));",
+      "expectedOutput": "Great post! &lt;b&gt;&quot;Loved it&quot;&lt;/b&gt; &amp; more"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Why must `&` be replaced first? If you replaced `<` first, you'd get `&lt;` — and then the `&` step would turn it into `&amp;lt;`, double-encoding it. Order matters in encoding functions, which is one reason to prefer your framework's built-in, well-tested version."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which are sound defenses for a web application?",
+      "options": [
+        "Parameterized queries for every database call",
+        "Encoding user content before inserting it into HTML",
+        "Checking on the server that the logged-in user may access each requested record",
+        "Hiding the admin page at an unguessable URL instead of requiring login",
+        "A Content Security Policy that restricts which scripts the page may run"
+      ],
+      "answers": [0, 1, 2, 4],
+      "explain": "Hidden URLs are 'security through obscurity': they leak through browser history, logs and links. Server-side authorization (from module 3) is the real control.",
+      "hint": "One option relies on nobody ever discovering a secret address."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Injection and XSS both happen when untrusted data is treated as code.",
+        "Parameterized queries stop SQL injection by keeping input separate from the command.",
+        "Output encoding stops XSS by making the browser display, not run, user text.",
+        "Server-side authorization checks and a Content Security Policy add further layers."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A product search box passes whatever users type directly into a database query string. Which attack is this most exposed to?",
+      "options": ["SQL injection", "Tailgating", "Denial of service", "Smishing"],
+      "answer": 0,
+      "explain": "Untrusted input concatenated into a query is the classic SQL injection setup."
+    },
+    {
+      "type": "mcq",
+      "prompt": "After output encoding, how does a browser treat the text `&lt;script&gt;` inside a comment?",
+      "options": [
+        "Runs it as a script",
+        "Displays the literal characters <script> as text",
+        "Deletes the comment",
+        "Shows a security warning"
+      ],
+      "answer": 1,
+      "explain": "Encoded characters are rendered as visible text, not interpreted as HTML tags.",
+      "hint": "Encoding changes how the browser reads the characters, not whether they appear."
+    },
+    {
+      "type": "fill",
+      "prompt": "Queries that send user input separately from the SQL command using placeholders are called ___ queries.",
+      "blanks": [["parameterized", "parameterised", "prepared"]],
+      "explain": "Parameterized queries (prepared statements) are the primary defense against SQL injection."
+    }
+  ]
+}
