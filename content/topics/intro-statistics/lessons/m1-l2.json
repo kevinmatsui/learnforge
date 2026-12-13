@@ -1,0 +1,20 @@
+{
+  "id": "m1-l2",
+  "title": "Finding the center: mean, median, mode",
+  "blocks": [
+    { "type": "text", "md": "When someone asks \"what's a typical value?\", they're asking for a **measure of center**. There are three common ones:\n\n- **Mean** — add everything up, divide by how many values there are.\n- **Median** — sort the values; take the middle one (or the average of the two middle ones).\n- **Mode** — the value that appears most often." },
+    { "type": "example", "problem": "Five friends' coffee spending this week: $8, $12, $12, $15, $28. Find the mean, median and mode.", "steps": ["Mean: 8 + 12 + 12 + 15 + 28 = 75. Divide by 5 values: 75 / 5 = $15.", "Median: the values are already sorted. The middle (3rd of 5) is $12.", "Mode: $12 appears twice, every other value once, so the mode is $12."], "answer": "Mean $15, median $12, mode $12." },
+    { "type": "fill", "prompt": "The median of 3, 10, 1, 8, 7 is ___.", "blanks": [["7", "seven"]], "explain": "Sort first: 1, 3, 7, 8, 10. The middle value is 7." },
+    { "type": "text", "md": "Why have more than one? Because the **mean is sensitive to outliers** — values far from the rest. The median only cares about order, so one extreme value barely moves it.\n\nTry it below: the dataset is 2, 3, 3, 4 and one more value *x*. Drag *x* and watch the mean. The median stays at 3 no matter how large *x* gets." },
+    { "type": "slider", "prompt": "Dataset: 2, 3, 3, 4, x. Move x and watch the mean.", "var": { "name": "x", "min": 0, "max": 100, "step": 1, "initial": 3 }, "expr": "(12 + x) / 5", "outputLabel": "Mean", "unit": "" },
+    { "type": "callout", "variant": "tip", "md": "Rule of thumb: when data has outliers or is skewed (incomes, house prices, wait times), report the **median**. When it's roughly symmetric, the mean and median agree and the mean is fine." },
+    { "type": "mcq", "prompt": "A news story says the 'average' salary at a 10-person startup is $250,000. Nine people earn $60k; the founder takes $1.96M. Which measure did they likely use?", "options": ["Mean", "Median", "Mode"], "answer": 0, "feedback": ["Yes — (9 × 60,000 + 1,960,000) / 10 = $250,000. One outlier inflates the mean.", "The median here is $60,000.", "The mode here is $60,000."], "explain": "The founder's salary pulls the mean way above what anyone except the founder earns." },
+    { "type": "order", "prompt": "Put the steps for finding a median in order.", "items": ["Sort the values from smallest to largest", "Count how many values there are", "If the count is odd, take the middle value", "If the count is even, average the two middle values"], "explain": "Sorting always comes first — the median is about position, so the order matters." },
+    { "type": "recap", "points": ["Mean = sum ÷ count; median = middle value once sorted; mode = most frequent.", "The mean gets dragged by outliers; the median doesn't.", "Use the median for skewed data like incomes and prices.", "Always sort before finding a median."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "What's the median of 4, 8, 6, 2?", "options": ["5", "6", "4", "20"], "answer": 0, "explain": "Sorted: 2, 4, 6, 8. Even count, so average the middle two: (4 + 6) / 2 = 5." },
+    { "type": "mcq", "prompt": "Adding one extremely large value to a dataset will most likely…", "options": ["Raise the mean a lot and the median a little", "Raise the median a lot and the mean a little", "Change neither", "Lower the mean"], "answer": 0, "explain": "The mean absorbs the full size of the outlier; the median shifts by at most one position." },
+    { "type": "fill", "prompt": "The mean of 10, 20, 30, 40 is ___.", "blanks": [["25", "25.0"]], "explain": "100 / 4 = 25." }
+  ]
+}

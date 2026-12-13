@@ -1,0 +1,25 @@
+{
+  "id": "m1-l3",
+  "title": "Measuring spread: range and standard deviation",
+  "blocks": [
+    { "type": "text", "md": "Two classes both average 75 on a test. In one, everybody scored 73–77. In the other, scores ran from 40 to 100. Same center, completely different stories. That difference is **spread**.\n\nThe simplest measure is the **range**: largest value minus smallest value. It's easy, but it only looks at two numbers, so one outlier can blow it up." },
+    { "type": "fill", "prompt": "The range of 12, 7, 30, 15 is ___.", "blanks": [["23"]], "explain": "Largest 30 minus smallest 7 = 23." },
+    { "type": "text", "md": "The **standard deviation (SD)** uses every value. Think of it as \"the typical distance from the mean\".\n\nSmall SD → values huddle near the mean. Large SD → values are scattered. It's in the same units as the data, so an SD of 5 points on a test means scores typically sit about 5 points from the average." },
+    { "type": "example", "problem": "Find the standard deviation of 2, 4, 4, 4, 5, 5, 7, 9 (treat it as the whole population).", "steps": ["Mean: the values sum to 40, and 40 / 8 = 5.", "Distance of each value from the mean: −3, −1, −1, −1, 0, 0, 2, 4.", "Square each distance: 9, 1, 1, 1, 0, 0, 4, 16. They sum to 32.", "Average the squares: 32 / 8 = 4. This is the variance.", "Take the square root to get back to the original units: √4 = 2."], "answer": "SD = 2. Values typically sit about 2 away from the mean of 5." },
+    { "type": "order", "prompt": "Put the steps for computing a standard deviation in order.", "items": ["Find the mean", "Subtract the mean from each value", "Square each difference", "Average the squared differences (the variance)", "Take the square root"], "explain": "Squaring stops negative and positive distances canceling out; the square root at the end returns to the data's units." },
+    { "type": "callout", "variant": "warning", "md": "For a **sample** (not the whole population), divide by *n − 1* instead of *n* when averaging the squares. Calculators and spreadsheets label these SD.P / STDEV.P (population) and SD.S / STDEV.S (sample). The idea is identical." },
+    { "type": "slider", "prompt": "If you multiply every value in a dataset with SD 2 by a factor k, what happens to the SD?", "var": { "name": "k", "min": 0, "max": 10, "step": 0.5, "initial": 1 }, "expr": "2 * abs(k)", "outputLabel": "New SD", "unit": "" },
+    { "type": "flashcards", "cards": [
+      { "front": "Range", "back": "Max − min. Quick, but driven entirely by the two most extreme values." },
+      { "front": "Variance", "back": "The average squared distance from the mean." },
+      { "front": "Standard deviation", "back": "Square root of the variance: the typical distance of a value from the mean, in the data's own units." },
+      { "front": "Adding the same number to every value changes the SD by…", "back": "Nothing. Shifting all values moves the mean, not the spread." }
+    ] },
+    { "type": "recap", "points": ["Spread tells you how consistent the data is; center alone hides it.", "Range = max − min, fragile to outliers.", "Standard deviation ≈ typical distance from the mean, using every value.", "Scaling data by k scales the SD by k; shifting data doesn't change it."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Which dataset has the largest standard deviation?", "options": ["5, 5, 5, 5", "4, 5, 5, 6", "1, 5, 5, 9", "5, 6, 5, 6"], "answer": 2, "explain": "1, 5, 5, 9 has values farthest from its mean of 5." },
+    { "type": "mcq", "prompt": "You add 10 to every value in a dataset. The standard deviation…", "options": ["Increases by 10", "Stays the same", "Doubles", "Becomes 10"], "answer": 1, "explain": "Every value moves together, so distances from the mean don't change." },
+    { "type": "mcq", "prompt": "Why do we square the distances from the mean?", "options": ["To make the numbers bigger", "So positive and negative distances don't cancel out", "Because the mean is squared", "To remove outliers"], "answer": 1, "explain": "Raw distances from the mean always sum to zero; squaring keeps them all positive." }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "m1-l1",
+  "title": "What kind of data is this?",
+  "blocks": [
+    { "type": "text", "md": "Before you calculate anything, ask: **what kind of data am I looking at?** The answer decides which summaries and charts make sense.\n\nData comes in two big families:\n\n- **Categorical** — labels or groups. Eye color, country, T-shirt size, yes/no.\n- **Numerical** — quantities you can do math with. Height, price, number of pets." },
+    { "type": "callout", "variant": "key", "md": "Quick test: **does averaging it make sense?** The average height of a class means something. The average of zip codes or jersey numbers doesn't — they're labels that happen to use digits." },
+    { "type": "mcq", "prompt": "A survey asks for each person's phone area code. What type of data is that?", "options": ["Numerical", "Categorical"], "answer": 1, "feedback": ["It uses digits, but 212 isn't 'more' than 202 in any meaningful way.", "Right — it's a label for a region, even though it's written with numbers."], "explain": "Area codes identify places. You can count how many people share one, but averaging them is meaningless." },
+    { "type": "text", "md": "Numerical data splits once more:\n\n- **Discrete** — countable, usually whole numbers. Number of siblings, goals scored, cars in a lot.\n- **Continuous** — measured on a scale, any value in a range. Weight, time to finish a race, temperature.\n\nA handy check: can there be a value *between* two values? 2.5 siblings, no. 72.35 kg, yes." },
+    { "type": "match", "prompt": "Match each variable to its type.", "pairs": [["Favorite music genre", "Categorical"], ["Number of emails received today", "Discrete numerical"], ["Time spent commuting", "Continuous numerical"], ["Customer satisfaction: low / medium / high", "Categorical (ordered)"]], "explain": "Ordered categories like low/medium/high are still categories: the gap between 'low' and 'medium' isn't a measurable amount." },
+    { "type": "multi", "prompt": "Which of these are continuous?", "options": ["Body temperature", "Number of children", "Distance run", "Shoe brand", "Time to load a web page"], "answers": [0, 2, 4], "explain": "Temperature, distance and time are measured and can take any value in between. Children are counted; shoe brand is a category." },
+    { "type": "recap", "points": ["Categorical data = labels; numerical data = quantities.", "If averaging it is meaningless, it's categorical — even if it's written in digits.", "Discrete values are counted; continuous values are measured.", "Data type decides which summaries and charts you can use."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Which variable is discrete numerical?", "options": ["Weight of a parcel", "Number of rooms in a house", "Paint color", "Running speed"], "answer": 1, "explain": "Rooms are counted in whole numbers." },
+    { "type": "mcq", "prompt": "A dataset stores product IDs like 10432 and 10433. Should you report their mean?", "options": ["Yes, it summarizes the products", "No, they're categorical labels"], "answer": 1, "explain": "IDs name things; their arithmetic has no meaning." },
+    { "type": "fill", "prompt": "Height is ___ numerical data, because it is measured rather than counted.", "blanks": [["continuous"]], "explain": "Measured quantities that can take in-between values are continuous." }
+  ]
+}

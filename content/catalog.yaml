@@ -1,0 +1,218 @@
+# LearnForge topic catalog. Owner-only. A topic is DONE when content/topics/<slug>/topic.json exists on main.
+# tier = target depth (A flagship: every lesson authored; B: outline + placement + module 1; C: stub).
+# Content batches pick not-done topics top to bottom, all tier A before tier B.
+
+categories:
+  math-data: Math & Data
+  programming: Programming & Tech
+  ai-ml: AI & Machine Learning
+  cybersecurity: Cybersecurity & IT
+  science: Science
+  health: Health & Fitness
+  business: Business & Career
+  finance: Money & Economics
+  languages: Languages
+  music: Music & Audio
+  arts: Art & Design
+  humanities: History & Humanities
+  life-skills: Life & Practical Skills
+  games-hobbies: Games & Hobbies
+
+topics:
+  - {slug: intro-statistics, title: "Intro to Statistics", category: math-data, tier: B}
+  - {slug: algebra-foundations, title: "Algebra Foundations", category: math-data, tier: A}
+  - {slug: probability-for-everyday-decisions, title: "Probability for Everyday Decisions", category: math-data, tier: A}
+  - {slug: geometry-essentials, title: "Geometry Essentials", category: math-data, tier: A}
+  - {slug: precalculus, title: "Precalculus", category: math-data, tier: B}
+  - {slug: calculus-i-limits-and-derivatives, title: "Calculus I: Limits and Derivatives", category: math-data, tier: B}
+  - {slug: calculus-ii-integrals, title: "Calculus II: Integrals", category: math-data, tier: B}
+  - {slug: linear-algebra, title: "Linear Algebra", category: math-data, tier: B}
+  - {slug: discrete-math, title: "Discrete Math", category: math-data, tier: B}
+  - {slug: data-analysis-with-spreadsheets, title: "Data Analysis with Spreadsheets", category: math-data, tier: B}
+  - {slug: sql-for-data-analysis, title: "SQL for Data Analysis", category: math-data, tier: B}
+  - {slug: data-visualization-principles, title: "Data Visualization Principles", category: math-data, tier: B}
+  - {slug: bayesian-thinking, title: "Bayesian Thinking", category: math-data, tier: B}
+  - {slug: mental-math-tricks, title: "Mental Math Tricks", category: math-data, tier: B}
+  - {slug: game-theory-basics, title: "Game Theory Basics", category: math-data, tier: B}
+  - {slug: logic-and-proofs, title: "Logic and Proofs", category: math-data, tier: B}
+  - {slug: number-theory-basics, title: "Number Theory Basics", category: math-data, tier: B}
+  - {slug: regression-analysis, title: "Regression Analysis", category: math-data, tier: B}
+  - {slug: excel-formulas-and-pivot-tables, title: "Excel Formulas and Pivot Tables", category: math-data, tier: B}
+  - {slug: a-b-testing, title: "A/B Testing", category: math-data, tier: B}
+  - {slug: python-fundamentals, title: "Python Fundamentals", category: programming, tier: A}
+  - {slug: javascript-fundamentals, title: "JavaScript Fundamentals", category: programming, tier: A}
+  - {slug: html-and-css-basics, title: "HTML and CSS Basics", category: programming, tier: A}
+  - {slug: git-and-github, title: "Git and GitHub", category: programming, tier: B}
+  - {slug: command-line-basics, title: "Command Line Basics", category: programming, tier: B}
+  - {slug: data-structures, title: "Data Structures", category: programming, tier: B}
+  - {slug: algorithms, title: "Algorithms", category: programming, tier: B}
+  - {slug: react-basics, title: "React Basics", category: programming, tier: B}
+  - {slug: web-apis-and-http, title: "Web APIs and HTTP", category: programming, tier: B}
+  - {slug: typescript, title: "TypeScript", category: programming, tier: B}
+  - {slug: object-oriented-programming, title: "Object-Oriented Programming", category: programming, tier: B}
+  - {slug: rust-fundamentals, title: "Rust Fundamentals", category: programming, tier: B}
+  - {slug: go-fundamentals, title: "Go Fundamentals", category: programming, tier: B}
+  - {slug: docker-and-containers, title: "Docker and Containers", category: programming, tier: B}
+  - {slug: regular-expressions, title: "Regular Expressions", category: programming, tier: B}
+  - {slug: testing-your-code, title: "Testing Your Code", category: programming, tier: B}
+  - {slug: system-design-basics, title: "System Design Basics", category: programming, tier: B}
+  - {slug: databases-and-data-modeling, title: "Databases and Data Modeling", category: programming, tier: B}
+  - {slug: mobile-app-development-basics, title: "Mobile App Development Basics", category: programming, tier: B}
+  - {slug: building-with-ai-apis, title: "Building with AI APIs", category: programming, tier: B}
+  - {slug: how-ai-works-a-non-technical-intro, title: "How AI Works: A Non-Technical Intro", category: ai-ml, tier: A}
+  - {slug: machine-learning-foundations, title: "Machine Learning Foundations", category: ai-ml, tier: A}
+  - {slug: neural-networks-explained, title: "Neural Networks Explained", category: ai-ml, tier: A}
+  - {slug: prompt-engineering, title: "Prompt Engineering", category: ai-ml, tier: B}
+  - {slug: large-language-models, title: "Large Language Models", category: ai-ml, tier: B}
+  - {slug: computer-vision-basics, title: "Computer Vision Basics", category: ai-ml, tier: B}
+  - {slug: natural-language-processing, title: "Natural Language Processing", category: ai-ml, tier: B}
+  - {slug: reinforcement-learning-intro, title: "Reinforcement Learning Intro", category: ai-ml, tier: B}
+  - {slug: ai-ethics-and-safety, title: "AI Ethics and Safety", category: ai-ml, tier: B}
+  - {slug: data-cleaning-for-ml, title: "Data Cleaning for ML", category: ai-ml, tier: B}
+  - {slug: recommender-systems, title: "Recommender Systems", category: ai-ml, tier: B}
+  - {slug: building-ai-agents, title: "Building AI Agents", category: ai-ml, tier: B}
+  - {slug: cybersecurity-fundamentals, title: "Cybersecurity Fundamentals", category: cybersecurity, tier: A}
+  - {slug: networking-basics, title: "Networking Basics", category: cybersecurity, tier: A}
+  - {slug: linux-administration, title: "Linux Administration", category: cybersecurity, tier: A}
+  - {slug: personal-online-safety, title: "Personal Online Safety", category: cybersecurity, tier: B}
+  - {slug: cryptography-basics, title: "Cryptography Basics", category: cybersecurity, tier: B}
+  - {slug: web-application-security, title: "Web Application Security", category: cybersecurity, tier: B}
+  - {slug: network-monitoring-and-noc-operations, title: "Network Monitoring and NOC Operations", category: cybersecurity, tier: B}
+  - {slug: incident-response, title: "Incident Response", category: cybersecurity, tier: B}
+  - {slug: cloud-fundamentals, title: "Cloud Fundamentals", category: cybersecurity, tier: B}
+  - {slug: securityplus-concepts-overview, title: "Security+ Concepts Overview", category: cybersecurity, tier: B}
+  - {slug: ethical-hacking-concepts, title: "Ethical Hacking Concepts", category: cybersecurity, tier: B}
+  - {slug: windows-for-it-support, title: "Windows for IT Support", category: cybersecurity, tier: B}
+  - {slug: biology-basics, title: "Biology Basics", category: science, tier: A}
+  - {slug: chemistry-foundations, title: "Chemistry Foundations", category: science, tier: A}
+  - {slug: physics-motion-and-forces, title: "Physics: Motion and Forces", category: science, tier: A}
+  - {slug: electricity-and-magnetism, title: "Electricity and Magnetism", category: science, tier: B}
+  - {slug: astronomy-and-the-universe, title: "Astronomy and the Universe", category: science, tier: B}
+  - {slug: human-anatomy, title: "Human Anatomy", category: science, tier: B}
+  - {slug: genetics-and-dna, title: "Genetics and DNA", category: science, tier: B}
+  - {slug: earth-science-and-geology, title: "Earth Science and Geology", category: science, tier: B}
+  - {slug: climate-and-weather, title: "Climate and Weather", category: science, tier: B}
+  - {slug: evolution, title: "Evolution", category: science, tier: B}
+  - {slug: neuroscience-basics, title: "Neuroscience Basics", category: science, tier: B}
+  - {slug: ecology, title: "Ecology", category: science, tier: B}
+  - {slug: quantum-physics-for-curious-people, title: "Quantum Physics for Curious People", category: science, tier: B}
+  - {slug: organic-chemistry-basics, title: "Organic Chemistry Basics", category: science, tier: B}
+  - {slug: the-scientific-method, title: "The Scientific Method", category: science, tier: B}
+  - {slug: nutrition-fundamentals, title: "Nutrition Fundamentals", category: health, tier: A}
+  - {slug: strength-training-basics, title: "Strength Training Basics", category: health, tier: A}
+  - {slug: running-for-beginners, title: "Running for Beginners", category: health, tier: A}
+  - {slug: sleep-science, title: "Sleep Science", category: health, tier: B}
+  - {slug: mobility-and-posture, title: "Mobility and Posture", category: health, tier: B}
+  - {slug: stress-and-the-body, title: "Stress and the Body", category: health, tier: B}
+  - {slug: first-aid-basics, title: "First Aid Basics", category: health, tier: B}
+  - {slug: yoga-foundations, title: "Yoga Foundations", category: health, tier: B}
+  - {slug: meal-prep-and-planning, title: "Meal Prep and Planning", category: health, tier: B}
+  - {slug: how-habits-work, title: "How Habits Work", category: health, tier: B}
+  - {slug: marketing-fundamentals, title: "Marketing Fundamentals", category: business, tier: A}
+  - {slug: starting-a-small-business, title: "Starting a Small Business", category: business, tier: A}
+  - {slug: product-management, title: "Product Management", category: business, tier: A}
+  - {slug: sales-fundamentals, title: "Sales Fundamentals", category: business, tier: B}
+  - {slug: negotiation, title: "Negotiation", category: business, tier: B}
+  - {slug: project-management, title: "Project Management", category: business, tier: B}
+  - {slug: accounting-basics, title: "Accounting Basics", category: business, tier: B}
+  - {slug: reading-financial-statements, title: "Reading Financial Statements", category: business, tier: B}
+  - {slug: startup-fundraising, title: "Startup Fundraising", category: business, tier: B}
+  - {slug: copywriting, title: "Copywriting", category: business, tier: B}
+  - {slug: seo-basics, title: "SEO Basics", category: business, tier: B}
+  - {slug: social-media-marketing, title: "Social Media Marketing", category: business, tier: B}
+  - {slug: customer-research, title: "Customer Research", category: business, tier: B}
+  - {slug: leadership-and-managing-people, title: "Leadership and Managing People", category: business, tier: B}
+  - {slug: job-interviewing, title: "Job Interviewing", category: business, tier: B}
+  - {slug: resume-writing, title: "Resume Writing", category: business, tier: B}
+  - {slug: public-speaking, title: "Public Speaking", category: business, tier: B}
+  - {slug: business-strategy, title: "Business Strategy", category: business, tier: B}
+  - {slug: e-commerce-basics, title: "E-commerce Basics", category: business, tier: B}
+  - {slug: pricing-strategy, title: "Pricing Strategy", category: business, tier: B}
+  - {slug: personal-finance-fundamentals, title: "Personal Finance Fundamentals", category: finance, tier: A}
+  - {slug: investing-basics, title: "Investing Basics", category: finance, tier: A}
+  - {slug: microeconomics, title: "Microeconomics", category: finance, tier: A}
+  - {slug: macroeconomics, title: "Macroeconomics", category: finance, tier: B}
+  - {slug: how-the-stock-market-works, title: "How the Stock Market Works", category: finance, tier: B}
+  - {slug: budgeting, title: "Budgeting", category: finance, tier: B}
+  - {slug: credit-and-debt, title: "Credit and Debt", category: finance, tier: B}
+  - {slug: taxes-explained-us, title: "Taxes Explained (US)", category: finance, tier: B}
+  - {slug: real-estate-basics, title: "Real Estate Basics", category: finance, tier: B}
+  - {slug: behavioral-economics, title: "Behavioral Economics", category: finance, tier: B}
+  - {slug: options-and-derivatives-concepts, title: "Options and Derivatives Concepts", category: finance, tier: B}
+  - {slug: retirement-accounts-explained, title: "Retirement Accounts Explained", category: finance, tier: B}
+  - {slug: spanish-for-beginners, title: "Spanish for Beginners", category: languages, tier: A}
+  - {slug: french-for-beginners, title: "French for Beginners", category: languages, tier: A}
+  - {slug: japanese-for-beginners, title: "Japanese for Beginners", category: languages, tier: A}
+  - {slug: mandarin-chinese-for-beginners, title: "Mandarin Chinese for Beginners", category: languages, tier: B}
+  - {slug: german-for-beginners, title: "German for Beginners", category: languages, tier: B}
+  - {slug: italian-for-beginners, title: "Italian for Beginners", category: languages, tier: B}
+  - {slug: korean-for-beginners, title: "Korean for Beginners", category: languages, tier: B}
+  - {slug: portuguese-for-beginners, title: "Portuguese for Beginners", category: languages, tier: B}
+  - {slug: arabic-script-and-basics, title: "Arabic Script and Basics", category: languages, tier: B}
+  - {slug: english-grammar-essentials, title: "English Grammar Essentials", category: languages, tier: B}
+  - {slug: sign-language-asl-basics, title: "Sign Language (ASL) Basics", category: languages, tier: B}
+  - {slug: how-to-learn-a-language, title: "How to Learn a Language", category: languages, tier: B}
+  - {slug: music-theory-basics, title: "Music Theory Basics", category: music, tier: A}
+  - {slug: guitar-for-beginners, title: "Guitar for Beginners", category: music, tier: A}
+  - {slug: piano-for-beginners, title: "Piano for Beginners", category: music, tier: A}
+  - {slug: songwriting, title: "Songwriting", category: music, tier: B}
+  - {slug: singing-fundamentals, title: "Singing Fundamentals", category: music, tier: B}
+  - {slug: music-production-basics, title: "Music Production Basics", category: music, tier: B}
+  - {slug: ear-training, title: "Ear Training", category: music, tier: B}
+  - {slug: rhythm-and-drumming-basics, title: "Rhythm and Drumming Basics", category: music, tier: B}
+  - {slug: mixing-and-mastering-basics, title: "Mixing and Mastering Basics", category: music, tier: B}
+  - {slug: chord-progressions, title: "Chord Progressions", category: music, tier: B}
+  - {slug: drawing-fundamentals, title: "Drawing Fundamentals", category: arts, tier: A}
+  - {slug: color-theory, title: "Color Theory", category: arts, tier: A}
+  - {slug: graphic-design-basics, title: "Graphic Design Basics", category: arts, tier: A}
+  - {slug: ui-ux-design, title: "UI/UX Design", category: arts, tier: B}
+  - {slug: photography-basics, title: "Photography Basics", category: arts, tier: B}
+  - {slug: typography, title: "Typography", category: arts, tier: B}
+  - {slug: video-editing-basics, title: "Video Editing Basics", category: arts, tier: B}
+  - {slug: digital-painting, title: "Digital Painting", category: arts, tier: B}
+  - {slug: figma-fundamentals, title: "Figma Fundamentals", category: arts, tier: B}
+  - {slug: film-analysis, title: "Film Analysis", category: arts, tier: B}
+  - {slug: creative-writing, title: "Creative Writing", category: arts, tier: B}
+  - {slug: storytelling, title: "Storytelling", category: arts, tier: B}
+  - {slug: poetry-writing, title: "Poetry Writing", category: arts, tier: B}
+  - {slug: screenwriting-basics, title: "Screenwriting Basics", category: arts, tier: B}
+  - {slug: world-history-overview, title: "World History Overview", category: humanities, tier: A}
+  - {slug: us-history, title: "US History", category: humanities, tier: A}
+  - {slug: ancient-rome, title: "Ancient Rome", category: humanities, tier: A}
+  - {slug: ancient-greece, title: "Ancient Greece", category: humanities, tier: B}
+  - {slug: philosophy-101, title: "Philosophy 101", category: humanities, tier: B}
+  - {slug: ethics, title: "Ethics", category: humanities, tier: B}
+  - {slug: psychology-101, title: "Psychology 101", category: humanities, tier: B}
+  - {slug: sociology-basics, title: "Sociology Basics", category: humanities, tier: B}
+  - {slug: world-religions-overview, title: "World Religions Overview", category: humanities, tier: B}
+  - {slug: art-history, title: "Art History", category: humanities, tier: B}
+  - {slug: mythology, title: "Mythology", category: humanities, tier: B}
+  - {slug: the-cold-war, title: "The Cold War", category: humanities, tier: B}
+  - {slug: political-systems-of-the-world, title: "Political Systems of the World", category: humanities, tier: B}
+  - {slug: logic-and-critical-thinking, title: "Logic and Critical Thinking", category: humanities, tier: B}
+  - {slug: linguistics-basics, title: "Linguistics Basics", category: humanities, tier: B}
+  - {slug: cooking-fundamentals, title: "Cooking Fundamentals", category: life-skills, tier: A}
+  - {slug: baking-basics, title: "Baking Basics", category: life-skills, tier: A}
+  - {slug: home-repair-basics, title: "Home Repair Basics", category: life-skills, tier: A}
+  - {slug: car-maintenance-basics, title: "Car Maintenance Basics", category: life-skills, tier: B}
+  - {slug: gardening, title: "Gardening", category: life-skills, tier: B}
+  - {slug: time-management, title: "Time Management", category: life-skills, tier: B}
+  - {slug: speed-reading-and-note-taking, title: "Speed Reading and Note Taking", category: life-skills, tier: B}
+  - {slug: learning-how-to-learn, title: "Learning How to Learn", category: life-skills, tier: B}
+  - {slug: communication-skills, title: "Communication Skills", category: life-skills, tier: B}
+  - {slug: emotional-intelligence, title: "Emotional Intelligence", category: life-skills, tier: B}
+  - {slug: decision-making, title: "Decision Making", category: life-skills, tier: B}
+  - {slug: productivity-systems, title: "Productivity Systems", category: life-skills, tier: B}
+  - {slug: writing-clear-emails, title: "Writing Clear Emails", category: life-skills, tier: B}
+  - {slug: travel-planning, title: "Travel Planning", category: life-skills, tier: B}
+  - {slug: interior-design-basics, title: "Interior Design Basics", category: life-skills, tier: B}
+  - {slug: chess-fundamentals, title: "Chess Fundamentals", category: games-hobbies, tier: A}
+  - {slug: poker-strategy-concepts, title: "Poker Strategy Concepts", category: games-hobbies, tier: A}
+  - {slug: sabermetrics-and-baseball-analytics, title: "Sabermetrics and Baseball Analytics", category: games-hobbies, tier: A}
+  - {slug: game-design-basics, title: "Game Design Basics", category: games-hobbies, tier: B}
+  - {slug: woodworking-basics, title: "Woodworking Basics", category: games-hobbies, tier: B}
+  - {slug: knitting-basics, title: "Knitting Basics", category: games-hobbies, tier: B}
+  - {slug: magic-tricks-basics, title: "Magic Tricks Basics", category: games-hobbies, tier: B}
+  - {slug: birdwatching, title: "Birdwatching", category: games-hobbies, tier: B}
+  - {slug: rubiks-cube, title: "Rubik's Cube", category: games-hobbies, tier: B}
+  - {slug: competitive-fps-fundamentals, title: "Competitive FPS Fundamentals", category: games-hobbies, tier: B}
