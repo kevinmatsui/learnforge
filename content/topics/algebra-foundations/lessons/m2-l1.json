@@ -1,0 +1,19 @@
+{
+  "id": "m2-l1",
+  "title": "Combining like terms",
+  "blocks": [
+    { "type": "text", "md": "**Like terms** have exactly the same variable part, with the same powers. Only the coefficients may differ.\n\n- 3x and −5x are like terms.\n- 2y² and 7y² are like terms.\n- 4 and −9 (both constants) are like terms.\n- x and x² are **not** like terms: different powers.\n- x and xy are **not** like terms: different variables.\n\nLike terms can be merged by adding their coefficients: 3x + 5x = 8x. Unlike terms can't be merged at all: 3x + 5y just stays 3x + 5y." },
+    { "type": "callout", "variant": "tip", "md": "Think of each variable part as a type of item. 3 apples + 5 apples = 8 apples. 3 apples + 5 bananas is still 3 apples + 5 bananas, never 8 \"apple-bananas\". And x² is a different item from x, the way a box of apples differs from a single apple." },
+    { "type": "multi", "prompt": "Which terms are like terms with 4a?", "options": ["−a", "4a²", "a/2", "4b", "10a"], "answers": [0, 2, 4], "explain": "−a, a/2 (which is ½a) and 10a all have variable part a to the first power. 4a² has a different power; 4b has a different variable.", "hint": "Ignore the numbers. Is the variable part exactly a?" },
+    { "type": "text", "md": "Every term carries the sign in front of it. In **6y − 4 − 9y + 1**, the terms are 6y, −4, −9y and +1.\n\nTo simplify:\n\n1. Group the like terms (you may reorder terms, as long as each keeps its sign).\n2. Add the coefficients within each group.\n\ny-terms: 6y − 9y = −3y. Constants: −4 + 1 = −3. Result: **−3y − 3**." },
+    { "type": "example", "problem": "Simplify 5x + 3 − 2x + 7 + x.", "steps": ["List the terms with their signs: 5x, +3, −2x, +7, +x.", "Group x-terms: 5x − 2x + x. A lone x has coefficient 1, so this is 5 − 2 + 1 = 4, giving 4x.", "Group constants: 3 + 7 = 10.", "Write the result, variable term first by convention."], "answer": "4x + 10" },
+    { "type": "fill", "prompt": "Simplify 4m + 2n − m + 5n. The m-terms combine to ___m and the n-terms combine to ___n.", "blanks": [["3"], ["7"]], "explain": "4m − m = 3m (the lone m counts as 1m). 2n + 5n = 7n. Result: 3m + 7n." },
+    { "type": "mcq", "prompt": "Simplify 2x² + 3x + x².", "options": ["3x² + 3x", "6x²", "6x³", "5x² + x"], "answer": 0, "feedback": ["Right: 2x² + x² = 3x², and 3x has no partner.", "x² and x are different kinds of terms; they can't be merged.", "Combining like terms adds coefficients; it never changes the powers.", "The 3 belongs to the x-term, not the x² terms."], "explain": "Only the x² terms combine: 2x² + 1x² = 3x². The 3x stays as it is." },
+    { "type": "recap", "points": ["Like terms share the exact same variable part and power.", "Combine like terms by adding their coefficients; the variable part stays the same.", "Each term keeps the sign in front of it when you reorder.", "A lone x has coefficient 1; unlike terms just sit side by side."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Simplify 7a − a.", "options": ["7", "6a", "7a²", "6"], "answer": 1, "explain": "7a − 1a = 6a. The variable doesn't disappear.", "hint": "What coefficient does a lone a have?" },
+    { "type": "fill", "prompt": "Simplify 2y + 5 − 7y − 9. The y-terms give ___y and the constants give ___.", "blanks": [["-5", "−5"], ["-4", "−4"]], "explain": "2y − 7y = −5y and 5 − 9 = −4, so the result is −5y − 4.", "hint": "Keep the sign in front of each term when you group them." },
+    { "type": "mcq", "prompt": "Which pair are like terms?", "options": ["3xy and −2yx", "x² and 2x", "5x and 5", "4a and 4b"], "answer": 0, "explain": "xy and yx are the same product (order doesn't matter in multiplication), so 3xy and −2yx combine to xy." }
+  ]
+}
