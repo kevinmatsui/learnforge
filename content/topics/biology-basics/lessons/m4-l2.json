@@ -1,0 +1,128 @@
+{
+  "id": "m4-l2",
+  "title": "From gene to protein",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "DNA stays safely inside the nucleus, but proteins are built out at the ribosomes. So the cell sends a **copy** of the gene, made of **RNA**. The flow of information is:\n\n**DNA → RNA → protein**\n\nThis is often called the **central dogma** of molecular biology.\n\nRNA is DNA's single-stranded cousin, with two differences in its parts:\n\n- its sugar is **ribose** instead of deoxyribose,\n- it uses **uracil (U)** instead of thymine. So in RNA, **A pairs with U**."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  D[\"DNA gene<br/>in nucleus\"] -- \"Transcription\" --> R[\"mRNA\"]\n  R -- \"leaves nucleus\" --> Ri[\"Ribosome\"]\n  Ri -- \"Translation\" --> P[\"Protein<br/>chain of amino acids\"]",
+      "caption": "Transcription copies the gene into mRNA; translation reads the mRNA to build a protein."
+    },
+    {
+      "type": "text",
+      "md": "**Step 1: Transcription** (in the nucleus). An enzyme unzips a gene and builds a matching strand of **messenger RNA (mRNA)** from one DNA strand, the **template**. Pairing rules: DNA A → RNA U, T → A, C → G, G → C.\n\n**Step 2: Translation** (at a ribosome). The ribosome reads the mRNA three bases at a time. Each triplet is a **codon**, and most codons stand for one amino acid. **Transfer RNA (tRNA)** molecules bring the matching amino acids, and the ribosome links them into a chain.\n\n- **AUG** is the **start** codon (it also codes for methionine).\n- **UAA, UAG, UGA** are **stop** codons: they end the chain."
+    },
+    {
+      "type": "example",
+      "problem": "A DNA template strand reads TAC AAA CCG ATT. Find the mRNA and the protein. Codon table: AUG = Met (start), UUU = Phe, GGC = Gly, UAA = stop.",
+      "steps": [
+        "Transcribe each base: T→A, A→U, C→G, G→C.",
+        "TAC → AUG, AAA → UUU, CCG → GGC, ATT → UAA.",
+        "mRNA: AUG UUU GGC UAA.",
+        "Translate codon by codon: AUG = Met, UUU = Phe, GGC = Gly, UAA = stop."
+      ],
+      "answer": "mRNA AUG-UUU-GGC-UAA codes for Met-Phe-Gly, then stops."
+    },
+    {
+      "type": "fill",
+      "prompt": "Using the table above, the mRNA AUG GGC UUU UAA codes for Met-___-___ and then stops.",
+      "blanks": [
+        [
+          "Gly",
+          "glycine"
+        ],
+        [
+          "Phe",
+          "phenylalanine"
+        ]
+      ],
+      "explain": "AUG = Met, GGC = Gly, UUU = Phe, UAA = stop.",
+      "hint": "Read three letters at a time."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps from gene to protein in order.",
+      "items": [
+        "The gene's DNA is unzipped in the nucleus",
+        "mRNA is built from the template strand",
+        "mRNA leaves the nucleus and attaches to a ribosome",
+        "tRNAs bring amino acids to match each codon",
+        "The ribosome reaches a stop codon and releases the protein"
+      ],
+      "explain": "Transcription (first two steps) happens in the nucleus; translation (last three) happens at the ribosome."
+    },
+    {
+      "type": "text",
+      "md": "A **mutation** is a change in the DNA sequence. Its effect depends on what kind:\n\n- **Substitution**: one base swapped for another. It may change one amino acid, or nothing at all, since several codons can code for the same amino acid. In **sickle-cell disease**, one substituted base changes a single amino acid in hemoglobin, and red blood cells can bend into a sickle shape.\n- **Insertion or deletion**: a base added or lost. Because codons are read in threes, every codon after it shifts. This **frameshift** usually wrecks the protein.\n\nRead in threes: THE CAT ATE THE RAT. Delete the first E: THC ATA TET HER AT. Gibberish from that point on."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which mutation is most likely to destroy a protein's function?",
+      "options": [
+        "A substitution that changes UUU to UUC (both code for Phe)",
+        "A substitution near the end of the gene",
+        "Deleting one base near the start of the gene",
+        "Deleting three bases in a row"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Both codons give the same amino acid, so this is a silent mutation with no effect on the protein.",
+        "It changes at most one amino acid near the end, often a minor effect.",
+        "Right. A single deletion near the start shifts the reading frame for almost every codon after it.",
+        "Removing three bases removes one whole codon. The protein loses one amino acid, but the frame stays intact."
+      ],
+      "explain": "Frameshifts early in a gene scramble the rest of the protein."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Information flows DNA → RNA → protein.",
+        "RNA uses ribose and uracil (U) instead of thymine, so A pairs with U.",
+        "Transcription in the nucleus makes mRNA; translation at a ribosome reads codons of three bases.",
+        "AUG starts translation; UAA, UAG and UGA stop it.",
+        "Substitutions change at most one amino acid; insertions and deletions cause frameshifts."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A DNA template strand reads GCA. What is the mRNA codon?",
+      "options": [
+        "CGT",
+        "CGU",
+        "GCA",
+        "GCU"
+      ],
+      "answer": 1,
+      "explain": "G→C, C→G, A→U. RNA has U instead of T, so the codon is CGU.",
+      "hint": "Remember RNA has no T."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is a codon?",
+      "options": [
+        "One base",
+        "A sequence of three mRNA bases that codes for one amino acid or a stop signal",
+        "An entire gene",
+        "A type of ribosome"
+      ],
+      "answer": 1,
+      "explain": "The ribosome reads mRNA in triplets called codons."
+    },
+    {
+      "type": "fill",
+      "prompt": "The process of copying a gene from DNA into mRNA is called ___.",
+      "blanks": [
+        [
+          "transcription"
+        ]
+      ],
+      "explain": "Transcription writes the gene into RNA; translation turns RNA into protein.",
+      "hint": "Like a scribe copying a text in the same 'alphabet'."
+    }
+  ]
+}
