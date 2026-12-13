@@ -1,0 +1,20 @@
+{
+  "id": "m3-l2",
+  "title": "Two-step equations",
+  "blocks": [
+    { "type": "text", "md": "In **3x + 5 = 20**, two things happened to x: it was multiplied by 3, *then* 5 was added.\n\nTo get x back, undo those operations **in reverse order**, like taking off shoes before socks. The last thing done (+ 5) is the first thing undone.\n\n1. Subtract 5 from both sides: 3x = 15\n2. Divide both sides by 3: x = 5\n\nCheck: 3(5) + 5 = 20 ✓" },
+    { "type": "diagram", "mermaid": "flowchart LR\n  subgraph build[\"How the equation was built\"]\n    A[\"x\"] -->|\"× 3\"| B[\"3x\"] -->|\"+ 5\"| C[\"3x + 5 = 20\"]\n  end\n  subgraph undo[\"How you solve it\"]\n    D[\"20\"] -->|\"− 5\"| E[\"15\"] -->|\"÷ 3\"| F[\"x = 5\"]\n  end", "caption": "Solving retraces the building steps backwards, using the inverse of each operation." },
+    { "type": "slider", "prompt": "Before using the method, try guess-and-check. Slide x and find the value that makes 3x + 5 equal 20.", "var": { "name": "x", "min": -10, "max": 10, "step": 1, "initial": 0 }, "expr": "3 * x + 5", "outputLabel": "3x + 5", "unit": "" },
+    { "type": "order", "prompt": "Put the steps for solving 4x − 9 = 23 in order.", "items": ["Notice x was multiplied by 4, then 9 was subtracted", "Add 9 to both sides: 4x = 32", "Divide both sides by 4: x = 8", "Check: 4(8) − 9 = 32 − 9 = 23 ✓"], "explain": "Undo the last operation first (− 9), then the multiplication, then check in the original equation." },
+    { "type": "example", "problem": "Solve x/2 − 7 = 3.", "steps": ["x was divided by 2, then 7 was subtracted. Undo the subtraction first.", "Add 7 to both sides: x/2 = 10.", "Multiply both sides by 2: x = 20.", "Check: 20/2 − 7 = 10 − 7 = 3 ✓."], "answer": "x = 20" },
+    { "type": "example", "problem": "The gym from earlier charges $40 to join plus $25 a month. Your total so far is $190. How many months have you been a member?", "steps": ["Write the equation: 40 + 25m = 190.", "Subtract 40 from both sides: 25m = 150.", "Divide both sides by 25: m = 6.", "Check: 40 + 25 × 6 = 40 + 150 = 190 ✓."], "answer": "6 months" },
+    { "type": "fill", "prompt": "Solve 2x + 9 = 1. x = ___", "blanks": [["-4", "−4", "x = -4", "x = −4", "x=-4", "x=−4"]], "explain": "Subtract 9: 2x = −8. Divide by 2: x = −4. Check: 2(−4) + 9 = 1 ✓.", "hint": "1 − 9 is negative." },
+    { "type": "mcq", "prompt": "Solve −3x + 4 = 19.", "options": ["x = −5", "x = 5", "x = −15", "x = −23/3"], "answer": 0, "feedback": ["Right: −3x = 15, so x = 15 ÷ (−3) = −5.", "Dividing 15 by −3 gives a negative result.", "That's the value of −3x. You still need to divide by −3.", "That came from adding 4 instead of subtracting it."], "explain": "Subtract 4: −3x = 15. Divide by −3: x = −5. Check: −3(−5) + 4 = 15 + 4 = 19 ✓." },
+    { "type": "recap", "points": ["Undo operations in the reverse order they were applied.", "Usually: deal with the added/subtracted number first, then the coefficient.", "Do the same thing to both sides at every step.", "Check by substituting into the original equation."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Solve 5x − 3 = 22.", "options": ["x = 5", "x = 3.8", "x = 25", "x = 4"], "answer": 0, "explain": "Add 3: 5x = 25. Divide by 5: x = 5. (3.8 comes from subtracting 3 instead of adding.)" },
+    { "type": "fill", "prompt": "Solve n/3 + 2 = 6. n = ___", "blanks": [["12", "n = 12", "n=12"]], "explain": "Subtract 2: n/3 = 4. Multiply by 3: n = 12. Check: 12/3 + 2 = 6 ✓.", "hint": "Remove the + 2 before dealing with the division." },
+    { "type": "mcq", "prompt": "What is the best first step to solve 7 + 2x = 15?", "options": ["Subtract 7 from both sides", "Divide both sides by 2", "Subtract 2 from both sides", "Add 7 to both sides"], "answer": 0, "explain": "The 7 is added to 2x, so subtract it first: 2x = 8, then x = 4. Dividing first is possible but forces you to halve every term." }
+  ]
+}

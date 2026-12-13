@@ -1,0 +1,19 @@
+{
+  "id": "m3-l1",
+  "title": "Equations as balance scales",
+  "blocks": [
+    { "type": "text", "md": "An equation is a claim that two sides are equal. A **solution** is a value of the variable that makes the claim true.\n\nYou can always test a candidate by substituting it. Is x = 4 a solution of 3x − 2 = 10?\n\n3(4) − 2 = 12 − 2 = 10 ✓. Yes.\n\nIs x = 5? 3(5) − 2 = 13, and 13 ≠ 10. No.\n\nGuessing works for easy cases, but we want a method that always works." },
+    { "type": "text", "md": "Picture an equation as a **balance scale**. The two sides weigh the same. If you add or remove the same amount on **both** sides, it stays balanced.\n\nTo solve, you want the variable alone on one side. So you undo whatever is being done to it, using **inverse operations**, the operations that undo each other:\n\n- Addition ↔ subtraction\n- Multiplication ↔ division\n\nx + 5 = 12: 5 is added to x, so subtract 5 from both sides. x = 7." },
+    { "type": "diagram", "mermaid": "flowchart LR\n  A[\"x + 5 = 12\"] -->|\"subtract 5 from both sides\"| B[\"x + 5 − 5 = 12 − 5\"]\n  B --> C[\"x = 7\"]\n  C -->|\"check\"| D[\"7 + 5 = 12 ✓\"]", "caption": "Undo the + 5 by subtracting 5 from both sides, then check by substituting back." },
+    { "type": "match", "prompt": "Match each equation to the step that solves it.", "pairs": [["x + 8 = 15", "Subtract 8 from both sides"], ["x − 8 = 15", "Add 8 to both sides"], ["8x = 16", "Divide both sides by 8"], ["x/8 = 2", "Multiply both sides by 8"]], "explain": "Each step is the inverse of what's being done to x. Subtracting undoes adding; dividing undoes multiplying, and vice versa." },
+    { "type": "example", "problem": "Solve n/4 = −3.", "steps": ["n is being divided by 4. The inverse is multiplying by 4.", "Multiply both sides by 4: n = −3 × 4 = −12.", "Check: −12 ÷ 4 = −3 ✓."], "answer": "n = −12" },
+    { "type": "fill", "prompt": "Solve y − 6 = −2. y = ___", "blanks": [["4", "y = 4", "y=4"]], "explain": "Add 6 to both sides: y = −2 + 6 = 4. Check: 4 − 6 = −2 ✓.", "hint": "Undo the subtraction of 6." },
+    { "type": "mcq", "prompt": "Is x = −3 a solution of 2x + 7 = 1?", "options": ["Yes", "No"], "answer": 0, "feedback": ["Right: 2(−3) + 7 = −6 + 7 = 1 ✓.", "Substitute carefully: 2 × (−3) = −6, and −6 + 7 = 1, which matches the right side."], "explain": "Substitute x = −3: 2(−3) + 7 = −6 + 7 = 1. Both sides equal 1, so it is a solution." },
+    { "type": "recap", "points": ["A solution makes both sides of the equation equal; test one by substituting.", "Whatever you do to one side, do to the other.", "Use inverse operations to get the variable alone.", "Always check the answer in the original equation."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Solve 5x = 35.", "options": ["x = 7", "x = 30", "x = 175", "x = 40"], "answer": 0, "explain": "x is multiplied by 5, so divide both sides by 5: x = 7.", "hint": "What undoes multiplying by 5?" },
+    { "type": "fill", "prompt": "Solve x + 12 = 4. x = ___", "blanks": [["-8", "−8", "x = -8", "x = −8", "x=-8", "x=−8"]], "explain": "Subtract 12 from both sides: x = 4 − 12 = −8. Check: −8 + 12 = 4 ✓." },
+    { "type": "mcq", "prompt": "Which value is a solution of 10 − x = 3?", "options": ["7", "13", "−7", "30"], "answer": 0, "explain": "Substitute 7: 10 − 7 = 3 ✓. Testing 13 gives −3, so it fails." }
+  ]
+}
