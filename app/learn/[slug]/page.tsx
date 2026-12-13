@@ -45,7 +45,7 @@ export default async function TopicPage({ params }: Props) {
             {topic.estHours} hours
           </span>
         </div>
-        <h1 className="mt-4 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{topic.title}</h1>
+        <h1 className="mt-4 font-serif text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{topic.title}</h1>
         <p className="mt-3 text-lg text-pretty text-muted-foreground">{topic.tagline}</p>
         <p className="mt-6 max-w-prose leading-relaxed">{topic.description}</p>
       </header>
@@ -72,7 +72,7 @@ export default async function TopicPage({ params }: Props) {
         </h2>
         <ol className="mt-4 space-y-3">
           {topic.modules.map((m, i) => (
-            <li key={m.id} className="flex gap-4 rounded-2xl border bg-card p-4 shadow-sm dark:shadow-none">
+            <li key={m.id} className="flex gap-4 rounded-2xl border bg-card p-4 shadow-card">
               <span
                 aria-hidden
                 className="grid size-8 shrink-0 place-items-center rounded-full bg-accent text-sm font-semibold text-accent-foreground"
