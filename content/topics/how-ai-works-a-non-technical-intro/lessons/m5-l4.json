@@ -2,17 +2,99 @@
   "id": "m5-l4",
   "title": "How image generators turn noise into pictures",
   "blocks": [
-    { "type": "text", "md": "Many of today's image generators are **diffusion models**. Their training trick sounds backwards: they learn to *destroy* images, then learn to undo the damage.\n\n1. Take a real photo with a caption, say \"a red bicycle leaning on a brick wall\".\n2. Add a little random noise — like TV static. Then a bit more. Keep going, over many small steps, until only static is left.\n3. Train a neural network to look at a noisy image (plus its caption) and predict the noise that was added, so it can be removed.\n\nRepeat across hundreds of millions of captioned images and the network becomes an expert at turning slightly-noisier images into slightly-cleaner ones." },
-    { "type": "diagram", "mermaid": "flowchart LR\n  N[\"Pure random noise\"] --> S1[\"Step: remove some noise, guided by the prompt\"]\n  S1 --> S2[\"Rough shapes and colors appear\"]\n  S2 --> S3[\"More steps: edges and details sharpen\"]\n  S3 --> F[\"Finished image matching the prompt\"]", "caption": "Generation runs the training process in reverse: start from static and denoise, step by step, steered by your text." },
-    { "type": "text", "md": "To **generate**, the model starts from pure random noise — there's no photo underneath. It removes a little noise, guided by your prompt, then again, often over dozens of steps. Blurry blobs become shapes; shapes become a bicycle, bricks, shadows.\n\nThe prompt steers every step: the model's text understanding nudges each denoising move toward an image that fits the words. Start from different random noise and the same prompt gives a different picture — which is why you typically get several variations to choose from.\n\nSimilar ideas power many AI video and audio generators." },
-    { "type": "order", "prompt": "Put the steps of generating an image in order.", "items": ["You type a prompt describing the image", "The model creates a canvas of pure random noise", "It removes a little noise, steered by the prompt", "It repeats the denoising step many times as details emerge", "The final, clean image is shown"], "explain": "Generation is gradual: the image is sculpted out of noise rather than drawn stroke by stroke." },
-    { "type": "multi", "prompt": "Which statements about diffusion image generators are true?", "options": ["They learn by adding noise to real images and practicing how to remove it", "They build each image by cutting and pasting stored photos", "Different starting noise gives different images for the same prompt", "The prompt guides each denoising step", "They need a real photo underneath to start from"], "answers": [0, 2, 3], "explain": "They start from random noise, not a stored photo, and don't paste pieces together. Images that appeared very many times in training can sometimes be reproduced closely, though — one reason copyright questions around these tools are actively debated.", "hint": "Where does a generated image start?" },
-    { "type": "callout", "variant": "key", "md": "Notice the family resemblance to language models: both are trained on huge amounts of human-made data, both produce output step by step, and both use randomness so results vary. Both can also produce something that *looks* convincing but is wrong — a photo-realistic event that never happened, or a confident sentence that isn't true. Module 6 deals with that." },
-    { "type": "recap", "points": ["Diffusion models are trained to remove noise that was added to real, captioned images.", "Generation starts from pure noise and denoises step by step.", "The text prompt steers each step; different starting noise gives different images.", "Like LLMs, they generate step by step from learned patterns — and can produce convincing fakes."] }
+    {
+      "type": "text",
+      "md": "Many of today's image generators are **diffusion models**. Their training trick sounds backwards: they learn to *destroy* images, then learn to undo the damage.\n\n1. Take a real photo with a caption, say \"a red bicycle leaning on a brick wall\".\n2. Add a little random noise — like TV static. Then a bit more. Keep going, over many small steps, until only static is left.\n3. Train a neural network to look at a noisy image (plus its caption) and predict the noise that was added, so it can be removed.\n\nRepeat across hundreds of millions of captioned images and the network becomes an expert at turning slightly-noisier images into slightly-cleaner ones."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  N[\"Pure random noise\"] --> S1[\"Step: remove some noise, guided by the prompt\"]\n  S1 --> S2[\"Rough shapes and colors appear\"]\n  S2 --> S3[\"More steps: edges and details sharpen\"]\n  S3 --> F[\"Finished image matching the prompt\"]",
+      "caption": "Generation runs the training process in reverse: start from static and denoise, step by step, steered by your text."
+    },
+    {
+      "type": "text",
+      "md": "To **generate**, the model starts from pure random noise — there's no photo underneath. It removes a little noise, guided by your prompt, then again, often over dozens of steps. Blurry blobs become shapes; shapes become a bicycle, bricks, shadows.\n\nThe prompt steers every step: the model's text understanding nudges each denoising move toward an image that fits the words. Start from different random noise and the same prompt gives a different picture — which is why you typically get several variations to choose from.\n\nSimilar ideas power many AI video and audio generators."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps of generating an image in order.",
+      "items": [
+        "You type a prompt describing the image",
+        "The model creates a canvas of pure random noise",
+        "It removes a little noise, steered by the prompt",
+        "It repeats the denoising step many times as details emerge",
+        "The final, clean image is shown"
+      ],
+      "explain": "Generation is gradual: the image is sculpted out of noise rather than drawn stroke by stroke."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements about diffusion image generators are true?",
+      "options": [
+        "Different starting noise gives different images for the same prompt",
+        "The prompt guides each denoising step",
+        "They need a real photo underneath to start from",
+        "They learn by adding noise to real images and practicing how to remove it",
+        "They build each image by cutting and pasting stored photos"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "They start from random noise, not a stored photo, and don't paste pieces together. Images that appeared very many times in training can sometimes be reproduced closely, though — one reason copyright questions around these tools are actively debated.",
+      "hint": "Where does a generated image start?"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Notice the family resemblance to language models: both are trained on huge amounts of human-made data, both produce output step by step, and both use randomness so results vary. Both can also produce something that *looks* convincing but is wrong — a photo-realistic event that never happened, or a confident sentence that isn't true. Module 6 deals with that."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Diffusion models are trained to remove noise that was added to real, captioned images.",
+        "Generation starts from pure noise and denoises step by step.",
+        "The text prompt steers each step; different starting noise gives different images.",
+        "Like LLMs, they generate step by step from learned patterns — and can produce convincing fakes."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "What does a diffusion model start from when generating a new image?", "options": ["A stored photo from its training data", "A blank white canvas", "Pure random noise", "A sketch drawn by the user"], "answer": 2, "explain": "It begins with static and removes noise step by step, guided by the prompt.", "hint": "Think TV static." },
-    { "type": "mcq", "prompt": "You enter the same prompt twice and get two different images. Why?", "options": ["The model was retrained between runs", "Each run starts from different random noise", "The prompt was misread", "Diffusion models only work once per prompt"], "answer": 1, "explain": "Different starting noise leads the denoising process to a different final image." },
-    { "type": "fill", "prompt": "Image generators that learn to remove noise step by step are called ___ models.", "blanks": [["diffusion"]], "explain": "Diffusion — named after the gradual process of noise spreading through an image." }
+    {
+      "type": "mcq",
+      "prompt": "What does a diffusion model start from when generating a new image?",
+      "options": [
+        "A stored photo from its training data",
+        "A blank white canvas",
+        "Pure random noise",
+        "A sketch drawn by the user"
+      ],
+      "answer": 2,
+      "explain": "It begins with static and removes noise step by step, guided by the prompt.",
+      "hint": "Think TV static."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You enter the same prompt twice and get two different images. Why?",
+      "options": [
+        "Each run starts from different random noise",
+        "The model was retrained between runs",
+        "The prompt was misread",
+        "Diffusion models only work once per prompt"
+      ],
+      "answer": 0,
+      "explain": "Different starting noise leads the denoising process to a different final image."
+    },
+    {
+      "type": "fill",
+      "prompt": "Image generators that learn to remove noise step by step are called ___ models.",
+      "blanks": [
+        [
+          "diffusion"
+        ]
+      ],
+      "explain": "Diffusion — named after the gradual process of noise spreading through an image."
+    }
   ]
 }

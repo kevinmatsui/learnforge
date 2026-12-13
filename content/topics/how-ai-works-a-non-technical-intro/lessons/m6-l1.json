@@ -1,0 +1,113 @@
+{
+  "id": "m6-l1",
+  "title": "Hallucinations: confident and wrong",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A **hallucination** is AI output that sounds fluent and confident but is false: a quote nobody said, a statistic nobody measured, a book that was never written. Courts have sanctioned lawyers who filed briefs citing legal cases that a chatbot had simply invented — complete with realistic names, dates and page numbers.\n\nThe unsettling part is the *tone*. A hallucination doesn't come with a wobble in its voice. It reads exactly like a correct answer."
+    },
+    {
+      "type": "text",
+      "md": "Why does it happen? Put together what you've learned:\n\n- A language model generates **plausible** text, token by token (Module 5). Plausible and true usually overlap — but not always.\n- Its knowledge is stored as patterns in its weights, not as a database it can check. Rare facts are stored weakly.\n- A realistic-looking citation is *exactly* the kind of text that fits after \"According to a 2019 study in…\".\n- It only knows what was in its training data, which stops at some date. Without a search tool, it can't know about recent events.\n- Training often rewards giving an answer, so \"I'm not sure\" isn't always the likeliest reply."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which requests carry the highest risk of hallucination?",
+      "options": [
+        "\"List five academic papers on this niche topic, with authors and years\"",
+        "\"What was the exact population of this small village in 1870?\"",
+        "\"Who won the election held last week?\" (with no web search)",
+        "\"Rewrite this paragraph I pasted to sound more formal\"",
+        "\"Explain what photosynthesis is\""
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "Specific references, obscure exact figures and events after the training data are classic hallucination traps. Rewording your own text and explaining well-covered basics are much safer — though never risk-free.",
+      "hint": "Hallucinations thrive where facts are specific, rare or recent."
+    },
+    {
+      "type": "text",
+      "md": "You can't switch hallucinations off, but you can shrink them:\n\n- **Give it the source.** Paste the document and ask questions *about that text*. This is called **grounding**.\n- **Use tools that search and cite** — then click the citations. Links can be misread or misquoted too.\n- **Ask for uncertainty.** \"If you're not sure, say so\" helps, though it's no guarantee.\n- **Verify what matters.** Names, numbers, quotes, dates and references deserve a check against a reliable source."
+    },
+    {
+      "type": "order",
+      "prompt": "An AI tells you a surprising statistic you want to use in a presentation. Put a sensible checking routine in order.",
+      "items": [
+        "Notice the claim is specific and important enough to check",
+        "Ask the AI for its source, or search for one yourself",
+        "Open the original source and find the number in it",
+        "Confirm the source is reliable and the number is used in the right context",
+        "Use the statistic, citing the original source rather than the AI"
+      ],
+      "explain": "The AI is a lead, not a source. What you cite should be something you've actually seen."
+    },
+    {
+      "type": "mcq",
+      "prompt": "An assistant gives you a quote from a famous scientist, with a date and a book title. What's the best move?",
+      "options": [
+        "Use it — it includes a date and a title, so it must be real",
+        "Ask the same assistant 'Are you sure?' and accept its reply",
+        "Search for the quote in the named book or a reliable quotations source before using it",
+        "Lower the temperature and ask again"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Specific details make a hallucination more convincing, not more real.",
+        "It may apologize and invent a different source, or confidently stick with the wrong one. Self-checks aren't verification.",
+        "Right. Check the original. Invented quotes with realistic details are a common hallucination.",
+        "Lower temperature makes the answer more consistent, not more accurate."
+      ],
+      "explain": "Verification has to come from outside the model."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Hallucinations are fluent, confident falsehoods — they look just like correct answers.",
+        "They happen because models generate plausible text, not checked facts.",
+        "Specific, rare or recent facts are the riskiest.",
+        "Ground the model in sources, and verify anything that matters outside the model."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What best explains why language models hallucinate?",
+      "options": [
+        "They are programmed to deceive",
+        "They only hallucinate when the internet is down",
+        "Their computers overheat",
+        "They produce text that is likely-sounding, which isn't the same as verified truth"
+      ],
+      "answer": 3,
+      "explain": "Next-token prediction optimizes for plausibility. Most of the time that's also true — but there's no built-in guarantee.",
+      "hint": "Recall what the model is trained to predict."
+    },
+    {
+      "type": "fill",
+      "prompt": "Giving a model the actual source document and asking it to answer from that text is called ___.",
+      "blanks": [
+        [
+          "grounding",
+          "grounding it"
+        ]
+      ],
+      "explain": "Grounding ties answers to material you supplied, which cuts down on invented facts."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is the weakest way to check an AI's claim?",
+      "options": [
+        "Finding the claim in the original source",
+        "Asking the same AI if it's sure",
+        "Checking a reputable reference work",
+        "Asking a qualified expert"
+      ],
+      "answer": 1,
+      "explain": "The model's reassurance comes from the same process that produced the error."
+    }
+  ]
+}

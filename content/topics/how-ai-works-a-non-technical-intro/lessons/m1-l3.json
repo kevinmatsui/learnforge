@@ -2,17 +2,106 @@
   "id": "m1-l3",
   "title": "A map of the field",
   "blocks": [
-    { "type": "text", "md": "AI news throws around four terms as if they meant the same thing. They don't — they nest inside one another like boxes:\n\n- **Artificial intelligence** — the whole goal: machines doing tasks that need judgment. Includes old rule-based systems.\n- **Machine learning** — one way to get there: learning from examples.\n- **Deep learning** — one family of machine learning that uses *neural networks* with many layers (Module 4 opens these up).\n- **Generative AI** — systems that *create* new text, images or audio. Today's are built with deep learning." },
-    { "type": "diagram", "mermaid": "flowchart TB\n  subgraph AI[\"Artificial intelligence\"]\n    RB[\"Rule-based systems\"]\n    subgraph ML[\"Machine learning\"]\n      CL[\"Other ML methods, e.g. decision trees\"]\n      subgraph DL[\"Deep learning\"]\n        GA[\"Generative AI: chat assistants, image generators\"]\n      end\n    end\n  end", "caption": "Each box sits inside the one around it. All deep learning is machine learning, but not all AI is machine learning." },
-    { "type": "multi", "prompt": "Which statements are true?", "options": ["All deep learning is machine learning", "All AI is machine learning", "A hand-written chess program can count as AI without machine learning", "Generative AI is the same thing as AI", "Today's generative AI is built with deep learning"], "answers": [0, 2, 4], "explain": "Machine learning is just one route to AI; rule-based systems are AI too. Generative AI is one small (if famous) corner of the field.", "hint": "Picture the nested boxes: inner boxes are always inside outer ones, never the other way round." },
-    { "type": "text", "md": "A very short history:\n\n- **1956** — a summer workshop at Dartmouth College gives the field its name.\n- **1960s–1980s** — rule-based \"expert systems\" capture specialists' knowledge as if-then rules. Hype outruns results, funding collapses: the first \"AI winters\".\n- **1997** — a chess computer beats the world champion, mostly through fast search and hand-tuned rules.\n- **2012** — a deep neural network wins a major image-recognition contest by a wide margin. Deep learning takes off.\n- **2017** — researchers publish the *transformer*, the network design behind today's language models.\n- **Late 2010s onward** — large language models and image generators reach the public." },
-    { "type": "order", "prompt": "Put these milestones in chronological order.", "items": ["The field is named at a workshop at Dartmouth", "Rule-based expert systems boom, then an AI winter", "A chess computer beats the world champion", "A deep neural network wins a big image-recognition contest", "The transformer design is published"], "explain": "1956, 1970s–80s, 1997, 2012, 2017. Notice the shift from hand-written rules to learning from data." },
-    { "type": "callout", "variant": "key", "md": "Why did deep learning take off in the 2010s rather than earlier? Three ingredients arrived together: **huge datasets** (the internet, smartphone photos), **cheap fast computing** (graphics chips turned out to be great at the math), and **better training methods**. Keep these three — data, compute, methods — in mind. They explain most AI progress." },
-    { "type": "recap", "points": ["AI ⊃ machine learning ⊃ deep learning; generative AI is built on deep learning.", "Not all AI learns — rule-based systems count too.", "The field has gone through booms and 'AI winters'.", "Deep learning's rise came from data + compute + better methods arriving together."] }
+    {
+      "type": "text",
+      "md": "AI news throws around four terms as if they meant the same thing. They don't — they nest inside one another like boxes:\n\n- **Artificial intelligence** — the whole goal: machines doing tasks that need judgment. Includes old rule-based systems.\n- **Machine learning** — one way to get there: learning from examples.\n- **Deep learning** — one family of machine learning that uses *neural networks* with many layers (Module 4 opens these up).\n- **Generative AI** — systems that *create* new text, images or audio. Today's are built with deep learning."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TB\n  subgraph AI[\"Artificial intelligence\"]\n    RB[\"Rule-based systems\"]\n    subgraph ML[\"Machine learning\"]\n      CL[\"Other ML methods, e.g. decision trees\"]\n      subgraph DL[\"Deep learning\"]\n        GA[\"Generative AI: chat assistants, image generators\"]\n      end\n    end\n  end",
+      "caption": "Each box sits inside the one around it. All deep learning is machine learning, but not all AI is machine learning."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements are true?",
+      "options": [
+        "All AI is machine learning",
+        "A hand-written chess program can count as AI without machine learning",
+        "Generative AI is the same thing as AI",
+        "Today's generative AI is built with deep learning",
+        "All deep learning is machine learning"
+      ],
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explain": "Machine learning is just one route to AI; rule-based systems are AI too. Generative AI is one small (if famous) corner of the field.",
+      "hint": "Picture the nested boxes: inner boxes are always inside outer ones, never the other way round."
+    },
+    {
+      "type": "text",
+      "md": "A very short history:\n\n- **1956** — a summer workshop at Dartmouth College gives the field its name.\n- **1960s–1980s** — rule-based \"expert systems\" capture specialists' knowledge as if-then rules. Hype outruns results, funding collapses: the first \"AI winters\".\n- **1997** — a chess computer beats the world champion, mostly through fast search and hand-tuned rules.\n- **2012** — a deep neural network wins a major image-recognition contest by a wide margin. Deep learning takes off.\n- **2017** — researchers publish the *transformer*, the network design behind today's language models.\n- **Late 2010s onward** — large language models and image generators reach the public."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these milestones in chronological order.",
+      "items": [
+        "The field is named at a workshop at Dartmouth",
+        "Rule-based expert systems boom, then an AI winter",
+        "A chess computer beats the world champion",
+        "A deep neural network wins a big image-recognition contest",
+        "The transformer design is published"
+      ],
+      "explain": "1956, 1970s–80s, 1997, 2012, 2017. Notice the shift from hand-written rules to learning from data."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Why did deep learning take off in the 2010s rather than earlier? Three ingredients arrived together: **huge datasets** (the internet, smartphone photos), **cheap fast computing** (graphics chips turned out to be great at the math), and **better training methods**. Keep these three — data, compute, methods — in mind. They explain most AI progress."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "AI ⊃ machine learning ⊃ deep learning; generative AI is built on deep learning.",
+        "Not all AI learns — rule-based systems count too.",
+        "The field has gone through booms and 'AI winters'.",
+        "Deep learning's rise came from data + compute + better methods arriving together."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "Which statement is correct?", "options": ["All machine learning is deep learning", "All deep learning is machine learning", "AI and machine learning are exact synonyms", "Generative AI doesn't use machine learning"], "answer": 1, "explain": "Deep learning is a subset of machine learning, not the other way around.", "hint": "Which box sits inside which?" },
-    { "type": "multi", "prompt": "Which three ingredients drove the deep learning boom?", "options": ["Large datasets", "Fast, affordable computing", "Better training methods", "Robot bodies", "Hand-written expert rules"], "answers": [0, 1, 2], "explain": "Data, compute and methods. Robots and expert rules weren't the drivers." },
-    { "type": "mcq", "prompt": "What was an 'AI winter'?", "options": ["A period when AI funding and interest collapsed after hype outran results", "An AI that predicts the weather", "A season when computers run cooler", "The year AI was invented"], "answer": 0, "explain": "Overpromising led to disappointment and funding cuts, more than once." }
+    {
+      "type": "mcq",
+      "prompt": "Which statement is correct?",
+      "options": [
+        "All machine learning is deep learning",
+        "Generative AI doesn't use machine learning",
+        "AI and machine learning are exact synonyms",
+        "All deep learning is machine learning"
+      ],
+      "answer": 3,
+      "explain": "Deep learning is a subset of machine learning, not the other way around.",
+      "hint": "Which box sits inside which?"
+    },
+    {
+      "type": "multi",
+      "prompt": "Which three ingredients drove the deep learning boom?",
+      "options": [
+        "Large datasets",
+        "Fast, affordable computing",
+        "Better training methods",
+        "Robot bodies",
+        "Hand-written expert rules"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "Data, compute and methods. Robots and expert rules weren't the drivers."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What was an 'AI winter'?",
+      "options": [
+        "A period when AI funding and interest collapsed after hype outran results",
+        "An AI that predicts the weather",
+        "A season when computers run cooler",
+        "The year AI was invented"
+      ],
+      "answer": 0,
+      "explain": "Overpromising led to disappointment and funding cuts, more than once."
+    }
   ]
 }

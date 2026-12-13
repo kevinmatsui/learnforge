@@ -1,0 +1,119 @@
+{
+  "id": "m6-l2",
+  "title": "Bias: when data carries unfairness",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A model learns whatever patterns help it reduce its loss on the training data (Module 2). If the data reflects unfairness, the model learns the unfairness too — and then applies it quickly, consistently and at scale.\n\n**Bias** in AI means a systematic skew that treats some cases or groups worse than others. It usually isn't anyone's intention. It slips in through three main doors: **who is in the data**, **what the labels record**, and **what the model is told to predict**."
+    },
+    {
+      "type": "text",
+      "md": "Three well-documented examples:\n\n- **Who's in the data.** A 2018 study found commercial face-analysis systems misjudged the gender of darker-skinned women far more often than that of lighter-skinned men. Their training photos skewed toward lighter-skinned faces.\n- **What labels record.** A large company reportedly scrapped an experimental résumé-screening tool after finding it downgraded résumés mentioning women's clubs. It had learned from a decade of mostly male hires.\n- **What's predicted.** A 2019 study found a widely used health algorithm underestimated how sick Black patients were. It predicted future healthcare *spending* as a stand-in for health *need* — and less had historically been spent on Black patients with the same needs."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each scenario to the main source of bias.",
+      "pairs": [
+        [
+          "A voice assistant trained mostly on recordings of younger speakers struggles with older voices",
+          "Who is in the data"
+        ],
+        [
+          "A loan model trained on past approvals copies a bank's old habit of rejecting certain neighborhoods",
+          "What the labels record"
+        ],
+        [
+          "A model predicts 'job success' using past performance ratings that rewarded people who resembled their managers",
+          "What is being predicted (a flawed stand-in)"
+        ]
+      ],
+      "explain": "Unrepresentative data, labels that encode past human decisions, and targets that are stand-ins (proxies) for what you really care about."
+    },
+    {
+      "type": "example",
+      "problem": "A face-matching system is tested on 10,000 people: 9,000 from group A and 1,000 from group B. It's correct for 97% of group A and 77% of group B. What's its overall accuracy, and what does that hide?",
+      "steps": [
+        "Group A correct: 97% of 9,000 = 8,730.",
+        "Group B correct: 77% of 1,000 = 770.",
+        "Overall: (8,730 + 770) / 10,000 = 9,500 / 10,000 = 95%.",
+        "The headline 95% looks excellent, but group B faces an error rate of 23% — more than seven times group A's 3%."
+      ],
+      "answer": "Overall accuracy is 95%, but it hides a large gap: the smaller group gets much worse service. Always check results per group."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What's the most direct way to find out whether a model works worse for some groups?",
+      "options": [
+        "Check its overall accuracy",
+        "Make the model bigger",
+        "Measure its accuracy separately for each group",
+        "Ask the model if it is biased"
+      ],
+      "answer": 2,
+      "feedback": [
+        "As the example showed, a strong overall number can hide a big gap.",
+        "Size doesn't fix skewed data or labels.",
+        "Right. Breaking results down by group exposes gaps that averages hide.",
+        "A model's description of itself isn't evidence about its behavior."
+      ],
+      "explain": "Disaggregated testing — results per group — is a core step in auditing for bias."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Language models absorb patterns from human writing, including stereotypes — for instance, defaulting to \"he\" for engineers and \"she\" for nurses. Developers work to reduce this, but it isn't fully solved. Fixes include more representative data, per-group testing, outside audits and human review of important decisions. Deciding what counts as *fair* is partly a values question: different fairness definitions can conflict, so people — not just engineers — need a say."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Models learn the patterns in their data — including unfair ones.",
+        "Bias enters through who's in the data, what labels record, and what's predicted.",
+        "Overall accuracy can hide big gaps; test per group.",
+        "Reducing bias takes better data, audits, oversight and explicit value choices."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A model predicts 'health need' from past healthcare spending. Why might this be biased?",
+      "options": [
+        "Spending reflects who historically got care, not just who needed it",
+        "Spending data is always fake",
+        "Health can't be predicted at all",
+        "Larger numbers confuse models"
+      ],
+      "answer": 0,
+      "explain": "When the target is a stand-in (proxy), any gap between the proxy and the real goal becomes the model's bias.",
+      "hint": "Is spending the same thing as need?"
+    },
+    {
+      "type": "fill",
+      "prompt": "A model is 99% accurate for 900 people and 60% accurate for 100 people. Its overall accuracy is ___%.",
+      "blanks": [
+        [
+          "95.1",
+          "95.1%"
+        ]
+      ],
+      "explain": "891 + 60 = 951 correct out of 1,000 = 95.1%. The headline number hides the 60% group.",
+      "hint": "Count correct answers in each group, then divide by 1,000."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which steps help reduce bias in an AI system?",
+      "options": [
+        "Only reporting overall accuracy",
+        "Collecting more representative training data",
+        "Testing performance separately for different groups",
+        "Keeping humans involved in high-stakes decisions"
+      ],
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explain": "Reporting only the overall number is how gaps stay hidden."
+    }
+  ]
+}

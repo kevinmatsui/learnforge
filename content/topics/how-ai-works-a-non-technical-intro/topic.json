@@ -63,12 +63,12 @@
           "type": "mcq",
           "prompt": "A bank's fraud alert was built by showing software millions of past transactions labeled 'fraud' or 'fine'. What approach is that?",
           "options": [
-            "Hand-written rules",
             "Machine learning",
+            "Hand-written rules",
             "General AI",
             "A simple keyword search"
           ],
-          "answer": 1,
+          "answer": 0,
           "explain": "The system worked out its own patterns from labeled examples. That is the defining feature of machine learning.",
           "hint": "Did a person write the rules, or did the software infer them?"
         },
@@ -76,14 +76,14 @@
           "type": "multi",
           "prompt": "Which of these are examples of narrow AI?",
           "options": [
-            "A phone camera that recognizes faces",
             "A map app estimating your arrival time",
             "A single system that can do any intellectual task a person can",
-            "A streaming service recommending shows"
+            "A streaming service recommending shows",
+            "A phone camera that recognizes faces"
           ],
           "answers": [
             0,
-            1,
+            2,
             3
           ],
           "explain": "Each real system is built for one kind of task. A system that matches people at any intellectual task is the idea of general AI, which doesn't exist as a settled reality."
@@ -105,11 +105,11 @@
           "prompt": "Which task is the best fit for hand-written rules rather than machine learning?",
           "options": [
             "Recognizing a friend's voice",
-            "Calculating sales tax at a fixed rate",
             "Translating a casual text message",
+            "Calculating sales tax at a fixed rate",
             "Spotting a tumor in a scan"
           ],
-          "answer": 1,
+          "answer": 2,
           "explain": "Tax at a fixed rate is an exact formula a person can write down. The others involve fuzzy patterns that are hard to spell out as rules."
         }
       ]
@@ -169,11 +169,11 @@
           "prompt": "During training, what happens right after the model makes a prediction for an example?",
           "options": [
             "Its settings are nudged at random",
-            "The prediction is compared with the correct label",
+            "It is released to users",
             "It is tested on held-out data",
-            "It is released to users"
+            "The prediction is compared with the correct label"
           ],
-          "answer": 1,
+          "answer": 3,
           "explain": "Comparing the guess with the right answer produces the error score (loss). Only then can the settings be adjusted in the direction that reduces it.",
           "hint": "You can only improve a guess once you know how wrong it was."
         },
@@ -335,23 +335,23 @@
           "prompt": "In an artificial neuron, a large positive weight on an input means…",
           "options": [
             "That input is ignored",
-            "That input strongly pushes the neuron toward firing",
             "That input pushes the neuron away from firing",
+            "That input strongly pushes the neuron toward firing",
             "That input is stored for later"
           ],
-          "answer": 1,
+          "answer": 2,
           "explain": "Each input is multiplied by its weight. A large positive weight makes that input count heavily toward a 'yes'. A negative weight pushes toward 'no'."
         },
         {
           "type": "mcq",
           "prompt": "In an image-recognition network, what do the early layers typically learn to detect?",
           "options": [
-            "Whole objects like faces and cars",
             "Simple features like edges and color patches",
+            "Whole objects like faces and cars",
             "The name of the photo's file",
             "The label the photo should have"
           ],
-          "answer": 1,
+          "answer": 0,
           "explain": "Early layers pick up simple, local patterns. Later layers combine them into parts and then whole objects.",
           "hint": "Think simple first, complex later."
         },
@@ -433,11 +433,11 @@
           "prompt": "What is a large language model fundamentally trained to do?",
           "options": [
             "Look up answers in a database of facts",
-            "Predict the next token given the text so far",
+            "Translate everything into a hidden code language",
             "Copy whole paragraphs from its training data",
-            "Translate everything into a hidden code language"
+            "Predict the next token given the text so far"
           ],
-          "answer": 1,
+          "answer": 3,
           "explain": "Everything it does — answering, summarizing, writing code — comes from repeatedly predicting the next token.",
           "hint": "Think autocomplete, but far more capable."
         },
@@ -458,11 +458,11 @@
           "prompt": "You want a model to produce the most predictable, consistent answer each time. What should you do with temperature?",
           "options": [
             "Raise it",
-            "Lower it",
             "Temperature doesn't affect consistency",
+            "Lower it",
             "Set it to match the context window"
           ],
-          "answer": 1,
+          "answer": 2,
           "explain": "Low temperature concentrates the choice on the most likely tokens, so output varies less between runs."
         },
         {
@@ -525,12 +525,12 @@
           "type": "mcq",
           "prompt": "Why can a chat assistant invent a book title that doesn't exist?",
           "options": [
-            "It is deliberately lying to the user",
             "It generates text that is plausible, which isn't the same as checking facts",
+            "It is deliberately lying to the user",
             "Its database of books has a typo",
             "It only happens when temperature is zero"
           ],
-          "answer": 1,
+          "answer": 0,
           "explain": "The model produces likely-sounding text. A made-up title can be very likely-sounding. There's no built-in fact-check step.",
           "hint": "What is the model actually optimizing for?"
         },
@@ -538,15 +538,15 @@
           "type": "multi",
           "prompt": "Which are common ways bias enters an AI system?",
           "options": [
-            "Training data that underrepresents some groups",
-            "Labels that reflect past human decisions",
             "Using a measurable stand-in (proxy) for what you really care about",
-            "Running the model on a faster computer"
+            "Running the model on a faster computer",
+            "Training data that underrepresents some groups",
+            "Labels that reflect past human decisions"
           ],
           "answers": [
             0,
-            1,
-            2
+            2,
+            3
           ],
           "explain": "Bias comes from the data, the labels and the choice of target. Hardware speed doesn't change what the model learned."
         },
@@ -574,11 +574,11 @@
       "prompt": "A spam filter that learned from millions of emails people marked 'spam' or 'not spam' is an example of…",
       "options": [
         "A list of rules typed in by programmers",
-        "Machine learning",
         "General AI",
+        "Machine learning",
         "A database lookup"
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "The filter inferred its own patterns from labeled examples, which is what machine learning means.",
       "hint": "Who came up with the rules — people, or the software?"
     },
@@ -620,11 +620,11 @@
       "prompt": "You train a model on past house sales to predict a house's price. In that data, the sale price is the…",
       "options": [
         "Feature",
-        "Label",
+        "Reward",
         "Token",
-        "Reward"
+        "Label"
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "The label is the answer the model learns to predict. Size, location and bedrooms would be features."
     },
     {
@@ -727,11 +727,11 @@
       "prompt": "What makes deep learning 'deep'?",
       "options": [
         "It understands things deeply, like a person",
-        "It uses many layers of neurons stacked on top of each other",
         "It is trained on data stored deep in the cloud",
+        "It uses many layers of neurons stacked on top of each other",
         "It takes a long time to run"
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "'Deep' refers to the number of layers. More layers let the network build complex patterns from simpler ones."
     },
     {
@@ -757,12 +757,12 @@
       "type": "mcq",
       "prompt": "At its core, a large language model generates text by…",
       "options": [
-        "Retrieving a stored answer for each question",
         "Repeatedly predicting a likely next token",
+        "Retrieving a stored answer for each question",
         "Translating the question into a search query",
         "Following a grammar rulebook written by linguists"
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "It predicts one token, adds it to the text, and predicts again — over and over."
     },
     {
@@ -789,11 +789,11 @@
       "prompt": "A model pretrained only to predict text is asked 'What's the capital of France?' and replies with more quiz questions. Which step fixes this most directly?",
       "options": [
         "Pretraining on even more text",
-        "Fine-tuning on example conversations, then training with human feedback",
+        "Shortening the context window",
         "Lowering the temperature to zero",
-        "Shortening the context window"
+        "Fine-tuning on example conversations, then training with human feedback"
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "A raw predictor continues text in whatever style fits — a list of quiz questions is a plausible continuation. Fine-tuning and human feedback teach it to answer like an assistant."
     },
     {
@@ -835,11 +835,11 @@
       "prompt": "You want to use a public AI chatbot to summarize a confidential client contract. What's the most sensible first step?",
       "options": [
         "Paste it in; chatbots never store anything",
-        "Check your organization's policy and the tool's data terms before sharing it",
         "Raise the temperature so the summary is more creative",
+        "Check your organization's policy and the tool's data terms before sharing it",
         "Ask the chatbot whether it's safe to paste the contract"
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "Depending on the tool and settings, what you type may be stored or used to improve the service. Confidential material needs a policy check first."
     }
   ],

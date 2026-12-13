@@ -2,17 +2,125 @@
   "id": "m1-l1",
   "title": "What people mean by 'AI'",
   "blocks": [
-    { "type": "text", "md": "You probably used AI several times before breakfast. Your phone unlocked when it saw your face. Your inbox hid a scam email. Your map app predicted you'd arrive at 8:47. Your keyboard guessed the next word.\n\nA practical definition: **artificial intelligence (AI)** is software that handles tasks we'd normally say need human judgment. Most of those tasks fall into four kinds:\n\n- **Recognizing** — faces, speech, handwriting\n- **Predicting** — traffic, prices, what you'll type next\n- **Deciding or ranking** — which video to show you next\n- **Generating** — writing text, drawing images" },
-    { "type": "match", "prompt": "Match each everyday system to the kind of task it does.", "pairs": [["Phone unlocking when it sees your face", "Recognizing"], ["Map app estimating your arrival time", "Predicting"], ["Streaming app ordering shows on your home screen", "Deciding or ranking"], ["Chat assistant drafting a birthday poem", "Generating"]], "explain": "Many real products mix several of these, but each has a main job. Notice that none of them needs a robot body — most AI is invisible software." },
-    { "type": "callout", "variant": "key", "md": "\"AI\" is a moving target. Once a task becomes routine, people often stop calling it AI. Route planning and beating humans at chess were once headline AI achievements; today they're just features." },
-    { "type": "text", "md": "Here's the most useful distinction for reading AI news. **Narrow AI** is built for a specific kind of task. A face-unlock system can't plan your vacation; a chess engine can't fold laundry.\n\n**General AI** (often called **AGI**) is the idea of a system that could learn and perform *any* intellectual task a person can. It's a goal and a topic of fierce debate — experts disagree about whether it's near, far, or even well defined.\n\nChat assistants that discuss almost any subject sit somewhere in between: broad, but uneven. They can explain tax rules and then fumble a simple counting puzzle." },
-    { "type": "mcq", "prompt": "A headline says: \"New AI can do anything a human can.\" What's the most sensible first reaction?", "options": ["Believe it — AI improves fast", "Ask which specific tasks were tested and how", "Dismiss it — AI can't do anything useful", "Assume it means robots"], "answer": 1, "feedback": ["Progress is real, but 'anything' is a huge claim. Real systems are strong at some tasks and weak at others.", "Right. Claims about general ability usually rest on a handful of tests. The details tell you what it can really do.", "Too far the other way: AI systems do many useful things well.", "Most AI has no body at all; it's software."], "explain": "Healthy skepticism means asking for specifics, not rejecting AI outright." },
-    { "type": "multi", "prompt": "Which of these would most people call AI?", "options": ["A photo app that finds every picture of your dog", "A calculator adding up a receipt", "A voice assistant turning your speech into text", "An oven timer that beeps after 20 minutes", "An email filter that catches phishing scams"], "answers": [0, 2, 4], "explain": "Finding your dog, transcribing speech and catching scams all involve judgment about messy, real-world input. A calculator and a timer follow exact, simple instructions.", "hint": "Look for tasks that involve messy, real-world input rather than exact instructions." },
-    { "type": "recap", "points": ["AI = software doing tasks we'd normally say need human judgment.", "Most AI recognizes, predicts, ranks or generates — usually invisibly.", "Narrow AI does specific tasks; general AI (AGI) is a debated, hypothetical goal.", "When you hear a big AI claim, ask: which tasks, tested how?"] }
+    {
+      "type": "text",
+      "md": "You probably used AI several times before breakfast. Your phone unlocked when it saw your face. Your inbox hid a scam email. Your map app predicted you'd arrive at 8:47. Your keyboard guessed the next word.\n\nA practical definition: **artificial intelligence (AI)** is software that handles tasks we'd normally say need human judgment. Most of those tasks fall into four kinds:\n\n- **Recognizing** — faces, speech, handwriting\n- **Predicting** — traffic, prices, what you'll type next\n- **Deciding or ranking** — which video to show you next\n- **Generating** — writing text, drawing images"
+    },
+    {
+      "type": "match",
+      "prompt": "Match each everyday system to the kind of task it does.",
+      "pairs": [
+        [
+          "Phone unlocking when it sees your face",
+          "Recognizing"
+        ],
+        [
+          "Map app estimating your arrival time",
+          "Predicting"
+        ],
+        [
+          "Streaming app ordering shows on your home screen",
+          "Deciding or ranking"
+        ],
+        [
+          "Chat assistant drafting a birthday poem",
+          "Generating"
+        ]
+      ],
+      "explain": "Many real products mix several of these, but each has a main job. Notice that none of them needs a robot body — most AI is invisible software."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "\"AI\" is a moving target. Once a task becomes routine, people often stop calling it AI. Route planning and beating humans at chess were once headline AI achievements; today they're just features."
+    },
+    {
+      "type": "text",
+      "md": "Here's the most useful distinction for reading AI news. **Narrow AI** is built for a specific kind of task. A face-unlock system can't plan your vacation; a chess engine can't fold laundry.\n\n**General AI** (often called **AGI**) is the idea of a system that could learn and perform *any* intellectual task a person can. It's a goal and a topic of fierce debate — experts disagree about whether it's near, far, or even well defined.\n\nChat assistants that discuss almost any subject sit somewhere in between: broad, but uneven. They can explain tax rules and then fumble a simple counting puzzle."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A headline says: \"New AI can do anything a human can.\" What's the most sensible first reaction?",
+      "options": [
+        "Ask which specific tasks were tested and how",
+        "Believe it — AI improves fast",
+        "Dismiss it — AI can't do anything useful",
+        "Assume it means robots"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right. Claims about general ability usually rest on a handful of tests. The details tell you what it can really do.",
+        "Progress is real, but 'anything' is a huge claim. Real systems are strong at some tasks and weak at others.",
+        "Too far the other way: AI systems do many useful things well.",
+        "Most AI has no body at all; it's software."
+      ],
+      "explain": "Healthy skepticism means asking for specifics, not rejecting AI outright."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these would most people call AI?",
+      "options": [
+        "A photo app that finds every picture of your dog",
+        "A calculator adding up a receipt",
+        "A voice assistant turning your speech into text",
+        "An oven timer that beeps after 20 minutes",
+        "An email filter that catches phishing scams"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Finding your dog, transcribing speech and catching scams all involve judgment about messy, real-world input. A calculator and a timer follow exact, simple instructions.",
+      "hint": "Look for tasks that involve messy, real-world input rather than exact instructions."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "AI = software doing tasks we'd normally say need human judgment.",
+        "Most AI recognizes, predicts, ranks or generates — usually invisibly.",
+        "Narrow AI does specific tasks; general AI (AGI) is a debated, hypothetical goal.",
+        "When you hear a big AI claim, ask: which tasks, tested how?"
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "Which is the best example of narrow AI?", "options": ["A system that can learn any job a person can", "A program that detects defects in photos of circuit boards", "A calculator", "A spreadsheet formula"], "answer": 1, "explain": "Defect detection is one specific judgment task. A calculator and a formula follow exact instructions; the first option describes general AI.", "hint": "Narrow AI still involves judgment — just in one area." },
-    { "type": "fill", "prompt": "The hypothetical idea of an AI that can learn any intellectual task a person can is called ___ AI.", "blanks": [["general", "AGI", "artificial general"]], "explain": "General AI, or AGI. It's a debated goal, not a settled reality." },
-    { "type": "mcq", "prompt": "Why do people say \"AI is a moving target\"?", "options": ["Because AI systems physically move", "Because once a task becomes routine, people stop calling it AI", "Because the definition is set by law each year", "Because AI only works on moving images"], "answer": 1, "explain": "Chess-playing and route-finding were once cutting-edge AI; now they feel like ordinary features." }
+    {
+      "type": "mcq",
+      "prompt": "Which is the best example of narrow AI?",
+      "options": [
+        "A system that can learn any job a person can",
+        "A calculator",
+        "A program that detects defects in photos of circuit boards",
+        "A spreadsheet formula"
+      ],
+      "answer": 2,
+      "explain": "Defect detection is one specific judgment task. A calculator and a formula follow exact instructions; a system that can learn any job describes general AI.",
+      "hint": "Narrow AI still involves judgment — just in one area."
+    },
+    {
+      "type": "fill",
+      "prompt": "The hypothetical idea of an AI that can learn any intellectual task a person can is called ___ AI.",
+      "blanks": [
+        [
+          "general",
+          "AGI",
+          "artificial general"
+        ]
+      ],
+      "explain": "General AI, or AGI. It's a debated goal, not a settled reality."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why do people say \"AI is a moving target\"?",
+      "options": [
+        "Because AI systems physically move",
+        "Because AI only works on moving images",
+        "Because the definition is set by law each year",
+        "Because once a task becomes routine, people stop calling it AI"
+      ],
+      "answer": 3,
+      "explain": "Chess-playing and route-finding were once cutting-edge AI; now they feel like ordinary features."
+    }
   ]
 }

@@ -2,17 +2,100 @@
   "id": "m3-l2",
   "title": "Unsupervised learning: finding hidden groups",
   "blocks": [
-    { "type": "text", "md": "Labels are expensive. Someone has to tag every photo or mark every email. But most data in the world has no labels at all: millions of shopping baskets, server logs, song plays.\n\n**Unsupervised learning** looks for structure in data *without* being told the answers. No teacher, no answer key — just \"here's a pile of data, what patterns are in it?\"\n\nThe most common kind is **clustering**: grouping items that are similar to each other. An online store might feed in a million customers' purchase histories and find a handful of natural groups — say, weekend bargain hunters, late-night gadget buyers, and once-a-year gift shoppers." },
-    { "type": "order", "prompt": "Put the steps of a typical customer-clustering project in order.", "items": ["Collect unlabeled data, such as each customer's purchase history", "Describe each customer with the same set of features (spend, timing, categories)", "Let the algorithm group customers that are similar", "People inspect each group and give it a meaningful name", "Use the groups, e.g. to tailor offers"], "explain": "Notice step 4: the algorithm finds groups, but humans decide what they mean — or whether they mean anything." },
-    { "type": "callout", "variant": "warning", "md": "A clustering algorithm will *always* return groups, even in data with no real structure. Names like \"bargain hunters\" are added by people afterward. Always ask whether a group is genuinely useful or just a pattern the algorithm was bound to produce." },
-    { "type": "text", "md": "The second big use is **anomaly detection**: learn what \"normal\" looks like, then flag anything that doesn't fit.\n\n- Your card is used in Lisbon and, 40 minutes later, in Singapore.\n- A factory motor starts vibrating in a way it never has before.\n- A server suddenly sends 100 times its usual traffic at 3 a.m.\n\nNo one needed to label thousands of examples of every possible fraud or failure. The system only needed plenty of normal data — which is easy to come by." },
-    { "type": "multi", "prompt": "Which of these are unsupervised learning?", "options": ["Grouping news articles into topics without predefined topic labels", "Training a model on 10,000 X-rays each labeled 'fracture' or 'no fracture'", "Flagging unusual logins by learning a user's normal login pattern", "Predicting tomorrow's temperature from past labeled weather records", "Discovering groups of songs that tend to be played together"], "answers": [0, 2, 4], "explain": "Topic grouping, unusual-login flagging and song grouping all work without answer labels. The X-ray and weather tasks learn from labeled examples, so they're supervised.", "hint": "Ask: does each training example come with a correct answer?" },
-    { "type": "callout", "variant": "key", "md": "A powerful middle ground is **self-supervised learning**: the data supplies its own labels. Hide the next word of a sentence and ask the model to guess it — the real next word is the answer. No human labeling needed, so you can train on enormous amounts of text. This is exactly how language models are trained (Module 5)." },
-    { "type": "recap", "points": ["Unsupervised learning finds structure in data without labels.", "Clustering groups similar items; people interpret what the groups mean.", "Anomaly detection learns 'normal' and flags what doesn't fit.", "Self-supervised learning creates labels from the data itself — the basis of language models."] }
+    {
+      "type": "text",
+      "md": "Labels are expensive. Someone has to tag every photo or mark every email. But most data in the world has no labels at all: millions of shopping baskets, server logs, song plays.\n\n**Unsupervised learning** looks for structure in data *without* being told the answers. No teacher, no answer key — just \"here's a pile of data, what patterns are in it?\"\n\nThe most common kind is **clustering**: grouping items that are similar to each other. An online store might feed in a million customers' purchase histories and find a handful of natural groups — say, weekend bargain hunters, late-night gadget buyers, and once-a-year gift shoppers."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps of a typical customer-clustering project in order.",
+      "items": [
+        "Collect unlabeled data, such as each customer's purchase history",
+        "Describe each customer with the same set of features (spend, timing, categories)",
+        "Let the algorithm group customers that are similar",
+        "People inspect each group and give it a meaningful name",
+        "Use the groups, e.g. to tailor offers"
+      ],
+      "explain": "Notice step 4: the algorithm finds groups, but humans decide what they mean — or whether they mean anything."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "A clustering algorithm will *always* return groups, even in data with no real structure. Names like \"bargain hunters\" are added by people afterward. Always ask whether a group is genuinely useful or just a pattern the algorithm was bound to produce."
+    },
+    {
+      "type": "text",
+      "md": "The second big use is **anomaly detection**: learn what \"normal\" looks like, then flag anything that doesn't fit.\n\n- Your card is used in Lisbon and, 40 minutes later, in Singapore.\n- A factory motor starts vibrating in a way it never has before.\n- A server suddenly sends 100 times its usual traffic at 3 a.m.\n\nNo one needed to label thousands of examples of every possible fraud or failure. The system only needed plenty of normal data — which is easy to come by."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these are unsupervised learning?",
+      "options": [
+        "Predicting tomorrow's temperature from past labeled weather records",
+        "Discovering groups of songs that tend to be played together",
+        "Grouping news articles into topics without predefined topic labels",
+        "Training a model on 10,000 X-rays each labeled 'fracture' or 'no fracture'",
+        "Flagging unusual logins by learning a user's normal login pattern"
+      ],
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explain": "Topic grouping, unusual-login flagging and song grouping all work without answer labels. The X-ray and weather tasks learn from labeled examples, so they're supervised.",
+      "hint": "Ask: does each training example come with a correct answer?"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "A powerful middle ground is **self-supervised learning**: the data supplies its own labels. Hide the next word of a sentence and ask the model to guess it — the real next word is the answer. No human labeling needed, so you can train on enormous amounts of text. This is exactly how language models are trained (Module 5)."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Unsupervised learning finds structure in data without labels.",
+        "Clustering groups similar items; people interpret what the groups mean.",
+        "Anomaly detection learns 'normal' and flags what doesn't fit.",
+        "Self-supervised learning creates labels from the data itself — the basis of language models."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "What's the key difference between supervised and unsupervised learning?", "options": ["Unsupervised learning uses no data", "Supervised learning has labeled answers; unsupervised doesn't", "Unsupervised learning is always more accurate", "Supervised learning can't make predictions"], "answer": 1, "explain": "Supervised learning learns from examples with correct answers. Unsupervised learning finds patterns in unlabeled data." },
-    { "type": "fill", "prompt": "Grouping similar items together without predefined labels is called ___.", "blanks": [["clustering", "cluster analysis"]], "explain": "Clustering is the most common unsupervised technique.", "hint": "Think of items gathering in bunches." },
-    { "type": "mcq", "prompt": "Why is anomaly detection useful for catching new types of fraud?", "options": ["It has seen labeled examples of every fraud type", "It flags anything unlike normal behavior, even fraud no one has seen before", "It reads the fraudster's mind", "It only works on known fraud patterns"], "answer": 1, "explain": "Because it models 'normal' rather than specific frauds, novel tricks still stand out." }
+    {
+      "type": "mcq",
+      "prompt": "What's the key difference between supervised and unsupervised learning?",
+      "options": [
+        "Unsupervised learning uses no data",
+        "Unsupervised learning is always more accurate",
+        "Supervised learning has labeled answers; unsupervised doesn't",
+        "Supervised learning can't make predictions"
+      ],
+      "answer": 2,
+      "explain": "Supervised learning learns from examples with correct answers. Unsupervised learning finds patterns in unlabeled data."
+    },
+    {
+      "type": "fill",
+      "prompt": "Grouping similar items together without predefined labels is called ___.",
+      "blanks": [
+        [
+          "clustering",
+          "cluster analysis"
+        ]
+      ],
+      "explain": "Clustering is the most common unsupervised technique.",
+      "hint": "Think of items gathering in bunches."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why is anomaly detection useful for catching new types of fraud?",
+      "options": [
+        "It flags anything unlike normal behavior, even fraud no one has seen before",
+        "It has seen labeled examples of every fraud type",
+        "It reads the fraudster's mind",
+        "It only works on known fraud patterns"
+      ],
+      "answer": 0,
+      "explain": "Because it models 'normal' rather than specific frauds, novel tricks still stand out."
+    }
   ]
 }
