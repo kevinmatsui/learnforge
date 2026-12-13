@@ -1,0 +1,88 @@
+{
+  "id": "m1-l1",
+  "title": "The CIA triad: what security protects",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Security people describe almost every problem with three words, known as the **CIA triad** (nothing to do with the spy agency):\n\n- **Confidentiality** — only the right people can *read* it. Your medical record, a company's salary sheet.\n- **Integrity** — nobody can *change* it without permission, and tampering is detectable. The amount on a bank transfer, the dose on a prescription.\n- **Availability** — the people who need it can *use* it when they need it. An online store on Black Friday, a hospital's patient system at 3 a.m."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "A quick way to classify any incident: ask **was it seen, changed, or made unreachable?** Seen → confidentiality. Changed → integrity. Unreachable → availability. Some incidents hit more than one."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each incident to the property it breaks most directly.",
+      "pairs": [
+        ["A stolen laptop exposes 20,000 customer addresses", "Confidentiality"],
+        ["An attacker edits a web page to show a fake bank account for payments", "Integrity"],
+        ["A flood of junk traffic takes a ticketing site offline during a big sale", "Availability"],
+        ["An employee secretly forwards the merger plan to a competitor", "Confidentiality"]
+      ],
+      "explain": "Exposure is a confidentiality failure, unauthorized change is an integrity failure, and being unable to use a service is an availability failure."
+    },
+    {
+      "type": "text",
+      "md": "The three goals pull against each other, which is why security is about **balance**, not maximum lockdown.\n\nPicture a hospital that hides patient records behind five passwords and a 30-minute approval process. Confidentiality is superb — but a doctor in the emergency room can't see a patient's allergies in time. That's an availability failure that could hurt someone.\n\nGood security asks: *for this data, which property matters most, and what's a reasonable price for protecting it?*"
+    },
+    {
+      "type": "mcq",
+      "prompt": "For a public weather website that shows the same forecast to everyone, which property usually matters LEAST?",
+      "options": ["Confidentiality", "Integrity", "Availability"],
+      "answer": 0,
+      "feedback": [
+        "Right — the forecast is meant to be public, so there's little to keep secret.",
+        "A tampered forecast (say, hiding a hurricane warning) could be dangerous, so integrity matters a lot.",
+        "People rely on checking the forecast whenever they want, so availability matters a lot."
+      ],
+      "explain": "Public information has little confidentiality value, but it must be accurate and reachable."
+    },
+    {
+      "type": "multi",
+      "prompt": "Ransomware encrypts a clinic's files AND the criminals threaten to publish stolen copies. Which properties are affected?",
+      "options": ["Confidentiality", "Integrity", "Availability"],
+      "answers": [0, 2],
+      "explain": "Stolen copies threaten confidentiality; encrypted files the clinic can't open hit availability. Modern ransomware gangs often do both to increase pressure to pay.",
+      "hint": "There are two separate harms here: one about who can read the data, one about who can use it."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Confidentiality = only the right people can read it.",
+        "Integrity = it isn't changed without permission, and tampering is detectable.",
+        "Availability = it's usable when needed.",
+        "Classify incidents by asking: seen, changed, or unreachable?",
+        "The goals trade off; aim for the right balance for each kind of data."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A student hacks into the school system and raises their grade from C to A. Which property was violated?",
+      "options": ["Confidentiality", "Integrity", "Availability"],
+      "answer": 1,
+      "explain": "The data was changed without authorization — an integrity failure.",
+      "hint": "Was the grade seen, changed, or made unreachable?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why is 'lock everything down as tightly as possible' a poor security strategy?",
+      "options": [
+        "Locking things down is illegal",
+        "Excessive restrictions can stop legitimate users getting what they need, harming availability",
+        "Attackers prefer locked-down systems",
+        "It improves integrity too much"
+      ],
+      "answer": 1,
+      "explain": "Security serves the business. Controls that block legitimate work create availability failures and push people to unsafe workarounds."
+    },
+    {
+      "type": "fill",
+      "prompt": "Keeping data readable only by authorized people is called ___.",
+      "blanks": [["confidentiality"]],
+      "explain": "Confidentiality is the 'C' in the CIA triad."
+    }
+  ]
+}
