@@ -2,19 +2,156 @@
   "id": "m1-l3",
   "title": "Variables and assignment",
   "blocks": [
-    { "type": "text", "md": "A **variable** is a name that refers to a value. You create one with `=`:\n\n```python\nscore = 10\nplayer = \"Mia\"\nprint(player, \"has\", score, \"points\")\n```\n\nThis shows `Mia has 10 points`.\n\nRead `=` as **\"now refers to\"**, not \"equals\". Python first works out the value on the right, then attaches the name on the left to it. That's why `10 = score` is an error: you can't make the number 10 into a name." },
-    { "type": "diagram", "mermaid": "graph LR\n  A[\"score\"] --> B((\"10\"))\n  C[\"player\"] --> D((\"'Mia'\"))", "caption": "Think of variables as name tags tied to values. The name lives on the left; the value it points to lives on the right." },
-    { "type": "text", "md": "Variables can be **reassigned**. The newest assignment wins:\n\n```python\nlives = 3\nlives = lives - 1   # right side first: 3 - 1 = 2\nprint(lives)        # 2\n```\n\nUpdating a variable based on its own value is so common that Python has shortcuts: `lives -= 1` means `lives = lives - 1`. Likewise `+=`, `*=` and `/=`." },
-    { "type": "example", "problem": "Trace this program and predict what it prints.\n\n```python\ncoins = 3\ncoins = coins + 2\ncoins *= 10\nbonus = coins // 4\nprint(coins, bonus)\n```", "steps": ["`coins = 3` → coins is 3.", "`coins = coins + 2` → right side is 3 + 2 = 5, so coins is now 5.", "`coins *= 10` → coins = 5 * 10 = 50.", "`bonus = coins // 4` → 50 // 4 = 12 (4 fits into 50 twelve times).", "`print(coins, bonus)` shows both, separated by a space."], "answer": "It prints `50 12`." },
-    { "type": "fill", "prompt": "After `x = 4`, then `x += 3`, then `x *= 2`, the value of x is ___.", "blanks": [["14", "fourteen"]], "explain": "4 + 3 = 7, then 7 * 2 = 14.", "hint": "Apply each line in order, using the latest value." },
-    { "type": "text", "md": "**Naming rules** (break these and Python refuses to run):\n\n- Use letters, digits and underscores only — no spaces or hyphens.\n- Don't start with a digit: `player2` is fine, `2player` isn't.\n- Don't use reserved words like `if`, `for` or `class`.\n- Names are **case-sensitive**: `Score` and `score` are different variables.\n\n**Style convention:** Python programmers write multi-word names in `snake_case` — lowercase words joined by underscores, like `total_price`. Pick names that say what the value means: `seconds_left` beats `s`." },
-    { "type": "multi", "prompt": "Which are valid variable names?", "options": ["total_price", "2nd_place", "first name", "_hidden", "for", "roundScore"], "answers": [0, 3, 5], "explain": "2nd_place starts with a digit, first name has a space, and for is a reserved word. roundScore is valid, though snake_case (round_score) is the Python convention." },
-    { "type": "mcq", "prompt": "What does this print?\n\n```python\na = 5\nb = a\na = 7\nprint(b)\n```", "options": ["5", "7", "a", "An error"], "answer": 0, "feedback": ["Right — b was pointed at the value 5. Moving the name a to 7 doesn't drag b along.", "b = a made b refer to 5 at that moment; later changes to a don't move b.", "Without quotes, a is a variable name, not text.", "Every name used here is defined before it's used."], "explain": "Assignment attaches a name to a value. Reassigning a later only moves the a tag; b still points at 5.", "hint": "What value did b get at the moment b = a ran?" },
-    { "type": "recap", "points": ["A variable is a name that refers to a value; = means \"now refers to\".", "Python evaluates the right side first, then assigns.", "x += 1 is shorthand for x = x + 1 (also -=, *=, /=).", "Names: letters, digits, underscores; no leading digit; case-sensitive; use snake_case."] }
+    {
+      "type": "text",
+      "md": "A **variable** is a name that refers to a value. You create one with `=`:\n\n```python\nscore = 10\nplayer = \"Mia\"\nprint(player, \"has\", score, \"points\")\n```\n\nThis shows `Mia has 10 points`.\n\nRead `=` as **\"now refers to\"**, not \"equals\". Python first works out the value on the right, then attaches the name on the left to it. That's why `10 = score` is an error: you can't make the number 10 into a name."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "graph LR\n  A[\"score\"] --> B((\"10\"))\n  C[\"player\"] --> D((\"'Mia'\"))",
+      "caption": "Think of variables as name tags tied to values. The name lives on the left; the value it points to lives on the right."
+    },
+    {
+      "type": "text",
+      "md": "Variables can be **reassigned**. The newest assignment wins:\n\n```python\nlives = 3\nlives = lives - 1   # right side first: 3 - 1 = 2\nprint(lives)        # 2\n```\n\nUpdating a variable based on its own value is so common that Python has shortcuts: `lives -= 1` means `lives = lives - 1`. Likewise `+=`, `*=` and `/=`."
+    },
+    {
+      "type": "example",
+      "problem": "Trace this program and predict what it prints.\n\n```python\ncoins = 3\ncoins = coins + 2\ncoins *= 10\nbonus = coins // 4\nprint(coins, bonus)\n```",
+      "steps": [
+        "`coins = 3` → coins is 3.",
+        "`coins = coins + 2` → right side is 3 + 2 = 5, so coins is now 5.",
+        "`coins *= 10` → coins = 5 * 10 = 50.",
+        "`bonus = coins // 4` → 50 // 4 = 12 (4 fits into 50 twelve times).",
+        "`print(coins, bonus)` shows both, separated by a space."
+      ],
+      "answer": "It prints `50 12`."
+    },
+    {
+      "type": "fill",
+      "prompt": "After `x = 4`, then `x += 3`, then `x *= 2`, the value of x is ___.",
+      "blanks": [
+        [
+          "14",
+          "fourteen"
+        ]
+      ],
+      "explain": "4 + 3 = 7, then 7 * 2 = 14.",
+      "hint": "Apply each line in order, using the latest value."
+    },
+    {
+      "type": "text",
+      "md": "**Naming rules** (break these and Python refuses to run):\n\n- Use letters, digits and underscores only — no spaces or hyphens.\n- Don't start with a digit: `player2` is fine, `2player` isn't.\n- Don't use reserved words like `if`, `for` or `class`.\n- Names are **case-sensitive**: `Score` and `score` are different variables.\n\n**Style convention:** Python programmers write multi-word names in `snake_case` — lowercase words joined by underscores, like `total_price`. Pick names that say what the value means: `seconds_left` beats `s`."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which are valid variable names?",
+      "options": [
+        "total_price",
+        "2nd_place",
+        "first name",
+        "_hidden",
+        "for",
+        "roundScore"
+      ],
+      "answers": [
+        0,
+        3,
+        5
+      ],
+      "explain": "2nd_place starts with a digit, first name has a space, and for is a reserved word. roundScore is valid, though snake_case (round_score) is the Python convention."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What does this print?\n\n```python\na = 5\nb = a\na = 7\nprint(b)\n```",
+      "options": [
+        "5",
+        "7",
+        "a",
+        "An error"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right — b was pointed at the value 5. Moving the name a to 7 doesn't drag b along.",
+        "b = a made b refer to 5 at that moment; later changes to a don't move b.",
+        "Without quotes, a is a variable name, not text.",
+        "Every name used here is defined before it's used."
+      ],
+      "explain": "Assignment attaches a name to a value. Reassigning a later only moves the a tag; b still points at 5.",
+      "hint": "What value did b get at the moment b = a ran?"
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "What does x = 5 do?",
+          "back": "Makes the name x refer to the value 5."
+        },
+        {
+          "front": "total += 3",
+          "back": "Shorthand for total = total + 3."
+        },
+        {
+          "front": "Can a name start with a digit?",
+          "back": "No. player2 is valid; 2player is not."
+        },
+        {
+          "front": "Are score and Score the same variable?",
+          "back": "No — names are case-sensitive."
+        },
+        {
+          "front": "snake_case",
+          "back": "The Python style for names: lowercase words joined by underscores, like total_price."
+        }
+      ]
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A variable is a name that refers to a value; = means \"now refers to\".",
+        "Python evaluates the right side first, then assigns.",
+        "x += 1 is shorthand for x = x + 1 (also -=, *=, /=).",
+        "Names: letters, digits, underscores; no leading digit; case-sensitive; use snake_case."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "What does this print?\n\n```python\nscore = 10\nprint(Score)\n```", "options": ["10", "Score", "A NameError", "0"], "answer": 2, "explain": "Names are case-sensitive. Score (capital S) was never defined, so Python raises a NameError." },
-    { "type": "fill", "prompt": "After `n = 2` and `n = n * n + 1`, n is ___.", "blanks": [["5", "five"]], "explain": "Right side first: 2 * 2 + 1 = 5.", "hint": "Multiplication happens before addition." },
-    { "type": "mcq", "prompt": "Which name follows Python's naming convention best for 'number of unread emails'?", "options": ["NumberOfUnreadEmails", "unread_email_count", "x", "unread-emails"], "answer": 1, "explain": "snake_case and descriptive. unread-emails isn't even valid: Python would read the hyphen as minus." }
+    {
+      "type": "mcq",
+      "prompt": "What does this print?\n\n```python\nscore = 10\nprint(Score)\n```",
+      "options": [
+        "10",
+        "Score",
+        "A NameError",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "Names are case-sensitive. Score (capital S) was never defined, so Python raises a NameError."
+    },
+    {
+      "type": "fill",
+      "prompt": "After `n = 2` and `n = n * n + 1`, n is ___.",
+      "blanks": [
+        [
+          "5",
+          "five"
+        ]
+      ],
+      "explain": "Right side first: 2 * 2 + 1 = 5.",
+      "hint": "Multiplication happens before addition."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which name follows Python's naming convention best for 'number of unread emails'?",
+      "options": [
+        "NumberOfUnreadEmails",
+        "unread_email_count",
+        "x",
+        "unread-emails"
+      ],
+      "answer": 1,
+      "explain": "snake_case and descriptive. unread-emails isn't even valid: Python would read the hyphen as minus.",
+      "hint": "A good name is both valid and descriptive."
+    }
   ]
 }

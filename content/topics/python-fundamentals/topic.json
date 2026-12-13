@@ -200,7 +200,8 @@
             "An error: you can't chain methods"
           ],
           "answer": 1,
-          "explain": "strip() removes the outer spaces, giving 'Ada'; upper() then returns 'ADA'. Each method returns a new string you can call another method on."
+          "explain": "strip() removes the outer spaces, giving 'Ada'; upper() then returns 'ADA'. Each method returns a new string you can call another method on.",
+          "hint": "Each method returns a new string, so read left to right."
         },
         {
           "type": "mcq",
@@ -307,7 +308,8 @@
             "An error"
           ],
           "answer": 0,
-          "explain": "or needs only one side to be true. age >= 18 is False but has_permit is True, so the result is True."
+          "explain": "or needs only one side to be true. age >= 18 is False but has_permit is True, so the result is True.",
+          "hint": "or is True if either side is True."
         }
       ]
     },
@@ -480,7 +482,8 @@
             "5"
           ],
           "answer": 1,
-          "explain": "get() returns the default you pass (0) when the key is missing, instead of raising KeyError like stock[\"pears\"] would."
+          "explain": "get() returns the default you pass (0) when the key is missing, instead of raising KeyError like stock[\"pears\"] would.",
+          "hint": "get() takes a fallback value."
         },
         {
           "type": "multi",
@@ -561,7 +564,8 @@
             "An error: greeting already has a default"
           ],
           "answer": 1,
-          "explain": "A keyword argument overrides the default for that call only."
+          "explain": "A keyword argument overrides the default for that call only.",
+          "hint": "A keyword argument wins over the default."
         },
         {
           "type": "fill",
@@ -647,7 +651,8 @@
             "Tracebacks never say what went wrong"
           ],
           "answer": 1,
-          "explain": "Read from the bottom: the last line gives the error type and message; the lines just above show where it happened."
+          "explain": "Read from the bottom: the last line gives the error type and message; the lines just above show where it happened.",
+          "hint": "Python prints the most important information last."
         },
         {
           "type": "fill",
@@ -705,7 +710,8 @@
         "38"
       ],
       "answer": 1,
-      "explain": "** first: 2 ** 2 = 4. Then *: 3 * 4 = 12. Then +: 2 + 12 = 14."
+      "explain": "** first: 2 ** 2 = 4. Then *: 3 * 4 = 12. Then +: 2 + 12 = 14.",
+      "hint": "Python follows the same order as school math, with ** at the top."
     },
     {
       "id": "p3",
@@ -829,7 +835,8 @@
         "An error"
       ],
       "answer": 1,
-      "explain": "b = a doesn't copy the list; both names refer to the same list object, so appending through b changes what a sees too."
+      "explain": "b = a doesn't copy the list; both names refer to the same list object, so appending through b changes what a sees too.",
+      "hint": "Does b = a make a copy, or a second name?"
     },
     {
       "id": "p11",
@@ -844,7 +851,8 @@
         "{\"pens\": 5, \"ink\": 0}"
       ],
       "answer": 0,
-      "explain": "pens goes from 3 to 5. get(\"ink\", 0) returns the default 0 instead of raising KeyError, so ink is set to 0 + 1 = 1."
+      "explain": "pens goes from 3 to 5. get(\"ink\", 0) returns the default 0 instead of raising KeyError, so ink is set to 0 + 1 = 1.",
+      "hint": "What does get() do when the key isn't there yet?"
     },
     {
       "id": "p12",
@@ -875,7 +883,8 @@
         "A NameError"
       ],
       "answer": 1,
-      "explain": "The x = 99 inside the function creates a new local variable. The global x is untouched, so 10 prints."
+      "explain": "The x = 99 inside the function creates a new local variable. The global x is untouched, so 10 prints.",
+      "hint": "Does assigning inside a function touch the global variable?"
     },
     {
       "id": "p14",
@@ -890,7 +899,8 @@
         "No error; it prints None"
       ],
       "answer": 1,
-      "explain": "A three-item list has indexes 0, 1 and 2. Asking for index 3 raises IndexError: list index out of range."
+      "explain": "A three-item list has indexes 0, 1 and 2. Asking for index 3 raises IndexError: list index out of range.",
+      "hint": "How many valid positions does a three-item list have?"
     },
     {
       "id": "p15",

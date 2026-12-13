@@ -2,19 +2,159 @@
   "id": "m3-l3",
   "title": "and, or, not, and truthiness",
   "blocks": [
-    { "type": "text", "md": "Real rules usually combine conditions. Python has three logical operators, written as plain English words:\n\n- `a and b` — True only if **both** are True.\n- `a or b` — True if **at least one** is True.\n- `not a` — flips True to False and back.\n\n```python\nage = 25\nhas_ticket = True\nif age >= 18 and has_ticket:\n    print(\"Welcome in\")\n```" },
-    { "type": "match", "prompt": "Match each expression to its result.", "pairs": [["True and False", "False"], ["True or False", "True"], ["not True", "False"], ["False or False", "False"], ["not (3 > 5)", "True"]], "explain": "and needs both sides True; or needs at least one; not flips. 3 > 5 is False, so not (3 > 5) is True." },
-    { "type": "example", "problem": "A store gives free shipping if the order is at least $50, or if the customer is a member — but never to addresses outside the country. Write the condition and test it for a $30 order from a member in the country.", "steps": ["Shipping qualifies when: `total >= 50 or is_member`.", "It must also be domestic, so combine with and. Use parentheses to make the grouping explicit: `(total >= 50 or is_member) and not is_overseas`.", "Plug in total = 30, is_member = True, is_overseas = False.", "`30 >= 50 or True` → `False or True` → `True`.", "`True and not False` → `True and True` → `True`."], "answer": "Free shipping applies. Parentheses matter: without them, and binds tighter than or and the logic changes." },
-    { "type": "callout", "variant": "warning", "md": "A classic bug: `if color == \"red\" or \"blue\":` is **always** True. Python reads it as `(color == \"red\") or (\"blue\")`, and the string `\"blue\"` on its own counts as true. Write the comparison out in full each time: `color == \"red\" or color == \"blue\"`." },
-    { "type": "text", "md": "That bug happens because every value has a **truthiness** — it acts as True or False in a condition. The **falsy** values are:\n\n- `False` and `None` (Python's \"no value\")\n- zero: `0`, `0.0`\n- empty things: `\"\"`, and empty collections like `[]` and `{}` (you'll meet these in module 5)\n\nEverything else is **truthy**, including `\"0\"`, `\" \"` and `-1`. This lets you write `if name:` to mean \"if name isn't empty\"." },
-    { "type": "multi", "prompt": "Which of these values are truthy?", "options": ["\"False\"", "0.0", "\" \"", "-3", "\"\"", "None"], "answers": [0, 2, 3], "explain": "\"False\" and \" \" are non-empty strings, and -3 is non-zero. 0.0, the empty string and None are falsy." },
-    { "type": "mcq", "prompt": "`name = input(\"Name? \")` and the user just presses Enter. What does `if not name: print(\"Name required\")` do?", "options": ["Prints \"Name required\"", "Prints nothing", "Raises an error", "Prints an empty line"], "answer": 0, "feedback": ["Right — pressing Enter gives the empty string \"\", which is falsy, so not name is True.", "name is \"\", which is falsy; not flips it to True.", "Testing a string's truthiness is always allowed.", "The if body runs and prints the message."], "explain": "input() returns \"\" when nothing is typed. An empty string is falsy, so not name is True.", "hint": "What does input() return when the user types nothing?" },
-    { "type": "recap", "points": ["and = both True; or = at least one True; not = flip.", "Use parentheses to make mixed and/or logic explicit.", "Write each comparison in full: x == 1 or x == 2, not x == 1 or 2.", "Falsy: False, None, 0, 0.0, empty strings and empty collections. Everything else is truthy.", "if text: is a short way to say 'if text isn't empty'."] }
+    {
+      "type": "text",
+      "md": "Real rules usually combine conditions. Python has three logical operators, written as plain English words:\n\n- `a and b` — True only if **both** are True.\n- `a or b` — True if **at least one** is True.\n- `not a` — flips True to False and back.\n\n```python\nage = 25\nhas_ticket = True\nif age >= 18 and has_ticket:\n    print(\"Welcome in\")\n```"
+    },
+    {
+      "type": "match",
+      "prompt": "Match each expression to its result.",
+      "pairs": [
+        [
+          "True and False",
+          "False"
+        ],
+        [
+          "True or False",
+          "True"
+        ],
+        [
+          "not True",
+          "False"
+        ],
+        [
+          "False or False",
+          "False"
+        ],
+        [
+          "not (3 > 5)",
+          "True"
+        ]
+      ],
+      "explain": "and needs both sides True; or needs at least one; not flips. 3 > 5 is False, so not (3 > 5) is True."
+    },
+    {
+      "type": "example",
+      "problem": "A store gives free shipping if the order is at least $50, or if the customer is a member — but never to addresses outside the country. Write the condition and test it for a $30 order from a member in the country.",
+      "steps": [
+        "Shipping qualifies when: `total >= 50 or is_member`.",
+        "It must also be domestic, so combine with and. Use parentheses to make the grouping explicit: `(total >= 50 or is_member) and not is_overseas`.",
+        "Plug in total = 30, is_member = True, is_overseas = False.",
+        "`30 >= 50 or True` → `False or True` → `True`.",
+        "`True and not False` → `True and True` → `True`."
+      ],
+      "answer": "Free shipping applies. Parentheses matter: without them, and binds tighter than or and the logic changes."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "A classic bug: `if color == \"red\" or \"blue\":` is **always** True. Python reads it as `(color == \"red\") or (\"blue\")`, and the string `\"blue\"` on its own counts as true. Write the comparison out in full each time: `color == \"red\" or color == \"blue\"`."
+    },
+    {
+      "type": "text",
+      "md": "That bug happens because every value has a **truthiness** — it acts as True or False in a condition. The **falsy** values are:\n\n- `False` and `None` (Python's \"no value\")\n- zero: `0`, `0.0`\n- empty things: `\"\"`, and empty collections like `[]` and `{}` (you'll meet these in module 5)\n\nEverything else is **truthy**, including `\"0\"`, `\" \"` and `-1`. This lets you write `if name:` to mean \"if name isn't empty\"."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these values are truthy?",
+      "options": [
+        "\"False\"",
+        "0.0",
+        "\" \"",
+        "-3",
+        "\"\"",
+        "None"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explain": "\"False\" and \" \" are non-empty strings, and -3 is non-zero. 0.0, the empty string and None are falsy."
+    },
+    {
+      "type": "mcq",
+      "prompt": "`name = input(\"Name? \")` and the user just presses Enter. What does `if not name: print(\"Name required\")` do?",
+      "options": [
+        "Prints \"Name required\"",
+        "Prints nothing",
+        "Raises an error",
+        "Prints an empty line"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right — pressing Enter gives the empty string \"\", which is falsy, so not name is True.",
+        "name is \"\", which is falsy; not flips it to True.",
+        "Testing a string's truthiness is always allowed.",
+        "The if body runs and prints the message."
+      ],
+      "explain": "input() returns \"\" when nothing is typed. An empty string is falsy, so not name is True.",
+      "hint": "What does input() return when the user types nothing?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "and = both True; or = at least one True; not = flip.",
+        "Use parentheses to make mixed and/or logic explicit.",
+        "Write each comparison in full: x == 1 or x == 2, not x == 1 or 2.",
+        "Falsy: False, None, 0, 0.0, empty strings and empty collections. Everything else is truthy.",
+        "if text: is a short way to say 'if text isn't empty'."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "`temp = 22` and `raining = True`. What is `temp > 20 and not raining`?", "options": ["True", "False", "22", "An error"], "answer": 1, "explain": "temp > 20 is True, but not raining is False, and and needs both sides True.", "hint": "Evaluate each side first." },
-    { "type": "fill", "prompt": "The operator that gives True when at least one side is True is ___.", "blanks": [["or"]], "explain": "or needs just one true side; and needs both." },
-    { "type": "mcq", "prompt": "Why does `if answer == \"y\" or \"yes\":` run even when answer is \"no\"?", "options": ["\"yes\" on its own is a non-empty string, so it's truthy", "or always returns True", "== doesn't work on strings", "It doesn't — it correctly skips"], "answer": 0, "explain": "The right side isn't compared to answer at all. Write answer == \"y\" or answer == \"yes\"." },
-    { "type": "multi", "prompt": "Which values are falsy?", "options": ["0", "\"0\"", "None", "[]", "\"none\""], "answers": [0, 2, 3], "explain": "Zero, None and empty collections are falsy. \"0\" and \"none\" are non-empty strings, so they're truthy." }
+    {
+      "type": "mcq",
+      "prompt": "`temp = 22` and `raining = True`. What is `temp > 20 and not raining`?",
+      "options": [
+        "True",
+        "False",
+        "22",
+        "An error"
+      ],
+      "answer": 1,
+      "explain": "temp > 20 is True, but not raining is False, and and needs both sides True.",
+      "hint": "Evaluate each side first."
+    },
+    {
+      "type": "fill",
+      "prompt": "The operator that gives True when at least one side is True is ___.",
+      "blanks": [
+        [
+          "or"
+        ]
+      ],
+      "explain": "or needs just one true side; and needs both."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does `if answer == \"y\" or \"yes\":` run even when answer is \"no\"?",
+      "options": [
+        "\"yes\" on its own is a non-empty string, so it's truthy",
+        "or always returns True",
+        "== doesn't work on strings",
+        "It doesn't — it correctly skips"
+      ],
+      "answer": 0,
+      "explain": "The right side isn't compared to answer at all. Write answer == \"y\" or answer == \"yes\".",
+      "hint": "Look at what the right side of or actually is."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which values are falsy?",
+      "options": [
+        "0",
+        "\"0\"",
+        "None",
+        "[]",
+        "\"none\""
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explain": "Zero, None and empty collections are falsy. \"0\" and \"none\" are non-empty strings, so they're truthy."
+    }
   ]
 }

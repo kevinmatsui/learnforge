@@ -1,0 +1,156 @@
+{
+  "id": "m7-l1",
+  "title": "Reading error messages",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Errors aren't a sign you're bad at programming — professionals hit them all day. The skill is reading them. When a program crashes, Python prints a **traceback**:\n\n```\nTraceback (most recent call last):\n  File \"report.py\", line 4, in <module>\n    print(average([]))\n  File \"report.py\", line 2, in average\n    return sum(nums) / len(nums)\nZeroDivisionError: division by zero\n```\n\n(Recent Python versions also add `^^^` markers under the exact part of the line that failed.)"
+    },
+    {
+      "type": "text",
+      "md": "Read a traceback **from the bottom up**:\n\n1. **Last line** — the error type (`ZeroDivisionError`) and a message (`division by zero`). This tells you *what* went wrong.\n2. **Lines just above** — the file, line number and code where it happened (`line 2, in average`). This tells you *where*.\n3. **Further up** — how the program got there: line 4 called `average([])`.\n\nHere the story is clear: `average` was called with an empty list, so `len(nums)` was 0."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these debugging steps in a sensible order.",
+      "items": [
+        "Read the last line: the error type and message",
+        "Find the file and line number just above it",
+        "Look at that line and check the values involved",
+        "Follow the traceback upward to see which call passed the bad value",
+        "Fix the cause and run the program again"
+      ],
+      "explain": "Start with what went wrong, then where, then why. Changing code at random before reading the message wastes time."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each line of code to the error it raises.",
+      "pairs": [
+        [
+          "print(scroe)  # typo for score",
+          "NameError"
+        ],
+        [
+          "\"Age: \" + 30",
+          "TypeError"
+        ],
+        [
+          "int(\"thirty\")",
+          "ValueError"
+        ],
+        [
+          "[10, 20][2]",
+          "IndexError"
+        ],
+        [
+          "{\"a\": 1}[\"b\"]",
+          "KeyError"
+        ],
+        [
+          "10 / 0",
+          "ZeroDivisionError"
+        ]
+      ],
+      "explain": "NameError: unknown name. TypeError: wrong type for the operation. ValueError: right type, bad content. IndexError: position out of range. KeyError: missing dict key."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "**SyntaxError** and **IndentationError** are different: Python finds them *before* running anything, because the code isn't valid Python — a missing colon, an unclosed quote or bracket, bad indentation. The reported line is where Python noticed the problem; the real mistake is sometimes on the line just before it."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A traceback ends with `TypeError: can only concatenate str (not \"int\") to str`. Which line most likely caused it?",
+      "options": [
+        "print(\"Total: \" + 42)",
+        "print(\"Total:\", 42)",
+        "print(f\"Total: {42}\")",
+        "print(\"Total: \" + str(42))"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right — + between a str and an int is the classic cause.",
+        "Commas in print accept mixed types without complaint.",
+        "f-strings convert values for you.",
+        "str(42) converts the int first, so both sides are strings."
+      ],
+      "explain": "\"Concatenate\" means joining with +. The fix is str(42) or an f-string.",
+      "hint": "What does 'concatenate' mean?"
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "NameError",
+          "back": "Python doesn't recognize a name — usually a typo or a variable used before it's assigned."
+        },
+        {
+          "front": "TypeError",
+          "back": "An operation got the wrong kind of value, like \"Age: \" + 30."
+        },
+        {
+          "front": "ValueError",
+          "back": "The type is right but the content is wrong, like int(\"thirty\")."
+        },
+        {
+          "front": "IndexError",
+          "back": "A list or string position is out of range."
+        },
+        {
+          "front": "KeyError",
+          "back": "A dictionary key doesn't exist."
+        },
+        {
+          "front": "SyntaxError",
+          "back": "The code isn't valid Python, so nothing runs — check colons, quotes and brackets."
+        }
+      ]
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Read tracebacks from the bottom: error type and message first.",
+        "The lines above show the file, line number and code where it failed.",
+        "Common errors: NameError, TypeError, ValueError, IndexError, KeyError, ZeroDivisionError.",
+        "SyntaxError and IndentationError mean the code isn't valid Python; check the line before too."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "`colors = [\"red\", \"blue\"]` then `colors[2]`. Which error?",
+      "options": [
+        "KeyError",
+        "IndexError",
+        "ValueError",
+        "NameError"
+      ],
+      "answer": 1,
+      "explain": "A two-item list has indexes 0 and 1. Index 2 is out of range.",
+      "hint": "Lists use positions, dicts use keys."
+    },
+    {
+      "type": "fill",
+      "prompt": "Misspelling a variable name, like `pirnt_total` instead of `print_total`, raises a ___.",
+      "blanks": [
+        [
+          "NameError"
+        ]
+      ],
+      "explain": "Python doesn't know the misspelled name."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which part of a traceback gives you the error type?",
+      "options": [
+        "The first line, 'Traceback (most recent call last)'",
+        "The last line",
+        "The line with the file name",
+        "The traceback never says"
+      ],
+      "answer": 1,
+      "explain": "The bottom line always names the error type, followed by a message."
+    }
+  ]
+}
