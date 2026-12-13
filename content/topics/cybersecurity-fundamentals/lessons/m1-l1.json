@@ -70,10 +70,10 @@
       "type": "mcq",
       "prompt": "Why is 'lock everything down as tightly as possible' a poor security strategy?",
       "options": [
-        "Locking things down is illegal",
+        "Strict controls only stop outside attackers, never insiders",
         "Excessive restrictions can stop legitimate users getting what they need, harming availability",
-        "Attackers prefer locked-down systems",
-        "It improves integrity too much"
+        "Locked-down systems can't receive security updates",
+        "Tight controls protect confidentiality but weaken integrity"
       ],
       "answer": 1,
       "explain": "Security serves the business. Controls that block legitimate work create availability failures and push people to unsafe workarounds."

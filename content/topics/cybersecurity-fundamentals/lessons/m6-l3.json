@@ -4,7 +4,7 @@
   "blocks": [
     {
       "type": "text",
-      "md": "You've now met dozens of controls. A **security program** organizes them so nothing important is forgotten and effort goes where risk is highest. Frameworks give that structure a shared vocabulary.\n\nThe **NIST Cybersecurity Framework (CSF) 2.0** groups everything into six **functions**:\n\n- **Govern** — strategy, roles, policies, risk decisions.\n- **Identify** — know your assets, data and risks.\n- **Protect** — safeguards like MFA, patching, training, encryption.\n- **Detect** — logging, monitoring, alerts.\n- **Respond** — act on incidents.\n- **Recover** — restore and get back to normal."
+      "md": "You've now met dozens of controls. A **security program** organizes them so nothing important is forgotten and effort goes where risk is highest. Frameworks give that structure a shared vocabulary.\n\nThe **NIST Cybersecurity Framework (CSF) 2.0** groups everything into six **functions**:\n\n- **Govern** — strategy, roles, policies, risk decisions. This one is **new in 2.0**; the original framework had only the five functions below.\n- **Identify** — know your assets, data and risks.\n- **Protect** — safeguards like MFA, patching, training, encryption.\n- **Detect** — logging, monitoring, alerts.\n- **Respond** — act on incidents.\n- **Recover** — restore and get back to normal."
     },
     {
       "type": "match",

@@ -9,8 +9,8 @@
     {
       "type": "code",
       "language": "js",
-      "prompt": "Here's a tiny detection rule. The code already counts failed logins per IP address. Finish it: print `ALERT <ip> <count>` for every IP with 3 or more failures.",
-      "starter": "const log = [\n  '09:01 FAIL user=maria ip=203.0.113.5',\n  '09:01 FAIL user=admin ip=198.51.100.7',\n  '09:02 FAIL user=admin ip=198.51.100.7',\n  '09:02 OK   user=maria ip=203.0.113.5',\n  '09:02 FAIL user=root ip=198.51.100.7',\n  '09:03 FAIL user=admin ip=198.51.100.7',\n  '09:04 OK   user=admin ip=198.51.100.7'\n];\n\nconst failures = {};\nfor (const line of log) {\n  if (!line.includes('FAIL')) continue;\n  const ip = line.split('ip=')[1];\n  failures[ip] = (failures[ip] || 0) + 1;\n}\n\n// TODO: print every IP with 3 or more failures as: ALERT <ip> <count>\n// Hint: for (const [ip, count] of Object.entries(failures)) { ... }\n",
+      "prompt": "Here's a tiny detection rule. It counts failed logins per IP address and prints an `ALERT` line for any IP at or above `THRESHOLD`. Right now the threshold is so high that nothing fires. Change `THRESHOLD` to `3` and run it again.",
+      "starter": "const log = [\n  '09:01 FAIL user=maria ip=203.0.113.5',\n  '09:01 FAIL user=admin ip=198.51.100.7',\n  '09:02 FAIL user=admin ip=198.51.100.7',\n  '09:02 OK   user=maria ip=203.0.113.5',\n  '09:02 FAIL user=root ip=198.51.100.7',\n  '09:03 FAIL user=admin ip=198.51.100.7',\n  '09:04 OK   user=admin ip=198.51.100.7'\n];\n\nconst THRESHOLD = 100; // <- change this to 3\n\nconst failures = {};\nfor (const line of log) {\n  if (!line.includes('FAIL')) continue;\n  const ip = line.split('ip=')[1];\n  failures[ip] = (failures[ip] || 0) + 1;\n}\n\nfor (const [ip, count] of Object.entries(failures)) {\n  if (count >= THRESHOLD) console.log('ALERT ' + ip + ' ' + count);\n}\n",
       "expectedOutput": "ALERT 198.51.100.7 4"
     },
     {

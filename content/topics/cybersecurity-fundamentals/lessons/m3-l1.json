@@ -50,7 +50,7 @@
     },
     {
       "type": "text",
-      "md": "Not all second factors are equal. Against **phishing**, from weakest to strongest:\n\n- **SMS codes** — better than nothing, but codes can be phished, and attackers sometimes trick phone carriers into moving your number to their SIM (\"SIM swapping\").\n- **Authenticator app codes** — no SIM risk, but a convincing fake site can still ask you to type the code.\n- **Push approvals** — convenient, but vulnerable to **MFA fatigue**: spamming prompts until someone taps Approve. Number matching helps.\n- **Security keys and passkeys** — **phishing-resistant**: the key checks the website's real domain, so it simply won't answer a look-alike site."
+      "md": "Not all second factors are equal. Against **phishing**, from weakest to strongest:\n\n- **SMS codes** — better than nothing, but codes can be phished, and attackers sometimes trick phone carriers into moving your number to their SIM (\"SIM swapping\").\n- **Push approvals and authenticator app codes** — no SIM risk, but both can still be phished: a convincing fake site can ask you to type the code, or trigger a push while you're signing in to it. Plain push is also vulnerable to **MFA fatigue**: spamming prompts until someone taps Approve. **Number matching**, where you type a number shown on the sign-in screen into the app, defeats blind approvals, so push without it is no stronger than app codes.\n- **Security keys and passkeys** — **phishing-resistant**: the key checks the website's real domain, so it simply won't answer a look-alike site."
     },
     {
       "type": "order",

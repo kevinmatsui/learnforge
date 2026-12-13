@@ -10,7 +10,7 @@
       "type": "slider",
       "prompt": "Suppose each independent layer stops 70% of attacks, so 30% get through it. Drag the number of layers to see what share of attacks get through ALL of them.",
       "var": { "name": "layers", "min": 1, "max": 6, "step": 1, "initial": 1 },
-      "expr": "0.3^layers * 100",
+      "expr": "round(0.3^layers * 10000) / 100",
       "outputLabel": "Attacks that get through every layer",
       "unit": "%"
     },

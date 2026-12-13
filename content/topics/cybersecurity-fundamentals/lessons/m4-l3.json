@@ -36,8 +36,8 @@
     {
       "type": "code",
       "language": "js",
-      "prompt": "This output-encoding function handles `&` and `<` but not `>` or `\"`. Add the two missing `.replaceAll` calls so the comment is displayed safely as text.",
-      "starter": "function escapeHtml(text) {\n  return text\n    .replaceAll('&', '&amp;')   // must be first!\n    .replaceAll('<', '&lt;');\n    // TODO: also replace '>' with '&gt;' and '\"' with '&quot;'\n}\n\nconst comment = 'Great post! <b>\"Loved it\"</b> & more';\nconsole.log(escapeHtml(comment));",
+      "prompt": "This output-encoding function handles `&` and `<`, but the last two lines still replace `>` and `\"` with themselves, so they slip through. Change the second string on each marked line to `'&gt;'` and `'&quot;'` and run it.",
+      "starter": "function escapeHtml(text) {\n  return text\n    .replaceAll('&', '&amp;')   // must be first!\n    .replaceAll('<', '&lt;')\n    .replaceAll('>', '>')       // <- change the second '>' to '&gt;'\n    .replaceAll('\"', '\"');      // <- change the second '\"' to '&quot;'\n}\n\nconst comment = 'Great post! <b>\"Loved it\"</b> & more';\nconsole.log(escapeHtml(comment));",
       "expectedOutput": "Great post! &lt;b&gt;&quot;Loved it&quot;&lt;/b&gt; &amp; more"
     },
     {

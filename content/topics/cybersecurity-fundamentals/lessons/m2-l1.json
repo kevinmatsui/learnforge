@@ -4,7 +4,7 @@
   "blocks": [
     {
       "type": "text",
-      "md": "Three operations scramble data, and confusing them causes real breaches:\n\n- **Encoding** changes the *format* so data travels safely, e.g. Base64 turns bytes into plain letters for email. Anyone can reverse it — **no key, no secrecy**.\n- **Hashing** turns any input into a fixed-length **fingerprint**. It's **one-way**: you can't get the input back.\n- **Encryption** scrambles data so only someone with the **key** can unscramble it. Reversible, but only with the key.\n\nOnly encryption protects confidentiality. Only hashing proves data hasn't changed without needing to store the original."
+      "md": "Three operations scramble data, and confusing them causes real breaches:\n\n- **Encoding** changes the *format* so data travels safely, e.g. Base64 turns bytes into plain letters for email. Anyone can reverse it — **no key, no secrecy**.\n- **Hashing** turns any input into a fixed-length **fingerprint**. It's **one-way**: you can't get the input back.\n- **Encryption** scrambles data so only someone with the **key** can unscramble it. Reversible, but only with the key.\n\nOf the three, only encryption protects confidentiality, and only hashing lets you check that data hasn't changed without storing a copy of the original. (Digital signatures, later in this module, build on hashing to also prove who sent the data.)"
     },
     {
       "type": "code",

@@ -12,15 +12,15 @@
       "options": [
         "The USB drive is a different type of storage from the server",
         "Only one backup copy, in the same place, always reachable by anything that infects the server",
-        "Nightly backups are too frequent",
-        "USB drives can't hold backups"
+        "Nightly backups leave up to a day of work unprotected",
+        "USB drives wear out faster than server disks"
       ],
       "answer": 1,
       "feedback": [
         "That part is actually fine — a different medium satisfies the '2' in 3-2-1.",
         "Right. Two copies in one building, and the backup is always connected, so ransomware on the server would encrypt both.",
-        "Nightly is a common, reasonable schedule; the problem is where the copy lives.",
-        "They can, but a single always-attached drive is fragile."
+        "True, and that may or may not suit the business (that's the RPO, next). But a lost day is far less damaging than losing everything — the bigger problem is where the copy lives.",
+        "Drives do fail, but even a brand-new drive here would be encrypted along with the server. Location and connection matter more than wear."
       ],
       "explain": "An always-connected backup is effectively part of the server. Add an offsite copy and keep at least one offline or immutable.",
       "hint": "Count the copies, count the locations, and ask what the malware could reach."
@@ -48,12 +48,12 @@
       "problem": "Design a 3-2-1 backup plan for a 12-person accounting firm with one file server and Microsoft 365 email.",
       "steps": [
         "Copy 1: the live data on the file server and in Microsoft 365.",
-        "Copy 2: hourly backups of the file server to a local NAS for fast restores (good for a small RPO and RTO).",
-        "Copy 3: nightly backups of both the server and Microsoft 365 to a cloud backup service with immutability (no deletions for 30 days) — offsite and on a different medium.",
+        "Copy 2: hourly backups of the file server, plus daily backups of Microsoft 365 mail, to a local NAS in the office for fast restores (good for a small RPO and RTO). Microsoft 365 is a cloud service, so this NAS copy is also the one on a different medium from the live mail.",
+        "Copy 3: nightly backups of both the server and Microsoft 365 to a cloud backup service with immutability (no deletions for 30 days). For the file server this is the offsite copy; for email it's a second backup held by a separate provider, independent of the live Microsoft 365 account.",
         "Protect the backup console with its own admin account and phishing-resistant MFA, separate from everyday logins.",
         "Each quarter, restore a random folder and one full mailbox to prove the backups work, and time how long it takes."
       ],
-      "answer": "Three copies, two media (NAS + cloud), one offsite and immutable, plus scheduled restore tests. The quarterly test is what turns 'we have backups' into 'we can recover'."
+      "answer": "Both the files and the email now have three copies on two media, with at least one copy offsite: the file server and the NAS are in the office, the cloud backup is offsite; the live mail and cloud backup are offsite, the NAS is local. The immutable cloud copy covers ransomware, and the quarterly test is what turns 'we have backups' into 'we can recover'. Check every data set separately — it's easy to meet 3-2-1 for one system and miss it for another."
     },
     {
       "type": "callout",
@@ -91,11 +91,11 @@
       "options": [
         "It's faster to restore",
         "Even an attacker with network or admin access can't delete or encrypt it during the lock period",
-        "It's cheaper than tape",
-        "It removes the need for patching"
+        "It keeps more versions of each file than an ordinary backup",
+        "It encrypts the data so ransomware can't read it"
       ],
       "answer": 1,
-      "explain": "Immutability blocks the 'delete the backups' stage of a ransomware attack."
+      "explain": "Immutability blocks the 'delete the backups' stage of a ransomware attack. Encryption and version history are useful, but neither stops an attacker with admin access from deleting the backup."
     },
     {
       "type": "fill",

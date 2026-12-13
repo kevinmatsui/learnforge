@@ -37,17 +37,17 @@
       "type": "mcq",
       "prompt": "An attacker's malware lands on one employee's laptop. Which control from earlier modules most limits how far it can spread?",
       "options": [
-        "A longer website privacy policy",
+        "A strong, unique password on the employee's account",
         "Least privilege: the employee's account has no admin rights on other machines",
         "Using HTTPS on the company website",
-        "Base64-encoding the employee's files"
+        "Full-disk encryption on the employee's laptop"
       ],
       "answer": 1,
       "feedback": [
-        "Policies don't change what malware can technically reach.",
+        "Good practice, but the malware is already running as that user — the password has done its job and can't limit what happens next.",
         "Right. Malware runs with the victim's permissions; without admin rights, the 'spread' stage gets much harder.",
         "HTTPS protects web traffic in transit, not laptops on the internal network.",
-        "Encoding provides no protection at all."
+        "Disk encryption protects a lost or stolen laptop. While the laptop is on and unlocked, the malware sees the files decrypted like any other program."
       ],
       "explain": "Least privilege and MFA on admin accounts directly attack the 'spread' stage.",
       "hint": "Malware can only do what the infected account is allowed to do."
@@ -84,8 +84,8 @@
       "options": [
         "Backups slow the encryption down",
         "Without backups, the victim can't restore and is more likely to pay",
-        "Backups contain antivirus software",
-        "It's required for the encryption to work"
+        "Backup software would notice the encryption and raise an alert",
+        "Deleting backups hides how the attacker got in"
       ],
       "answer": 1,
       "explain": "Working backups are the victim's best alternative to paying, so attackers target them first.",

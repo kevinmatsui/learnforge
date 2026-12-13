@@ -75,10 +75,10 @@
       "type": "mcq",
       "prompt": "Your 'CEO' texts asking you to buy $500 of gift cards for a client and send the codes, urgently and confidentially. Best response?",
       "options": [
-        "Buy them — it's the CEO",
+        "Ask the sender to repeat the request from the CEO's company email address",
         "Reply to the text asking if it's really them",
         "Verify through a known channel, such as calling the CEO's number from the company directory",
-        "Buy half to be safe"
+        "Forward the text to your manager and buy the cards if they approve"
       ],
       "answer": 2,
       "explain": "Gift-card requests with urgency and secrecy are a classic scam. Replying to the same number reaches the scammer.",

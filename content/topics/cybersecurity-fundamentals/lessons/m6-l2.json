@@ -4,7 +4,7 @@
   "blocks": [
     {
       "type": "text",
-      "md": "An **incident** is an event that actually harms, or threatens, the confidentiality, integrity or availability of your systems. **Incident response (IR)** is the rehearsed plan for handling one, so people don't improvise under stress.\n\nNIST's long-standing guide groups it into four phases; many teams use this six-step breakdown of the same idea:\n\n1. **Preparation** — plans, contacts, tools, backups, practice.\n2. **Identification** — confirm it's real and gauge scope.\n3. **Containment** — stop it spreading.\n4. **Eradication** — remove the attacker's access and the root cause.\n5. **Recovery** — restore and monitor.\n6. **Lessons learned** — improve."
+      "md": "An **incident** is an event that actually harms, or threatens, the confidentiality, integrity or availability of your systems. **Incident response (IR)** is the rehearsed plan for handling one, so people don't improvise under stress.\n\nNIST's long-standing guide, SP 800-61 Rev. 2, groups it into four phases (preparation; detection and analysis; containment, eradication and recovery; post-incident activity). Its 2025 update, Rev. 3, reorganizes that advice around the CSF 2.0 functions you'll meet in the next lesson. Many teams use this six-step breakdown of the same ideas:\n\n1. **Preparation** — plans, contacts, tools, backups, practice.\n2. **Identification** — confirm it's real and gauge scope.\n3. **Containment** — stop it spreading.\n4. **Eradication** — remove the attacker's access and the root cause.\n5. **Recovery** — restore and monitor.\n6. **Lessons learned** — improve."
     },
     {
       "type": "diagram",
@@ -43,9 +43,9 @@
       "problem": "Monday 10:14: the SIEM alerts that Sam in Sales signed in from another country minutes after signing in from the office, and a new mail-forwarding rule appeared on Sam's mailbox. Walk through the response.",
       "steps": [
         "Identification: confirm with Sam by phone (not email) that it wasn't him. Check sign-in logs for the session's details and when it started.",
-        "Containment: disable Sam's active sessions, reset his password, and remove the forwarding rule. Export logs before changing anything else.",
+        "Containment: first export the sign-in logs and record the forwarding rule's details (destination address, creation time) as evidence. Then sign Sam out of every session, temporarily block sign-in to his account, and remove the forwarding rule.",
         "Scope: search for the same attacker sign-in source on other accounts and look for phishing emails sent from Sam's mailbox.",
-        "Eradication: find how the password was stolen (a phishing email last Friday), block the phishing domain, and enroll Sam in phishing-resistant MFA.",
+        "Eradication: find how the password was stolen (a phishing email last Friday), reset Sam's password, block the phishing domain, and enroll Sam in phishing-resistant MFA.",
         "Recovery: return Sam's account to normal use with extra monitoring for two weeks; warn any customers who received mail from the attacker.",
         "Lessons learned: the forwarding-rule alert worked well; MFA rollout to Sales is moved up from Q3 to this month."
       ],
@@ -62,14 +62,14 @@
       "options": [
         "None — restoring quickly is always best",
         "If the attacker still has access, they can encrypt the restored data again",
-        "Backups can only be restored once",
+        "The restore will run slowly while the outbreak is still active",
         "Restoring deletes the logs needed for compliance"
       ],
       "answer": 1,
       "feedback": [
         "Speed matters, but restoring into an environment the attacker still controls wastes the backup.",
         "Right. Contain and eradicate first, so the clean restore stays clean.",
-        "Backups can be restored many times; that's not the issue.",
+        "It might, but a slow restore is an inconvenience. The real danger is losing the restored data again.",
         "Restoring a file server doesn't remove central logs, though evidence preservation does matter."
       ],
       "explain": "The order matters: contain, remove the attacker's foothold, then restore.",
@@ -103,13 +103,13 @@
       "type": "mcq",
       "prompt": "Why should responders avoid emailing each other about an incident on the company's own email system?",
       "options": [
-        "Email is too slow",
+        "Email can't be used as evidence later",
         "The attacker may have access to email and could read the response plans",
-        "Email isn't allowed during incidents by law",
-        "It uses too much bandwidth"
+        "Email isn't encrypted, so outsiders could intercept the messages in transit",
+        "Email leaves no record of who was told what and when"
       ],
       "answer": 1,
-      "explain": "If email is compromised, the attacker can watch defenders and adapt. Use a pre-agreed out-of-band channel.",
+      "explain": "If email is compromised, the attacker can watch defenders and adapt. Use a pre-agreed out-of-band channel. (Email between company mailboxes is usually encrypted in transit and does leave a record — the issue is who's already inside.)",
       "hint": "Who else might be reading the mailbox?"
     },
     {

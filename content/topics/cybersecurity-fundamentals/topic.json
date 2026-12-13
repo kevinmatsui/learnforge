@@ -13,7 +13,8 @@
   ],
   "prerequisites": [
     "Everyday computer and web use (email, browsers, logging in)",
-    "No programming or networking background needed"
+    "No networking background needed",
+    "No programming needed: a little JavaScript helps with a few optional code exercises, but each one only asks you to change a value or a string"
   ],
   "outcomes": [
     "Describe any security problem in terms of confidentiality, integrity, availability and risk",
@@ -308,7 +309,7 @@
         {
           "id": "m4-l1",
           "title": "Social engineering and phishing",
-          "minutes": 7,
+          "minutes": 8,
           "objectives": [
             "Spot the warning signs of a phishing message",
             "Name the main social engineering techniques"
@@ -763,9 +764,9 @@
       "prompt": "A comment box displays whatever users type. Someone posts text containing a `<script>` tag and it runs in other visitors' browsers. What's the core fix?",
       "options": [
         "Encode user content as text when outputting it to the page",
-        "Make visitors use stronger passwords",
-        "Move the site to a faster server",
-        "Block the attacker's IP address only"
+        "Delete the attacker's account and the comment that contains the script",
+        "Serve the comment page over HTTPS",
+        "Store comments encrypted in the database"
       ],
       "answer": 0,
       "explain": "This is cross-site scripting. Output encoding turns characters like < into harmless text so the browser displays rather than runs them.",
@@ -827,9 +828,9 @@
       "prompt": "An attacker phishes a receptionist's laptop, but can't reach the payroll database. Which design choice most likely stopped them?",
       "options": [
         "Network segmentation that separates staff devices from sensitive servers",
-        "A longer website privacy policy",
+        "Full-disk encryption on the receptionist's laptop",
         "Using HTTPS on the public website",
-        "A bigger internet connection"
+        "Nightly backups of the payroll database"
       ],
       "answer": 0,
       "explain": "Segmentation limits lateral movement: compromising one zone doesn't give a path to another."
