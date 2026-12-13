@@ -1,0 +1,18 @@
+{
+  "id": "m4-l1",
+  "title": "Inequalities and number lines",
+  "blocks": [
+    { "type": "text", "md": "Plenty of real rules aren't \"equals\"; they're ranges. An **inequality** compares two quantities using one of four symbols:\n\n| Symbol | Meaning | Example |\n|---|---|---|\n| < | less than | Carry-on under 7 kg: w < 7 |\n| > | greater than | Spend over $50 for free delivery: s > 50 |\n| ≤ | less than or equal to | Speed limit 65: v ≤ 65 |\n| ≥ | greater than or equal to | Must be at least 18: a ≥ 18 |\n\nThe narrow end of < and > points at the smaller side." },
+    { "type": "match", "prompt": "Match each rule to its inequality.", "pairs": [["At least 18 years old", "a ≥ 18"], ["Under 7 kg", "w < 7"], ["No more than 30 students", "s ≤ 30"], ["More than 100 points", "p > 100"]], "explain": "\"At least\" and \"no more than\" include the boundary (≥, ≤). \"Under\" and \"more than\" exclude it (<, >)." },
+    { "type": "text", "md": "An equation like x + 2 = 5 has one solution. An inequality like x < 3 has infinitely many: 2, 0, −7, 2.99… All of them together form the **solution set**, which we draw on a number line:\n\n- **Open circle** at the boundary for < or >: the boundary itself is *not* included.\n- **Closed (filled) circle** for ≤ or ≥: the boundary *is* included.\n- **Shade** the side where the solutions are: left for smaller, right for bigger.\n\nSo x ≥ −2 is a filled dot at −2 with shading to the right." },
+    { "type": "callout", "variant": "tip", "md": "Read inequalities with the variable first. **5 > x** says the same thing as **x < 5**: flip the whole statement around and the symbol turns with it. With x on the left, the symbol points the way you shade: x < 5 points left, so shade left." },
+    { "type": "multi", "prompt": "Which values are in the solution set of x > −3?", "options": ["−5", "−3", "−2.5", "0", "4"], "answers": [2, 3, 4], "explain": "Solutions must be strictly greater than −3. −2.5, 0 and 4 are to the right of −3 on the number line. −3 itself is excluded by the strict >, and −5 is to the left.", "hint": "On a number line, which numbers sit to the right of −3?" },
+    { "type": "mcq", "prompt": "A number line shows a filled dot at −2 with shading to the right. Which inequality is it?", "options": ["x > −2", "x ≥ −2", "x ≤ −2", "x < −2"], "answer": 1, "feedback": ["A strict > would use an open dot.", "Right: filled dot means −2 is included; shading right means bigger values.", "Shading right means values greater than −2, not less.", "That would be an open dot shaded left."], "explain": "Filled dot → the boundary is included (≥ or ≤). Shading right → greater than. Together: x ≥ −2." },
+    { "type": "recap", "points": ["<, >, ≤, ≥ compare quantities; an inequality usually has infinitely many solutions.", "\"At least\" is ≥, \"at most\"/\"no more than\" is ≤.", "Open circle: boundary excluded. Closed circle: boundary included.", "Shade toward the solutions; 5 > x means the same as x < 5."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "A number line has an open circle at 4, shaded to the left. Which inequality does it show?", "options": ["x < 4", "x ≤ 4", "x > 4", "x ≥ 4"], "answer": 0, "explain": "Open circle: 4 not included. Shaded left: smaller values. So x < 4." },
+    { "type": "fill", "prompt": "\"No more than 30 students\": s ___ 30", "blanks": [["≤", "<="]], "explain": "30 is allowed, anything above is not, so s ≤ 30.", "hint": "Is 30 itself allowed?" },
+    { "type": "mcq", "prompt": "Which inequality means the same as −1 < x?", "options": ["x < −1", "x > −1", "x ≤ −1", "x > 1"], "answer": 1, "explain": "Reading right to left: x is greater than −1. Swap the sides and the symbol turns: x > −1." }
+  ]
+}
