@@ -1,0 +1,131 @@
+{
+  "id": "m3-l3",
+  "title": "Cellular respiration and fermentation",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Glucose holds energy, but cells can't spend glucose directly. They need small change: **ATP** (adenosine triphosphate). When a cell snaps the last phosphate off ATP, turning it into ADP, energy is released to power muscle contraction, active transport, building proteins and more. A busy cell recycles its ATP constantly.\n\n**Cellular respiration** converts the energy in glucose into ATP. With oxygen, it's essentially photosynthesis run backward:\n\n**C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (ATP)**\n\nThis is why you breathe in oxygen and breathe out carbon dioxide. Plants do it too, day and night."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Respiration here is **not** the same as breathing. Breathing moves air in and out of your lungs; cellular respiration is the chemistry inside every cell. Breathing supplies the oxygen and removes the CO₂."
+    },
+    {
+      "type": "text",
+      "md": "Aerobic respiration happens in three main stages:\n\n1. **Glycolysis** (cytoplasm): glucose is split into two smaller molecules of **pyruvate**. Net gain: **2 ATP**. No oxygen needed.\n2. **Krebs cycle**, also called the citric acid cycle (mitochondrial **matrix**, the inner fluid): pyruvate is taken apart. Its carbon leaves as **CO₂**, the CO₂ you exhale. Energy is loaded onto carrier molecules (NADH and FADH₂).\n3. **Electron transport chain** (inner mitochondrial **membrane**): the carriers hand over their electrons, driving production of **most of the ATP**. **Oxygen** waits at the end to accept the electrons, forming **water**.\n\nTotal: roughly **30–32 ATP per glucose**."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the stages of aerobic respiration in order.",
+      "items": [
+        "Glycolysis splits glucose in the cytoplasm",
+        "Pyruvate enters the mitochondrion",
+        "The Krebs cycle releases CO₂ and loads energy carriers",
+        "The electron transport chain makes most of the ATP",
+        "Oxygen accepts electrons and water forms"
+      ],
+      "explain": "Cytoplasm first, then the mitochondrion: matrix, then inner membrane. Oxygen's job comes right at the end."
+    },
+    {
+      "type": "text",
+      "md": "What if oxygen runs out? Then the electron transport chain stalls, and so does the Krebs cycle. Cells fall back on **fermentation**: they keep running glycolysis alone, getting just **2 ATP per glucose**.\n\nTwo common types:\n\n- **Lactic acid fermentation**: your muscles during a hard sprint; bacteria turning milk into yogurt.\n- **Alcoholic fermentation**: yeast makes **ethanol** and **CO₂**. The CO₂ bubbles make bread dough rise (the alcohol bakes off) and give beer its fizz.\n\nFermentation is fast but wasteful: most of the glucose's energy stays locked in the leftover lactic acid or ethanol."
+    },
+    {
+      "type": "example",
+      "problem": "A cell needs 60 ATP. How many glucose molecules must it use with aerobic respiration (about 30 ATP each) versus fermentation (2 ATP each)?",
+      "steps": [
+        "Aerobic: 60 ATP ÷ 30 ATP per glucose = 2 glucose.",
+        "Fermentation: 60 ATP ÷ 2 ATP per glucose = 30 glucose.",
+        "Compare: 30 ÷ 2 = 15, so fermentation burns about 15 times as much glucose for the same ATP."
+      ],
+      "answer": "2 glucose aerobically versus 30 by fermentation: fermentation needs about 15× more fuel."
+    },
+    {
+      "type": "slider",
+      "prompt": "How many glucose molecules would fermentation need to match the ATP from g glucose broken down aerobically (30 vs 2 ATP each)?",
+      "var": {
+        "name": "g",
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "initial": 1
+      },
+      "expr": "g * 30 / 2",
+      "outputLabel": "Glucose needed by fermentation",
+      "unit": "molecules"
+    },
+    {
+      "type": "match",
+      "prompt": "Match each stage or process to where it happens.",
+      "pairs": [
+        [
+          "Glycolysis",
+          "Cytoplasm"
+        ],
+        [
+          "Krebs cycle",
+          "Mitochondrial matrix"
+        ],
+        [
+          "Electron transport chain",
+          "Inner mitochondrial membrane"
+        ],
+        [
+          "Calvin cycle",
+          "Chloroplast stroma"
+        ]
+      ],
+      "explain": "Respiration starts in the cytoplasm and finishes in the mitochondrion. The Calvin cycle, from photosynthesis, is in the chloroplast."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "ATP is the cell's spendable energy; respiration makes it from glucose.",
+        "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP: roughly 30–32 ATP per glucose.",
+        "Glycolysis (cytoplasm) → Krebs cycle (matrix) → electron transport chain (inner membrane).",
+        "Oxygen is the final electron acceptor; without it cells ferment and get only 2 ATP per glucose.",
+        "Fermentation makes lactic acid (muscles, yogurt) or ethanol + CO₂ (yeast)."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which stage of aerobic respiration produces the most ATP?",
+      "options": [
+        "Glycolysis",
+        "Krebs cycle",
+        "Electron transport chain",
+        "Fermentation"
+      ],
+      "answer": 2,
+      "explain": "Glycolysis nets 2 ATP and the Krebs cycle a few more; the electron transport chain makes the large majority.",
+      "hint": "It's the stage that needs oxygen at the end."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bread dough rises because yeast…",
+      "options": [
+        "Releases oxygen during photosynthesis",
+        "Releases carbon dioxide during alcoholic fermentation",
+        "Produces lactic acid",
+        "Absorbs water by osmosis"
+      ],
+      "answer": 1,
+      "explain": "Yeast ferments sugar into ethanol and CO₂; the gas bubbles get trapped in the dough."
+    },
+    {
+      "type": "fill",
+      "prompt": "Without oxygen, cells rely on glycolysis plus fermentation, which nets just ___ ATP per glucose.",
+      "blanks": [
+        [
+          "2",
+          "two"
+        ]
+      ],
+      "explain": "Only glycolysis yields ATP during fermentation: 2 per glucose, versus about 30 aerobically.",
+      "hint": "It's the same number glycolysis makes."
+    }
+  ]
+}
