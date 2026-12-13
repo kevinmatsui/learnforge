@@ -1,6 +1,6 @@
 # LearnForge topic catalog. Owner-only. A topic is DONE when content/topics/<slug>/topic.json exists on main.
 # tier = target depth (A flagship: every lesson authored; B: outline + placement + module 1; C: stub).
-# Content batches pick not-done topics top to bottom, all tier A before tier B.
+# Content batches: all tier A before tier B; within a tier, round-robin across categories (catalog order within each).
 
 categories:
   math-data: Math & Data

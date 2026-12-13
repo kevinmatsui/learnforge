@@ -7,11 +7,11 @@ This repo is built by a Claude autorunner. Two tracks run in parallel:
 
 | Track | Source of work | Output |
 |---|---|---|
-| App | `backlog/tasks.yaml` (A01–A21) | the Next.js app, one PR per task |
+| App | `backlog/tasks.yaml` (A01–A34) | the Next.js app, one PR per task |
 | Content | `content/catalog.yaml` (197 topics, 14 categories) | courses as JSON, one PR per batch of topics |
 
-Every PR gets two independent AI reviews (app: security + correctness; content: accuracy + pedagogy against
-`docs/CONTENT_RUBRIC.md`), then merges itself when both pass and CI is green (`ops/autonomy.yaml` level 2).
+Every PR gets independent AI reviews (app: security + correctness, plus design against `docs/DESIGN.md` for UI;
+content: accuracy + pedagogy against `docs/CONTENT_RUBRIC.md`), then merges itself when both pass and CI is green (`ops/autonomy.yaml` level 2).
 
 ## The quality bar
 

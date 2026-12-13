@@ -1,0 +1,52 @@
+# Curated multi-topic tracks (owner-only). A track shows on its page once at least one of its topics is done;
+# topics not yet written appear as "coming soon" steps.
+- slug: data-analyst
+  title: Become a Data Analyst
+  emoji: "📊"
+  description: From summary statistics to dashboards — the core toolkit of a working analyst.
+  topics: [intro-statistics, excel-formulas-and-pivot-tables, sql-for-data-analysis, data-visualization-principles, a-b-testing, regression-analysis]
+- slug: web-developer
+  title: Build for the Web
+  emoji: "🌐"
+  description: Go from your first HTML page to a React app talking to real APIs.
+  topics: [html-and-css-basics, javascript-fundamentals, git-and-github, web-apis-and-http, typescript, react-basics]
+- slug: ai-literacy
+  title: AI Literacy
+  emoji: "🤖"
+  description: Understand how modern AI works, use it well, and think clearly about its risks.
+  topics: [how-ai-works-a-non-technical-intro, prompt-engineering, large-language-models, ai-ethics-and-safety, building-ai-agents]
+- slug: it-and-security
+  title: Start a Career in IT & Security
+  emoji: "🛡️"
+  description: Networking, Linux and security fundamentals for help desk, NOC and junior security roles.
+  topics: [networking-basics, linux-administration, cybersecurity-fundamentals, network-monitoring-and-noc-operations, incident-response, securityplus-concepts-overview]
+- slug: money-basics
+  title: Get Your Money Right
+  emoji: "💸"
+  description: Budgeting, credit, investing and retirement accounts — explained plainly. Education, not advice.
+  topics: [personal-finance-fundamentals, budgeting, credit-and-debt, investing-basics, retirement-accounts-explained, how-the-stock-market-works]
+- slug: founder-toolkit
+  title: Founder Toolkit
+  emoji: "🚀"
+  description: The essentials for starting and growing a small business.
+  topics: [starting-a-small-business, customer-research, marketing-fundamentals, sales-fundamentals, pricing-strategy, accounting-basics, startup-fundraising]
+- slug: musician
+  title: Make Your First Song
+  emoji: "🎸"
+  description: Learn an instrument, the theory behind it, and write something of your own.
+  topics: [guitar-for-beginners, music-theory-basics, chord-progressions, songwriting, music-production-basics]
+- slug: think-better
+  title: Think Better
+  emoji: "🧠"
+  description: Sharper reasoning, better decisions, and fewer mental traps.
+  topics: [logic-and-critical-thinking, probability-for-everyday-decisions, bayesian-thinking, behavioral-economics, decision-making, learning-how-to-learn]
+- slug: healthy-body
+  title: Build a Healthy Body
+  emoji: "💪"
+  description: Training, nutrition, sleep and mobility fundamentals. Education, not medical advice.
+  topics: [nutrition-fundamentals, strength-training-basics, mobility-and-posture, sleep-science, how-habits-work]
+- slug: speak-spanish
+  title: Speak Spanish
+  emoji: "🇪🇸"
+  description: Learn how to learn a language, then get conversational in Spanish.
+  topics: [how-to-learn-a-language, spanish-for-beginners]

@@ -6,7 +6,7 @@
 # Level 2 so the runner never waits on the owner. Two AI reviews still gate every PR.
 level: 2
 
-max_open_bot_prs: 8
+max_open_bot_prs: 10
 
 # App track: how many backlog tasks to build in parallel per round.
 max_parallel_app_tasks: 2
@@ -14,4 +14,4 @@ max_parallel_app_tasks: 2
 # Content track: one content PR per batch; each batch covers this many topics of the same tier.
 content_batch_size_tier_a: 1
 content_batch_size_tier_b: 3
-max_parallel_content_batches: 2
+max_parallel_content_batches: 3

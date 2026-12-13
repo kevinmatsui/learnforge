@@ -42,6 +42,7 @@ const EXPR_FUNCS = new Set(['sqrt', 'abs', 'round', 'min', 'max'])
 
 function checkQuestion(q, where) {
   if (!QUESTION.has(q.type)) return err(where, `question type must be mcq|multi|fill, got ${q.type}`)
+  if (q.hint !== undefined && !isStr(q.hint)) err(where, 'hint must be a non-empty string')
   checkBlock(q, where)
 }
 
@@ -109,6 +110,9 @@ function checkTopic(slug) {
   if (!Number.isFinite(t.estHours)) err(where, 'estHours missing')
   if (!isStrArr(t.outcomes, 3, 6)) err(where, 'outcomes must be 3–6')
   if (!Array.isArray(t.prerequisites)) err(where, 'prerequisites must be an array')
+  if (t.emoji !== undefined && (!isStr(t.emoji) || [...t.emoji].length > 4)) err(where, 'emoji must be a single emoji')
+  if (!Array.isArray(t.glossary) || t.glossary.length < 5 || t.glossary.length > 40 || t.glossary.some(g => !isStr(g.term) || !isStr(g.definition)))
+    err(where, 'glossary needs 5–40 {term, definition}')
   if (!Array.isArray(t.modules) || t.modules.length < 4 || t.modules.length > 8) return err(where, 'need 4–8 modules')
 
   const moduleIds = new Set()
@@ -163,6 +167,14 @@ function checkLesson(file, id, where) {
 }
 
 const args = process.argv.slice(2)
+// tracks.yaml: every listed slug must be in the catalog
+const tracksPath = join(root, 'content/tracks.yaml')
+if (existsSync(tracksPath)) {
+  for (const m of readFileSync(tracksPath, 'utf8').matchAll(/^  topics: \[([^\]]*)\]/gm))
+    for (const s of m[1].split(',').map(x => x.trim()).filter(Boolean))
+      if (!slugs.has(s)) err('tracks.yaml', `unknown topic slug ${s}`)
+}
+
 const folders = readdirSync(join(root, 'content/topics'))
 const targets = args.length ? args : folders
 for (const s of targets) checkTopic(s)

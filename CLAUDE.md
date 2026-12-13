@@ -1,6 +1,6 @@
 # LearnForge — rules for every agent
 
-Read SPEC.md first. Work comes from backlog/tasks.yaml (app tasks) and content/catalog.yaml (content batches).
+Read SPEC.md first, and docs/DESIGN.md before any UI work. Work comes from backlog/tasks.yaml (app tasks) and content/catalog.yaml (content batches).
 One task or one content batch = one branch = one PR.
 
 ## Hard rules

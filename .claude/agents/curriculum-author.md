@@ -17,12 +17,15 @@ golden example content/topics/intro-statistics/ (topic.json and every lesson). M
 3. For each topic, in order:
    a. Plan first: 4–8 modules that build on each other, 2–5 lessons per module (3–8 min each), 1–3 objectives per lesson,
       3–6 outcomes. Sequence so nothing is used before it's taught.
-   b. Write content/topics/<slug>/topic.json with title/category/tier copied exactly from content/catalog.yaml.
+   b. Write content/topics/<slug>/topic.json with title/category/tier copied exactly from content/catalog.yaml, a fitting
+      `emoji`, and a 10–30 term `glossary` covering every key term the course introduces.
       Placement: tier A ≥12, tier B ≥8 questions, every module covered, difficulty 1–3 spread, plausible distractors.
    c. Author lessons: tier A = every lesson; tier B = every lesson in m1 (others authored:false with good objectives).
       Each lesson: short text blocks (≤150 words), ≥2 practice blocks using the block type that fits the idea (order for
       processes, match for vocabulary, slider for numeric relationships, code for programming topics, diagram for structures,
       example for anything procedural), a recap, and a 2–4 question check. Add module quizzes for tier A.
+      Give about half of all questions a `hint`. Vary block types across a topic — a lesson that is only text + mcq is a
+      weak lesson. Make examples concrete and memorable; this content is what makes the product feel premium.
    d. Languages: teach with romanization/pronunciation notes, vocabulary flashcards, match and fill drills.
       Physical skills (guitar, fitness, cooking): describe technique precisely, use order/example blocks for routines,
       include safety callouts. Health/finance/legal topics: add a "This is education, not personal advice" callout in m1-l1.

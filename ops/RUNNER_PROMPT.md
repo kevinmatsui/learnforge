@@ -3,7 +3,7 @@
 Work autonomously; nobody is watching, so don't ask questions.
 
 1. Attach and clone the repo (add_repo kevinmatsui/learnforge with push access, clone it, register it).
-   Read CLAUDE.md, README.md, SPEC.md, docs/CONTENT_SCHEMA.md and ops/autonomy.yaml.
+   Read CLAUDE.md, README.md, SPEC.md, docs/DESIGN.md, docs/CONTENT_SCHEMA.md and ops/autonomy.yaml.
 2. If ops/PAUSE exists on origin/main, stop immediately and reply only "Paused."
 3. Single-runner lock: if an open issue titled "autorunner-lock" exists and was updated less than 90 minutes ago, another run
    is working — reply only "Already running." and stop. Otherwise create or reopen it, and comment on it at the start of every round.
@@ -20,4 +20,4 @@ Work autonomously; nobody is watching, so don't ask questions.
 7. At the end, close the autorunner-lock issue and finish with a short report: app tasks picked, content topics written,
    PRs opened / fixed / blocked (and exactly what each blocked one needs from Net), catalog progress (done/total).
    Only send a push-notification-worthy report if something is blocked, auto-merge appears not to be working
-   (review-passed PRs piling up unmerged), or a milestone was reached (A09, A13, A21, or every 25 topics done).
+   (review-passed PRs piling up unmerged), or a milestone was reached (A10, A16, A26, A34, or every 25 topics done).

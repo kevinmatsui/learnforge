@@ -1,172 +1,295 @@
 # App backlog. A task is DONE when backlog/done/<id>.md exists on main (each PR adds its own done-file).
 # The runner picks tasks whose deps are all done. Only the owner edits this file.
 # Content is a separate track driven by content/catalog.yaml (see .claude/agents/curriculum-author.md).
-# Milestones: A09 = first lesson playable end to end; A13 = placement → path works; A21 = full prototype.
+# UI quality bar: docs/DESIGN.md. Every UI task commits screenshots (light+dark, 375px+1280px).
+# Milestones: A10 = first lesson playable; A16 = placement → path → review loop works; A26 = feature complete;
+#             A34 = presentable prototype (polished, demo mode, landing page, deploy-ready).
+
+# ---------- Foundation ----------
 
 - id: A01
   title: Repo scaffold
   deps: []
   accept: >-
-    Next.js (App Router) + TypeScript strict + Tailwind + pnpm + Node 22. Vitest and Playwright set up with one passing test each.
-    package.json scripts: dev, build, typecheck, lint, test, e2e, validate:content (runs scripts/validate-content.mjs).
-    CI (.github/workflows/ci.yml already runs these when package.json exists) goes green. .env.example with AI_PROVIDER=mock.
-    README dev instructions. Static generation reads from content/ at build time.
+    Next.js (App Router) + TypeScript strict + Tailwind + shadcn/ui + pnpm + Node 22. Vitest and Playwright set up with one
+    passing test each. package.json scripts: dev, build, typecheck, lint, test, e2e, validate:content (runs
+    scripts/validate-content.mjs). CI goes green. .env.example with AI_PROVIDER=mock. README dev instructions.
+    Static generation reads from content/ at build time.
 
 - id: A02
   title: Content schema and loaders
   deps: [A01]
   accept: >-
-    lib/content/schema.ts: Zod schemas exactly matching docs/CONTENT_SCHEMA.md (all 13 block types, topic, lesson, catalog).
-    lib/content/load.ts: getCatalog(), getTopic(slug), getLesson(slug, id), isDone(slug) from the file system, typed.
-    validate:content runs BOTH the Zod validation and scripts/validate-content.mjs. Unit tests: golden topic parses;
-    a table of broken fixtures (bad answer index, unknown block, missing recap, slider expr with identifiers) is rejected.
+    lib/content/schema.ts: Zod schemas exactly matching docs/CONTENT_SCHEMA.md (all 13 block types, hint, glossary, emoji,
+    topic, lesson, catalog, tracks). lib/content/load.ts: getCatalog(), getCategories(), getTopic(slug), getLesson(slug, id),
+    getTracks(), isDone(slug), searchIndex() — typed, cached. validate:content runs BOTH the Zod validation and
+    scripts/validate-content.mjs. Unit tests: golden topic parses; a table of broken fixtures is rejected.
 
 - id: A03
-  title: App shell and design system
+  title: Design system
   deps: [A01]
   accept: >-
-    Top nav (logo, Explore, Review, search), mobile bottom nav, light/dark toggle persisted, design tokens (color, type scale,
-    radius, spacing), category color + icon map for all catalog categories, reusable Button, Card, ProgressBar, Badge, Sheet.
-    Clean, modern, calm look (think Brilliant / Duolingo-for-adults). Storybook not required; a /design route showing components.
+    Implements docs/DESIGN.md: fonts via next/font, tokens (color incl. per-category hues, type scale, radius, spacing,
+    shadows, motion), light/dark themes with persisted toggle and system default, restyled shadcn components and the custom
+    components listed in DESIGN.md (ProgressRing, MasteryBar, StreakFlame, XPCounter, EmptyState, Skeleton, BlockShell, TopicCard
+    in 3 sizes). Deterministic generative SVG cover art per topic (lib/covers). A /design route showing every component in
+    both themes. Screenshots.
 
 - id: A04
-  title: Catalog home, categories and search
-  deps: [A02, A03]
+  title: App shell and navigation
+  deps: [A03]
   accept: >-
-    Home: hero, "continue learning" row (from progress, empty state when none), featured row (tier A done topics),
-    one row per category. /explore/[category] grid. Client-side fuzzy search over title, tagline and category with keyboard nav.
-    Topic cards show title, tagline, hours, module count, tier badge ("Full course" / "Preview"), deterministic cover art
-    (SVG generated from slug + category color, no external images). Not-done catalog topics appear with a "Coming soon" badge.
+    Desktop top nav (logo, Home, Explore, Tracks, Review with due badge, Library, profile avatar menu) and mobile bottom
+    tab bar; page transitions; skip-to-content link; toasts; global error boundary and designed 404. Screenshots.
+
+# ---------- Discovery ----------
 
 - id: A05
-  title: Topic page
-  deps: [A04]
+  title: Home and explore
+  deps: [A02, A04]
   accept: >-
-    /learn/[slug]: title, description, outcomes, prerequisites, est hours, module map with lesson list and minutes,
-    CTAs "Start from the beginning" and "Take placement check (2 min)". Not-done topics render a coming-soon page with
-    catalog info. generateStaticParams over every catalog topic. e2e: golden topic page renders all 6 modules.
+    Home: personalized greeting, daily goal ring, streak, "continue learning" carousel, due-reviews card, "recommended for you"
+    (from onboarding interests, falls back to featured), featured tracks, one row per category. /explore: category grid with
+    counts; /explore/[category]: topic grid with filters (level, length, full course vs preview) and sort.
+    Not-done topics appear with "Coming soon". Empty states for new users. Screenshots.
 
 - id: A06
-  title: Block renderers I (text, callout, example, recap, mcq, multi, fill)
-  deps: [A02, A03]
+  title: Search and command palette
+  deps: [A02, A04]
   accept: >-
-    components/blocks/<Type>.tsx for each, sanitized markdown (no raw HTML), example steps revealed one at a time,
-    question blocks emit {correct, attempts} via onResult, show feedback and explain after answering, fill is case- and
-    whitespace-insensitive. Keyboard accessible, ARIA labels. One unit test per block.
+    ⌘K / Ctrl+K palette and a /search page: fuzzy search across topics, lessons (titles + objectives), glossary terms and
+    tracks, grouped results, keyboard navigation, recent searches. Built from a prebuilt index at build time.
+    No-results state offers "Request this topic" (A27). Unit tests for ranking. Screenshots.
 
 - id: A07
-  title: Block renderers II (order, match, flashcards)
-  deps: [A06]
+  title: Topic page
+  deps: [A05]
   accept: >-
-    order: shuffled deterministically per render seed, drag on desktop and tap-to-place on mobile, check button.
-    match: tap left then right, pairs lock with color, check. flashcards: flip, "Got it" / "Again" emit results for the review queue.
-    Keyboard alternatives for all drag interactions. Unit tests.
+    /learn/[slug]: cover, emoji, title, tagline, description, outcomes, prerequisites (linked to catalog topics when matched),
+    hours, level, module map (expandable, lesson minutes, authored vs outline), glossary preview, related topics (same
+    category + prerequisite overlap), tracks containing it, CTAs "Start from the beginning" and "Take placement check (2 min)".
+    Coming-soon page for not-done topics. generateStaticParams over every catalog topic. e2e on golden topic. Screenshots.
 
 - id: A08
-  title: Block renderers III (slider, diagram, code)
-  deps: [A06]
+  title: Tracks
+  deps: [A07]
   accept: >-
-    lib/expr: tiny recursive-descent parser for the whitelisted grammar in docs/CONTENT_SCHEMA.md (numbers, one variable,
-    + - * / ^ parentheses, sqrt abs round min max). NO eval / new Function. Unit tests incl. rejection of anything else.
-    slider: live output, formatted to sensible precision. diagram: Mermaid rendered client-side, lazy-loaded, error fallback.
-    code: editor (textarea or CodeMirror), runs in iframe sandbox="allow-scripts" (no same-origin) via postMessage with 2s
-    timeout, captures console.log output, compares with expectedOutput. Security-sensitive label.
+    /tracks and /tracks/[slug] from content/tracks.yaml: ordered steps with topic cards, per-step progress, overall progress,
+    "next up" CTA; unwritten topics show as coming-soon steps. Screenshots.
+
+# ---------- Learning ----------
 
 - id: A09
-  title: Lesson player
-  deps: [A05, A07, A08]
+  title: Lesson blocks
+  deps: [A02, A03]
   accept: >-
-    /learn/[slug]/[lessonId]: shows blocks one at a time with Continue, progress strip, back. Practice blocks must be
-    attempted before continuing. Ends with the check (2–4 questions) and a completion screen (score, next lesson CTA).
-    Lessons with authored=false render an "Outline — coming soon" card with objectives and a link to the next authored lesson.
-    e2e: play golden m1-l1 to completion. MILESTONE.
+    components/blocks/<Type>.tsx for all 13 block types inside BlockShell. Sanitized markdown (no raw HTML). Questions emit
+    {correct, attempts, usedHint} via onResult, show per-option feedback + explain, "Show hint" for hinted questions.
+    example: steps revealed one at a time. order/match: drag on desktop, tap on mobile, keyboard alternatives.
+    flashcards: flip with spring animation, Got it / Again. slider: lib/expr recursive-descent parser for the whitelisted
+    grammar (NO eval / new Function), live output. diagram: Mermaid, lazy-loaded, themed, error fallback. code: editor
+    (CodeMirror), runs in iframe sandbox="allow-scripts" (no same-origin) via postMessage, 2s timeout, captures console.log,
+    compares with expectedOutput. Unit test per block. Label security-sensitive. Screenshots of every block in both themes.
 
 - id: A10
-  title: Progress store
-  deps: [A09]
+  title: Lesson player
+  deps: [A07, A09]
   accept: >-
-    useProgress() hook over localStorage key lf:v1 with versioned schema + migration stub: lesson status, check scores,
-    per-module mastery, placement results, streak (days with ≥1 lesson or review), last-visited lesson. Export/reset in a
-    settings page. Unit tests for reducer logic and corrupted-storage recovery.
+    /learn/[slug]/[lessonId]: focus layout, one block at a time with Continue (Enter key), segmented progress strip, back,
+    exit confirmation. Practice must be attempted before continuing. Ends with the check and a completion screen (score,
+    XP earned, mastery change, next lesson CTA, subtle celebration). Outline-only lessons render a designed "Outline — coming
+    soon" card with objectives and a link to the next authored lesson. Lesson settings: text size, focus mode. Keyboard
+    shortcuts (1–5 select options, H hint, ? shows shortcuts). e2e: play golden m1-l1 to completion. MILESTONE. Screenshots.
 
 - id: A11
+  title: Progress store
+  deps: [A10]
+  accept: >-
+    useProgress() over localStorage key lf:v1 with versioned schema + migrations: lesson status, block results, check scores,
+    per-module mastery, placement results, XP, daily goal and history, streak (with one streak-freeze per week), saved
+    lessons, notes, highlights, achievements, onboarding answers, settings. Cross-tab sync via storage event. Corrupted
+    storage recovers gracefully. Unit tests for the reducer and migrations.
+
+- id: A12
   title: Placement engine
   deps: [A02]
   accept: >-
-    lib/placement: pure functions implementing SPEC section 7 (next question selection, mastery update, stop rule,
-    module outcome tested-out / review-first / normal). Deterministic given answers. Thorough unit tests incl. all-correct,
-    all-wrong, mixed, and topics with 8 vs 12 questions.
-
-- id: A12
-  title: Placement check UI
-  deps: [A10, A11]
-  accept: >-
-    /learn/[slug]/placement: one question at a time, "I don't know" option, progress indicator, results screen with per-module
-    bars and labels, "Start my path" writes results to progress. Retake allowed. e2e on golden topic.
+    lib/placement: pure functions implementing SPEC section 7 (next question, mastery update, stop rule, module outcome).
+    Deterministic. Thorough unit tests incl. all-correct, all-wrong, mixed, "I don't know", 8 vs 12 question banks.
 
 - id: A13
-  title: Learning path view
-  deps: [A12]
+  title: Placement check UI
+  deps: [A11, A12]
   accept: >-
-    Topic page switches to "your path" once started: modules with status (tested-out / in progress / done / up next),
-    lessons with checkmarks, overall % complete, "Continue" CTA to the right next lesson, override "start from beginning". MILESTONE.
+    /learn/[slug]/placement: intro screen, one question at a time, "I don't know", progress, animated results screen with
+    per-module mastery bars and labels (tested out / review first / start here), "Start my path" writes results. Retake.
+    e2e on golden topic. Screenshots.
 
 - id: A14
-  title: Module quizzes and mastery
+  title: Learning path view
   deps: [A13]
   accept: >-
-    Module quiz page when module.quiz exists (shown after the module's last authored lesson); score updates module mastery;
-    mastery shown on the path. Unit tests for mastery updates from checks and quizzes.
+    Once started, the topic page shows "Your path": a vertical, visual path of modules and lessons with states (tested out,
+    done, in progress, up next, outline), mastery per module, overall % and hours left, "Continue" CTA, "Start from the
+    beginning" override. Screenshots.
 
 - id: A15
-  title: Spaced review queue
-  deps: [A10, A07]
+  title: Module quizzes, mastery and topic completion
+  deps: [A14]
   accept: >-
-    lib/review: SM-2-lite scheduler (ease, interval, due date) over missed questions and "Again" flashcards from any topic.
-    /review page: today's due items mixed across topics, session summary, streak credit. Nav badge with due count.
-    Unit tests for scheduling math.
+    Module quiz after a module's last authored lesson when module.quiz exists; mastery updates from checks and quizzes
+    (unit tested). Topic completion screen with confetti (reduced-motion aware) and a downloadable certificate PNG generated
+    client-side (name entered by learner, topic, date, hours). Screenshots.
 
 - id: A16
+  title: Spaced review
+  deps: [A11, A09]
+  accept: >-
+    lib/review: SM-2-lite scheduler over missed questions, hinted-correct questions and "Again" flashcards from any topic.
+    /review: due items mixed across topics, session summary, XP + streak credit; per-topic review from the topic page.
+    Nav badge with due count. Unit tests for scheduling math. MILESTONE (learn → place → path → review loop). Screenshots.
+
+# ---------- Tutor ----------
+
+- id: A17
   title: Tutor backend
   deps: [A02]
   accept: >-
-    lib/ai/provider.ts interface; mock provider (deterministic, references the lesson title and current block, asks a guiding
-    question first); anthropic provider only when AI_PROVIDER=anthropic and ANTHROPIC_API_KEY set (never in tests/CI).
-    lib/ai/prompts/tutor.v1.ts builds context per SPEC section 8. POST /api/tutor with Zod input, 2,000-char cap, per-IP rate
-    limit (in-memory), max tokens cap, streaming. Tests use the mock only. Security-sensitive label.
-
-- id: A17
-  title: Tutor panel
-  deps: [A09, A16]
-  accept: >-
-    Slide-over panel on lesson pages ("Ask about this lesson"), suggested questions generated from objectives, streaming replies
-    with markdown, conversation kept per lesson in memory. Mobile full-screen sheet. e2e with mock provider.
+    lib/ai/provider.ts interface; mock provider (deterministic, references the lesson title, current block and objectives,
+    asks a guiding question first, supports the modes below); anthropic provider only when AI_PROVIDER=anthropic and
+    ANTHROPIC_API_KEY set (never in tests/CI). Prompts in lib/ai/prompts/tutor.v1.ts with modes: ask, explain-differently,
+    explain-my-mistake, quiz-me, eli5. POST /api/tutor with Zod input, 2,000-char cap, per-IP rate limit, max tokens cap,
+    streaming. Tests use the mock only. Label security-sensitive.
 
 - id: A18
-  title: Dashboard and streaks
-  deps: [A13, A15]
+  title: Tutor panel
+  deps: [A10, A17]
   accept: >-
-    /me: streak, minutes learned this week, topics in progress with % complete, due reviews, recent achievements
-    (first lesson, first topic tested-out, 7-day streak). Home "continue learning" uses it.
+    Lesson side panel (desktop) / full-screen sheet (mobile): "Ask about this lesson", suggested questions from objectives,
+    streaming markdown replies, conversation per lesson persisted in progress. Inline entry points: "Explain differently" on
+    text blocks, "Why was I wrong?" after a wrong answer, "Quiz me" at lesson end. e2e with mock. Screenshots.
+
+# ---------- Personal ----------
 
 - id: A19
-  title: Accessibility and responsive pass
-  deps: [A17, A18]
+  title: Onboarding
+  deps: [A05, A11]
   accept: >-
-    axe checks in Playwright on home, topic, lesson, placement, review (no serious violations). Layouts verified at 375px,
-    768px, 1280px. Reduced-motion respected. Focus states visible.
+    First-visit flow (skippable, 4 steps max): name, interests (categories), goal (curiosity / career / hobby / school),
+    daily goal (5/10/15/30 min). Results personalize home recommendations. Re-runnable from settings. Screenshots.
 
 - id: A20
-  title: Catalog-scale polish
-  deps: [A19]
+  title: Library, notes and highlights
+  deps: [A10, A11]
   accept: >-
-    Build stays fast with 200 topics (measure; report build time in done-file). e2e smoke picks 10 done topics at random
-    (seeded) and opens topic page, placement, and first lesson without errors. Loading/empty/error states everywhere.
-    404 page. Lighthouse performance ≥ 90 on home (report in done-file).
+    Save lessons; select text in a lesson to highlight or add a note; /library with tabs Saved, Notes, Highlights, each linking
+    back to the exact block; export notes as Markdown. Screenshots.
 
 - id: A21
+  title: Glossary
+  deps: [A07]
+  accept: >-
+    /learn/[slug]/glossary (searchable, A–Z) and a global /glossary across done topics. Glossary terms appearing in lesson
+    text get a subtle underline with a definition popover (first occurrence per lesson). Unit test for term matching.
+
+- id: A22
+  title: Profile, stats and achievements
+  deps: [A15, A16]
+  accept: >-
+    /me: streak calendar heatmap, XP and level, minutes per day (last 30 days chart), topics in progress / completed,
+    mastery overview, achievements grid (at least 15: first lesson, first tested-out module, 3/7/30-day streak, 100 reviews,
+    first topic complete, 5 categories explored, night owl, etc.) with locked states. Screenshots.
+
+- id: A23
+  title: Settings
+  deps: [A11]
+  accept: >-
+    /settings: name, daily goal, theme, text size, reduced motion override, sound effects toggle (subtle correct/wrong sounds,
+    off by default), keyboard shortcuts reference, export/import progress JSON, reset progress with confirmation.
+
+- id: A24
+  title: Gamification polish
+  deps: [A15, A22]
+  accept: >-
+    XP rules (lesson, check accuracy bonus, review, streak), level curve, daily goal ring animation, streak flame states,
+    achievement unlock toasts, weekly recap card on home. All motion reduced-motion aware. Unit tests for XP rules.
+
+# ---------- Breadth ----------
+
+- id: A25
+  title: Practice modes
+  deps: [A16]
+  accept: >-
+    Per topic: "Practice" hub with flashcard deck (all flashcards + glossary), timed challenge (10 random questions from
+    authored lessons, 2 minutes), and "weak spots" drill from lowest-mastery modules. Results feed mastery and review.
+
+- id: A26
+  title: Recommendations
+  deps: [A19, A22]
+  accept: >-
+    lib/recommend: score not-started topics by interests, categories of completed topics, prerequisite matches, and tracks in
+    progress; "Because you learned X" rows on home and topic pages. Unit tests. MILESTONE: feature complete.
+
+- id: A27
+  title: Learn anything (request and generate)
+  deps: [A06, A17]
+  accept: >-
+    When search finds nothing, "Build me a course on <query>": with the mock provider, shows a designed generation
+    animation then a clearly labeled sample outline built from a template (modules/lessons/objectives) and a "Request this
+    topic" button that stores requests locally (/requests). With AI_PROVIDER=anthropic, generates a real outline validated
+    by the Zod topic schema (retry once on invalid), labeled "AI-generated preview". Rate limited. Label security-sensitive.
+
+# ---------- Presentable ----------
+
+- id: A28
+  title: Landing page
+  deps: [A05, A10]
+  accept: >-
+    /about (and / for first-time visitors before onboarding): hero with a live mini-lesson demo (real blocks from the golden
+    topic), how it works (placement → path → practice → review), catalog wall (all category covers), tracks, FAQ, CTA.
+    Beautiful in both themes and on mobile. Screenshots.
+
+- id: A29
+  title: Demo mode
+  deps: [A22, A24]
+  accept: >-
+    Settings and /about link "Load demo profile": seeds realistic progress (a 12-day streak, 3 topics in progress, one completed
+    with certificate, achievements, due reviews, notes) so the app can be shown fully alive; "Exit demo" restores the real
+    profile. Deterministic seed. Unit test.
+
+- id: A30
+  title: PWA and offline
+  deps: [A10]
+  accept: >-
+    Installable PWA (manifest, icons generated from the logo, theme colors), service worker caching the app shell and every
+    visited lesson for offline use, offline indicator. Lighthouse PWA checks pass.
+
+- id: A31
+  title: Accessibility and responsive pass
+  deps: [A18, A22, A25]
+  accept: >-
+    axe checks in Playwright on home, explore, topic, lesson (every block type), placement, review, me, settings, about (no
+    serious violations). Layouts verified at 375px, 768px, 1280px, 1600px. Full keyboard path through a lesson. Focus states.
+
+- id: A32
+  title: Design QA pass
+  deps: [A28, A29]
+  accept: >-
+    Walk every screen in DESIGN.md "Key screens" in both themes and both widths; fix spacing, alignment, typography, empty and
+    loading states, inconsistent components. Commit a before/after screenshot gallery (docs/screens/A32/) and list every fix in
+    the done-file. This task is judged against docs/DESIGN.md by the design reviewer.
+
+- id: A33
+  title: Catalog-scale performance and smoke tests
+  deps: [A31]
+  accept: >-
+    Build time and bundle size measured and reported with 200 topics; lessons code-split; images/covers inline SVG. e2e smoke
+    opens topic page, placement and first lesson for every done topic (sharded). Lighthouse performance ≥ 90 on home, topic
+    and lesson (report in done-file).
+
+- id: A34
   title: Deploy readiness
-  deps: [A20]
+  deps: [A32, A33]
   accept: >-
     README "Deploy to Vercel" section (owner does the deploy), env var table, `pnpm build && pnpm start` works with mock tutor,
-    no secrets required for a demo. Do not run any deploy command. MILESTONE: full prototype.
+    no secrets needed for a demo, Open Graph images per topic. Do not run any deploy command. MILESTONE: presentable prototype.

@@ -2,12 +2,19 @@
   "slug": "intro-statistics",
   "title": "Intro to Statistics",
   "category": "math-data",
+  "emoji": "📊",
   "tier": "B",
   "tagline": "Make sense of numbers: summarize data, reason about chance, and test claims.",
   "description": "A practical first course in statistics. You'll learn to describe a dataset in a few numbers, read charts without being fooled, reason about probability, and understand what a p-value actually says. No calculus needed.",
   "estHours": 6,
-  "levels": ["beginner", "intermediate"],
-  "prerequisites": ["Basic arithmetic (add, multiply, divide)", "Comfort with percentages"],
+  "levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "prerequisites": [
+    "Basic arithmetic (add, multiply, divide)",
+    "Comfort with percentages"
+  ],
   "outcomes": [
     "Summarize any dataset with a measure of center and a measure of spread",
     "Pick the right chart for a question and spot misleading ones",
@@ -21,14 +28,78 @@
       "title": "Describing data",
       "summary": "Types of data, the center of a dataset, and how spread out it is.",
       "lessons": [
-        { "id": "m1-l1", "title": "What kind of data is this?", "minutes": 5, "objectives": ["Tell categorical from numerical data", "Tell discrete from continuous numerical data"], "authored": true },
-        { "id": "m1-l2", "title": "Finding the center: mean, median, mode", "minutes": 7, "objectives": ["Compute mean, median and mode", "Choose median over mean when there are outliers"], "authored": true },
-        { "id": "m1-l3", "title": "Measuring spread: range and standard deviation", "minutes": 8, "objectives": ["Compute the range", "Explain and compute a standard deviation"], "authored": true }
+        {
+          "id": "m1-l1",
+          "title": "What kind of data is this?",
+          "minutes": 5,
+          "objectives": [
+            "Tell categorical from numerical data",
+            "Tell discrete from continuous numerical data"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Finding the center: mean, median, mode",
+          "minutes": 7,
+          "objectives": [
+            "Compute mean, median and mode",
+            "Choose median over mean when there are outliers"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "Measuring spread: range and standard deviation",
+          "minutes": 8,
+          "objectives": [
+            "Compute the range",
+            "Explain and compute a standard deviation"
+          ],
+          "authored": true
+        }
       ],
       "quiz": [
-        { "type": "mcq", "prompt": "A dataset of house prices has a few mansions. Which summary of a 'typical' price is most robust?", "options": ["Mean", "Median", "Range", "Maximum"], "answer": 1, "explain": "The median ignores how extreme the largest values are, so a few mansions barely move it." },
-        { "type": "fill", "prompt": "The median of 4, 9, 1, 7, 3 is ___.", "blanks": [["4", "four"]], "explain": "Sorted: 1, 3, 4, 7, 9. The middle value is 4." },
-        { "type": "multi", "prompt": "Which of these are categorical variables?", "options": ["Eye color", "Height in cm", "Favorite cuisine", "Number of siblings", "Zip code"], "answers": [0, 2, 4], "explain": "Zip codes are labels, not quantities — averaging them means nothing. Height and sibling counts are numerical." }
+        {
+          "type": "mcq",
+          "prompt": "A dataset of house prices has a few mansions. Which summary of a 'typical' price is most robust?",
+          "options": [
+            "Mean",
+            "Median",
+            "Range",
+            "Maximum"
+          ],
+          "answer": 1,
+          "explain": "The median ignores how extreme the largest values are, so a few mansions barely move it."
+        },
+        {
+          "type": "fill",
+          "prompt": "The median of 4, 9, 1, 7, 3 is ___.",
+          "blanks": [
+            [
+              "4",
+              "four"
+            ]
+          ],
+          "explain": "Sorted: 1, 3, 4, 7, 9. The middle value is 4."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are categorical variables?",
+          "options": [
+            "Eye color",
+            "Height in cm",
+            "Favorite cuisine",
+            "Number of siblings",
+            "Zip code"
+          ],
+          "answers": [
+            0,
+            2,
+            4
+          ],
+          "explain": "Zip codes are labels, not quantities — averaging them means nothing. Height and sibling counts are numerical."
+        }
       ]
     },
     {
@@ -36,10 +107,45 @@
       "title": "Visualizing data",
       "summary": "Histograms, box plots, scatter plots, and how charts mislead.",
       "lessons": [
-        { "id": "m2-l1", "title": "Histograms and the shape of data", "minutes": 6, "objectives": ["Read a histogram", "Describe skew and modality"], "authored": false },
-        { "id": "m2-l2", "title": "Box plots and the five-number summary", "minutes": 6, "objectives": ["Build a five-number summary", "Spot outliers with the 1.5×IQR rule"], "authored": false },
-        { "id": "m2-l3", "title": "Scatter plots and correlation", "minutes": 7, "objectives": ["Read direction and strength of a relationship", "Explain why correlation isn't causation"], "authored": false },
-        { "id": "m2-l4", "title": "How charts lie", "minutes": 5, "objectives": ["Spot truncated axes and cherry-picked ranges"], "authored": false }
+        {
+          "id": "m2-l1",
+          "title": "Histograms and the shape of data",
+          "minutes": 6,
+          "objectives": [
+            "Read a histogram",
+            "Describe skew and modality"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m2-l2",
+          "title": "Box plots and the five-number summary",
+          "minutes": 6,
+          "objectives": [
+            "Build a five-number summary",
+            "Spot outliers with the 1.5×IQR rule"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m2-l3",
+          "title": "Scatter plots and correlation",
+          "minutes": 7,
+          "objectives": [
+            "Read direction and strength of a relationship",
+            "Explain why correlation isn't causation"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m2-l4",
+          "title": "How charts lie",
+          "minutes": 5,
+          "objectives": [
+            "Spot truncated axes and cherry-picked ranges"
+          ],
+          "authored": false
+        }
       ]
     },
     {
@@ -47,10 +153,46 @@
       "title": "Probability basics",
       "summary": "Chance, combining events, conditional probability and expected value.",
       "lessons": [
-        { "id": "m3-l1", "title": "What probability means", "minutes": 5, "objectives": ["Compute probability of equally likely outcomes", "Use the complement rule"], "authored": false },
-        { "id": "m3-l2", "title": "And, or, and independence", "minutes": 7, "objectives": ["Apply the addition and multiplication rules", "Recognize independent events"], "authored": false },
-        { "id": "m3-l3", "title": "Conditional probability", "minutes": 8, "objectives": ["Compute P(A|B) from a table", "Avoid confusing P(A|B) with P(B|A)"], "authored": false },
-        { "id": "m3-l4", "title": "Expected value", "minutes": 6, "objectives": ["Compute an expected value", "Use it to compare bets and decisions"], "authored": false }
+        {
+          "id": "m3-l1",
+          "title": "What probability means",
+          "minutes": 5,
+          "objectives": [
+            "Compute probability of equally likely outcomes",
+            "Use the complement rule"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m3-l2",
+          "title": "And, or, and independence",
+          "minutes": 7,
+          "objectives": [
+            "Apply the addition and multiplication rules",
+            "Recognize independent events"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m3-l3",
+          "title": "Conditional probability",
+          "minutes": 8,
+          "objectives": [
+            "Compute P(A|B) from a table",
+            "Avoid confusing P(A|B) with P(B|A)"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m3-l4",
+          "title": "Expected value",
+          "minutes": 6,
+          "objectives": [
+            "Compute an expected value",
+            "Use it to compare bets and decisions"
+          ],
+          "authored": false
+        }
       ]
     },
     {
@@ -58,9 +200,34 @@
       "title": "The normal curve",
       "summary": "Distributions, the bell curve, z-scores and the 68-95-99.7 rule.",
       "lessons": [
-        { "id": "m4-l1", "title": "Distributions", "minutes": 5, "objectives": ["Explain what a probability distribution is"], "authored": false },
-        { "id": "m4-l2", "title": "The bell curve and the 68-95-99.7 rule", "minutes": 7, "objectives": ["Apply the empirical rule"], "authored": false },
-        { "id": "m4-l3", "title": "Z-scores", "minutes": 6, "objectives": ["Compute a z-score", "Compare values from different scales"], "authored": false }
+        {
+          "id": "m4-l1",
+          "title": "Distributions",
+          "minutes": 5,
+          "objectives": [
+            "Explain what a probability distribution is"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m4-l2",
+          "title": "The bell curve and the 68-95-99.7 rule",
+          "minutes": 7,
+          "objectives": [
+            "Apply the empirical rule"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m4-l3",
+          "title": "Z-scores",
+          "minutes": 6,
+          "objectives": [
+            "Compute a z-score",
+            "Compare values from different scales"
+          ],
+          "authored": false
+        }
       ]
     },
     {
@@ -68,9 +235,35 @@
       "title": "Sampling and estimation",
       "summary": "Why samples work, sampling bias, and confidence intervals.",
       "lessons": [
-        { "id": "m5-l1", "title": "Samples vs populations", "minutes": 5, "objectives": ["Distinguish a statistic from a parameter", "Identify sampling bias"], "authored": false },
-        { "id": "m5-l2", "title": "Sampling variability and the standard error", "minutes": 7, "objectives": ["Explain why bigger samples give steadier estimates"], "authored": false },
-        { "id": "m5-l3", "title": "Confidence intervals", "minutes": 8, "objectives": ["Build a 95% interval for a mean", "Interpret it correctly"], "authored": false }
+        {
+          "id": "m5-l1",
+          "title": "Samples vs populations",
+          "minutes": 5,
+          "objectives": [
+            "Distinguish a statistic from a parameter",
+            "Identify sampling bias"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m5-l2",
+          "title": "Sampling variability and the standard error",
+          "minutes": 7,
+          "objectives": [
+            "Explain why bigger samples give steadier estimates"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m5-l3",
+          "title": "Confidence intervals",
+          "minutes": 8,
+          "objectives": [
+            "Build a 95% interval for a mean",
+            "Interpret it correctly"
+          ],
+          "authored": false
+        }
       ]
     },
     {
@@ -78,24 +271,303 @@
       "title": "Testing claims",
       "summary": "Hypotheses, p-values, significance and the mistakes people make with them.",
       "lessons": [
-        { "id": "m6-l1", "title": "The logic of a hypothesis test", "minutes": 6, "objectives": ["State null and alternative hypotheses"], "authored": false },
-        { "id": "m6-l2", "title": "What a p-value really says", "minutes": 7, "objectives": ["Interpret a p-value correctly", "Explain the 0.05 threshold"], "authored": false },
-        { "id": "m6-l3", "title": "Errors, power and p-hacking", "minutes": 7, "objectives": ["Distinguish Type I and Type II errors", "Recognize p-hacking"], "authored": false }
+        {
+          "id": "m6-l1",
+          "title": "The logic of a hypothesis test",
+          "minutes": 6,
+          "objectives": [
+            "State null and alternative hypotheses"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m6-l2",
+          "title": "What a p-value really says",
+          "minutes": 7,
+          "objectives": [
+            "Interpret a p-value correctly",
+            "Explain the 0.05 threshold"
+          ],
+          "authored": false
+        },
+        {
+          "id": "m6-l3",
+          "title": "Errors, power and p-hacking",
+          "minutes": 7,
+          "objectives": [
+            "Distinguish Type I and Type II errors",
+            "Recognize p-hacking"
+          ],
+          "authored": false
+        }
       ]
     }
   ],
   "placement": [
-    { "id": "p1", "module": "m1", "difficulty": 1, "type": "mcq", "prompt": "What is the mean of 2, 4, 6, 8?", "options": ["4", "5", "6", "20"], "answer": 1, "explain": "(2+4+6+8)/4 = 20/4 = 5." },
-    { "id": "p2", "module": "m1", "difficulty": 2, "type": "mcq", "prompt": "Incomes in a town: most people earn $40–60k, one person earns $5M. Which number best describes a typical income?", "options": ["Mean", "Median", "Maximum", "Range"], "answer": 1, "explain": "One extreme value drags the mean far up; the median stays with the typical earners." },
-    { "id": "p3", "module": "m1", "difficulty": 3, "type": "mcq", "prompt": "Dataset A: 10, 10, 10, 10. Dataset B: 0, 10, 10, 20. Which statement is true?", "options": ["Same mean, B has the larger standard deviation", "Same mean, same standard deviation", "Different means, same standard deviation", "B has the larger mean"], "answer": 0, "explain": "Both average 10. A has no spread at all (SD 0); B's values sit away from 10, so its SD is larger." },
-    { "id": "p4", "module": "m2", "difficulty": 1, "type": "mcq", "prompt": "Which chart is best for showing whether two numeric variables move together?", "options": ["Pie chart", "Scatter plot", "Bar chart of counts", "Histogram"], "answer": 1, "explain": "A scatter plot puts one variable on each axis, so you can see the relationship." },
-    { "id": "p5", "module": "m2", "difficulty": 2, "type": "mcq", "prompt": "Ice cream sales and drownings are strongly correlated. What's the best explanation?", "options": ["Ice cream causes drowning", "Drowning causes ice cream sales", "A third factor (hot weather) drives both", "The correlation must be a calculation error"], "answer": 2, "explain": "Hot weather increases both swimming and ice cream eating. Correlation alone doesn't show causation." },
-    { "id": "p6", "module": "m3", "difficulty": 1, "type": "mcq", "prompt": "You roll a fair six-sided die. What's the probability of rolling a number greater than 4?", "options": ["1/6", "1/3", "1/2", "2/3"], "answer": 1, "explain": "5 and 6 are 2 outcomes out of 6: 2/6 = 1/3." },
-    { "id": "p7", "module": "m3", "difficulty": 2, "type": "mcq", "prompt": "You flip a fair coin twice. What's the probability of getting heads both times?", "options": ["1/2", "1/3", "1/4", "1/8"], "answer": 2, "explain": "Independent events multiply: 1/2 × 1/2 = 1/4." },
-    { "id": "p8", "module": "m3", "difficulty": 3, "type": "mcq", "prompt": "A game costs $1. You win $5 with probability 0.1, otherwise nothing. What's your expected profit per play?", "options": ["−$0.50", "$0", "+$0.50", "+$4.00"], "answer": 0, "explain": "Expected winnings = 0.1 × $5 = $0.50. Minus the $1 cost: −$0.50 per play." },
-    { "id": "p9", "module": "m4", "difficulty": 2, "type": "mcq", "prompt": "Test scores are normal with mean 70 and SD 10. Roughly what share of students score between 60 and 80?", "options": ["50%", "68%", "95%", "99.7%"], "answer": 1, "explain": "60 to 80 is within 1 SD of the mean; about 68% of a normal distribution lies there." },
-    { "id": "p10", "module": "m4", "difficulty": 3, "type": "mcq", "prompt": "Mean 70, SD 10. What's the z-score of a score of 85?", "options": ["0.85", "1.5", "15", "−1.5"], "answer": 1, "explain": "z = (85 − 70) / 10 = 1.5 standard deviations above the mean." },
-    { "id": "p11", "module": "m5", "difficulty": 2, "type": "mcq", "prompt": "A poll surveys only people who answer landline phones during work hours. What's the main problem?", "options": ["The sample is too small", "Sampling bias: the sample doesn't represent the population", "Polls can never be accurate", "Nothing — random calls are random"], "answer": 1, "explain": "Who answers a landline at 2pm on a Tuesday is not a random slice of the population." },
-    { "id": "p12", "module": "m6", "difficulty": 3, "type": "mcq", "prompt": "A study reports p = 0.03. Which interpretation is correct?", "options": ["There's a 3% chance the null hypothesis is true", "If the null were true, results this extreme would occur about 3% of the time", "The effect is large", "There's a 97% chance the finding is real"], "answer": 1, "explain": "A p-value assumes the null is true and asks how surprising the data would be. It isn't the probability the null is true, and says nothing about effect size." }
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "What is the mean of 2, 4, 6, 8?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "20"
+      ],
+      "answer": 1,
+      "explain": "(2+4+6+8)/4 = 20/4 = 5.",
+      "hint": "Add them up, then divide by how many numbers there are."
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Incomes in a town: most people earn $40–60k, one person earns $5M. Which number best describes a typical income?",
+      "options": [
+        "Mean",
+        "Median",
+        "Maximum",
+        "Range"
+      ],
+      "answer": 1,
+      "explain": "One extreme value drags the mean far up; the median stays with the typical earners."
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Dataset A: 10, 10, 10, 10. Dataset B: 0, 10, 10, 20. Which statement is true?",
+      "options": [
+        "Same mean, B has the larger standard deviation",
+        "Same mean, same standard deviation",
+        "Different means, same standard deviation",
+        "B has the larger mean"
+      ],
+      "answer": 0,
+      "explain": "Both average 10. A has no spread at all (SD 0); B's values sit away from 10, so its SD is larger."
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which chart is best for showing whether two numeric variables move together?",
+      "options": [
+        "Pie chart",
+        "Scatter plot",
+        "Bar chart of counts",
+        "Histogram"
+      ],
+      "answer": 1,
+      "explain": "A scatter plot puts one variable on each axis, so you can see the relationship."
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Ice cream sales and drownings are strongly correlated. What's the best explanation?",
+      "options": [
+        "Ice cream causes drowning",
+        "Drowning causes ice cream sales",
+        "A third factor (hot weather) drives both",
+        "The correlation must be a calculation error"
+      ],
+      "answer": 2,
+      "explain": "Hot weather increases both swimming and ice cream eating. Correlation alone doesn't show causation."
+    },
+    {
+      "id": "p6",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "You roll a fair six-sided die. What's the probability of rolling a number greater than 4?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answer": 1,
+      "explain": "5 and 6 are 2 outcomes out of 6: 2/6 = 1/3.",
+      "hint": "Which faces are greater than 4?"
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "You flip a fair coin twice. What's the probability of getting heads both times?",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1/8"
+      ],
+      "answer": 2,
+      "explain": "Independent events multiply: 1/2 × 1/2 = 1/4."
+    },
+    {
+      "id": "p8",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A game costs $1. You win $5 with probability 0.1, otherwise nothing. What's your expected profit per play?",
+      "options": [
+        "−$0.50",
+        "$0",
+        "+$0.50",
+        "+$4.00"
+      ],
+      "answer": 0,
+      "explain": "Expected winnings = 0.1 × $5 = $0.50. Minus the $1 cost: −$0.50 per play."
+    },
+    {
+      "id": "p9",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Test scores are normal with mean 70 and SD 10. Roughly what share of students score between 60 and 80?",
+      "options": [
+        "50%",
+        "68%",
+        "95%",
+        "99.7%"
+      ],
+      "answer": 1,
+      "explain": "60 to 80 is within 1 SD of the mean; about 68% of a normal distribution lies there."
+    },
+    {
+      "id": "p10",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Mean 70, SD 10. What's the z-score of a score of 85?",
+      "options": [
+        "0.85",
+        "1.5",
+        "15",
+        "−1.5"
+      ],
+      "answer": 1,
+      "explain": "z = (85 − 70) / 10 = 1.5 standard deviations above the mean.",
+      "hint": "Subtract the mean, then divide by the SD."
+    },
+    {
+      "id": "p11",
+      "module": "m5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A poll surveys only people who answer landline phones during work hours. What's the main problem?",
+      "options": [
+        "The sample is too small",
+        "Sampling bias: the sample doesn't represent the population",
+        "Polls can never be accurate",
+        "Nothing — random calls are random"
+      ],
+      "answer": 1,
+      "explain": "Who answers a landline at 2pm on a Tuesday is not a random slice of the population."
+    },
+    {
+      "id": "p12",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A study reports p = 0.03. Which interpretation is correct?",
+      "options": [
+        "There's a 3% chance the null hypothesis is true",
+        "If the null were true, results this extreme would occur about 3% of the time",
+        "The effect is large",
+        "There's a 97% chance the finding is real"
+      ],
+      "answer": 1,
+      "explain": "A p-value assumes the null is true and asks how surprising the data would be. It isn't the probability the null is true, and says nothing about effect size."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Categorical data",
+      "definition": "Data made of labels or groups, such as eye color or country. Averaging it is meaningless."
+    },
+    {
+      "term": "Numerical data",
+      "definition": "Data made of quantities you can do arithmetic with, such as height or price."
+    },
+    {
+      "term": "Discrete",
+      "definition": "Numerical data that is counted, usually in whole numbers."
+    },
+    {
+      "term": "Continuous",
+      "definition": "Numerical data that is measured and can take any value in a range."
+    },
+    {
+      "term": "Mean",
+      "definition": "The sum of the values divided by how many there are. Sensitive to outliers."
+    },
+    {
+      "term": "Median",
+      "definition": "The middle value once the data is sorted. Robust to outliers."
+    },
+    {
+      "term": "Mode",
+      "definition": "The most frequent value."
+    },
+    {
+      "term": "Outlier",
+      "definition": "A value far away from the rest of the data."
+    },
+    {
+      "term": "Range",
+      "definition": "Largest value minus smallest value."
+    },
+    {
+      "term": "Variance",
+      "definition": "The average squared distance of values from the mean."
+    },
+    {
+      "term": "Standard deviation",
+      "definition": "The square root of the variance: the typical distance of a value from the mean."
+    },
+    {
+      "term": "Correlation",
+      "definition": "How strongly two numeric variables move together. It does not show causation."
+    },
+    {
+      "term": "Probability",
+      "definition": "A number from 0 to 1 describing how likely an event is."
+    },
+    {
+      "term": "Expected value",
+      "definition": "The long-run average outcome of a random process: each outcome times its probability, summed."
+    },
+    {
+      "term": "Normal distribution",
+      "definition": "The symmetric bell-shaped distribution; about 68% of values lie within 1 SD of the mean."
+    },
+    {
+      "term": "Z-score",
+      "definition": "How many standard deviations a value is from the mean: (value − mean) / SD."
+    },
+    {
+      "term": "Sampling bias",
+      "definition": "When the way a sample is chosen makes it unrepresentative of the population."
+    },
+    {
+      "term": "Confidence interval",
+      "definition": "A range built from sample data by a method that captures the true value a stated share of the time (e.g. 95%)."
+    },
+    {
+      "term": "Null hypothesis",
+      "definition": "The default claim of no effect or no difference that a test tries to find evidence against."
+    },
+    {
+      "term": "P-value",
+      "definition": "Assuming the null hypothesis is true, the probability of results at least as extreme as those observed."
+    }
   ]
 }

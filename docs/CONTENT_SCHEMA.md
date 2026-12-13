@@ -21,6 +21,7 @@ Golden example: `content/topics/intro-statistics/`.
   "slug": "intro-statistics",
   "title": "Intro to Statistics",
   "category": "math-data",
+  "emoji": "📊",                       // optional, one emoji shown on cards
   "tier": "A",
   "tagline": "One sentence, ≤ 90 chars",
   "description": "2–4 sentences",
@@ -40,6 +41,9 @@ Golden example: `content/topics/intro-statistics/`.
       ],
       "quiz": [ /* optional, 3–6 question objects (mcq|multi|fill) */ ]
     }
+  ],
+  "glossary": [                        // 5–40 key terms used in the course, plain-language definitions
+    { "term": "Median", "definition": "The middle value once the data is sorted." }
   ],
   "placement": [                       // A: ≥12, B: ≥8. Every module covered at least once.
     { "id": "p1", "module": "m1", "difficulty": 1, "type": "mcq",
@@ -61,7 +65,8 @@ Golden example: `content/topics/intro-statistics/`.
 
 ## Block types
 
-All blocks have `"type"`. Question blocks (`mcq`, `multi`, `fill`) are also valid inside `check`, `quiz` and `placement`.
+All blocks have `"type"`. Question blocks (`mcq`, `multi`, `fill`) are also valid inside `check`, `quiz` and `placement`,
+and may carry an optional `hint` (a nudge that doesn't give the answer away). Aim for hints on about half of all questions.
 
 | type | required fields |
 |---|---|

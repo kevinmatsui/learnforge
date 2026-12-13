@@ -44,6 +44,19 @@ In scope:
 - Outline-only lessons render as a clean "Coming soon — outline" card with the lesson objectives, never a broken page.
 - Responsive (mobile first), light/dark, accessible (keyboard, ARIA on interactive blocks, contrast AA).
 
+- Onboarding (interests, goal, daily minutes) that personalizes home and recommendations.
+- Command palette search across topics, lessons, glossary terms and tracks.
+- Curated tracks (`content/tracks.yaml`), e.g. "Become a Data Analyst".
+- Library: saved lessons, highlights and notes (exportable).
+- Per-topic and global glossary with in-lesson term popovers; hints on questions.
+- Tutor modes: ask, explain differently, explain my mistake, quiz me, explain like I'm five.
+- Practice hub: flashcard decks, timed challenge, weak-spot drills.
+- Gamification: XP, levels, daily goal ring, streaks with a weekly freeze, 15+ achievements, completion certificates.
+- Profile & stats, settings, data export/import.
+- "Learn anything": when search finds nothing, a course-outline preview (mock template, or real generation when a key is set).
+- Landing page with a live mini-lesson, demo mode that seeds a lived-in profile for presentations, installable PWA with offline lessons.
+- UI quality bar: `docs/DESIGN.md`. Every UI change is reviewed against it with screenshots.
+
 Out of scope for the prototype: accounts, payments, social features, teacher tools, native apps, audio/video
 generation, on-demand generation for topics outside the catalog (designed for, not built — see 9).
 

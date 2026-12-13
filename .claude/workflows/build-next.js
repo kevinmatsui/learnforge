@@ -48,12 +48,21 @@ const reviewSchema = {
   },
 }
 
-const reviewPair = (pr, kind) => {
-  const [a, b] = kind === 'content' ? ['accuracy', 'pedagogy'] : ['security', 'correctness']
-  return parallel([
-    () => agent(`Act as the reviewer in .claude/agents/reviewer.md. This is a ${kind} PR. Focus: ${a}. Review PR #${pr}.`, { label: `review-${a}:#${pr}`, schema: reviewSchema }),
-    () => agent(`Act as the reviewer in .claude/agents/reviewer.md. This is a ${kind} PR. Focus: ${b}. Review PR #${pr}.`, { label: `review-${b}:#${pr}`, schema: reviewSchema }),
-  ])
+// App PRs: security + correctness, plus design when the PR is labeled ui. Content PRs: accuracy + pedagogy.
+const reviewSet = async (pr, kind) => {
+  let focuses = kind === 'content' ? ['accuracy', 'pedagogy'] : ['security', 'correctness']
+  if (kind === 'app') {
+    const l = await agent(`Run: gh pr view ${pr} --json labels. Return whether it has the label ui.`, {
+      label: `labels:#${pr}`,
+      schema: { type: 'object', required: ['ui'], properties: { ui: { type: 'boolean' } } },
+    })
+    if (l.ui) focuses = [...focuses, 'design']
+  }
+  return parallel(
+    focuses.map(f => () =>
+      agent(`Act as the reviewer in .claude/agents/reviewer.md. This is a ${kind} PR. Focus: ${f}. Review PR #${pr}.`, { label: `review-${f}:#${pr}`, schema: reviewSchema }),
+    ),
+  )
 }
 
 // 1) Fix first so the queue doesn't pile up.
@@ -79,9 +88,11 @@ title starts with "<id>:" OR a remote branch bot/<id>-* exists with commits not 
 Return tasks not done, not in an open PR, whose deps are all done, in backlog order. Prefer tasks touching different areas.
 CONTENT BATCHES (up to ${contentRoom}): read content/catalog.yaml. Done = content/topics/<slug>/topic.json exists on origin/main.
 In progress = slug appears in the title of an open PR labeled content, or a remote branch bot/content-<slug> exists (resume those
-batches first, with the same slugs). Otherwise take not-done topics top to bottom: all tier A topics before any tier B; batch size
-${gate.content_batch_size_tier_a} for tier A and ${gate.content_batch_size_tier_b} for tier B; never mix tiers in a batch;
-spread batches across different categories when possible. Content batches don't depend on app tasks.`,
+batches first, with the same slugs). Otherwise choose not-done topics so the catalog fills out evenly and shows the app's range:
+all tier A topics before any tier B, and within a tier go ROUND-ROBIN across categories (the category with the fewest done
+topics goes next; ties broken by catalog order; within a category take catalog order). Batch size ${gate.content_batch_size_tier_a}
+for tier A and ${gate.content_batch_size_tier_b} for tier B; never mix tiers in a batch; one category per batch; parallel batches
+in different categories. Content batches don't depend on app tasks.`,
   {
     label: 'pick',
     schema: {
@@ -117,16 +128,16 @@ const newPrs = built
 
 phase('Review')
 const toReview = [...refixed, ...newPrs]
-const reviews = await pipeline(toReview, x => reviewPair(x.pr, x.kind))
+const reviews = await pipeline(toReview, x => reviewSet(x.pr, x.kind))
 
 phase('Label')
 const labeled = await pipeline(
   toReview.map((x, i) => ({ ...x, pair: reviews.at(i) })),
   ({ pr, pair }) =>
     agent(
-      `PR #${pr} got two reviews: ${JSON.stringify(pair)}.
+      `PR #${pr} got these independent reviews: ${JSON.stringify(pair)}.
 Post them as one PR comment, formatted as readable markdown (include the rubric table for content PRs).
-If both verdicts are "pass": remove label needs-fix if present, add label review-passed.
+If every verdict is "pass": remove label needs-fix if present, add label review-passed.
 Otherwise: remove review-passed if present, add label needs-fix. If this PR has already been through 3 fix rounds (count prior
 reviewer comments), instead add label blocked and comment what a human needs to decide.
 Return what you did.`,
