@@ -1,0 +1,124 @@
+{
+  "id": "m1-l2",
+  "title": "Calories: the energy in food",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A **calorie** is a unit of energy, not a substance in food. Scientifically, one *small* calorie warms 1 gram of water by 1 °C. That's tiny, so food energy is counted in **kilocalories (kcal)**: 1,000 small calories, enough to warm 1 kg of water by 1 °C.\n\nWhen a label says \"200 Calories\", it means 200 kcal. Everyday speech just says \"calories\". Many countries also list **kilojoules (kJ)**: 1 kcal = 4.184 kJ, so 100 kcal is about 418 kJ."
+    },
+    {
+      "type": "text",
+      "md": "Only three nutrients supply calories, and they're not equal:\n\n- **Carbohydrate**: 4 kcal per gram\n- **Protein**: 4 kcal per gram\n- **Fat**: 9 kcal per gram\n- **Alcohol** (not a nutrient): 7 kcal per gram\n\nFat packs more than twice the energy of carbohydrate or protein per gram. That's why a tablespoon of oil (about 14 g, roughly 120 kcal) carries about as many calories as a medium banana."
+    },
+    {
+      "type": "example",
+      "problem": "A peanut butter label lists, per 2-tablespoon serving: 16 g fat, 7 g carbohydrate, 7 g protein. Estimate the calories.",
+      "steps": [
+        "Fat: 16 g × 9 kcal/g = 144 kcal.",
+        "Carbohydrate: 7 g × 4 kcal/g = 28 kcal.",
+        "Protein: 7 g × 4 kcal/g = 28 kcal.",
+        "Add them: 144 + 28 + 28 = 200 kcal.",
+        "Share from fat: 144 ÷ 200 = 72% of the calories, even though fat is only about half the weight of the serving."
+      ],
+      "answer": "About 200 kcal per serving, roughly 72% of it from fat."
+    },
+    {
+      "type": "fill",
+      "prompt": "A slice of bread with 15 g carbohydrate, 3 g protein and 1 g fat has about ___ kcal.",
+      "blanks": [
+        [
+          "81",
+          "81 kcal"
+        ]
+      ],
+      "explain": "(15 × 4) + (3 × 4) + (1 × 9) = 60 + 12 + 9 = 81 kcal.",
+      "hint": "Multiply each macro by its kcal per gram, then add."
+    },
+    {
+      "type": "slider",
+      "prompt": "A meal has 30 g protein and 60 g carbohydrate. Drag the grams of fat (oil, cheese, dressing) and watch the total.",
+      "var": {
+        "name": "fat",
+        "min": 0,
+        "max": 60,
+        "step": 1,
+        "initial": 10
+      },
+      "expr": "(30 + 60) * 4 + 9 * fat",
+      "outputLabel": "Total energy",
+      "unit": "kcal"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Label numbers are rounded and calculated with averages, so a label can be off by a few percent from your own math. Use the 4-4-9 rule to sanity-check where a food's calories come from, not to audit it to the last calorie."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A glass of wine contains about 14 g of alcohol. Roughly how many calories come from the alcohol alone?",
+      "options": [
+        "About 56 kcal",
+        "About 98 kcal",
+        "About 126 kcal",
+        "None: alcohol has no calories"
+      ],
+      "answer": 1,
+      "feedback": [
+        "That uses 4 kcal/g; alcohol is higher.",
+        "Right: 14 × 7 = 98 kcal, before counting any sugar in the wine.",
+        "That uses 9 kcal/g, the value for fat.",
+        "Alcohol supplies 7 kcal per gram, even though it isn't a nutrient."
+      ],
+      "explain": "Alcohol supplies 7 kcal per gram: 14 × 7 = 98 kcal.",
+      "hint": "Alcohol supplies 7 kcal per gram."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A food Calorie is a kilocalorie (kcal); 1 kcal ≈ 4.2 kJ.",
+        "Carbohydrate and protein: 4 kcal/g. Fat: 9 kcal/g. Alcohol: 7 kcal/g.",
+        "Total calories = sum of each macro's grams × its kcal per gram.",
+        "Fat-rich foods are calorie-dense because fat carries over twice the energy per gram."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which has the most calories?",
+      "options": [
+        "20 g of sugar",
+        "20 g of protein",
+        "10 g of olive oil",
+        "All are equal"
+      ],
+      "answer": 2,
+      "explain": "Sugar: 20 × 4 = 80 kcal. Protein: 20 × 4 = 80 kcal. Oil: 10 × 9 = 90 kcal. Half the weight of oil still beats the sugar and the protein.",
+      "hint": "Compute each one: grams × kcal per gram."
+    },
+    {
+      "type": "fill",
+      "prompt": "Fat supplies ___ kcal per gram.",
+      "blanks": [
+        [
+          "9",
+          "nine"
+        ]
+      ],
+      "explain": "Fat supplies 9 kcal per gram, more than twice carbohydrate or protein."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A yogurt has 120 kcal, of which 10 g is protein. What share of its calories comes from protein?",
+      "options": [
+        "About 8%",
+        "About 33%",
+        "About 50%",
+        "About 83%"
+      ],
+      "answer": 1,
+      "explain": "10 g × 4 = 40 kcal from protein. 40 ÷ 120 ≈ 33%.",
+      "hint": "First convert grams of protein into calories."
+    }
+  ]
+}

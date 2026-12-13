@@ -1,0 +1,123 @@
+{
+  "id": "m5-l1",
+  "title": "The plate method",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "You now know the nutrients. But nobody eats \"28 g of fiber\"; people eat dinner. The **plate method** turns the science into a picture you can use at any meal, no scale or app required:\n\n- **Half** the plate: vegetables and fruit (mostly vegetables).\n- **A quarter**: protein foods such as fish, poultry, beans, lentils, tofu, eggs or lean meat.\n- **A quarter**: whole grains or starchy foods such as brown rice, whole-wheat pasta, potatoes or bread.\n- Plus some **healthy fat** for cooking or dressing, and **water** as the default drink.\n\nSeveral public-health models use this same basic layout."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "pie title A balanced plate\n  \"Vegetables and fruit\" : 50\n  \"Protein foods\" : 25\n  \"Whole grains or starches\" : 25",
+      "caption": "Half vegetables and fruit, a quarter protein, a quarter grains or starches."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each food to its plate section.",
+      "pairs": [
+        [
+          "Roasted broccoli",
+          "Vegetable half"
+        ],
+        [
+          "Black beans",
+          "Protein quarter"
+        ],
+        [
+          "Brown rice",
+          "Grains and starches quarter"
+        ],
+        [
+          "Baked potato",
+          "Grains and starches quarter"
+        ],
+        [
+          "Grilled salmon",
+          "Protein quarter"
+        ]
+      ],
+      "explain": "In this method potatoes go in the starch quarter: nutritionally they behave more like grains than like leafy or colorful vegetables. Beans can count as protein (and bring lots of fiber)."
+    },
+    {
+      "type": "text",
+      "md": "Why does this layout work? The vegetable half brings **fiber, potassium, vitamins and volume** for very few calories. The protein quarter helps you **feel full** and maintain muscle. The grain quarter supplies **energy**, and whole grains add more fiber.\n\nIt also works across cuisines. A stir-fry: half vegetables, a quarter tofu or chicken, a quarter rice. Tacos: cabbage slaw and salsa, beans or fish, and tortillas. An Indian thali: vegetable curry and salad, dal, and rice or roti."
+    },
+    {
+      "type": "example",
+      "problem": "A restaurant serves spaghetti bolognese as a big mound of pasta (about three quarters of the plate) with meat sauce on top and nothing else. Rebalance it with the plate method.",
+      "steps": [
+        "Identify the sections: pasta = grains; meat sauce = protein; vegetables = almost none.",
+        "Shrink the pasta to about a quarter of the plate, roughly half the original amount.",
+        "Keep the sauce as the protein quarter; stirring in lentils or mushrooms stretches it further.",
+        "Fill the empty half with a big side salad or roasted zucchini and peppers."
+      ],
+      "answer": "Same dish, rebalanced: a quarter pasta, a quarter sauce, half vegetables. More fiber and volume, typically fewer calories."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these dinners fit the plate method well?",
+      "options": [
+        "Chicken and vegetable stir-fry over a small scoop of rice",
+        "A large bowl of plain buttered pasta",
+        "Lentil curry with a big side of spinach and a roti",
+        "Fried chicken with fries and a soda",
+        "Grilled fish, a large salad and a baked potato"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Those three each have a vegetable-heavy half, a protein and a moderate starch. Plain pasta is all starch; the fried chicken meal has no vegetables."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Half vegetables and fruit, a quarter protein, a quarter whole grains or starches.",
+        "Add some healthy fat and choose water as the default drink.",
+        "The layout delivers fiber, fullness and energy without counting anything.",
+        "It adapts to any cuisine: just map each dish to its section."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "In the plate method, where do potatoes go?",
+      "options": [
+        "Vegetable half",
+        "Protein quarter",
+        "Grains and starches quarter",
+        "They're not allowed"
+      ],
+      "answer": 2,
+      "explain": "Potatoes are mostly starch, so in this method they take the starch quarter, not the vegetable half.",
+      "hint": "Think about which macronutrient potatoes are mostly made of."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What's the main benefit of filling half the plate with vegetables?",
+      "options": [
+        "Lots of protein",
+        "Fiber, vitamins, minerals and volume for few calories",
+        "They supply most of the meal's fat",
+        "Vegetables have no nutrients but take up space"
+      ],
+      "answer": 1,
+      "explain": "Vegetables are low in energy density but rich in fiber, potassium and vitamins."
+    },
+    {
+      "type": "fill",
+      "prompt": "In the plate method, protein foods take up about one ___ of the plate.",
+      "blanks": [
+        [
+          "quarter",
+          "fourth",
+          "1/4",
+          "25%"
+        ]
+      ],
+      "explain": "Protein takes about a quarter; grains or starches another quarter; vegetables and fruit half."
+    }
+  ]
+}

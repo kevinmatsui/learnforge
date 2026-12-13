@@ -1,0 +1,129 @@
+{
+  "id": "m5-l3",
+  "title": "Eating patterns over perfect foods",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Headlines love single foods: blueberries good, eggs bad, then eggs good again. But health research consistently finds that your **overall eating pattern**, what you eat most days over years, matters far more than any one food.\n\nThe best-studied patterns include **Mediterranean-style** eating and the **DASH** diet (Dietary Approaches to Stop Hypertension), which was tested in controlled trials and lowered blood pressure. Well-planned vegetarian patterns also score well."
+    },
+    {
+      "type": "text",
+      "md": "These patterns look different on the plate but share a core:\n\n- **Plenty of plants**: vegetables, fruit, legumes, whole grains, nuts and seeds.\n- **Mostly unsaturated fats**: olive oil, nuts, fish.\n- **Moderate** amounts of dairy, poultry and eggs.\n- **Limited** red and processed meat, added sugar, refined grains and salt.\n\nNone of them bans a whole macronutrient, and none needs special products. A Greek salad, a bowl of dal with rice, and a bean burrito can all fit."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which habits are shared by Mediterranean-style and DASH-style eating?",
+      "options": [
+        "Lots of vegetables, fruit and legumes",
+        "Mostly unsaturated fats",
+        "Daily processed meat",
+        "Whole grains over refined grains",
+        "Cutting out all fruit because of its sugar"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Both are plant-rich, favor unsaturated fats and whole grains, and limit processed meat. Whole fruit is encouraged, not cut."
+    },
+    {
+      "type": "text",
+      "md": "A useful lens is **how processed** a food is. One widely used system sorts food into four groups:\n\n1. **Unprocessed or minimally processed**: fresh or frozen vegetables, fruit, eggs, plain milk, dried beans, oats.\n2. **Culinary ingredients**: oils, butter, salt, sugar.\n3. **Processed foods**: simple foods made from groups 1 and 2, like cheese, canned beans or fresh bakery bread.\n4. **Ultra-processed foods**: industrial products made largely from refined ingredients and additives, like soft drinks, packaged snacks, instant noodles and many sweetened cereals."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each food to its processing group.",
+      "pairs": [
+        [
+          "Frozen peas",
+          "Unprocessed or minimally processed"
+        ],
+        [
+          "Olive oil",
+          "Culinary ingredient"
+        ],
+        [
+          "Canned chickpeas in salted water",
+          "Processed food"
+        ],
+        [
+          "Flavored corn chips",
+          "Ultra-processed food"
+        ]
+      ],
+      "explain": "Freezing barely changes peas. Canning with salt makes chickpeas 'processed', but they're still a nutritious, convenient choice."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Large observational studies link diets high in ultra-processed food with worse health outcomes, and a small, tightly controlled feeding study found people ate more calories when given ultra-processed meals. But **processed doesn't automatically mean unhealthy**: frozen vegetables, canned beans, plain yogurt and whole-grain bread are processed, convenient and nutritious."
+    },
+    {
+      "type": "example",
+      "problem": "Nudge this day toward a healthier pattern without overhauling it: sweetened cereal for breakfast, a ham sandwich on white bread and chips for lunch, frozen pizza for dinner.",
+      "steps": [
+        "Breakfast: swap sweetened cereal for oats with fruit and a spoon of nuts.",
+        "Lunch: whole-grain bread, and a leftover chicken or bean filling instead of processed ham.",
+        "Lunch side: swap the chips for carrot sticks and hummus, or an apple.",
+        "Dinner: keep the pizza, but eat less of it and add a big salad or a pan of roasted vegetables (plate method)."
+      ],
+      "answer": "Four small swaps add whole grains, fiber, vegetables and legumes and cut processed meat, without banning anything."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Overall eating patterns matter more than any single food.",
+        "Healthy patterns share a plant-rich core, mostly unsaturated fats and limited processed meat, added sugar and salt.",
+        "Processing runs from minimally processed to ultra-processed; not all processing is bad.",
+        "Small, sustainable swaps beat perfect but short-lived diets."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What was the DASH diet originally designed and tested to do?",
+      "options": [
+        "Build muscle",
+        "Lower blood pressure",
+        "Cure diabetes",
+        "Increase energy levels"
+      ],
+      "answer": 1,
+      "explain": "DASH stands for Dietary Approaches to Stop Hypertension; controlled trials showed it lowered blood pressure.",
+      "hint": "Hypertension is another word for high blood pressure."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is an ultra-processed food?",
+      "options": [
+        "Frozen spinach",
+        "Plain rolled oats",
+        "A packaged cream-filled snack cake",
+        "Dried lentils"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Freezing is minimal processing.",
+        "Rolling oats is minimal processing.",
+        "Right: an industrial product built from refined ingredients and additives.",
+        "Drying is minimal processing."
+      ],
+      "explain": "Snack cakes are industrial formulations of refined flour, sugar, fats and additives.",
+      "hint": "Ultra-processed foods are industrial products made from refined ingredients and additives."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A friend says canned beans are 'processed, so unhealthy'. What's the best reply?",
+      "options": [
+        "They're right: all processed food is unhealthy",
+        "Canned beans are processed but still nutritious; rinsing them cuts some of the added salt",
+        "Beans are only healthy raw",
+        "Canned food has no nutrients"
+      ],
+      "answer": 1,
+      "explain": "Processing level is a useful lens, not a verdict. Canned beans keep their protein and fiber."
+    }
+  ]
+}

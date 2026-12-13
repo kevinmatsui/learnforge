@@ -1,0 +1,128 @@
+{
+  "id": "m1-l1",
+  "title": "What food does for you",
+  "blocks": [
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "**This is education, not personal advice.** This course explains general, mainstream nutrition science. If you have a medical condition, are pregnant, take medication, or are considering a big diet change or supplements, talk to a doctor or a registered dietitian first."
+    },
+    {
+      "type": "text",
+      "md": "Every bite of food delivers **nutrients**: substances your body uses for three jobs:\n\n1. **Energy** to power everything from heartbeats to sprinting.\n2. **Building material** for muscle, bone, blood and skin, which are constantly being rebuilt.\n3. **Regulation**: helping enzymes, hormones and nerves do their work.\n\nNutritionists group nutrients into **six classes**: carbohydrates, protein, fat, vitamins, minerals and water."
+    },
+    {
+      "type": "text",
+      "md": "The six classes split by how much you need:\n\n- **Macronutrients** (\"macro\" = large): carbohydrate, protein and fat. You eat them by the **gram**, often hundreds of grams a day, and they supply calories.\n- **Micronutrients** (\"micro\" = small): vitamins and minerals. You need **milligrams or micrograms**, and they supply no calories, yet a shortage can cause serious disease.\n\n**Water** is in a class of its own: no calories, but you need more of it by weight than anything else, roughly 2–4 liters a day from all food and drink, depending on body size and activity."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each nutrient to its class.",
+      "pairs": [
+        [
+          "Starch in a potato",
+          "Carbohydrate"
+        ],
+        [
+          "Vitamin C in an orange",
+          "Vitamin"
+        ],
+        [
+          "Iron in spinach",
+          "Mineral"
+        ],
+        [
+          "Oil in an avocado",
+          "Fat"
+        ],
+        [
+          "Casein in milk",
+          "Protein"
+        ]
+      ],
+      "explain": "Most foods contain several classes at once. A potato is mostly starch but also brings vitamin C and potassium."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n  N[Nutrients] --> MA[Macronutrients<br/>grams per day, supply calories]\n  N --> MI[Micronutrients<br/>mg or mcg per day, no calories]\n  N --> W[Water]\n  MA --> C[Carbohydrate]\n  MA --> P[Protein]\n  MA --> F[Fat]\n  MI --> V[Vitamins]\n  MI --> M[Minerals]",
+      "caption": "The six classes of nutrients, grouped by how much you need."
+    },
+    {
+      "type": "text",
+      "md": "Some nutrients are **essential**: your body can't make them, or can't make enough, so they must come from food. Vitamin C is a classic example. Humans lost the ability to make it, which is why sailors on long voyages without fresh food developed **scurvy**: bleeding gums and slow-healing wounds.\n\nOther substances are useful but **non-essential**, because your body builds them from other raw materials. Cholesterol is one: your liver makes all you need."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these supply calories (energy)?",
+      "options": [
+        "Carbohydrate",
+        "Vitamin D",
+        "Protein",
+        "Water",
+        "Fat",
+        "Calcium"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Only the macronutrients supply calories. (Alcohol also does, but it isn't a nutrient.) Vitamins, minerals and water do vital work without providing energy.",
+      "hint": "Only the macronutrients provide energy."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Nutrients give you energy, building material and regulation.",
+        "Six classes: carbohydrates, protein, fat, vitamins, minerals, water.",
+        "Macronutrients are needed in grams and supply calories; micronutrients in milligrams or less and don't.",
+        "Essential nutrients must come from food because the body can't make enough of them."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why are vitamins called micronutrients?",
+      "options": [
+        "They are tiny molecules",
+        "You need them in very small amounts",
+        "They supply a small number of calories",
+        "They're only found in small foods"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Size of the molecule isn't the point; some vitamins are fairly large molecules.",
+        "Right: milligrams or micrograms per day.",
+        "Vitamins supply no calories at all.",
+        "Vitamins are found in all sorts of foods."
+      ],
+      "explain": "'Micro' refers to the small daily amount needed, not the molecule or the food."
+    },
+    {
+      "type": "fill",
+      "prompt": "A nutrient your body can't make in sufficient amounts, so you must eat it, is called ___.",
+      "blanks": [
+        [
+          "essential",
+          "an essential nutrient",
+          "essential nutrient"
+        ]
+      ],
+      "explain": "Essential nutrients, like vitamin C, must come from the diet.",
+      "hint": "It's the opposite of 'non-essential'."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which class of nutrient do you need in the largest amount by weight each day?",
+      "options": [
+        "Protein",
+        "Carbohydrate",
+        "Water",
+        "Minerals"
+      ],
+      "answer": 2,
+      "explain": "Adults need roughly 2–4 liters of water a day from food and drink: far more by weight than any other nutrient."
+    }
+  ]
+}

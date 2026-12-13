@@ -1,0 +1,160 @@
+{
+  "id": "m1-l3",
+  "title": "Energy balance",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Energy balance** compares the calories you take in with the calories you burn.\n\n- **In > out** over weeks: the extra is stored, mostly as body fat, and weight tends to rise.\n- **In < out**: the body draws on stores and weight tends to fall.\n- **In ≈ out**: weight stays roughly stable.\n\nA single big dinner doesn't decide anything. Energy balance plays out over weeks and months."
+    },
+    {
+      "type": "text",
+      "md": "Your **total daily energy expenditure (TDEE)** has three parts:\n\n1. **Basal metabolic rate (BMR)**: energy to keep you alive at rest: breathing, heartbeat, brain, cell repair. Usually the biggest share, roughly 60–70%.\n2. **Thermic effect of food (TEF)**: energy spent digesting and processing food, about 10%. Protein costs the most to process.\n3. **Physical activity**: planned exercise *plus* everyday movement like walking, standing, chores and fidgeting. This is the most variable part, from a small slice to a large one."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  IN[Energy in<br/>food and drink] --> B{Balance over weeks}\n  BMR[Basal metabolism<br/>~60-70%] --> OUT[Energy out]\n  TEF[Digesting food<br/>~10%] --> OUT\n  ACT[Exercise and<br/>everyday movement] --> OUT\n  OUT --> B\n  B --> R[Weight gain, loss<br/>or maintenance]",
+      "caption": "Energy balance: what goes in versus the three parts of what goes out."
+    },
+    {
+      "type": "example",
+      "problem": "Estimate the daily energy needs of a 30-year-old woman, 165 cm tall, weighing 65 kg, who is moderately active (activity factor 1.55). Use the Mifflin-St Jeor equation for women: BMR = 10 × weight(kg) + 6.25 × height(cm) − 5 × age − 161.",
+      "steps": [
+        "10 × 65 = 650.",
+        "6.25 × 165 = 1,031.25.",
+        "5 × 30 = 150.",
+        "BMR = 650 + 1,031.25 − 150 − 161 = 1,370.25, so about 1,370 kcal.",
+        "TDEE = BMR × activity factor = 1,370 × 1.55 ≈ 2,124, so about 2,120 kcal."
+      ],
+      "answer": "Roughly 2,100 kcal per day, as a starting estimate rather than an exact figure."
+    },
+    {
+      "type": "slider",
+      "prompt": "A person's BMR is 1,600 kcal. Drag the activity factor from sedentary (1.2) to very active (1.9).",
+      "var": {
+        "name": "activity",
+        "min": 1.2,
+        "max": 1.9,
+        "step": 0.05,
+        "initial": 1.4
+      },
+      "expr": "1600 * activity",
+      "outputLabel": "Estimated daily energy need",
+      "unit": "kcal"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Equations like this are **estimates**: real individuals can differ by a few hundred calories a day. Also, when weight changes, expenditure changes too: a smaller body burns less, and people often move less without noticing. That's why the old \"cut 3,500 calories, lose a pound\" rule overpredicts long-term weight loss."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these would generally increase the calories a person burns per day?",
+      "options": [
+        "Walking an extra 5,000 steps",
+        "A larger body size",
+        "More standing and moving around during the day",
+        "Splitting the same food into six small meals instead of three",
+        "Switching to a standing desk and actually using it"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explain": "Movement and body size raise expenditure. Meal frequency doesn't meaningfully change it: the energy cost of digestion depends on how much you eat in total, not how many times."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps for estimating and refining your energy needs in order.",
+      "items": [
+        "Note your age, height and weight",
+        "Calculate BMR with an equation",
+        "Multiply by an activity factor to estimate TDEE",
+        "Eat around that level for a few weeks",
+        "Adjust based on how your weight actually trends"
+      ],
+      "explain": "The equation gives a starting point; real-world feedback over several weeks tells you how accurate it was for you."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Energy balance",
+          "back": "Calories in versus calories out, judged over weeks rather than single days."
+        },
+        {
+          "front": "Basal metabolic rate (BMR)",
+          "back": "Energy burned at complete rest to stay alive. Usually the largest share of daily expenditure, roughly 60–70%."
+        },
+        {
+          "front": "Thermic effect of food (TEF)",
+          "back": "Energy spent digesting and processing food: about 10% of daily expenditure, highest for protein."
+        },
+        {
+          "front": "TDEE",
+          "back": "Total daily energy expenditure: BMR + thermic effect of food + all physical activity."
+        },
+        {
+          "front": "Activity factor",
+          "back": "A multiplier (about 1.2 for sedentary up to about 1.9 for very active) used to estimate TDEE from BMR."
+        }
+      ]
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Energy balance = calories in vs calories out, over weeks, not days.",
+        "TDEE = basal metabolism (biggest) + digestion (~10%) + activity (most variable).",
+        "TDEE ≈ BMR × activity factor, as an estimate only.",
+        "Expenditure adapts as weight changes, so simple calorie math overpredicts long-term change."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which part of energy expenditure varies most from person to person?",
+      "options": [
+        "Thermic effect of food",
+        "Physical activity",
+        "Basal metabolism",
+        "None, they're fixed"
+      ],
+      "answer": 1,
+      "explain": "Activity ranges from very little in a desk-bound day to thousands of calories for endurance athletes.",
+      "hint": "Which part do you control most directly?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "BMR 1,400 kcal, activity factor 1.2. Estimated TDEE?",
+      "options": [
+        "1,200 kcal",
+        "1,400 kcal",
+        "1,680 kcal",
+        "2,800 kcal"
+      ],
+      "answer": 2,
+      "explain": "1,400 × 1.2 = 1,680 kcal.",
+      "hint": "TDEE = BMR × activity factor."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does weight loss usually slow down over months even if someone eats the same amount?",
+      "options": [
+        "Metabolism stops completely",
+        "A smaller body burns fewer calories, so the gap between in and out shrinks",
+        "Calories stop counting after a few months",
+        "Fat turns into muscle"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Metabolism never stops; it just adjusts.",
+        "Right: expenditure falls as weight falls, so the same intake creates a smaller deficit.",
+        "Energy balance always applies.",
+        "Fat and muscle are different tissues; one can't turn into the other."
+      ],
+      "explain": "As weight falls, energy expenditure falls too, shrinking the deficit."
+    }
+  ]
+}

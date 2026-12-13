@@ -1,0 +1,121 @@
+{
+  "id": "m5-l2",
+  "title": "Fullness and energy density",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Energy density** is the number of calories in each gram of food:\n\n**energy density = calories ÷ grams**\n\nWater has zero calories but plenty of weight, so watery foods are low in energy density. Fat has 9 kcal per gram, so fatty foods are high. Typical values, in kcal per gram:\n\n- Cucumber: about 0.15\n- Apple: about 0.5\n- Cooked rice: about 1.3\n- Bread: about 2.5\n- Cheddar cheese: about 4\n- Potato chips: about 5.5\n- Olive oil: 9"
+    },
+    {
+      "type": "slider",
+      "prompt": "How many grams of a food add up to 200 kcal? Drag the energy density.",
+      "var": {
+        "name": "density",
+        "min": 0.2,
+        "max": 9,
+        "step": 0.1,
+        "initial": 1.3
+      },
+      "expr": "round(200 / density)",
+      "outputLabel": "Grams for 200 kcal",
+      "unit": "g"
+    },
+    {
+      "type": "text",
+      "md": "Why does this matter? People tend to eat a fairly consistent **volume** of food at a meal. Choose lower-density foods and you can eat a satisfying plateful for fewer calories. At 0.5 kcal/g, 200 kcal of apple is 400 g (two or so medium apples); at 5.5 kcal/g, it's only about 36 g of chips: a small handful.\n\nThis doesn't make energy-dense foods \"bad\". Nuts and olive oil are dense *and* nutritious. It just means portions of dense foods add up quickly."
+    },
+    {
+      "type": "example",
+      "problem": "Compare two lunches. A: a 450 g bowl of chicken, vegetable and bean soup with 360 kcal. B: a 150 g pastry with 540 kcal.",
+      "steps": [
+        "Energy density of A: 360 ÷ 450 = 0.8 kcal/g.",
+        "Energy density of B: 540 ÷ 150 = 3.6 kcal/g.",
+        "B is 3.6 ÷ 0.8 = 4.5 times as energy-dense.",
+        "A is three times the weight (450 g vs 150 g) yet has 180 fewer calories."
+      ],
+      "answer": "The soup gives three times the food by weight for two thirds of the calories, and its protein and fiber add to fullness."
+    },
+    {
+      "type": "text",
+      "md": "Besides volume, three things make a meal more filling:\n\n1. **Protein**: studies generally find it's the most filling macronutrient, calorie for calorie.\n2. **Fiber**: adds bulk and slows digestion. Whole fruit fills you up more than the same fruit as juice.\n3. **Water in food**: soups, stews, vegetables and fruit add volume. Water in food tends to fill people up more than the same water drunk alongside a meal.\n\nEating slowly also helps, because fullness signals take time to build."
+    },
+    {
+      "type": "order",
+      "prompt": "Order these foods from lowest to highest energy density. (More water means lower density; more fat means higher.)",
+      "items": [
+        "Lettuce",
+        "Strawberries",
+        "Boiled potatoes",
+        "Whole-wheat bread",
+        "Peanut butter"
+      ],
+      "explain": "Roughly 0.15, 0.3, 0.9, 2.5 and 6 kcal/g. More water pushes density down; more fat pushes it up."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which change would make a pasta dinner more filling without adding calories?",
+      "options": [
+        "Swap half the pasta for roasted vegetables",
+        "Add extra cheese",
+        "Drink a soda with it",
+        "Use more olive oil"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right: vegetables add volume and fiber at very low energy density.",
+        "Cheese adds about 4 kcal per gram.",
+        "Soda adds calories but little fullness.",
+        "Oil is the most energy-dense food of all, at 9 kcal per gram."
+      ],
+      "explain": "Replacing dense pasta with low-density vegetables keeps the plate full while cutting calories.",
+      "hint": "Which option is lowest in energy density?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Energy density = calories ÷ grams.",
+        "Water and fiber lower energy density; fat raises it.",
+        "Low-density foods let you eat satisfying volumes for fewer calories.",
+        "Protein, fiber and water-rich foods make meals more filling."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "A 200 g serving with 300 kcal has an energy density of ___ kcal/g.",
+      "blanks": [
+        [
+          "1.5",
+          "1.50"
+        ]
+      ],
+      "explain": "300 ÷ 200 = 1.5 kcal/g.",
+      "hint": "Calories divided by grams."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why is a whole orange usually more filling than a glass of orange juice with the same calories?",
+      "options": [
+        "Juice has more vitamin C",
+        "The whole fruit keeps its fiber and takes longer to eat",
+        "Oranges contain protein",
+        "Juice has no calories"
+      ],
+      "answer": 1,
+      "explain": "Fiber and chewing both slow eating and add fullness; juicing removes most of the fiber."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which food has the highest energy density?",
+      "options": [
+        "Watermelon",
+        "Almonds",
+        "Cooked oatmeal",
+        "Vegetable soup"
+      ],
+      "answer": 1,
+      "explain": "Almonds are rich in fat and low in water, around 6 kcal/g. The others are mostly water."
+    }
+  ]
+}

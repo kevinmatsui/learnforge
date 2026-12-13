@@ -1,0 +1,128 @@
+{
+  "id": "m6-l3",
+  "title": "Diet myths and red flags",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Nutrition is a magnet for myths because everyone eats, results are slow, and there's money in quick fixes. You now know enough to test common claims against the basics from this course:\n\n- **\"Detox\" teas and cleanses**: your liver and kidneys already remove waste continuously. There's no good evidence these products remove \"toxins\"; many simply act as laxatives or diuretics.\n- **\"Fat makes you fat\"**: fat is energy-dense, but weight change depends on overall energy balance, and unsaturated fats are part of the healthiest patterns.\n- **\"Honey is healthier than sugar\"**: both are added sugars, and your body handles them in much the same way."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each myth to the evidence-based reply.",
+      "pairs": [
+        [
+          "'Frozen vegetables have no nutrients'",
+          "They're often frozen soon after harvest and keep their nutrients well"
+        ],
+        [
+          "'You need supplements to be healthy'",
+          "Most healthy people can meet their needs from a varied diet"
+        ],
+        [
+          "'Superfoods melt fat'",
+          "'Superfood' is a marketing term; no single food overrides energy balance"
+        ],
+        [
+          "'Plant protein is useless'",
+          "Varied plant proteins supply all essential amino acids across the day"
+        ]
+      ],
+      "explain": "Each reply comes straight from earlier lessons: micronutrients, energy balance and complementary proteins."
+    },
+    {
+      "type": "text",
+      "md": "Beyond specific myths, learn to spot **red flags** in how a diet or product is sold:\n\n1. Promises **fast, effortless** results (\"lose 10 kg in 2 weeks\").\n2. Bans **whole food groups** without a medical reason.\n3. Relies on **testimonials** and before-and-after photos rather than studies.\n4. Claims a **secret** that \"doctors don't want you to know\".\n5. Claims to **cure** or treat diseases.\n6. The person giving the advice **sells** the product.\n\nOne red flag isn't proof of a scam, but several together should make you very skeptical."
+    },
+    {
+      "type": "multi",
+      "prompt": "An ad reads: 'Melt belly fat in 7 days with our ancient detox tea! Doctors hate it. Thousands of 5-star reviews!' Which red flags does it show?",
+      "options": [
+        "Fast, effortless results",
+        "Detox claim",
+        "'Secret' the medical establishment opposes",
+        "Testimonials instead of evidence",
+        "It cites a large randomized controlled trial"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explain": "Four classic red flags in three sentences. It cites no trial at all; reviews are testimonials.",
+      "hint": "Compare the ad with the list of six red flags."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "About supplements: in the US, dietary supplements **don't need FDA approval for effectiveness** before they're sold, and labels can make vague \"supports\" claims without proving a health benefit. \"Natural\" doesn't mean safe, and some supplements interact with medications. Check with a doctor or pharmacist before starting one."
+    },
+    {
+      "type": "text",
+      "md": "When you need advice for **your** situation, such as a health condition, pregnancy, a sport, or a big diet change, go to a qualified professional:\n\n- A **registered dietitian** (RD or RDN in the US) has accredited training, supervised practice and a licensing exam. The title is protected in many countries.\n- \"**Nutritionist**\" is not a protected title in many places, so anyone may be able to use it. Ask about qualifications.\n- Your **doctor** for anything medical, including blood tests before supplementing iron or vitamin D."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "If thinking about food, weight or eating causes you a lot of distress, or you feel out of control around food, please talk to a doctor. Eating disorders are common, serious and treatable, and getting help early makes a real difference."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Test claims against the basics: energy balance, nutrients, eating patterns.",
+        "Detox products, superfoods and 'secret' fixes don't hold up to evidence.",
+        "Red flags: fast results, banned food groups, testimonials, secrets, cure claims, sales.",
+        "For personal advice, see a registered dietitian or doctor."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why are 'detox' teas unnecessary for most people?",
+      "options": [
+        "Toxins don't exist",
+        "The liver and kidneys continuously remove waste products",
+        "Tea has no effect on the body",
+        "Detoxing only works with juice"
+      ],
+      "answer": 1,
+      "explain": "Your liver and kidneys do this job every day. Many detox teas just act as laxatives.",
+      "hint": "Which organs filter and process waste?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Who is the most appropriate professional for an individual meal plan for a medical condition?",
+      "options": [
+        "A social media influencer with great results",
+        "A registered dietitian, working with your doctor",
+        "A supplement store clerk",
+        "Anyone using the title 'nutritionist'"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Personal results aren't qualifications, and influencers often sell products.",
+        "Right: dietitians have accredited training and supervised practice in medical nutrition.",
+        "Store staff may also have a sales incentive.",
+        "'Nutritionist' isn't a protected title in many places, so check qualifications."
+      ],
+      "explain": "Registered dietitians are trained for individual and medical nutrition advice."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these are red flags?",
+      "options": [
+        "'Results guaranteed in 10 days'",
+        "'Cut out all fruit forever'",
+        "'Based on several large randomized trials'",
+        "'The secret food industry doesn't want you to know'"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Guaranteed fast results, banning a healthy food group and 'secret knowledge' are red flags. Large randomized trials are a sign of real evidence (though still worth reading closely)."
+    }
+  ]
+}
