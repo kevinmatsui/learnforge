@@ -1,0 +1,121 @@
+{
+  "id": "m5-l2",
+  "title": "Evidence for evolution",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Evolution is one of the best-supported ideas in science because separate lines of evidence all point the same way.\n\n**1. Fossils.** Rock forms in layers, with older layers usually below younger ones. Simple life appears in the oldest rocks; mammals and flowering plants only in much younger ones. **Transitional fossils** show in-between forms: *Tiktaalik*, about 375 million years old, was a fish with a flexible neck and sturdy, limb-like fins. *Archaeopteryx* had feathers like a bird but teeth, clawed fingers and a long bony tail like a small dinosaur."
+    },
+    {
+      "type": "text",
+      "md": "**2. Anatomy.** Look inside a human arm, a cat's front leg, a whale's flipper and a bat's wing. They're used for grabbing, walking, swimming and flying, yet they contain **the same set of bones**: one upper-arm bone, two forearm bones, wrist bones and finger bones. These are **homologous structures**: same underlying plan, inherited from a common ancestor.\n\nCompare a bird's wing and a butterfly's wing. Both fly, but one is bone and feathers and the other is a thin sheet of chitin. These are **analogous structures**: similar job, different origin. They arose separately because flight is useful, which is called **convergent evolution**.\n\n**Vestigial structures** are leftovers that have lost most of their old function, such as the small hip bones inside whales."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sharks (fish) and dolphins (mammals) both have streamlined bodies and fins. What does this similarity show?",
+      "options": [
+        "They are close relatives",
+        "Convergent evolution: similar environments favored similar shapes",
+        "Dolphins evolved from sharks",
+        "Their fins are homologous structures"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Dolphins are mammals: they breathe air, nurse their young and are more closely related to cows than to sharks.",
+        "Right. Life in open water favors a streamlined body, so both lineages arrived at it independently.",
+        "Dolphins descend from land mammals that returned to the sea.",
+        "Inside, a dolphin's flipper has finger bones like your hand. A shark fin doesn't. The overall shape is analogous."
+      ],
+      "explain": "Similar shapes from different ancestries are analogous, the product of convergent evolution.",
+      "hint": "Look past the outside shape. What kind of animal is each one?"
+    },
+    {
+      "type": "text",
+      "md": "**3. Molecules.** All known life uses DNA and nearly the same genetic code, a strong sign of one shared origin. And the more closely related two species are, the more similar their DNA. Human and chimpanzee DNA sequences are roughly 98–99% alike; human and mouse much less so.\n\n**4. Geography.** Island species tend to resemble species on the nearest mainland. The finches and tortoises of the Galápagos look like South American relatives, not African ones.\n\n**5. Direct observation.** We watch evolution happen: bacteria gaining antibiotic resistance, insects becoming resistant to pesticides, and beak sizes shifting in Galápagos finches after droughts."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n  A[\"Common ancestor\"] --> B[\"Mouse lineage\"]\n  A --> C[\"Primate ancestor\"]\n  C --> D[\"Gorilla\"]\n  C --> E[\"Human-chimp ancestor\"]\n  E --> F[\"Chimpanzee\"]\n  E --> G[\"Human\"]",
+      "caption": "A simplified family tree built from DNA comparisons. Humans and chimps share the most recent common ancestor; mice branched off much earlier."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each observation to the type of evidence.",
+      "pairs": [
+        [
+          "Archaeopteryx has feathers and teeth",
+          "Transitional fossil"
+        ],
+        [
+          "A bat wing and a human hand share the same bones",
+          "Homologous structures"
+        ],
+        [
+          "Whales have small, unused hip bones",
+          "Vestigial structure"
+        ],
+        [
+          "Chimp DNA is more similar to human DNA than mouse DNA is",
+          "Molecular evidence"
+        ],
+        [
+          "Galápagos finches resemble South American birds",
+          "Biogeography"
+        ]
+      ],
+      "explain": "Each kind of evidence is independent, and they all agree on the same family tree."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Fossils show change through time, including transitional forms like Tiktaalik and Archaeopteryx.",
+        "Homologous structures share a plan from a common ancestor; analogous structures share a job but not an origin.",
+        "Vestigial structures are leftovers with reduced function.",
+        "DNA similarity tracks relatedness, and all life shares nearly the same genetic code.",
+        "Evolution is also observed directly, for example in antibiotic resistance."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A whale's flipper and a human arm contain the same arrangement of bones. These are…",
+      "options": [
+        "Analogous structures",
+        "Homologous structures",
+        "Vestigial structures",
+        "Transitional fossils"
+      ],
+      "answer": 1,
+      "explain": "Same underlying bones, different uses: homologous, from a shared ancestor.",
+      "hint": "Same bones means same ancestry."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which are examples of analogous structures?",
+      "options": [
+        "Bird wing and butterfly wing",
+        "Human arm and cat front leg",
+        "Shark fin and dolphin flipper (outer shape)",
+        "Bat wing and whale flipper"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explain": "Bird and butterfly wings, and shark and dolphin body shapes, evolved separately. The vertebrate limbs are homologous."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why is the near-universal genetic code considered evidence for evolution?",
+      "options": [
+        "It suggests all life descends from a common ancestor",
+        "It proves all species are identical",
+        "It shows DNA never changes",
+        "It means all organisms live in the same environment"
+      ],
+      "answer": 0,
+      "explain": "There's no chemical reason all life should read codons the same way, unless the code was inherited from a shared ancestor."
+    }
+  ]
+}

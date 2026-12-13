@@ -1,0 +1,122 @@
+{
+  "id": "m5-l3",
+  "title": "Classifying life",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Biologists have named well over a million species and estimate many more remain undescribed. To keep track, they use a nested filing system, popularized by Carl Linnaeus in the 1700s. Each level is a box that holds the smaller boxes below it:\n\n**Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species**\n\nA classic memory trick: **D**ear **K**ing **P**hilip **C**ame **O**ver **F**or **G**ood **S**oup.\n\nYou, for example, are: Eukarya → Animalia → Chordata → Mammalia → Primates → Hominidae → *Homo* → *sapiens*."
+    },
+    {
+      "type": "order",
+      "prompt": "Order the classification levels from broadest to most specific.",
+      "items": [
+        "Kingdom",
+        "Phylum",
+        "Class",
+        "Order",
+        "Family",
+        "Genus",
+        "Species"
+      ],
+      "explain": "Domain sits above Kingdom. Each level down contains fewer, more closely related organisms."
+    },
+    {
+      "type": "text",
+      "md": "Every species gets a two-part **scientific name** (binomial nomenclature): the **genus** plus a **species** word.\n\n- Lion: *Panthera leo*. Tiger: *Panthera tigris*. House cat: *Felis catus*.\n- The genus is **capitalized**, the species word is **lowercase**, and the whole name is *italicized*.\n- After first use, the genus can be shortened: *Escherichia coli* becomes *E. coli*.\n\nScientific names avoid confusion. \"Robin\" means different birds in Britain and North America, but *Turdus migratorius* means exactly one species everywhere.\n\nWhat counts as a **species**? Usually, a group whose members can **interbreed and produce fertile offspring**. A horse and a donkey can produce a mule, but mules are almost always sterile, so horses and donkeys are separate species."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Based on their scientific names, which two animals are most closely related: Panthera leo (lion), Panthera tigris (tiger) and Felis catus (house cat)?",
+      "options": [
+        "Lion and tiger",
+        "Lion and house cat",
+        "Tiger and house cat",
+        "All three are equally related"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right. They share the genus Panthera, the more specific level.",
+        "They share the family Felidae, but not the genus.",
+        "They share the family Felidae, but not the genus.",
+        "All three are in the cat family, but lions and tigers also share a genus."
+      ],
+      "explain": "The more levels two species share, the more closely related they are. Sharing a genus beats sharing only a family.",
+      "hint": "Compare the first word of each name."
+    },
+    {
+      "type": "text",
+      "md": "At the very top, all life falls into **three domains**, based largely on comparing DNA and RNA:\n\n- **Bacteria**: prokaryotes found almost everywhere, from soil to your gut.\n- **Archaea**: also prokaryotes, and famous for extreme homes like hot springs and very salty lakes, though many live in ordinary places too. Surprisingly, their molecular machinery is in some ways closer to ours than to bacteria's.\n- **Eukarya**: everything with a nucleus. Animals, plants, fungi and a mixed bag of mostly single-celled organisms called protists.\n\nAnother surprise from DNA: **fungi are more closely related to animals than to plants**."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each organism to its domain.",
+      "pairs": [
+        [
+          "A mushroom",
+          "Eukarya"
+        ],
+        [
+          "E. coli in your gut",
+          "Bacteria"
+        ],
+        [
+          "A prokaryote thriving in a near-boiling hot spring",
+          "Archaea"
+        ],
+        [
+          "An oak tree",
+          "Eukarya"
+        ]
+      ],
+      "explain": "Nucleus → Eukarya. No nucleus → Bacteria or Archaea, which DNA comparisons tell apart."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Classification levels: Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species.",
+        "Scientific names are Genus species, e.g. Homo sapiens: genus capitalized, both italic.",
+        "A species is usually a group that can interbreed and produce fertile offspring.",
+        "The three domains are Bacteria, Archaea and Eukarya.",
+        "Sharing more classification levels means a closer relationship."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "In the scientific name Escherichia coli, the genus is ___.",
+      "blanks": [
+        [
+          "Escherichia",
+          "escherichia"
+        ]
+      ],
+      "explain": "The first, capitalized word is the genus; 'coli' is the species word.",
+      "hint": "Which word is capitalized?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which domain includes all organisms whose cells have a nucleus?",
+      "options": [
+        "Bacteria",
+        "Archaea",
+        "Eukarya",
+        "Animalia"
+      ],
+      "answer": 2,
+      "explain": "Eukarya covers animals, plants, fungi and protists. Animalia is a kingdom, not a domain."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Horses and donkeys can produce mules, but mules are almost always sterile. What does this tell us?",
+      "options": [
+        "Horses and donkeys are the same species",
+        "Horses and donkeys are separate species",
+        "Mules are a third domain",
+        "Horses and donkeys belong to different kingdoms"
+      ],
+      "answer": 1,
+      "explain": "Members of one species produce fertile offspring. Sterile hybrids mark a species boundary."
+    }
+  ]
+}

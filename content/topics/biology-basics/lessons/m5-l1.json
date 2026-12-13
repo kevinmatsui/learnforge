@@ -1,0 +1,127 @@
+{
+  "id": "m5-l1",
+  "title": "Natural selection",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Evolution** is change in the inherited traits of a **population** over generations. In 1859 Charles Darwin published *On the Origin of Species*, explaining how it happens through **natural selection**. Alfred Russel Wallace reached the same idea independently.\n\nNatural selection is almost unavoidable whenever four conditions hold:\n\n1. **Variation**: individuals differ (fur color, beak size, resistance to a toxin).\n2. **Inheritance**: some of those differences are passed to offspring through genes.\n3. **Overproduction**: more offspring are born than the environment can support, so not all survive.\n4. **Differential success**: individuals with helpful traits tend to survive and reproduce more.\n\nResult: helpful inherited traits become **more common** each generation."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which conditions are needed for natural selection to occur?",
+      "options": [
+        "Individuals in a population vary",
+        "The variation is at least partly inherited",
+        "Organisms try to change to suit their environment",
+        "Some individuals reproduce more than others because of their traits",
+        "Every individual survives"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Selection needs heritable variation and unequal survival or reproduction. Effort or intention plays no role, and if everyone survived there would be nothing to select."
+    },
+    {
+      "type": "text",
+      "md": "A real example: in the 1800s most **peppered moths** around English cities were pale and speckled, blending in on lichen-covered tree bark. A rare dark form existed too. As factory soot blackened the trees, pale moths stood out to birds and were eaten more often, while dark moths were camouflaged. Within decades, dark moths became the majority near industrial cities.\n\nAfter clean-air laws reduced soot in the 20th century, the trend reversed, and pale moths became common again.\n\nNo moth changed color. The **population** changed because of **who survived to breed**."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps of how an antibiotic-resistant bacterial population develops in order.",
+      "items": [
+        "Among millions of bacteria, a few happen to carry a gene that helps them survive the antibiotic",
+        "The antibiotic kills most of the susceptible bacteria",
+        "The few resistant bacteria survive",
+        "The survivors multiply and pass on the resistance gene",
+        "The new population is mostly resistant"
+      ],
+      "explain": "The antibiotic doesn't create resistance; it selects for bacteria that already had it. That's why unnecessary antibiotic use speeds up the spread of resistance."
+    },
+    {
+      "type": "slider",
+      "prompt": "Start with 1% resistant bacteria. Under antibiotic pressure, suppose resistant cells leave twice as many offspring as the rest each generation. Move through the generations.",
+      "var": {
+        "name": "g",
+        "min": 0,
+        "max": 15,
+        "step": 1,
+        "initial": 0
+      },
+      "expr": "round(100 * (0.01 * 2 ^ g) / (0.01 * 2 ^ g + 0.99))",
+      "outputLabel": "Share of population that is resistant",
+      "unit": "%"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Bacteria can produce a new generation in under an hour, so 15 generations can pass in a day. A small advantage, compounded over many generations, transforms a population."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why do giraffes have long necks, according to natural selection?",
+      "options": [
+        "Each giraffe stretched its neck to reach leaves, and passed the longer neck to its calves",
+        "Giraffes with slightly longer necks reached more food, survived and reproduced more, so long-neck alleles spread",
+        "Giraffes needed long necks, so their DNA changed to provide them",
+        "Long necks appeared all at once in a single generation"
+      ],
+      "answer": 1,
+      "feedback": [
+        "This is Lamarck's older idea. Stretching during life doesn't change the genes passed to offspring, just as a bodybuilder's muscles aren't inherited.",
+        "Right. Inherited variation plus better survival and reproduction, repeated over many generations.",
+        "Mutations are random with respect to need. Selection then sorts which variants spread.",
+        "Evolution by natural selection is usually gradual, built from small differences."
+      ],
+      "explain": "Natural selection works on inherited differences that already exist, not on changes an individual makes during its life."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Evolution is change in a population's inherited traits over generations.",
+        "Natural selection needs variation, inheritance, overproduction and differential survival or reproduction.",
+        "Individuals don't evolve; populations do, as helpful alleles become more common.",
+        "Selection acts on variation that already exists; it doesn't create traits on demand.",
+        "Examples: peppered moths and antibiotic-resistant bacteria."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "In evolutionary terms, the 'fittest' individual is the one that…",
+      "options": [
+        "Is strongest",
+        "Lives the longest",
+        "Leaves the most surviving offspring",
+        "Is the largest"
+      ],
+      "answer": 2,
+      "explain": "Fitness means reproductive success. A long-lived animal that never breeds contributes nothing to the next generation.",
+      "hint": "Evolution is measured across generations."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which statement is correct?",
+      "options": [
+        "Individuals evolve during their lifetimes",
+        "Populations evolve over generations",
+        "Evolution only happens over millions of years",
+        "Evolution always makes organisms more complex"
+      ],
+      "answer": 1,
+      "explain": "Evolution is a change in a population's gene pool. It can be fast in bacteria, and it doesn't always increase complexity."
+    },
+    {
+      "type": "fill",
+      "prompt": "Darwin called the process in which better-suited individuals survive and reproduce more natural ___.",
+      "blanks": [
+        [
+          "selection"
+        ]
+      ],
+      "explain": "Natural selection: nature 'selects' which variants pass on their genes, the way breeders select dogs or crops."
+    }
+  ]
+}
