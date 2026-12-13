@@ -1,0 +1,968 @@
+{
+  "slug": "how-ai-works-a-non-technical-intro",
+  "title": "How AI Works: A Non-Technical Intro",
+  "category": "ai-ml",
+  "emoji": "🤖",
+  "tier": "A",
+  "tagline": "See inside the AI you use every day: how it learns, what it gets wrong, and why.",
+  "description": "A plain-language tour of how modern AI actually works. You'll learn how machines learn from examples, what a neural network is, how chat assistants and image generators produce their output, and where these systems reliably fail. No math or coding required — just curiosity.",
+  "estHours": 3,
+  "levels": [
+    "beginner"
+  ],
+  "prerequisites": [
+    "None — everyday computer and phone use is enough",
+    "Comfort with simple percentages helps in a few places"
+  ],
+  "outcomes": [
+    "Explain the difference between a hand-written program and a system that learns from data",
+    "Describe how a model is trained, tested and judged on examples it has never seen",
+    "Tell supervised, unsupervised and reinforcement learning apart with real examples",
+    "Explain in plain words how a chat assistant generates text one token at a time",
+    "Spot hallucinations and bias, and use AI tools with sensible checks"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "What AI is (and isn't)",
+      "summary": "What people mean by 'AI', how learning systems differ from hand-written rules, and how the field's big terms fit together.",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "What people mean by 'AI'",
+          "minutes": 5,
+          "objectives": [
+            "Describe AI as software that handles tasks we'd normally say need human judgment",
+            "Tell narrow AI apart from the idea of general AI"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Rules vs. learning from examples",
+          "minutes": 6,
+          "objectives": [
+            "Contrast hand-written rules with rules learned from data",
+            "Recognize which problems suit each approach"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "A map of the field",
+          "minutes": 6,
+          "objectives": [
+            "Place AI, machine learning, deep learning and generative AI inside one another",
+            "Outline the major turning points in AI's history"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A bank's fraud alert was built by showing software millions of past transactions labeled 'fraud' or 'fine'. What approach is that?",
+          "options": [
+            "Machine learning",
+            "Hand-written rules",
+            "General AI",
+            "A simple keyword search"
+          ],
+          "answer": 0,
+          "explain": "The system worked out its own patterns from labeled examples. That is the defining feature of machine learning.",
+          "hint": "Did a person write the rules, or did the software infer them?"
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are examples of narrow AI?",
+          "options": [
+            "A map app estimating your arrival time",
+            "A single system that can do any intellectual task a person can",
+            "A streaming service recommending shows",
+            "A phone camera that recognizes faces"
+          ],
+          "answers": [
+            0,
+            2,
+            3
+          ],
+          "explain": "Each real system is built for one kind of task. A system that matches people at any intellectual task is the idea of general AI, which doesn't exist as a settled reality."
+        },
+        {
+          "type": "fill",
+          "prompt": "Deep learning is a kind of machine learning, and machine learning is a kind of ___.",
+          "blanks": [
+            [
+              "AI",
+              "artificial intelligence",
+              "A.I."
+            ]
+          ],
+          "explain": "The terms nest: AI is the broad goal, machine learning is one way to reach it, and deep learning is one family of machine learning methods."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which task is the best fit for hand-written rules rather than machine learning?",
+          "options": [
+            "Recognizing a friend's voice",
+            "Translating a casual text message",
+            "Calculating sales tax at a fixed rate",
+            "Spotting a tumor in a scan"
+          ],
+          "answer": 2,
+          "explain": "Tax at a fixed rate is an exact formula a person can write down. The others involve fuzzy patterns that are hard to spell out as rules."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "How machines learn from examples",
+      "summary": "Training data, features and labels, the guess-check-adjust loop, and why a model must be tested on data it has never seen.",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "Data, features and labels",
+          "minutes": 6,
+          "objectives": [
+            "Identify the features and the label in a dataset",
+            "Explain what a 'model' is in machine learning"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l2",
+          "title": "Training: guess, check, adjust",
+          "minutes": 7,
+          "objectives": [
+            "Describe training as repeatedly reducing error",
+            "Explain what a loss (error score) measures"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l3",
+          "title": "Testing on new data: overfitting",
+          "minutes": 7,
+          "objectives": [
+            "Explain why a model is tested on held-out data",
+            "Recognize overfitting from training vs. test results"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A dataset of used cars lists mileage, age, brand and sale price. The goal is to predict price. Which is the label?",
+          "options": [
+            "Mileage",
+            "Brand",
+            "Sale price",
+            "Age"
+          ],
+          "answer": 2,
+          "explain": "The label is the answer you want the model to predict. Mileage, age and brand are features — the clues it predicts from.",
+          "hint": "Which column is the thing you want to know for a new car?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "During training, what happens right after the model makes a prediction for an example?",
+          "options": [
+            "Its settings are nudged at random",
+            "It is released to users",
+            "It is tested on held-out data",
+            "The prediction is compared with the correct label"
+          ],
+          "answer": 3,
+          "explain": "Comparing the guess with the right answer produces the error score (loss). Only then can the settings be adjusted in the direction that reduces it.",
+          "hint": "You can only improve a guess once you know how wrong it was."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A model is 98% accurate on its training photos but only 70% accurate on new photos. What's the most likely problem?",
+          "options": [
+            "It needs a bigger test set",
+            "It is overfitting — memorizing rather than generalizing",
+            "The training photos were too varied",
+            "Nothing; this gap is normal and healthy"
+          ],
+          "answer": 1,
+          "explain": "A big gap between training and test performance is the classic sign of overfitting. The model learned quirks of its training photos that don't carry over.",
+          "hint": "Compare how it does on familiar examples vs. unfamiliar ones."
+        },
+        {
+          "type": "fill",
+          "prompt": "The number that measures how wrong a model's predictions are during training is called the ___.",
+          "blanks": [
+            [
+              "loss",
+              "error",
+              "loss function",
+              "error score"
+            ]
+          ],
+          "explain": "Training is all about pushing the loss down."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Three ways machines learn",
+      "summary": "Supervised learning from labeled answers, unsupervised learning that finds structure on its own, and reinforcement learning by trial and reward.",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "Supervised learning: classification and regression",
+          "minutes": 6,
+          "objectives": [
+            "Define supervised learning",
+            "Tell classification tasks from regression tasks"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l2",
+          "title": "Unsupervised learning: finding hidden groups",
+          "minutes": 6,
+          "objectives": [
+            "Explain learning without labels",
+            "Give examples of clustering and anomaly detection"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l3",
+          "title": "Reinforcement learning: trial, error and reward",
+          "minutes": 6,
+          "objectives": [
+            "Describe the agent–action–reward loop",
+            "Explain why a badly chosen reward leads to strange behavior"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A robot arm learns to pick up objects by trying grips and getting a point every time it lifts something successfully. Which kind of learning is this?",
+          "options": [
+            "Supervised learning",
+            "Unsupervised learning",
+            "Reinforcement learning",
+            "Rule-based programming"
+          ],
+          "answer": 2,
+          "explain": "Actions plus a reward signal, learned by trial and error, is reinforcement learning. No one labeled the correct grip for each object."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Predicting how many minutes a pizza delivery will take is…",
+          "options": [
+            "Classification",
+            "Clustering",
+            "Regression",
+            "Anomaly detection"
+          ],
+          "answer": 2,
+          "explain": "The output is a number on a scale (minutes), so it's regression. Classification would pick a category, like 'late' or 'on time'.",
+          "hint": "Is the answer a category or a number?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "A boat-racing game AI is rewarded for collecting points. It learns to spin in circles hitting the same bonus forever instead of finishing the race. What went wrong?",
+          "options": [
+            "The reward didn't capture what the designers actually wanted",
+            "It needed labeled examples of good races",
+            "Reinforcement learning can't handle games",
+            "It overfit to its test set"
+          ],
+          "answer": 0,
+          "explain": "The agent did exactly what it was rewarded for. When the reward is a poor stand-in for the real goal, the agent exploits the gap."
+        },
+        {
+          "type": "fill",
+          "prompt": "Finding a fraudulent transaction because it looks unlike all normal ones is called ___ detection.",
+          "blanks": [
+            [
+              "anomaly",
+              "outlier"
+            ]
+          ],
+          "explain": "Anomaly detection learns what 'normal' looks like and flags whatever doesn't fit — no fraud labels required.",
+          "hint": "Another word for 'something unusual'."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Neural networks and deep learning",
+      "summary": "Artificial neurons, how stacking them in layers lets a network learn rich patterns, and what 'parameters' and 'scale' really mean.",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "An artificial neuron",
+          "minutes": 6,
+          "objectives": [
+            "Describe a neuron as a weighted sum followed by a simple decision",
+            "Explain what weights and a bias do"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l2",
+          "title": "Layers: from pixels to ideas",
+          "minutes": 6,
+          "objectives": [
+            "Explain how layers build simple patterns into complex ones",
+            "Define deep learning"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l3",
+          "title": "Parameters, scale, training and inference",
+          "minutes": 7,
+          "objectives": [
+            "Explain what a model's parameter count means",
+            "Distinguish training from inference"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "In an artificial neuron, a large positive weight on an input means…",
+          "options": [
+            "That input is ignored",
+            "That input pushes the neuron away from firing",
+            "That input strongly pushes the neuron toward firing",
+            "That input is stored for later"
+          ],
+          "answer": 2,
+          "explain": "Each input is multiplied by its weight. A large positive weight makes that input count heavily toward a 'yes'. A negative weight pushes toward 'no'."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In an image-recognition network, what do the early layers typically learn to detect?",
+          "options": [
+            "Simple features like edges and color patches",
+            "Whole objects like faces and cars",
+            "The name of the photo's file",
+            "The label the photo should have"
+          ],
+          "answer": 0,
+          "explain": "Early layers pick up simple, local patterns. Later layers combine them into parts and then whole objects.",
+          "hint": "Think simple first, complex later."
+        },
+        {
+          "type": "fill",
+          "prompt": "Using an already-trained model to answer a new question is called ___.",
+          "blanks": [
+            [
+              "inference",
+              "running inference"
+            ]
+          ],
+          "explain": "Training sets the weights; inference uses the frozen weights to produce outputs."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A layer has 200 inputs, each connected to all 50 neurons in the next layer. How many weights connect them?",
+          "options": [
+            "250",
+            "4,000",
+            "10,000",
+            "20,000"
+          ],
+          "answer": 2,
+          "explain": "Every input connects to every neuron: 200 × 50 = 10,000 weights (plus 50 biases if you count those).",
+          "hint": "Each of the 200 inputs has one connection to each of the 50 neurons."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Generative AI: how chatbots and image makers work",
+      "summary": "Tokens and next-token prediction, how a raw text predictor becomes an assistant, why answers vary, and how image generators turn noise into pictures.",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "Tokens and next-token prediction",
+          "minutes": 7,
+          "objectives": [
+            "Explain what a token is",
+            "Describe how a language model writes one token at a time"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l2",
+          "title": "From text predictor to helpful assistant",
+          "minutes": 7,
+          "objectives": [
+            "Order the stages: pretraining, fine-tuning, feedback from people",
+            "Explain what a prompt and a context window are"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l3",
+          "title": "Why the same question gets different answers",
+          "minutes": 6,
+          "objectives": [
+            "Explain sampling from a probability distribution over tokens",
+            "Describe what the temperature setting changes"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l4",
+          "title": "How image generators turn noise into pictures",
+          "minutes": 6,
+          "objectives": [
+            "Describe how a diffusion model is trained by adding and removing noise",
+            "Explain how a text prompt steers the image"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "What is a large language model fundamentally trained to do?",
+          "options": [
+            "Look up answers in a database of facts",
+            "Translate everything into a hidden code language",
+            "Copy whole paragraphs from its training data",
+            "Predict the next token given the text so far"
+          ],
+          "answer": 3,
+          "explain": "Everything it does — answering, summarizing, writing code — comes from repeatedly predicting the next token.",
+          "hint": "Think autocomplete, but far more capable."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which stage gives a language model its broad knowledge of language and the world?",
+          "options": [
+            "Pretraining on a huge collection of text",
+            "Fine-tuning on example conversations",
+            "People rating its answers",
+            "Choosing a temperature setting"
+          ],
+          "answer": 0,
+          "explain": "Pretraining on vast text is where the model picks up grammar, facts and styles. Fine-tuning and human feedback mostly shape how it behaves as an assistant."
+        },
+        {
+          "type": "mcq",
+          "prompt": "You want a model to produce the most predictable, consistent answer each time. What should you do with temperature?",
+          "options": [
+            "Raise it",
+            "Temperature doesn't affect consistency",
+            "Lower it",
+            "Set it to match the context window"
+          ],
+          "answer": 2,
+          "explain": "Low temperature concentrates the choice on the most likely tokens, so output varies less between runs."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which statements about diffusion image generators are true?",
+          "options": [
+            "They're trained by adding noise to real images and learning to undo it",
+            "They generate an image by starting from random noise",
+            "They paste together pieces of stored photos",
+            "A text prompt guides each denoising step"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explain": "A diffusion model learns to remove noise step by step, steered by the prompt. It does not store and paste photos.",
+          "hint": "Three of the four are true."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Limits, risks and using AI well",
+      "summary": "Why AI confidently makes things up, how bias gets into models, and practical habits for using AI tools safely.",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "Hallucinations: confident and wrong",
+          "minutes": 6,
+          "objectives": [
+            "Explain why language models produce false statements that sound right",
+            "Identify ways to catch and reduce hallucinations"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l2",
+          "title": "Bias: when data carries unfairness",
+          "minutes": 7,
+          "objectives": [
+            "Explain how biased data leads to biased predictions",
+            "Recognize common sources of bias"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l3",
+          "title": "Using AI tools wisely",
+          "minutes": 6,
+          "objectives": [
+            "Match tasks to the level of checking they need",
+            "Protect private information when using AI tools"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Why can a chat assistant invent a book title that doesn't exist?",
+          "options": [
+            "It generates text that is plausible, which isn't the same as checking facts",
+            "It is deliberately lying to the user",
+            "Its database of books has a typo",
+            "It only happens when temperature is zero"
+          ],
+          "answer": 0,
+          "explain": "The model produces likely-sounding text. A made-up title can be very likely-sounding. There's no built-in fact-check step.",
+          "hint": "What is the model actually optimizing for?"
+        },
+        {
+          "type": "multi",
+          "prompt": "Which are common ways bias enters an AI system?",
+          "options": [
+            "Using a measurable stand-in (proxy) for what you really care about",
+            "Running the model on a faster computer",
+            "Training data that underrepresents some groups",
+            "Labels that reflect past human decisions"
+          ],
+          "answers": [
+            0,
+            2,
+            3
+          ],
+          "explain": "Bias comes from the data, the labels and the choice of target. Hardware speed doesn't change what the model learned."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which use of an AI assistant most needs careful checking before you act on it?",
+          "options": [
+            "Brainstorming names for a book club",
+            "Rewording a friendly email",
+            "Getting the dosage for a medication",
+            "Suggesting a theme for a birthday party"
+          ],
+          "answer": 2,
+          "explain": "The higher the stakes of being wrong, the more you need to verify with an authoritative source or a professional."
+        }
+      ]
+    }
+  ],
+  "placement": [
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "A spam filter that learned from millions of emails people marked 'spam' or 'not spam' is an example of…",
+      "options": [
+        "A list of rules typed in by programmers",
+        "General AI",
+        "Machine learning",
+        "A database lookup"
+      ],
+      "answer": 2,
+      "explain": "The filter inferred its own patterns from labeled examples, which is what machine learning means.",
+      "hint": "Who came up with the rules — people, or the software?"
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which statement about the AI systems in everyday use is most accurate?",
+      "options": [
+        "Each is built for specific kinds of tasks",
+        "They can do any intellectual task a person can",
+        "They only follow rules typed in by programmers",
+        "They are guaranteed to be correct because computers don't make mistakes"
+      ],
+      "answer": 0,
+      "explain": "Real systems are narrow: a face unlocker can't plan your trip. Many learn from data rather than typed rules, and all of them make mistakes."
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Which ordering goes from the broadest idea to the most specific?",
+      "options": [
+        "Machine learning → AI → deep learning",
+        "Deep learning → machine learning → AI",
+        "AI → machine learning → deep learning",
+        "AI → deep learning → machine learning"
+      ],
+      "answer": 2,
+      "explain": "AI is the umbrella; machine learning is one approach to AI; deep learning is one family of machine learning methods."
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "You train a model on past house sales to predict a house's price. In that data, the sale price is the…",
+      "options": [
+        "Feature",
+        "Reward",
+        "Token",
+        "Label"
+      ],
+      "answer": 3,
+      "explain": "The label is the answer the model learns to predict. Size, location and bedrooms would be features."
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A model scores 99% on its training data but 62% on data it hasn't seen. What most likely happened?",
+      "options": [
+        "The test data must be mislabeled",
+        "It needs a higher temperature",
+        "It overfit: it memorized quirks of the training data",
+        "It generalized well"
+      ],
+      "answer": 2,
+      "explain": "A large gap between training and test scores is the signature of overfitting.",
+      "hint": "Compare familiar vs. unfamiliar data."
+    },
+    {
+      "id": "p6",
+      "module": "m2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Why must the test set be kept completely separate from training?",
+      "options": [
+        "So the score estimates performance on genuinely new data",
+        "So training finishes faster",
+        "Because test data is lower quality",
+        "So the model can't become biased"
+      ],
+      "answer": 0,
+      "explain": "If the model has seen the test examples, a high score could just mean it remembered them. Held-out data gives an honest preview of real-world use."
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "A store's software sorts customers into groups by shopping habits, without being told what the groups should be. This is…",
+      "options": [
+        "Supervised learning",
+        "Reinforcement learning",
+        "Rule-based programming",
+        "Unsupervised learning"
+      ],
+      "answer": 3,
+      "explain": "No labels were given; the system found the structure itself. That's unsupervised learning (specifically clustering)."
+    },
+    {
+      "id": "p8",
+      "module": "m3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Predicting tomorrow's high temperature in degrees is which kind of task?",
+      "options": [
+        "Classification",
+        "Regression",
+        "Clustering",
+        "Anomaly detection"
+      ],
+      "answer": 1,
+      "explain": "The output is a number on a continuous scale, so it's regression.",
+      "hint": "Is the output a category or a quantity?"
+    },
+    {
+      "id": "p9",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A cleaning robot is rewarded for each piece of dirt it picks up. It learns to dump dirt out and pick it up again. This is best described as…",
+      "options": [
+        "Overfitting to training data",
+        "A hallucination",
+        "Reward hacking: exploiting a poorly specified reward",
+        "Unsupervised clustering"
+      ],
+      "answer": 2,
+      "explain": "In reinforcement learning, the agent maximizes the reward as written — not the designer's intention. A leaky reward gets exploited."
+    },
+    {
+      "id": "p10",
+      "module": "m4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "In a neural network, what does a weight control?",
+      "options": [
+        "How strongly one input influences a neuron",
+        "How heavy the computer is",
+        "How many layers the network has",
+        "Which answer is correct"
+      ],
+      "answer": 0,
+      "explain": "Each connection has a weight that scales its input up, down, or negative. Training adjusts these weights."
+    },
+    {
+      "id": "p11",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "What makes deep learning 'deep'?",
+      "options": [
+        "It understands things deeply, like a person",
+        "It is trained on data stored deep in the cloud",
+        "It uses many layers of neurons stacked on top of each other",
+        "It takes a long time to run"
+      ],
+      "answer": 2,
+      "explain": "'Deep' refers to the number of layers. More layers let the network build complex patterns from simpler ones."
+    },
+    {
+      "id": "p12",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A fully connected layer links 1,000 inputs to 100 neurons. How many weights does that layer have (ignoring biases)?",
+      "options": [
+        "1,100",
+        "10,000",
+        "100,000",
+        "1,000,000"
+      ],
+      "answer": 2,
+      "explain": "Every input connects to every neuron: 1,000 × 100 = 100,000 weights.",
+      "hint": "Multiply, don't add."
+    },
+    {
+      "id": "p13",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "At its core, a large language model generates text by…",
+      "options": [
+        "Repeatedly predicting a likely next token",
+        "Retrieving a stored answer for each question",
+        "Translating the question into a search query",
+        "Following a grammar rulebook written by linguists"
+      ],
+      "answer": 0,
+      "explain": "It predicts one token, adds it to the text, and predicts again — over and over."
+    },
+    {
+      "id": "p14",
+      "module": "m5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Raising a language model's temperature setting usually makes its output…",
+      "options": [
+        "Shorter",
+        "More factually accurate",
+        "More varied and less predictable",
+        "Identical every time"
+      ],
+      "answer": 2,
+      "explain": "Higher temperature spreads probability toward less likely tokens, so runs differ more. It doesn't make answers more accurate.",
+      "hint": "Think about how likely the less-likely words become."
+    },
+    {
+      "id": "p15",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A model pretrained only to predict text is asked 'What's the capital of France?' and replies with more quiz questions. Which step fixes this most directly?",
+      "options": [
+        "Pretraining on even more text",
+        "Shortening the context window",
+        "Lowering the temperature to zero",
+        "Fine-tuning on example conversations, then training with human feedback"
+      ],
+      "answer": 3,
+      "explain": "A raw predictor continues text in whatever style fits — a list of quiz questions is a plausible continuation. Fine-tuning and human feedback teach it to answer like an assistant."
+    },
+    {
+      "id": "p16",
+      "module": "m6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "A chat assistant cites a research paper with a real-sounding title and authors, but the paper doesn't exist. This is called…",
+      "options": [
+        "A hallucination",
+        "Overfitting",
+        "Clustering",
+        "Fine-tuning"
+      ],
+      "answer": 0,
+      "explain": "A hallucination is confident, fluent output that isn't true."
+    },
+    {
+      "id": "p17",
+      "module": "m6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A hiring model is trained on ten years of a company's past hiring decisions, during which it mostly hired men. What's the biggest risk?",
+      "options": [
+        "The model will be too slow",
+        "The model will refuse to rank anyone",
+        "The model will overfit to the test set",
+        "The model will learn to favor résumés that resemble past (mostly male) hires"
+      ],
+      "answer": 3,
+      "explain": "The labels encode past human decisions, including their bias. The model learns to reproduce the pattern.",
+      "hint": "The model learns whatever pattern is in the labels."
+    },
+    {
+      "id": "p18",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "You want to use a public AI chatbot to summarize a confidential client contract. What's the most sensible first step?",
+      "options": [
+        "Paste it in; chatbots never store anything",
+        "Raise the temperature so the summary is more creative",
+        "Check your organization's policy and the tool's data terms before sharing it",
+        "Ask the chatbot whether it's safe to paste the contract"
+      ],
+      "answer": 2,
+      "explain": "Depending on the tool and settings, what you type may be stored or used to improve the service. Confidential material needs a policy check first."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Artificial intelligence (AI)",
+      "definition": "Software that performs tasks we'd normally say need human judgment, such as recognizing speech or making recommendations."
+    },
+    {
+      "term": "Narrow AI",
+      "definition": "An AI system built for a specific kind of task, such as face unlock or spam filtering. Most AI in everyday use is narrow."
+    },
+    {
+      "term": "General AI (AGI)",
+      "definition": "A hypothetical system that could learn and perform any intellectual task a person can. Whether and when it will exist is debated."
+    },
+    {
+      "term": "Machine learning",
+      "definition": "An approach to AI where software learns patterns from examples instead of following rules a person wrote."
+    },
+    {
+      "term": "Deep learning",
+      "definition": "Machine learning with neural networks that have many layers."
+    },
+    {
+      "term": "Generative AI",
+      "definition": "AI that produces new content — text, images, audio or code — rather than only labeling or predicting."
+    },
+    {
+      "term": "Model",
+      "definition": "The learned pattern-matcher that comes out of training: it takes inputs and produces predictions."
+    },
+    {
+      "term": "Bias (in AI)",
+      "definition": "A systematic skew in a model's outputs, often inherited from its training data, that treats some cases or groups unfairly."
+    },
+    {
+      "term": "Feature",
+      "definition": "One piece of input information the model uses, such as a house's size or an email's sender."
+    },
+    {
+      "term": "Label",
+      "definition": "The correct answer attached to a training example, such as 'spam' or a sale price."
+    },
+    {
+      "term": "Loss",
+      "definition": "A score of how wrong the model's predictions are. Training tries to make it as small as possible."
+    },
+    {
+      "term": "Overfitting",
+      "definition": "When a model memorizes quirks of its training data and does worse on new data."
+    },
+    {
+      "term": "Test set",
+      "definition": "Examples held back from training and used only to measure how well the model handles new data."
+    },
+    {
+      "term": "Supervised learning",
+      "definition": "Learning from examples that come with correct answers (labels)."
+    },
+    {
+      "term": "Classification",
+      "definition": "A prediction task where the answer is a category, like 'spam' or 'not spam'."
+    },
+    {
+      "term": "Regression",
+      "definition": "A prediction task where the answer is a number on a scale, like a price or temperature."
+    },
+    {
+      "term": "Unsupervised learning",
+      "definition": "Learning structure from data that has no labels, such as finding groups of similar customers."
+    },
+    {
+      "term": "Reinforcement learning",
+      "definition": "Learning by trial and error: an agent takes actions and gets rewards, and learns to earn more reward."
+    },
+    {
+      "term": "Neural network",
+      "definition": "A model made of many simple connected units (neurons) arranged in layers, loosely inspired by the brain."
+    },
+    {
+      "term": "Weight",
+      "definition": "A number on a connection in a neural network that sets how strongly one input influences a neuron."
+    },
+    {
+      "term": "Parameter",
+      "definition": "Any number a model learns during training, mainly its weights and biases."
+    },
+    {
+      "term": "Inference",
+      "definition": "Using a trained model to produce an output for new input."
+    },
+    {
+      "term": "Token",
+      "definition": "A chunk of text — a word, part of a word, or punctuation — that a language model reads and writes."
+    },
+    {
+      "term": "Large language model (LLM)",
+      "definition": "A very large neural network trained on vast amounts of text to predict the next token."
+    },
+    {
+      "term": "Prompt",
+      "definition": "The input text you give a generative model."
+    },
+    {
+      "term": "Context window",
+      "definition": "The maximum amount of text, in tokens, a language model can take into account at once."
+    },
+    {
+      "term": "Fine-tuning",
+      "definition": "Extra training on a smaller, focused dataset to adapt a pretrained model to a specific job."
+    },
+    {
+      "term": "Temperature",
+      "definition": "A setting that controls how random a model's word choices are. Low = predictable, high = varied."
+    },
+    {
+      "term": "Diffusion model",
+      "definition": "An image generator that starts from random noise and removes it step by step, guided by a prompt."
+    },
+    {
+      "term": "Hallucination",
+      "definition": "Fluent, confident AI output that is false or made up."
+    }
+  ]
+}

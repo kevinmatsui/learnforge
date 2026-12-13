@@ -1,7 +1,8 @@
 ---
 name: fixer
 description: Applies reviewer blocking issues or CI failures to an existing bot PR branch (app or content). Use when a PR is labeled needs-fix.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch
+tools: Read, Write, Edit, Glob, Grep, Bash
+disallowedTools: WebFetch, WebSearch
 model: opus
 isolation: worktree
 ---

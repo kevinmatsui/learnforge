@@ -1,0 +1,132 @@
+{
+  "id": "m3-l1",
+  "title": "Supervised learning: classification and regression",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Everything you saw in Module 2 — house prices, spam, X-rays — was **supervised learning**: every training example comes with the correct answer (the label), like a teacher marking homework. It's the most widely used kind of machine learning.\n\nSupervised tasks come in two flavors, depending on what the answer looks like:\n\n- **Classification** — the answer is a *category*. Spam or not spam. Cat, dog or neither. Fraud or fine.\n- **Regression** — the answer is a *number on a scale*. A price, a temperature, minutes until a bus arrives."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Will this customer repay the loan: yes or no?",
+          "back": "Classification — two categories."
+        },
+        {
+          "front": "How many kilowatt-hours will this building use tomorrow?",
+          "back": "Regression — a quantity on a scale."
+        },
+        {
+          "front": "Which of 5 dog breeds is in this photo?",
+          "back": "Classification — five categories."
+        },
+        {
+          "front": "What will this apartment rent for per month?",
+          "back": "Regression — an amount of money."
+        },
+        {
+          "front": "Is this review positive, neutral or negative?",
+          "back": "Classification — three categories, even though they're ordered."
+        }
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these are classification tasks?",
+      "options": [
+        "Tagging a support ticket as 'billing', 'technical' or 'other'",
+        "Estimating a patient's blood pressure from other readings",
+        "Deciding whether a photo contains a pedestrian",
+        "Forecasting next month's sales in dollars",
+        "Identifying the language a text is written in"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Ticket type, pedestrian yes/no and language are categories. Blood pressure and sales are numbers on a scale, so those are regression.",
+      "hint": "Could the answer be 42.7? Then it's not classification."
+    },
+    {
+      "type": "text",
+      "md": "Classifiers rarely answer a flat \"yes\". Usually they output a **confidence score**, like \"0.92 spam\", and a **threshold** turns that into a decision: above 0.5, call it spam.\n\nChoosing the threshold is a human decision with real trade-offs. A strict threshold means fewer real emails wrongly sent to the spam folder, but more spam getting through. For a cancer screening tool, you'd usually rather flag too many cases than miss real ones."
+    },
+    {
+      "type": "example",
+      "problem": "A spam classifier scores three emails: A = 0.95, B = 0.60, C = 0.30. Which get flagged at threshold 0.5, and at 0.9?",
+      "steps": [
+        "Threshold 0.5: A (0.95) and B (0.60) are above it, so both are flagged. C (0.30) stays in the inbox.",
+        "Threshold 0.9: only A (0.95) is above it. B and C stay in the inbox.",
+        "If B was actually a genuine email from your boss, the 0.9 threshold saved it. If B was real spam, the 0.9 threshold let it through."
+      ],
+      "answer": "0.5 flags A and B; 0.9 flags only A. Raising the threshold trades caught spam for fewer false alarms."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A model predicts how many stars (1.0–5.0, any decimal) a customer will give a product. What kind of task is that?",
+      "options": [
+        "Classification",
+        "Clustering",
+        "Regression",
+        "Reinforcement learning"
+      ],
+      "answer": 2,
+      "feedback": [
+        "If it could only output whole-star categories, you could treat it as classification — but any decimal means a continuous scale.",
+        "Clustering doesn't use labels; this model learns from rated examples.",
+        "Right. The output is a number on a continuous scale.",
+        "There's no trial-and-error reward loop here — just labeled examples."
+      ],
+      "explain": "The same topic can be framed either way. What decides it is the form of the answer."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Supervised learning trains on examples with correct answers.",
+        "Classification predicts a category; regression predicts a number.",
+        "Classifiers give a confidence score; a threshold turns it into a decision.",
+        "Setting the threshold is a human trade-off between false alarms and misses."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Predicting whether a credit-card transaction is fraudulent is…",
+      "options": [
+        "Classification",
+        "Regression",
+        "Unlabeled learning",
+        "Not machine learning"
+      ],
+      "answer": 0,
+      "explain": "The answer is one of two categories: fraud or not fraud.",
+      "hint": "Category or number?"
+    },
+    {
+      "type": "fill",
+      "prompt": "Predicting a house's sale price in dollars is a ___ task.",
+      "blanks": [
+        [
+          "regression"
+        ]
+      ],
+      "explain": "A price is a number on a continuous scale."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You raise a spam filter's threshold from 0.5 to 0.9. What's the likely effect?",
+      "options": [
+        "More emails get flagged as spam",
+        "The model has to be retrained",
+        "Nothing changes",
+        "Fewer emails get flagged, so a bit more spam slips through"
+      ],
+      "answer": 3,
+      "explain": "Only emails the model is very confident about get flagged now. Fewer false alarms, more missed spam.",
+      "hint": "A higher bar means fewer emails clear it."
+    }
+  ]
+}

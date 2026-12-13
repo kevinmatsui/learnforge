@@ -1,0 +1,120 @@
+{
+  "id": "m6-l3",
+  "title": "Using AI tools wisely",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "You now know how these systems work — and that's the best guide to using them. One rule covers most situations: **match your checking to the stakes.**\n\n- **Low stakes** — brainstorming gift ideas, rewording a casual message. Use freely; keep what you like.\n- **Medium stakes** — a work summary, a spreadsheet formula, code. Check the key points against the original; test the code.\n- **High stakes** — health, legal, money, safety. Treat the AI as a starting point for questions, then confirm with authoritative sources or a qualified professional."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each task to a sensible level of checking.",
+      "pairs": [
+        [
+          "Brainstorming themes for a party",
+          "Use freely; pick what you like"
+        ],
+        [
+          "Summarizing a long report for your manager",
+          "Compare the key claims against the original"
+        ],
+        [
+          "Writing a formula to total your expenses",
+          "Test it on a copy of your data first"
+        ],
+        [
+          "Asking whether two medications are safe together",
+          "Confirm with a pharmacist or doctor"
+        ]
+      ],
+      "explain": "The cost of being wrong decides how much verification is worth doing."
+    },
+    {
+      "type": "text",
+      "md": "**Protect private information.** Depending on the tool and its settings, what you type may be stored, reviewed by people, or used to improve future models. Before pasting something in, ask: *would I be comfortable if this were seen by the provider?*\n\nAvoid entering passwords, ID or account numbers, other people's personal details, or confidential work material — unless your organization has approved that tool for that data. Check the tool's privacy settings and your employer's policy."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which should you NOT paste into a public AI chatbot without first checking its data policy and your organization's rules?",
+      "options": [
+        "A client's confidential contract",
+        "A public news article you want summarized",
+        "A colleague's medical details",
+        "A recipe you want scaled for 12 people",
+        "Your online banking password"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Passwords should never be shared at all. Confidential contracts and other people's health information need explicit approval. Public articles and recipes are generally fine.",
+      "hint": "Ask: would anyone be harmed if this text were seen by someone else?"
+    },
+    {
+      "type": "order",
+      "prompt": "Put a good routine for an important AI-assisted task in order.",
+      "items": [
+        "Decide how high the stakes are",
+        "Give the AI clear context and any source material",
+        "Read the output critically, looking for specific claims",
+        "Verify the claims that matter against reliable sources",
+        "Take responsibility for the final version you use"
+      ],
+      "explain": "AI can draft, summarize and suggest, but you remain accountable for what you send, publish or decide."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "The same tools that write text can make **convincing fake images, audio and video**. When something shocking or perfectly timed shows up in your feed, pause: Who posted it first? Do reliable outlets report it? Is there another angle or source? Content can be fake even when it looks real — and real even when someone calls it fake."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Match checking to stakes: low, medium, high.",
+        "For health, legal, money and safety, confirm with authoritative sources or professionals.",
+        "Don't paste passwords, others' personal data or confidential material into unapproved tools.",
+        "You're responsible for what you do with AI output — including judging whether media is real."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "An AI assistant drafts an email declining a meeting. How much checking does it need?",
+      "options": [
+        "A quick read to make sure it says what you mean",
+        "A full fact-check against three sources",
+        "Approval from a lawyer",
+        "None — never read AI output"
+      ],
+      "answer": 0,
+      "explain": "It's low stakes. A quick read for tone and accuracy is plenty.",
+      "hint": "What's the worst that happens if it's slightly off?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "A coworker wants to paste customer names and addresses into a free AI tool to clean up the spreadsheet. What's the best advice?",
+      "options": [
+        "Go ahead; AI tools never keep data",
+        "Paste half the data at a time",
+        "Only do it at a low temperature",
+        "Check whether the organization has approved that tool for customer data first"
+      ],
+      "answer": 3,
+      "explain": "Customers' personal information is sensitive. Whether it can go into a given tool depends on that tool's data handling and your organization's rules."
+    },
+    {
+      "type": "fill",
+      "prompt": "The main rule for using AI tools well: match your checking to the ___.",
+      "blanks": [
+        [
+          "stakes",
+          "risk",
+          "risks"
+        ]
+      ],
+      "explain": "The higher the cost of being wrong, the more verification you need."
+    }
+  ]
+}

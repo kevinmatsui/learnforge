@@ -1,0 +1,106 @@
+{
+  "id": "m2-l2",
+  "title": "Training: guess, check, adjust",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "How does a model actually \"learn\"? By adjusting numbers inside it until its predictions stop being wrong.\n\nTake the simplest possible house-price model:\n\n**predicted price = w × size**\n\nHere *w* is a setting the model can change — a price per square meter. Training means finding a good value for *w*. Real models have the same idea, just with thousands to billions of settings instead of one.\n\nTry it yourself: a 100 m² house sold for $300,000. Move *w* (in thousands of dollars per m²) and watch the error."
+    },
+    {
+      "type": "slider",
+      "prompt": "A 100 m² house sold for $300k. Predicted price = w × 100. Find the w that makes the error zero.",
+      "var": {
+        "name": "w",
+        "min": 0,
+        "max": 6,
+        "step": 0.5,
+        "initial": 1
+      },
+      "expr": "abs(100 * w - 300)",
+      "outputLabel": "Error (thousands of $)",
+      "unit": ""
+    },
+    {
+      "type": "text",
+      "md": "With one house you can hit zero error. With thousands of houses you can't fit them all perfectly, so the model aims for the smallest *average* error. That score of wrongness is called the **loss**.\n\nTraining is a loop:\n\n1. Make predictions for some training examples.\n2. Compare them with the labels and compute the loss.\n3. Work out which direction to nudge each setting to make the loss smaller.\n4. Nudge them a little, and repeat — often millions of times.\n\nThink of walking down a hill in thick fog: you can't see the bottom, but you can feel which way the ground slopes and take a small step downhill."
+    },
+    {
+      "type": "example",
+      "problem": "Three houses: 80 m² sold for $240k, 100 m² for $300k, 120 m² for $372k. Compare the average error for w = 2 and w = 3 (thousands of $ per m²).",
+      "steps": [
+        "w = 2: predictions are 160, 200, 240. Errors: |160 − 240| = 80, |200 − 300| = 100, |240 − 372| = 132.",
+        "Average error for w = 2: (80 + 100 + 132) / 3 = 312 / 3 = 104.",
+        "w = 3: predictions are 240, 300, 360. Errors: 0, 0, |360 − 372| = 12.",
+        "Average error for w = 3: (0 + 0 + 12) / 3 = 4.",
+        "The loss fell from 104 to 4, so training would move w toward 3. No single w fits all three houses exactly — that's normal with real data."
+      ],
+      "answer": "w = 3 gives a much lower average error (4 vs. 104), so it's the better setting."
+    },
+    {
+      "type": "order",
+      "prompt": "Put one pass of the training loop in order.",
+      "items": [
+        "Model predicts outputs for a batch of training examples",
+        "Predictions are compared with the labels",
+        "The loss (average error) is computed",
+        "Each setting is nudged in the direction that lowers the loss",
+        "Repeat with the next batch"
+      ],
+      "explain": "Guess, check, adjust, repeat. Nobody tells the model the right settings — it creeps toward them by reducing error."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Notice what training does *not* involve: nobody explains house prices to the model. It never \"reads\" that bigger homes cost more. It just keeps adjusting numbers until its error is small. Whatever patterns reduce the error — sensible or not — are what it learns."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A model contains adjustable settings (numbers).",
+        "The loss scores how wrong the predictions are on training examples.",
+        "Training = predict, measure loss, nudge settings downhill, repeat.",
+        "The model learns whatever reduces the loss — not necessarily what you meant."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What is the goal of training a model?",
+      "options": [
+        "To make the loss as small as possible on the training examples",
+        "To make the model as large as possible",
+        "To memorize the test set",
+        "To write rules for the model by hand"
+      ],
+      "answer": 0,
+      "explain": "Training searches for settings that minimize the loss.",
+      "hint": "What number does the loop keep trying to shrink?"
+    },
+    {
+      "type": "fill",
+      "prompt": "Predicted price = w × size. If w = 2.5 (thousand $ per m²) and size = 80 m², the predicted price is $___ thousand.",
+      "blanks": [
+        [
+          "200",
+          "200k",
+          "$200"
+        ]
+      ],
+      "explain": "2.5 × 80 = 200, so $200,000.",
+      "hint": "Multiply w by the size."
+    },
+    {
+      "type": "mcq",
+      "prompt": "In the foggy-hill picture of training, what does 'downhill' mean?",
+      "options": [
+        "Toward a bigger model",
+        "Toward more training data",
+        "Toward lower loss",
+        "Toward faster computers"
+      ],
+      "answer": 2,
+      "explain": "Each small step changes the settings in the direction that reduces the error."
+    }
+  ]
+}

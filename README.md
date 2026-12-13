@@ -37,12 +37,36 @@ node scripts/validate-content.mjs chess-fundamentals
    (Settings → Secrets and variables → Actions). Without it nothing auto-merges and PRs wait for you.
    You can reuse the same kind of token you made for `distribush`, if it covers this repo.
 
-## Dev (once A01 lands)
+## Dev
+
+Requires Node 22 (`.nvmrc`) and pnpm 10 (`corepack enable` picks the version from `package.json`).
 
 ```bash
-pnpm i && pnpm dev
+pnpm i
+cp .env.example .env.local   # optional; AI_PROVIDER=mock is the default
+pnpm dev                     # http://localhost:3000
+```
+
+| Command | What it does |
+|---|---|
+| `pnpm dev` | Next.js dev server |
+| `pnpm build` / `pnpm start` | Production build (statically generated from `content/`) / serve it |
+| `pnpm typecheck` | `tsc --noEmit` (strict) |
+| `pnpm lint` | ESLint (next core-web-vitals + typescript) |
+| `pnpm test` | Vitest unit tests (`**/*.test.ts(x)`; component tests opt into jsdom with `// @vitest-environment jsdom`) |
+| `pnpm e2e` | Playwright smoke tests in `e2e/` (builds, then serves on port 3100; first run: `pnpm exec playwright install chromium`) |
+| `pnpm validate:content` | Validates every topic in `content/` |
+| `pnpm screens <task-id> <route...>` | Light/dark x 375/1280 screenshots into `docs/screens/<task-id>/` (needs `pnpm start --port 3100` running) |
+
+Run everything CI runs:
+
+```bash
 pnpm typecheck && pnpm lint && pnpm test && pnpm validate:content && pnpm e2e
 ```
 
+Content is read with `node:fs` at build time (`lib/content/`), so every topic page is pre-rendered; adding a topic
+folder needs a rebuild. UI primitives follow shadcn/ui (`components.json`, `components/ui/`, `cn` in `lib/utils.ts`):
+add more with `pnpm dlx shadcn@latest add <component>`.
+
 The tutor runs on a mock provider by default. To try a real model locally: `AI_PROVIDER=anthropic` and
-`ANTHROPIC_API_KEY=...` in `.env.local`.
+`ANTHROPIC_API_KEY=...` in `.env.local`. Tests and CI always use the mock.
