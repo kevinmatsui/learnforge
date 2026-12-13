@@ -1,0 +1,18 @@
+{
+  "id": "m3-l1",
+  "title": "Booleans and comparisons",
+  "blocks": [
+    { "type": "text", "md": "Programs constantly ask yes/no questions: Is the password long enough? Is the cart empty? Python answers with a **Boolean** (type `bool`), which has exactly two values: `True` and `False` — capitalized, no quotes.\n\nYou get Booleans by **comparing** values:\n\n```python\nprint(5 > 3)       # True\nprint(5 == 3)      # False\nprint(len(\"hi\") <= 2)  # True\n```" },
+    { "type": "match", "prompt": "Match each comparison operator to its meaning.", "pairs": [["==", "is equal to"], ["!=", "is not equal to"], ["<", "is less than"], [">=", "is greater than or equal to"], ["<=", "is less than or equal to"]], "explain": "Each comparison evaluates to True or False. Note that 'equal' is written with two equals signs." },
+    { "type": "callout", "variant": "warning", "md": "**`=` assigns; `==` compares.** `x = 5` makes x refer to 5. `x == 5` asks \"is x equal to 5?\" and gives True or False. Mixing them up is the most common beginner bug — inside an `if`, using a single `=` is a SyntaxError." },
+    { "type": "text", "md": "Comparisons work on more than numbers:\n\n- **Strings** compare alphabetically, character by character: `\"apple\" < \"banana\"` is True. Uppercase letters sort before lowercase ones, so `\"Zebra\" < \"apple\"` is also True — normalize with `.lower()` first when it matters.\n- **int vs float** compare by value: `10 == 10.0` is True.\n- **Chains** read like math: `0 < temp < 30` means `0 < temp and temp < 30` (`and` is True only when both sides are True; you'll meet it properly in lesson 3.3).\n- **`in`** checks whether one string appears inside another: `\"cat\" in \"concatenate\"` is True." },
+    { "type": "multi", "prompt": "Which of these evaluate to True?", "options": ["7 != 7.0", "\"Cat\" == \"cat\"", "3 < 5 <= 5", "\"ice\" in \"office\"", "\"10\" == 10", "len(\"abc\") == 3"], "answers": [2, 3, 5], "explain": "7 and 7.0 are equal, so != gives False. Comparisons are case-sensitive. \"10\" is a string and 10 an int, so they're never equal. 3 < 5 <= 5 is True because both links hold." },
+    { "type": "mcq", "prompt": "`password = \"hunter2\"`. What is `len(password) >= 8`?", "options": ["True", "False", "7", "An error"], "answer": 1, "feedback": ["len(\"hunter2\") is 7, and 7 >= 8 doesn't hold.", "Right — it's 7 characters long, which is less than 8.", "len() gives 7, but the comparison turns that into a Boolean.", "Comparing two ints is always allowed."], "explain": "Comparisons produce a bool, never a number.", "hint": "Count the characters first." },
+    { "type": "recap", "points": ["A Boolean is True or False — capitalized, no quotes.", "Comparison operators: == != < > <= >=, each giving a bool.", "= assigns, == compares.", "Strings compare alphabetically and case-sensitively; in checks for a substring.", "Chained comparisons like 0 < x < 10 work as in math."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Which line checks whether `age` is 18?", "options": ["age = 18", "age == 18", "age === 18", "age := 18"], "answer": 1, "explain": "== compares. A single = assigns, and === isn't Python syntax.", "hint": "One of these is assignment." },
+    { "type": "fill", "prompt": "`\"py\" in \"happy\"` evaluates to ___. (Write the value the way Python spells it.)", "blanks": [["True"]], "explain": "\"happy\" ends with \"py\", so the substring check is True. Write it capitalized: True." },
+    { "type": "mcq", "prompt": "What is `\"apple\" < \"Apple\"`?", "options": ["True", "False", "An error"], "answer": 1, "explain": "Uppercase letters sort before lowercase ones, so \"Apple\" comes first and \"apple\" < \"Apple\" is False." }
+  ]
+}
