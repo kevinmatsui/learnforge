@@ -1,0 +1,141 @@
+{
+  "id": "m6-l3",
+  "title": "Populations and species interactions",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A **population** grows when births (and arrivals) outnumber deaths (and departures). With unlimited food and space, many populations grow **exponentially**: they keep doubling, and each doubling adds more individuals than the last. On a graph this makes a **J-shaped curve**.\n\nBacteria are the extreme case. In ideal lab conditions some, like *E. coli*, can divide about every 20 minutes. That's 3 doublings an hour."
+    },
+    {
+      "type": "slider",
+      "prompt": "One bacterium divides every 20 minutes with unlimited food. How many are there after h hours?",
+      "var": {
+        "name": "h",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "initial": 1
+      },
+      "expr": "2 ^ (3 * h)",
+      "outputLabel": "Number of bacteria",
+      "unit": "cells"
+    },
+    {
+      "type": "text",
+      "md": "After 10 hours that's over a billion cells. Why isn't the planet buried in bacteria? Because resources run out. As a population grows, **limiting factors** such as food, water, space, predators and disease slow it down.\n\nGrowth then follows an **S-shaped (logistic) curve**: fast at first, slowing, then leveling off near the **carrying capacity**, the largest population the environment can support long term.\n\nWhen a species arrives somewhere with few limits, it can grow explosively. Rabbits released in Australia in the 1800s found plenty of food and few predators, and spread into the hundreds of millions."
+    },
+    {
+      "type": "example",
+      "problem": "A pond starts with 50 water fleas. The population doubles every week until it nears the pond's carrying capacity of about 1,000. Roughly when does growth start to level off?",
+      "steps": [
+        "Week 0: 50. Week 1: 100. Week 2: 200.",
+        "Week 3: 400. Week 4: 800.",
+        "Another doubling would give 1,600, beyond the carrying capacity of 1,000.",
+        "So during week 5, food and space run short and growth slows toward about 1,000."
+      ],
+      "answer": "Around weeks 4–5, the J-curve bends into an S-curve as the population approaches 1,000."
+    },
+    {
+      "type": "text",
+      "md": "Populations also shape each other. Species interactions are named by **who benefits (+), who is harmed (−) and who is unaffected (0)**:\n\n- **Predation (+/−)**: a lynx eats a snowshoe hare. Their populations rise and fall in linked cycles.\n- **Competition (−/−)**: lions and hyenas chasing the same prey. Both lose some food.\n- **Mutualism (+/+)**: bees get nectar, flowers get pollinated. Clownfish shelter among a sea anemone's stinging tentacles; in return they chase off fish that would nibble the anemone, and their waste helps feed it.\n- **Commensalism (+/0)**: barnacles ride on a whale, getting transport to food; the whale is largely unaffected.\n- **Parasitism (+/−)**: a tick feeds on a dog's blood. Unlike predators, parasites usually don't kill their host quickly."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each relationship to its type.",
+      "pairs": [
+        [
+          "A tapeworm living in a dog's intestine",
+          "Parasitism"
+        ],
+        [
+          "Nitrogen-fixing bacteria living in bean root nodules",
+          "Mutualism"
+        ],
+        [
+          "An owl catching a mouse",
+          "Predation"
+        ],
+        [
+          "Two tree species growing toward the same patch of sunlight",
+          "Competition"
+        ],
+        [
+          "Barnacles attached to a whale's skin",
+          "Commensalism"
+        ]
+      ],
+      "explain": "Ask who benefits and who is harmed. The bacteria get sugar and the beans get nitrogen: both win."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Along the Pacific coast, sea otters eat sea urchins, and urchins eat kelp. Where otters were hunted out, what most likely happened?",
+      "options": [
+        "Kelp forests grew larger",
+        "Urchin numbers exploded and kelp forests were heavily grazed",
+        "Urchins died out from lack of predators",
+        "Nothing changed: one species doesn't matter"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Without otters, the kelp loses its protection from urchins.",
+        "Right. Removing the predator released the urchins, which overgrazed the kelp and the many species living in it.",
+        "Fewer predators means more urchins, not fewer.",
+        "Here one species had an outsized effect, which is exactly the point."
+      ],
+      "explain": "Sea otters are a keystone species: their effect on the ecosystem is far larger than their numbers suggest.",
+      "hint": "Follow the chain: otter → urchin → kelp."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Sea otters are a **keystone species**: a species whose effect on its ecosystem is much larger than its numbers suggest. The name comes from the keystone at the top of a stone arch; pull it out and the arch collapses."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "With unlimited resources, populations grow exponentially (J-curve).",
+        "Limiting factors slow growth toward the carrying capacity (S-curve, logistic growth).",
+        "Interactions: predation and parasitism (+/−), competition (−/−), mutualism (+/+), commensalism (+/0).",
+        "A keystone species, like the sea otter, has an effect far larger than its numbers suggest; removing it reshapes the whole community."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A population graph rises steeply, then flattens out. The flat level is the…",
+      "options": [
+        "Exponential rate",
+        "Carrying capacity",
+        "Trophic level",
+        "Doubling time"
+      ],
+      "answer": 1,
+      "explain": "Logistic growth levels off at the carrying capacity set by limiting resources.",
+      "hint": "Think S-curve, not J-curve."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which interaction benefits both species?",
+      "options": [
+        "Parasitism",
+        "Competition",
+        "Mutualism",
+        "Predation"
+      ],
+      "answer": 2,
+      "explain": "Mutualism is +/+, like bees and flowers."
+    },
+    {
+      "type": "fill",
+      "prompt": "Bacteria that double every 20 minutes go through ___ doublings in 2 hours.",
+      "blanks": [
+        [
+          "6",
+          "six"
+        ]
+      ],
+      "explain": "120 minutes ÷ 20 minutes = 6 doublings, so one cell becomes 2⁶ = 64."
+    }
+  ]
+}

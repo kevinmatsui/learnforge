@@ -1,0 +1,120 @@
+{
+  "id": "m6-l2",
+  "title": "The carbon and nitrogen cycles",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Energy flows **through** an ecosystem and is lost as heat. **Matter** is different: Earth gets essentially no new atoms, so carbon, nitrogen and water are **recycled** endlessly. Some carbon atoms in your body may once have been part of a dinosaur, a fern or the air over the ocean.\n\nThe **carbon cycle** in four moves:\n\n- **Photosynthesis** pulls CO₂ **out** of the air and builds it into sugar.\n- **Respiration** by plants, animals and microbes puts CO₂ **back**.\n- **Decomposition**: fungi and bacteria break down dead matter, releasing CO₂.\n- **Combustion**: burning wood or **fossil fuels** (coal, oil and gas, formed from organisms buried millions of years ago) releases stored carbon as CO₂."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n  A[\"CO2 in the atmosphere\"] -- \"Photosynthesis\" --> P[\"Plants and algae\"]\n  P -- \"Eaten\" --> An[\"Animals\"]\n  P -- \"Respiration\" --> A\n  An -- \"Respiration\" --> A\n  P -- \"Death and waste\" --> D[\"Dead matter\"]\n  An -- \"Death and waste\" --> D\n  D -- \"Decomposition\" --> A\n  D -- \"Buried for millions of years\" --> F[\"Fossil fuels\"]\n  F -- \"Combustion\" --> A\n  A <-->|\"Dissolves and is released\"| O[\"Oceans\"]",
+      "caption": "The carbon cycle. Photosynthesis is the main route carbon takes out of the air; respiration, decomposition and combustion return it."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these move carbon OUT of the atmosphere?",
+      "options": [
+        "A forest growing",
+        "Driving a gasoline car",
+        "Phytoplankton photosynthesizing",
+        "Compost rotting",
+        "You breathing out"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explain": "Growing plants and algae fix CO₂ through photosynthesis. Burning fuel, decomposition and respiration all release it."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Burning fossil fuels releases, within decades, carbon that was locked underground for millions of years, faster than photosynthesis and the oceans can absorb it. That's the main reason atmospheric CO₂ has risen from about 280 parts per million before industrialization to over 400 today."
+    },
+    {
+      "type": "text",
+      "md": "Every protein and every DNA molecule contains **nitrogen**. Air is about **78% nitrogen gas (N₂)**, but almost no organism can use it: the two nitrogen atoms are held by a very strong triple bond.\n\nThe **nitrogen cycle** depends on bacteria:\n\n1. **Nitrogen fixation**: certain bacteria convert N₂ into ammonia. Some live free in soil; others live in **root nodules** of legumes like peas, beans and clover, trading nitrogen for sugar.\n2. **Nitrification**: other soil bacteria convert ammonia into **nitrates**.\n3. Plants **absorb nitrates** through their roots and build proteins; animals get nitrogen by eating plants.\n4. **Decomposers** turn dead matter and waste back into ammonia.\n5. **Denitrifying bacteria** return nitrogen to the air as N₂."
+    },
+    {
+      "type": "order",
+      "prompt": "Follow one nitrogen atom from the air into a rabbit and back. Put the steps in order.",
+      "items": [
+        "N₂ gas in the air",
+        "Bacteria in clover root nodules fix it into ammonia",
+        "Soil bacteria convert ammonia into nitrates",
+        "The clover absorbs nitrates and builds proteins",
+        "A rabbit eats the clover",
+        "After the rabbit dies, decomposers release ammonia",
+        "Denitrifying bacteria return N₂ to the air"
+      ],
+      "explain": "Fixation → nitrification → uptake → feeding → decomposition → denitrification. Bacteria handle almost every chemical step."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Farmers often plant beans or clover in a field before growing wheat. Why?",
+      "options": [
+        "Legumes remove nitrogen so wheat grows taller",
+        "Bacteria in legume root nodules add usable nitrogen to the soil",
+        "Legumes release oxygen into the soil",
+        "Legumes shade out the weeds that would compete with wheat"
+      ],
+      "answer": 1,
+      "feedback": [
+        "The opposite. Legumes enrich soil with nitrogen.",
+        "Right. Nitrogen-fixing bacteria in the nodules turn N₂ into ammonia, which ends up enriching the soil when the plants are plowed in or decay.",
+        "Roots actually use oxygen. The benefit is nitrogen.",
+        "Shading weeds isn't the main reason. The real benefit is the nitrogen added by bacteria living in the legumes' roots."
+      ],
+      "explain": "Rotating legumes with other crops is a natural way to restore soil nitrogen.",
+      "hint": "What lives in those root nodules?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Energy flows through ecosystems; matter cycles.",
+        "Photosynthesis removes CO₂; respiration, decomposition and combustion return it.",
+        "Burning fossil fuels releases ancient carbon faster than it's reabsorbed.",
+        "Most organisms can't use N₂; nitrogen-fixing bacteria convert it into usable forms.",
+        "Nitrification makes nitrates for plants; denitrification returns N₂ to the air."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which process is the main way carbon leaves the atmosphere and enters living things?",
+      "options": [
+        "Respiration",
+        "Photosynthesis",
+        "Combustion",
+        "Decomposition"
+      ],
+      "answer": 1,
+      "explain": "Photosynthesis fixes CO₂ into sugar. The other three release CO₂.",
+      "hint": "Which process takes CO₂ in?"
+    },
+    {
+      "type": "fill",
+      "prompt": "Converting nitrogen gas (N₂) from the air into ammonia is called nitrogen ___.",
+      "blanks": [
+        [
+          "fixation"
+        ]
+      ],
+      "explain": "Nitrogen fixation, carried out by certain bacteria, makes atmospheric nitrogen usable."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why can't animals use the nitrogen they breathe in?",
+      "options": [
+        "There is too little nitrogen in air",
+        "N₂ has a very strong triple bond that animals can't break",
+        "Nitrogen is poisonous",
+        "Nitrogen gas never gets into the blood"
+      ],
+      "answer": 1,
+      "explain": "N₂ does dissolve in your blood, but it passes through unused: only some bacteria (and lightning or industrial processes) can break its triple bond. Animals get nitrogen by eating."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "m3-l2",
+  "title": "Photosynthesis",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A full-grown oak can weigh many tonnes. Where did all that mass come from? Much of a living tree's weight is water, but leave the water out and look at its **dry mass**: wood, leaves, bark. That didn't come mainly from the soil. Most of it was pulled **out of the air**, as carbon dioxide.\n\n**Photosynthesis** is how plants, algae and some bacteria use light energy to build sugar from carbon dioxide and water:\n\n**6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂**\n\nIn words: six carbon dioxide plus six water, powered by light, make one glucose plus six oxygen. The glucose fuels the plant and becomes the raw material for cellulose, starch and more. The oxygen is released as a by-product, and it's the oxygen you're breathing now."
+    },
+    {
+      "type": "fill",
+      "prompt": "Photosynthesis: carbon dioxide + ___ + light → glucose + ___.",
+      "blanks": [
+        [
+          "water",
+          "H2O",
+          "H₂O"
+        ],
+        [
+          "oxygen",
+          "O2",
+          "O₂"
+        ]
+      ],
+      "explain": "CO₂ and water go in; glucose and oxygen come out.",
+      "hint": "Plants take in one input through their roots and release one gas through their leaves."
+    },
+    {
+      "type": "text",
+      "md": "It all happens in **chloroplasts**. They're green because of **chlorophyll**, a pigment that absorbs mostly red and blue light and reflects green.\n\nInside a chloroplast are stacks of flattened sacs called **thylakoids**, surrounded by fluid called the **stroma**. Photosynthesis runs in two linked stages:\n\n1. **Light-dependent reactions** (thylakoid membranes): chlorophyll captures light energy. Water is split, releasing **oxygen**. The energy is stored in small **energy-carrier molecules**, such as **ATP** (more on ATP in the next lesson).\n2. **Calvin cycle** (stroma): the energy carriers power the **fixing** of carbon dioxide into sugar: an enzyme grabs CO₂ from the air and attaches it to an existing molecule, which is then built up into sugar."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  L[\"Light\"] --> T[\"Light-dependent reactions<br/>thylakoids\"]\n  W[\"H2O\"] --> T\n  T --> O[\"O2 released\"]\n  T -- \"energy carriers\" --> C[\"Calvin cycle<br/>stroma\"]\n  CO[\"CO2 from air\"] --> C\n  C --> G[\"Glucose\"]\n  C -- \"spent carriers recycled\" --> T",
+      "caption": "Stage 1 turns light into chemical energy carriers; stage 2 spends them to build sugar from CO₂."
+    },
+    {
+      "type": "mcq",
+      "prompt": "The oxygen gas released by photosynthesis comes from which molecule?",
+      "options": [
+        "Carbon dioxide",
+        "Water",
+        "Glucose",
+        "Chlorophyll"
+      ],
+      "answer": 1,
+      "feedback": [
+        "A very common guess, but CO₂'s oxygen atoms end up in the sugar (and in some water the reactions make), not in the oxygen gas.",
+        "Right. Water is split in the light-dependent reactions, and its oxygen is released.",
+        "Glucose is a product, not a source of oxygen gas.",
+        "Chlorophyll captures light; it isn't broken down to release oxygen."
+      ],
+      "explain": "Experiments with labeled oxygen atoms showed the O₂ comes from water, not from CO₂.",
+      "hint": "Which molecule is split in stage 1?"
+    },
+    {
+      "type": "match",
+      "prompt": "Match each item to where or how it fits in photosynthesis.",
+      "pairs": [
+        [
+          "Chlorophyll",
+          "Pigment that absorbs light"
+        ],
+        [
+          "Thylakoid membranes",
+          "Site of the light-dependent reactions"
+        ],
+        [
+          "Stroma",
+          "Site of the Calvin cycle"
+        ],
+        [
+          "Energy carriers such as ATP",
+          "Pass energy from stage 1 to stage 2"
+        ],
+        [
+          "Water",
+          "Split to release oxygen gas"
+        ]
+      ],
+      "explain": "Light is captured in the thylakoids; sugar is built in the stroma using the energy carriers."
+    },
+    {
+      "type": "slider",
+      "prompt": "A greenhouse plant gets more and more light. In this simple model, carbon dioxide caps the rate at 60 units. Increase the light and watch the rate.",
+      "var": {
+        "name": "light",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "initial": 20
+      },
+      "expr": "min(light, 60)",
+      "outputLabel": "Photosynthesis rate (relative)",
+      "unit": ""
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Past 60, extra light does nothing: carbon dioxide is now the **limiting factor**. Growers add CO₂ to greenhouses for exactly this reason. Light, CO₂ and temperature can each be the bottleneck."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂, inside chloroplasts.",
+        "Light-dependent reactions (thylakoids) split water, release O₂ and load energy carriers such as ATP.",
+        "The Calvin cycle (stroma) spends those energy carriers to fix CO₂ into sugar.",
+        "Most of a plant's dry mass comes from carbon dioxide in the air.",
+        "The rate is capped by whichever factor is in shortest supply: light, CO₂ or temperature."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why do most leaves look green?",
+      "options": [
+        "Chlorophyll absorbs green light",
+        "Chlorophyll reflects green light and absorbs mostly red and blue",
+        "Leaves contain green sugar",
+        "Chlorophyll gives off its own green light"
+      ],
+      "answer": 1,
+      "explain": "We see the colors an object reflects. Chlorophyll reflects green and uses red and blue."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Where does the Calvin cycle take place?",
+      "options": [
+        "Thylakoid membranes",
+        "Stroma of the chloroplast",
+        "Mitochondria",
+        "Nucleus"
+      ],
+      "answer": 1,
+      "explain": "Carbon fixation happens in the stroma, the fluid around the thylakoids.",
+      "hint": "Stage 2 happens in the fluid, not the membranes."
+    },
+    {
+      "type": "fill",
+      "prompt": "The main source of the carbon in a tree's wood is ___ from the air.",
+      "blanks": [
+        [
+          "carbon dioxide",
+          "CO2",
+          "CO₂"
+        ]
+      ],
+      "explain": "Plants fix atmospheric CO₂ into sugar, then into cellulose and other building materials."
+    }
+  ]
+}

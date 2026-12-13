@@ -1,0 +1,121 @@
+{
+  "id": "m4-l1",
+  "title": "DNA, genes and chromosomes",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**DNA** (deoxyribonucleic acid) is the instruction manual for building and running an organism. It's a chain of **nucleotides**, and each nucleotide has three parts:\n\n- a sugar called **deoxyribose**,\n- a **phosphate** group,\n- one of four **bases**: **adenine (A)**, **thymine (T)**, **cytosine (C)** or **guanine (G)**.\n\nSugars and phosphates alternate to form a sturdy **backbone**. The bases stick out from it, and their order (say, ATGCCA…) spells out the instructions, the way the order of letters spells words."
+    },
+    {
+      "type": "text",
+      "md": "DNA has **two strands** that twist around each other in a **double helix**, like a spiral ladder. The backbones are the rails; pairs of bases are the rungs.\n\nThe bases pair by strict rules:\n\n- **A pairs with T**\n- **C pairs with G**\n\nSo if you know one strand, you know the other: they're **complementary**. A strand reading ATTGC pairs with TAACG.\n\nThe double helix was described in 1953 by James Watson and Francis Crick, building on X-ray images of DNA made in Rosalind Franklin's work."
+    },
+    {
+      "type": "fill",
+      "prompt": "One DNA strand reads A-C-G-T-T-A. The complementary strand reads ___.",
+      "blanks": [
+        [
+          "TGCAAT",
+          "T-G-C-A-A-T",
+          "T G C A A T"
+        ]
+      ],
+      "explain": "A→T, C→G, G→C, T→A, T→A, A→T gives TGCAAT.",
+      "hint": "Swap each base for its partner: A↔T, C↔G."
+    },
+    {
+      "type": "slider",
+      "prompt": "Because A always pairs with T and C with G, %A = %T and %C = %G. Set the percentage of adenine in a DNA sample and see how much guanine there must be.",
+      "var": {
+        "name": "a",
+        "min": 0,
+        "max": 50,
+        "step": 1,
+        "initial": 30
+      },
+      "expr": "(100 - 2 * a) / 2",
+      "outputLabel": "Guanine",
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "md": "How does it all fit together?\n\n- A **gene** is a stretch of DNA with the instructions for one product, usually a protein. Humans have roughly 20,000 protein-coding genes.\n- A **chromosome** is one very long DNA molecule, wound around proteins and packed tight, carrying anywhere from dozens to thousands of genes.\n- Most human cells have **46 chromosomes** in **23 pairs**: one set from your mother, one from your father. Pair 23 is the sex chromosomes, typically XX or XY.\n\nUnwound, the DNA in one human cell would stretch about 2 metres, yet it fits in a nucleus a few micrometres wide."
+    },
+    {
+      "type": "match",
+      "prompt": "Think of your genetic material as a cookbook collection. Match each term to its part of the analogy.",
+      "pairs": [
+        [
+          "Base (A, T, C, G)",
+          "A letter"
+        ],
+        [
+          "Gene",
+          "One recipe"
+        ],
+        [
+          "Chromosome",
+          "One volume of the cookbook"
+        ],
+        [
+          "Genome",
+          "The whole set of volumes"
+        ]
+      ],
+      "explain": "Letters spell recipes; recipes are bound into volumes; all the volumes together are the genome, the complete set of DNA."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Base pairing is also how DNA **copies** itself before a cell divides. The two strands unzip, and each one acts as a template for a new partner strand. Result: two identical double helices, each with one old strand and one new strand."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "DNA is a double helix of nucleotides: sugar-phosphate backbones with paired bases in the middle.",
+        "Base pairing: A–T and C–G, so the two strands are complementary.",
+        "A gene is a stretch of DNA coding for one product; a chromosome is one long packed DNA molecule.",
+        "Humans have 46 chromosomes in 23 pairs, one set from each parent.",
+        "DNA copies itself by unzipping and using each strand as a template."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A DNA sample is 20% cytosine. What percentage is adenine?",
+      "options": [
+        "20%",
+        "30%",
+        "40%",
+        "60%"
+      ],
+      "answer": 1,
+      "explain": "C = G = 20%, so C + G = 40%. That leaves 60% for A + T, split equally: 30% A.",
+      "hint": "Find G first, then split what's left between A and T."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is the correct order from smallest to largest?",
+      "options": [
+        "Gene, base, chromosome",
+        "Base, gene, chromosome",
+        "Chromosome, gene, base",
+        "Base, chromosome, gene"
+      ],
+      "answer": 1,
+      "explain": "Bases make up genes, and many genes sit on one chromosome."
+    },
+    {
+      "type": "fill",
+      "prompt": "In DNA, cytosine always pairs with ___.",
+      "blanks": [
+        [
+          "guanine",
+          "G"
+        ]
+      ],
+      "explain": "C pairs with G; A pairs with T."
+    }
+  ]
+}
