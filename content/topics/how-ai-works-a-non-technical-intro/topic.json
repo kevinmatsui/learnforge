@@ -165,15 +165,17 @@
           "hint": "Which column is the thing you want to know for a new car?"
         },
         {
-          "type": "order",
-          "prompt": "Put one round of the training loop in order.",
-          "items": [
-            "Model makes a prediction for a training example",
-            "Prediction is compared with the correct label",
-            "An error score (loss) is calculated",
-            "The model's settings are nudged to reduce the error"
+          "type": "mcq",
+          "prompt": "During training, what happens right after the model makes a prediction for an example?",
+          "options": [
+            "Its settings are nudged at random",
+            "The prediction is compared with the correct label",
+            "It is tested on held-out data",
+            "It is released to users"
           ],
-          "explain": "Training repeats this loop many times over many examples until the error stops shrinking."
+          "answer": 1,
+          "explain": "Comparing the guess with the right answer produces the error score (loss). Only then can the settings be adjusted in the direction that reduces it.",
+          "hint": "You can only improve a guess once you know how wrong it was."
         },
         {
           "type": "mcq",
@@ -241,23 +243,16 @@
       ],
       "quiz": [
         {
-          "type": "match",
-          "prompt": "Match each task to the kind of learning that fits it best.",
-          "pairs": [
-            [
-              "Sorting emails into spam / not spam using labeled examples",
-              "Supervised learning"
-            ],
-            [
-              "Grouping shoppers by behavior with no predefined groups",
-              "Unsupervised learning"
-            ],
-            [
-              "Teaching a robot arm to grasp by rewarding successful grabs",
-              "Reinforcement learning"
-            ]
+          "type": "mcq",
+          "prompt": "A robot arm learns to pick up objects by trying grips and getting a point every time it lifts something successfully. Which kind of learning is this?",
+          "options": [
+            "Supervised learning",
+            "Unsupervised learning",
+            "Reinforcement learning",
+            "Rule-based programming"
           ],
-          "explain": "Labeled answers → supervised. No labels, find structure → unsupervised. Actions plus a reward signal → reinforcement."
+          "answer": 2,
+          "explain": "Actions plus a reward signal, learned by trial and error, is reinforcement learning. No one labeled the correct grip for each object."
         },
         {
           "type": "mcq",
@@ -447,15 +442,16 @@
           "hint": "Think autocomplete, but far more capable."
         },
         {
-          "type": "order",
-          "prompt": "Put the stages of building a chat assistant in order.",
-          "items": [
-            "Pretrain on a huge collection of text to predict the next token",
-            "Fine-tune on example conversations showing helpful answers",
-            "Have people rate or rank answers, and train the model toward preferred ones",
-            "Release it and answer user prompts (inference)"
+          "type": "mcq",
+          "prompt": "Which stage gives a language model its broad knowledge of language and the world?",
+          "options": [
+            "Pretraining on a huge collection of text",
+            "Fine-tuning on example conversations",
+            "People rating its answers",
+            "Choosing a temperature setting"
           ],
-          "explain": "Pretraining gives broad knowledge of language; fine-tuning and human feedback shape it into a helpful assistant."
+          "answer": 0,
+          "explain": "Pretraining on vast text is where the model picks up grammar, facts and styles. Fine-tuning and human feedback mostly shape how it behaves as an assistant."
         },
         {
           "type": "mcq",
