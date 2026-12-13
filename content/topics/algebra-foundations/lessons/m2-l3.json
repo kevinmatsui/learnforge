@@ -2,19 +2,153 @@
   "id": "m2-l3",
   "title": "Translating words into algebra",
   "blocks": [
-    { "type": "text", "md": "Most real problems arrive in words, so you need a phrasebook. Let n be the unknown number:\n\n| Words | Operation | Example |\n|---|---|---|\n| sum, more than, increased by, plus | + | 7 more than n → n + 7 |\n| difference, less than, decreased by, minus | − | n decreased by 7 → n − 7 |\n| product, times, twice, of | × | twice n → 2n |\n| quotient, per, divided by, split | ÷ | n split 4 ways → n/4 |" },
-    { "type": "callout", "variant": "warning", "md": "**\"Less than\" and \"subtracted from\" reverse the order.** \"5 less than x\" means start with x and take 5 away: **x − 5**, not 5 − x. Test it with a real number: 5 less than 12 is 7, and 12 − 5 = 7 ✓." },
-    { "type": "match", "prompt": "Match each phrase to its expression.", "pairs": [["7 more than n", "n + 7"], ["7 less than n", "n − 7"], ["n less than 7", "7 − n"], ["7 times n", "7n"], ["n shared equally among 7", "n/7"]], "explain": "Addition and multiplication don't care about order, but subtraction and division do. For \"less than\", the thing mentioned second is what you start with." },
-    { "type": "text", "md": "Brackets matter when a phrase applies to a whole group. Compare:\n\n- \"Twice a number, plus 3\" → **2n + 3**\n- \"Twice the sum of a number and 3\" → **2(n + 3)**\n\nThe word **sum** (or difference, product) bundles two things together first. If n = 4, the first gives 11 and the second gives 14, so the difference is real." },
-    { "type": "example", "problem": "A taxi charges $3.50 when you get in, plus $2.25 per mile. Write an expression for the fare for m miles, then find the fare for an 8-mile ride.", "steps": ["The per-mile charge depends on m: 2.25 × m = 2.25m.", "The $3.50 is charged once, so it's added: fare = 3.50 + 2.25m.", "Evaluate at m = 8: 2.25 × 8 = 18.", "Add the fixed charge: 3.50 + 18 = 21.50."], "answer": "Fare = 3.50 + 2.25m; an 8-mile ride costs $21.50." },
-    { "type": "slider", "prompt": "Taxi fare = 3.50 + 2.25m. Slide the miles. How much does each extra mile add?", "var": { "name": "m", "min": 0, "max": 30, "step": 1, "initial": 8 }, "expr": "3.5 + 2.25 * m", "outputLabel": "Fare", "unit": "$" },
-    { "type": "mcq", "prompt": "Which expression means \"three times the difference of a number and 4\"?", "options": ["3n − 4", "3(n − 4)", "3(4 − n)", "3n − 12n"], "answer": 1, "feedback": ["That's \"three times a number, minus 4\". \"The difference\" bundles n − 4 first.", "Right: the difference n − 4 is found first, then tripled.", "The difference of a number and 4 starts with the number: n − 4.", "Expanding 3(n − 4) gives 3n − 12, not 3n − 12n."], "explain": "\"The difference of n and 4\" is n − 4; tripling the whole thing needs a bracket: 3(n − 4)." },
-    { "type": "fill", "prompt": "A gym charges a $40 joining fee plus $25 per month. Write the total cost after m months: ___", "blanks": [["40 + 25m", "25m + 40", "40+25m", "25m+40", "40 + 25 m", "25 m + 40"]], "explain": "$25 for each of m months is 25m; the $40 fee is paid once and added on.", "hint": "Which amount repeats every month, and which is paid once?" },
-    { "type": "recap", "points": ["Sum/more than → +, difference/less than → −, product/twice → ×, per/quotient → ÷.", "\"5 less than x\" is x − 5: the order reverses.", "\"The sum of…\" or \"the difference of…\" needs brackets when it's multiplied.", "Fixed charges are added once; per-unit charges multiply the variable."] }
+    {
+      "type": "text",
+      "md": "Most real problems arrive in words, so you need a phrasebook. Let n be the unknown number:\n\n| Words | Operation | Example |\n|---|---|---|\n| sum, more than, increased by, plus | + | 7 more than n → n + 7 |\n| difference, less than, decreased by, minus | − | n decreased by 7 → n − 7 |\n| product, times, twice, of | × | twice n → 2n |\n| quotient, per, divided by, split | ÷ | n split 4 ways → n/4 |"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "**\"Less than\" and \"subtracted from\" reverse the order.** \"5 less than x\" means start with x and take 5 away: **x − 5**, not 5 − x. Test it with a real number: 5 less than 12 is 7, and 12 − 5 = 7 ✓."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each phrase to its expression.",
+      "pairs": [
+        [
+          "7 more than n",
+          "n + 7"
+        ],
+        [
+          "7 less than n",
+          "n − 7"
+        ],
+        [
+          "n less than 7",
+          "7 − n"
+        ],
+        [
+          "7 times n",
+          "7n"
+        ],
+        [
+          "n shared equally among 7",
+          "n/7"
+        ]
+      ],
+      "explain": "Addition and multiplication don't care about order, but subtraction and division do. For \"less than\", the thing mentioned second is what you start with."
+    },
+    {
+      "type": "text",
+      "md": "Brackets matter when a phrase applies to a whole group. Compare:\n\n- \"Twice a number, plus 3\" → **2n + 3**\n- \"Twice the sum of a number and 3\" → **2(n + 3)**\n\nThe word **sum** (or difference, product) bundles two things together first. If n = 4, the first gives 11 and the second gives 14, so the difference is real."
+    },
+    {
+      "type": "example",
+      "problem": "A taxi charges $3.50 when you get in, plus $2.25 per mile. Write an expression for the fare for m miles, then find the fare for an 8-mile ride.",
+      "steps": [
+        "The per-mile charge depends on m: 2.25 × m = 2.25m.",
+        "The $3.50 is charged once, so it's added: fare = 3.50 + 2.25m.",
+        "Evaluate at m = 8: 2.25 × 8 = 18.",
+        "Add the fixed charge: 3.50 + 18 = 21.50."
+      ],
+      "answer": "Fare = 3.50 + 2.25m; an 8-mile ride costs $21.50."
+    },
+    {
+      "type": "slider",
+      "prompt": "Taxi fare = 3.50 + 2.25m. Slide the miles. How much does each extra mile add?",
+      "var": {
+        "name": "m",
+        "min": 0,
+        "max": 30,
+        "step": 1,
+        "initial": 8
+      },
+      "expr": "3.5 + 2.25 * m",
+      "outputLabel": "Fare",
+      "unit": "$"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which expression means \"three times the difference of a number and 4\"?",
+      "options": [
+        "3n − 4",
+        "3(n − 4)",
+        "3(4 − n)",
+        "3n − 12n"
+      ],
+      "answer": 1,
+      "feedback": [
+        "That's \"three times a number, minus 4\". \"The difference\" bundles n − 4 first.",
+        "Right: the difference n − 4 is found first, then tripled.",
+        "The difference of a number and 4 starts with the number: n − 4.",
+        "Expanding 3(n − 4) gives 3n − 12, not 3n − 12n."
+      ],
+      "explain": "\"The difference of n and 4\" is n − 4; tripling the whole thing needs a bracket: 3(n − 4)."
+    },
+    {
+      "type": "fill",
+      "prompt": "A gym charges a $40 joining fee plus $25 per month. Write the total cost after m months: ___",
+      "blanks": [
+        [
+          "40 + 25m",
+          "25m + 40",
+          "40+25m",
+          "25m+40",
+          "40 + 25 m",
+          "25 m + 40"
+        ]
+      ],
+      "explain": "$25 for each of m months is 25m; the $40 fee is paid once and added on.",
+      "hint": "Which amount repeats every month, and which is paid once?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Sum/more than → +, difference/less than → −, product/twice → ×, per/quotient → ÷.",
+        "\"5 less than x\" is x − 5: the order reverses.",
+        "\"The sum of…\" or \"the difference of…\" needs brackets when it's multiplied.",
+        "Fixed charges are added once; per-unit charges multiply the variable."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "Which expression means \"the product of 4 and a number, decreased by 9\"?", "options": ["4n − 9", "4(n − 9)", "9 − 4n", "4 + n − 9"], "answer": 0, "explain": "The product of 4 and n is 4n; decreasing it by 9 gives 4n − 9." },
-    { "type": "mcq", "prompt": "Sam is 3 years younger than twice Ana's age, a. Sam's age is…", "options": ["3 − 2a", "2a − 3", "2(a − 3)", "2a + 3"], "answer": 1, "explain": "Start with twice Ana's age (2a), then subtract 3 because Sam is younger: 2a − 3.", "hint": "Find \"twice Ana's age\" first, then adjust." },
-    { "type": "fill", "prompt": "A streaming service costs $12 per month. With a one-time $5 setup fee, 6 months costs $___.", "blanks": [["77", "77.00", "$77"]], "explain": "Cost = 5 + 12m. At m = 6: 5 + 72 = 77." }
+    {
+      "type": "mcq",
+      "prompt": "Which expression means \"the product of 4 and a number, decreased by 9\"?",
+      "options": [
+        "4n − 9",
+        "4(n − 9)",
+        "9 − 4n",
+        "4 + n − 9"
+      ],
+      "answer": 0,
+      "explain": "The product of 4 and n is 4n; decreasing it by 9 gives 4n − 9.",
+      "hint": "\"The product of 4 and a number\" is one unit; then decrease it."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sam is 3 years younger than twice Ana's age, a. Sam's age is…",
+      "options": [
+        "3 − 2a",
+        "2a − 3",
+        "2(a − 3)",
+        "2a + 3"
+      ],
+      "answer": 1,
+      "explain": "Start with twice Ana's age (2a), then subtract 3 because Sam is younger: 2a − 3.",
+      "hint": "Find \"twice Ana's age\" first, then adjust."
+    },
+    {
+      "type": "fill",
+      "prompt": "A streaming service costs $12 per month. With a one-time $5 setup fee, 6 months costs $___.",
+      "blanks": [
+        [
+          "77",
+          "77.00",
+          "$77"
+        ]
+      ],
+      "explain": "Cost = 5 + 12m. At m = 6: 5 + 72 = 77."
+    }
   ]
 }

@@ -2,18 +2,134 @@
   "id": "m5-l3",
   "title": "Slope: the rate of change",
   "blocks": [
-    { "type": "text", "md": "**Slope** measures how steep a line is, and which way it tilts. It's the change in y for every 1 step to the right:\n\n**slope = rise ÷ run = (y₂ − y₁) ÷ (x₂ − x₁)**\n\nfor any two points (x₁, y₁) and (x₂, y₂) on the line. The little numbers just label point 1 and point 2.\n\nSlope is a **rate**. The taxi fare 3.50 + 2.25m has slope 2.25: dollars per mile. A road sign showing a 10% grade means the road rises 10 m for every 100 m across: a slope of 0.1." },
-    { "type": "example", "problem": "Find the slope of the line through (1, 3) and (4, 9).", "steps": ["Rise: y₂ − y₁ = 9 − 3 = 6.", "Run: x₂ − x₁ = 4 − 1 = 3.", "Slope = 6 ÷ 3 = 2.", "Meaning: every 1 step right, the line goes 2 up."], "answer": "Slope = 2" },
-    { "type": "callout", "variant": "warning", "md": "Subtract **in the same order** on top and bottom. If you do 9 − 3 on top, you must do 4 − 1 underneath, not 1 − 4. Either point can be \"point 1\", as long as you stay consistent: (3 − 9) ÷ (1 − 4) = −6 ÷ −3 = 2 as well." },
-    { "type": "example", "problem": "Find the slope of the line through (−2, 5) and (2, −3).", "steps": ["Rise: −3 − 5 = −8.", "Run: 2 − (−2) = 2 + 2 = 4.", "Slope = −8 ÷ 4 = −2.", "Negative: the line goes down 2 for every 1 step right."], "answer": "Slope = −2" },
-    { "type": "match", "prompt": "Match each description to the kind of slope.", "pairs": [["Rises from left to right", "Positive slope"], ["Falls from left to right", "Negative slope"], ["Perfectly flat (horizontal)", "Zero slope"], ["Straight up and down (vertical)", "Undefined slope"]], "explain": "A horizontal line has rise 0, so 0 ÷ run = 0. A vertical line has run 0, and dividing by zero is undefined." },
-    { "type": "slider", "prompt": "A wheelchair ramp runs 12 m horizontally. Slide its total rise (in metres) and watch the slope. Many accessibility codes cap ramps at 1/12, about 0.083: 1 m of rise per 12 m of run.", "var": { "name": "r", "min": 0, "max": 3, "step": 0.25, "initial": 1 }, "expr": "r / 12", "outputLabel": "Slope (rise ÷ run)", "unit": "" },
-    { "type": "fill", "prompt": "The slope of the line through (0, 7) and (2, 1) is ___.", "blanks": [["-3", "−3"]], "explain": "Rise: 1 − 7 = −6. Run: 2 − 0 = 2. Slope = −6 ÷ 2 = −3.", "hint": "Does the line go up or down as x increases?" },
-    { "type": "recap", "points": ["Slope = rise ÷ run = (y₂ − y₁) ÷ (x₂ − x₁).", "Subtract in the same order on top and bottom.", "Positive rises, negative falls, zero is flat, vertical is undefined.", "Slope is a rate: how much y changes per 1 unit of x."] }
+    {
+      "type": "text",
+      "md": "**Slope** measures how steep a line is, and which way it tilts. It's the change in y for every 1 step to the right:\n\n**slope = rise ÷ run = (y₂ − y₁) ÷ (x₂ − x₁)**\n\nfor any two points (x₁, y₁) and (x₂, y₂) on the line. The little numbers just label point 1 and point 2.\n\nSlope is a **rate**. The taxi fare 3.50 + 2.25m has slope 2.25: dollars per mile. A road sign showing a 10% grade means the road rises 10 m for every 100 m across: a slope of 0.1."
+    },
+    {
+      "type": "example",
+      "problem": "Find the slope of the line through (1, 3) and (4, 9).",
+      "steps": [
+        "Rise: y₂ − y₁ = 9 − 3 = 6.",
+        "Run: x₂ − x₁ = 4 − 1 = 3.",
+        "Slope = 6 ÷ 3 = 2.",
+        "Meaning: every 1 step right, the line goes 2 up."
+      ],
+      "answer": "Slope = 2"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Subtract **in the same order** on top and bottom. If you do 9 − 3 on top, you must do 4 − 1 underneath, not 1 − 4. Either point can be \"point 1\", as long as you stay consistent: (3 − 9) ÷ (1 − 4) = −6 ÷ −3 = 2 as well."
+    },
+    {
+      "type": "example",
+      "problem": "Find the slope of the line through (−2, 5) and (2, −3).",
+      "steps": [
+        "Rise: −3 − 5 = −8.",
+        "Run: 2 − (−2) = 2 + 2 = 4.",
+        "Slope = −8 ÷ 4 = −2.",
+        "Negative: the line goes down 2 for every 1 step right."
+      ],
+      "answer": "Slope = −2"
+    },
+    {
+      "type": "match",
+      "prompt": "Match each description to the kind of slope.",
+      "pairs": [
+        [
+          "Rises from left to right",
+          "Positive slope"
+        ],
+        [
+          "Falls from left to right",
+          "Negative slope"
+        ],
+        [
+          "Perfectly flat (horizontal)",
+          "Zero slope"
+        ],
+        [
+          "Straight up and down (vertical)",
+          "Undefined slope"
+        ]
+      ],
+      "explain": "A horizontal line has rise 0, so 0 ÷ run = 0. A vertical line has run 0, and dividing by zero is undefined."
+    },
+    {
+      "type": "slider",
+      "prompt": "A wheelchair ramp runs 12 m horizontally. Slide its total rise (in metres) and watch the slope. Many accessibility codes cap ramps at 1/12, about 0.083: 1 m of rise per 12 m of run.",
+      "var": {
+        "name": "r",
+        "min": 0,
+        "max": 3,
+        "step": 0.25,
+        "initial": 1
+      },
+      "expr": "r / 12",
+      "outputLabel": "Slope (rise ÷ run)",
+      "unit": ""
+    },
+    {
+      "type": "fill",
+      "prompt": "The slope of the line through (0, 7) and (2, 1) is ___.",
+      "blanks": [
+        [
+          "-3",
+          "−3"
+        ]
+      ],
+      "explain": "Rise: 1 − 7 = −6. Run: 2 − 0 = 2. Slope = −6 ÷ 2 = −3.",
+      "hint": "Does the line go up or down as x increases?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Slope = rise ÷ run = (y₂ − y₁) ÷ (x₂ − x₁).",
+        "Subtract in the same order on top and bottom.",
+        "Positive rises, negative falls, zero is flat, vertical is undefined.",
+        "Slope is a rate: how much y changes per 1 unit of x."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "What is the slope of the line through (3, 4) and (3, 10)?", "options": ["0", "6", "Undefined", "2"], "answer": 2, "explain": "Run = 3 − 3 = 0, so slope = 6 ÷ 0, which is undefined. The line is vertical.", "hint": "Look at the x-coordinates." },
-    { "type": "mcq", "prompt": "What is the slope of the line through (2, 5) and (6, 7)?", "options": ["1/2", "2", "3/2", "−1/2"], "answer": 0, "explain": "Rise 7 − 5 = 2, run 6 − 2 = 4, slope = 2/4 = 1/2. (2 is run ÷ rise, upside down.)" },
-    { "type": "mcq", "prompt": "Your phone battery shows 80% at 2 pm and 50% at 5 pm, dropping steadily. What is the slope in % per hour?", "options": ["−10", "10", "−30", "−3"], "answer": 0, "explain": "Rise: 50 − 80 = −30%. Run: 5 − 2 = 3 hours. Slope = −30 ÷ 3 = −10% per hour." }
+    {
+      "type": "mcq",
+      "prompt": "What is the slope of the line through (3, 4) and (3, 10)?",
+      "options": [
+        "0",
+        "6",
+        "Undefined",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "Run = 3 − 3 = 0, so slope = 6 ÷ 0, which is undefined. The line is vertical.",
+      "hint": "Look at the x-coordinates."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is the slope of the line through (2, 5) and (6, 7)?",
+      "options": [
+        "1/2",
+        "2",
+        "3/2",
+        "−1/2"
+      ],
+      "answer": 0,
+      "explain": "Rise 7 − 5 = 2, run 6 − 2 = 4, slope = 2/4 = 1/2. (2 is run ÷ rise, upside down.)",
+      "hint": "Rise goes on top, run on the bottom."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Your phone battery shows 80% at 2 pm and 50% at 5 pm, dropping steadily. What is the slope in % per hour?",
+      "options": [
+        "−10",
+        "10",
+        "−30",
+        "−3"
+      ],
+      "answer": 0,
+      "explain": "Rise: 50 − 80 = −30%. Run: 5 − 2 = 3 hours. Slope = −30 ÷ 3 = −10% per hour."
+    }
   ]
 }

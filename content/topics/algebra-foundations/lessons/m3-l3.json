@@ -2,17 +2,117 @@
   "id": "m3-l3",
   "title": "Variables on both sides and brackets",
   "blocks": [
-    { "type": "text", "md": "Sometimes x appears on both sides: **5x + 3 = 2x + 18**. The fix is one extra step: **collect the x-terms on one side** by subtracting (or adding) an x-term from both sides.\n\n1. Subtract 2x from both sides: 3x + 3 = 18\n2. Subtract 3: 3x = 15\n3. Divide by 3: x = 5\n\nCheck: 5(5) + 3 = 28 and 2(5) + 18 = 28 ✓\n\nTip: move the *smaller* x-term. That keeps the coefficient positive and avoids sign errors." },
-    { "type": "example", "problem": "Solve 3(x − 2) = x + 10.", "steps": ["Expand the bracket: 3x − 6 = x + 10.", "Subtract x from both sides: 2x − 6 = 10.", "Add 6 to both sides: 2x = 16.", "Divide by 2: x = 8.", "Check: left 3(8 − 2) = 18; right 8 + 10 = 18 ✓."], "answer": "x = 8" },
-    { "type": "order", "prompt": "Put this general strategy for solving linear equations in order.", "items": ["Expand any brackets", "Combine like terms on each side", "Move all variable terms to one side", "Move all constants to the other side", "Divide by the coefficient of the variable", "Check in the original equation"], "explain": "Tidy each side first (brackets, like terms), then separate variables from constants, then divide. Checking in the original equation catches mistakes made along the way." },
-    { "type": "fill", "prompt": "Solve 7x − 4 = 3x + 12. x = ___", "blanks": [["4", "x = 4", "x=4"]], "explain": "Subtract 3x: 4x − 4 = 12. Add 4: 4x = 16. Divide: x = 4. Check: 28 − 4 = 24 and 12 + 12 = 24 ✓.", "hint": "Start by subtracting 3x from both sides." },
-    { "type": "text", "md": "Two strange things can happen when the x-terms cancel completely.\n\n**2(x + 3) = 2x + 6** → expand: 2x + 6 = 2x + 6 → subtract 2x: 6 = 6. Always true. **Every** number is a solution: the two sides are the same expression in disguise. This is called an *identity*.\n\n**2x + 1 = 2x + 5** → subtract 2x: 1 = 5. Never true. There is **no solution**: no number doubled plus 1 can equal the same number doubled plus 5." },
-    { "type": "mcq", "prompt": "Solve 4x − 7 = 4x + 2.", "options": ["x = 0", "x = 9/8", "No solution", "Every x is a solution"], "answer": 2, "feedback": ["Test it: 4(0) − 7 = −7, but 4(0) + 2 = 2.", "Subtracting 4x removes x entirely, so there's no x left to solve for.", "Right: subtracting 4x leaves −7 = 2, which is never true.", "That happens when you end with a true statement like 2 = 2. Here you get −7 = 2."], "explain": "Subtract 4x from both sides: −7 = 2. A false statement with no x left means no value works." },
-    { "type": "recap", "points": ["Collect variable terms on one side, constants on the other.", "Expand brackets and combine like terms before moving anything.", "If x vanishes and you get a true statement (6 = 6), every x works.", "If x vanishes and you get a false statement (1 = 5), there's no solution."] }
+    {
+      "type": "text",
+      "md": "Sometimes x appears on both sides: **5x + 3 = 2x + 18**. The fix is one extra step: **collect the x-terms on one side** by subtracting (or adding) an x-term from both sides.\n\n1. Subtract 2x from both sides: 3x + 3 = 18\n2. Subtract 3: 3x = 15\n3. Divide by 3: x = 5\n\nCheck: 5(5) + 3 = 28 and 2(5) + 18 = 28 ✓\n\nTip: move the *smaller* x-term. That keeps the coefficient positive and avoids sign errors."
+    },
+    {
+      "type": "example",
+      "problem": "Solve 3(x − 2) = x + 10.",
+      "steps": [
+        "Expand the bracket: 3x − 6 = x + 10.",
+        "Subtract x from both sides: 2x − 6 = 10.",
+        "Add 6 to both sides: 2x = 16.",
+        "Divide by 2: x = 8.",
+        "Check: left 3(8 − 2) = 18; right 8 + 10 = 18 ✓."
+      ],
+      "answer": "x = 8"
+    },
+    {
+      "type": "order",
+      "prompt": "Put this general strategy for solving linear equations in order.",
+      "items": [
+        "Expand any brackets",
+        "Combine like terms on each side",
+        "Move all variable terms to one side",
+        "Move all constants to the other side",
+        "Divide by the coefficient of the variable",
+        "Check in the original equation"
+      ],
+      "explain": "Tidy each side first (brackets, like terms), then separate variables from constants, then divide. Checking in the original equation catches mistakes made along the way."
+    },
+    {
+      "type": "fill",
+      "prompt": "Solve 7x − 4 = 3x + 12. x = ___",
+      "blanks": [
+        [
+          "4",
+          "x = 4",
+          "x=4"
+        ]
+      ],
+      "explain": "Subtract 3x: 4x − 4 = 12. Add 4: 4x = 16. Divide: x = 4. Check: 28 − 4 = 24 and 12 + 12 = 24 ✓.",
+      "hint": "Start by subtracting 3x from both sides."
+    },
+    {
+      "type": "text",
+      "md": "Two strange things can happen when the x-terms cancel completely.\n\n**2(x + 3) = 2x + 6** → expand: 2x + 6 = 2x + 6 → subtract 2x: 6 = 6. Always true. **Every** number is a solution: the two sides are the same expression in disguise. This is called an *identity*.\n\n**2x + 1 = 2x + 5** → subtract 2x: 1 = 5. Never true. There is **no solution**: no number doubled plus 1 can equal the same number doubled plus 5."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Solve 4x − 7 = 4x + 2.",
+      "options": [
+        "x = 0",
+        "x = 9/8",
+        "No solution",
+        "Every x is a solution"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Test it: 4(0) − 7 = −7, but 4(0) + 2 = 2.",
+        "Subtracting 4x removes x entirely, so there's no x left to solve for.",
+        "Right: subtracting 4x leaves −7 = 2, which is never true.",
+        "That happens when you end with a true statement like 2 = 2. Here you get −7 = 2."
+      ],
+      "explain": "Subtract 4x from both sides: −7 = 2. A false statement with no x left means no value works."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Collect variable terms on one side, constants on the other.",
+        "Expand brackets and combine like terms before moving anything.",
+        "If x vanishes and you get a true statement (6 = 6), every x works.",
+        "If x vanishes and you get a false statement (1 = 5), there's no solution."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "Solve 2(x + 5) = 3x.", "options": ["x = 10", "x = 5", "x = −10", "x = 2"], "answer": 0, "explain": "Expand: 2x + 10 = 3x. Subtract 2x: 10 = x. Check: 2(15) = 30 = 3(10) ✓.", "hint": "Expand the bracket, then move the smaller x-term." },
-    { "type": "mcq", "prompt": "How many solutions does 3(x + 1) = 3x + 3 have?", "options": ["None", "Exactly one", "Infinitely many"], "answer": 2, "explain": "Expanding gives 3x + 3 = 3x + 3, which is true for every x." },
-    { "type": "fill", "prompt": "Solve 6 − x = x + 2. x = ___", "blanks": [["2", "x = 2", "x=2"]], "explain": "Add x to both sides: 6 = 2x + 2. Subtract 2: 4 = 2x. Divide: x = 2. Check: 6 − 2 = 4 and 2 + 2 = 4 ✓." }
+    {
+      "type": "mcq",
+      "prompt": "Solve 2(x + 5) = 3x.",
+      "options": [
+        "x = 10",
+        "x = 5",
+        "x = −10",
+        "x = 2"
+      ],
+      "answer": 0,
+      "explain": "Expand: 2x + 10 = 3x. Subtract 2x: 10 = x. Check: 2(15) = 30 = 3(10) ✓.",
+      "hint": "Expand the bracket, then move the smaller x-term."
+    },
+    {
+      "type": "mcq",
+      "prompt": "How many solutions does 3(x + 1) = 3x + 3 have?",
+      "options": [
+        "None",
+        "Exactly one",
+        "Infinitely many"
+      ],
+      "answer": 2,
+      "explain": "Expanding gives 3x + 3 = 3x + 3, which is true for every x.",
+      "hint": "Expand the left side and compare it with the right."
+    },
+    {
+      "type": "fill",
+      "prompt": "Solve 6 − x = x + 2. x = ___",
+      "blanks": [
+        [
+          "2",
+          "x = 2",
+          "x=2"
+        ]
+      ],
+      "explain": "Add x to both sides: 6 = 2x + 2. Subtract 2: 4 = 2x. Divide: x = 2. Check: 6 − 2 = 4 and 2 + 2 = 4 ✓."
+    }
   ]
 }

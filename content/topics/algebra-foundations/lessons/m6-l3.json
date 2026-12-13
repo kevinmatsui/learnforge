@@ -1,0 +1,163 @@
+{
+  "id": "m6-l3",
+  "title": "Solving by elimination",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Elimination** uses a different trick: add or subtract the equations themselves so one variable cancels.\n\n- x + y = 10\n- x − y = 4\n\nAdd them, left side to left side and right side to right side: (x + y) + (x − y) = 10 + 4. The y's cancel: **2x = 14**, so x = 7. Then 7 + y = 10 gives y = 3.\n\nThis is legal because you're adding equal amounts to both sides of an equation: 10 and (x + y) are the same quantity."
+    },
+    {
+      "type": "example",
+      "problem": "Solve 3x + 2y = 16 and x − 2y = 0.",
+      "steps": [
+        "The y-coefficients are +2 and −2: opposites. Adding will cancel y.",
+        "Add: (3x + x) + (2y − 2y) = 16 + 0, so 4x = 16.",
+        "x = 4.",
+        "Substitute into x − 2y = 0: 4 − 2y = 0, so y = 2.",
+        "Check in the first: 3(4) + 2(2) = 12 + 4 = 16 ✓."
+      ],
+      "answer": "(4, 2)"
+    },
+    {
+      "type": "text",
+      "md": "If no coefficients match yet, **multiply one equation first** to make them match.\n\n- 2x + 3y = 13\n- x + y = 5\n\nMultiply every term of the second by 2: 2x + 2y = 10. Now both have 2x, so **subtract**:\n\n(2x + 3y) − (2x + 2y) = 13 − 10 → **y = 3**. Then x + 3 = 5 → **x = 2**.\n\nRule of thumb: **opposite** coefficients (like +2y and −2y) → add. **Equal** coefficients (like 2x and 2x) → subtract."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the elimination method in order.",
+      "items": [
+        "Line up the equations with like terms in columns",
+        "Multiply one or both equations so a variable has matching or opposite coefficients",
+        "Add or subtract the equations to eliminate that variable",
+        "Solve for the remaining variable",
+        "Substitute back to find the other variable and check"
+      ],
+      "explain": "The multiplying step is only needed when the coefficients don't already match."
+    },
+    {
+      "type": "mcq",
+      "prompt": "To eliminate y from 4x + 3y = 10 and 2x − y = 0, what should you do?",
+      "options": [
+        "Multiply the second equation by 3, then add",
+        "Multiply the second equation by 3, then subtract",
+        "Multiply the first equation by 2, then add",
+        "Just add the equations as they are"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right: 6x − 3y = 0 added to 4x + 3y = 10 gives 10x = 10, so x = 1 and y = 2.",
+        "After multiplying, the y-terms are +3y and −3y. Subtracting would give 6y, not 0.",
+        "That changes the x-terms, and y would become 6y and −y, which still don't cancel.",
+        "3y + (−y) = 2y, so y doesn't cancel yet."
+      ],
+      "explain": "Multiply 2x − y = 0 by 3 to get 6x − 3y = 0. The y-coefficients are now opposites, so add: 10x = 10, x = 1, y = 2.",
+      "hint": "You want +3y and −3y."
+    },
+    {
+      "type": "example",
+      "problem": "A family buys 5 cinema tickets for $52. Adult tickets are $12 and child tickets are $8. How many of each?",
+      "steps": [
+        "Let a = adults, c = children. People: a + c = 5. Cost: 12a + 8c = 52.",
+        "Multiply the first equation by 8: 8a + 8c = 40.",
+        "Subtract it from the cost equation: 4a = 12, so a = 3.",
+        "Back-substitute: 3 + c = 5, so c = 2.",
+        "Check: 12(3) + 8(2) = 36 + 16 = 52 ✓."
+      ],
+      "answer": "3 adults and 2 children"
+    },
+    {
+      "type": "slider",
+      "prompt": "Same cinema trip: 5 tickets, so if a are adults then 5 − a are children. Slide a and watch the total. Which value hits $52?",
+      "var": {
+        "name": "a",
+        "min": 0,
+        "max": 5,
+        "step": 1,
+        "initial": 0
+      },
+      "expr": "12 * a + 8 * (5 - a)",
+      "outputLabel": "Total cost",
+      "unit": "$"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "**Which method?** If a variable is already alone (y = 3x − 2), use **substitution**. If the equations are in the form ax + by = c with matching or easily matched coefficients, use **elimination**. Both always give the same answer, so pick whichever means less arithmetic."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "System of equations",
+          "back": "Two or more equations that must be true at the same time."
+        },
+        {
+          "front": "Substitution method",
+          "back": "Isolate one variable, then replace it in the other equation. Best when something is already alone, like y = 2x + 1."
+        },
+        {
+          "front": "Elimination method",
+          "back": "Add or subtract whole equations so one variable cancels. Best for ax + by = c forms."
+        },
+        {
+          "front": "You get a false statement like 0 = 5",
+          "back": "No solution: the lines are parallel."
+        },
+        {
+          "front": "You get a true statement like 0 = 0",
+          "back": "Infinitely many solutions: both equations describe the same line."
+        }
+      ]
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Elimination adds or subtracts whole equations to cancel a variable.",
+        "Opposite coefficients: add. Equal coefficients: subtract.",
+        "Multiply an equation first if no coefficients match.",
+        "Back-substitute for the second variable and check both equations."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Solve 2x + y = 9 and 2x − y = 3.",
+      "options": [
+        "(3, 3)",
+        "(6, −3)",
+        "(2, 5)",
+        "(3, 6)"
+      ],
+      "answer": 0,
+      "explain": "Add: 4x = 12, so x = 3. Then 6 + y = 9, so y = 3. Check: 6 − 3 = 3 ✓.",
+      "hint": "The y-coefficients are opposites."
+    },
+    {
+      "type": "fill",
+      "prompt": "Solve x + 2y = 8 and 3x + 2y = 12. x = ___ and y = ___",
+      "blanks": [
+        [
+          "2"
+        ],
+        [
+          "3"
+        ]
+      ],
+      "explain": "Both have 2y, so subtract the first from the second: 2x = 4, x = 2. Then 2 + 2y = 8 gives y = 3. Check: 6 + 6 = 12 ✓.",
+      "hint": "The y-coefficients are equal, so subtract."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You try elimination on 2x + 4y = 6 and x + 2y = 3. After doubling the second and subtracting, you get 0 = 0. What does that mean?",
+      "options": [
+        "Infinitely many solutions: it's the same line twice",
+        "No solution",
+        "x = 0 and y = 0",
+        "You made an arithmetic mistake"
+      ],
+      "answer": 0,
+      "explain": "Doubling x + 2y = 3 gives exactly 2x + 4y = 6, the first equation. Every point on that line satisfies both."
+    }
+  ]
+}

@@ -2,19 +2,123 @@
   "id": "m1-l3",
   "title": "Order of operations and evaluating expressions",
   "blocks": [
-    { "type": "text", "md": "What is 2 + 3 × 4? If you go left to right you get 5 × 4 = 20. If you multiply first you get 2 + 12 = 14. Both can't be right, so mathematicians agreed on an order:\n\n1. **Brackets** (parentheses) first\n2. **Exponents** (powers like 4²)\n3. **Multiplication and division**, left to right\n4. **Addition and subtraction**, left to right\n\nSo 2 + 3 × 4 = **14**. You may know this as PEMDAS or BODMAS; they're the same rule with different names for the brackets." },
-    { "type": "order", "prompt": "Put the operations in the order you carry them out.", "items": ["Brackets", "Exponents", "Multiplication and division (left to right)", "Addition and subtraction (left to right)"], "explain": "Brackets come first because they exist precisely to say \"do this part first\". Powers come next, then the multiply/divide tier, then add/subtract." },
-    { "type": "callout", "variant": "warning", "md": "Multiplication and division share one rank, and so do addition and subtraction. Within a rank, work **left to right**. 12 ÷ 3 × 2 = 4 × 2 = **8**, not 12 ÷ 6 = 2. The M-before-D in PEMDAS trips people up here." },
-    { "type": "example", "problem": "Calculate 20 − 4 × (5 − 2)² ÷ 6.", "steps": ["Brackets: 5 − 2 = 3, giving 20 − 4 × 3² ÷ 6.", "Exponents: 3² = 9, giving 20 − 4 × 9 ÷ 6.", "Multiply and divide, left to right: 4 × 9 = 36, then 36 ÷ 6 = 6, giving 20 − 6.", "Subtract: 20 − 6 = 14."], "answer": "14" },
-    { "type": "text", "md": "To **evaluate** an expression, replace each variable with its value, then follow the order of operations.\n\nOne habit saves a lot of errors: **put substituted values in brackets**, especially negatives. If x = −2, then x² becomes (−2)² = 4, not −2² = −4.\n\nA real formula to try: converting Celsius to Fahrenheit uses **F = 9C/5 + 32**. At C = 25, F = 9 × 25 ÷ 5 + 32 = 45 + 32 = 77." },
-    { "type": "slider", "prompt": "Explore F = 9C/5 + 32. Slide C (degrees Celsius) and watch F. Can you find the one temperature where both scales read the same number?", "var": { "name": "C", "min": -40, "max": 100, "step": 5, "initial": 20 }, "expr": "9 * C / 5 + 32", "outputLabel": "Fahrenheit", "unit": "°F" },
-    { "type": "example", "problem": "Evaluate 2x² − 3x + 1 when x = −2.", "steps": ["Substitute with brackets: 2(−2)² − 3(−2) + 1.", "Exponent: (−2)² = 4, giving 2(4) − 3(−2) + 1.", "Multiply: 2 × 4 = 8 and −3 × −2 = +6, giving 8 + 6 + 1.", "Add: 15."], "answer": "15" },
-    { "type": "fill", "prompt": "Evaluate 5 + 2a when a = 3. Answer: ___", "blanks": [["11"]], "explain": "2a = 2 × 3 = 6, and 5 + 6 = 11. Multiplying before adding matters: (5 + 2) × 3 would give 21.", "hint": "2a means 2 × a." },
-    { "type": "recap", "points": ["Order: brackets, exponents, multiply/divide, add/subtract.", "Within a tier, work left to right: 12 ÷ 3 × 2 = 8.", "Evaluate by substituting each value, then following the order.", "Wrap substituted negatives in brackets: (−2)² = 4."] }
+    {
+      "type": "text",
+      "md": "What is 2 + 3 × 4? If you go left to right you get 5 × 4 = 20. If you multiply first you get 2 + 12 = 14. Both can't be right, so mathematicians agreed on an order:\n\n1. **Brackets** (parentheses) first\n2. **Exponents** (powers like 4²)\n3. **Multiplication and division**, left to right\n4. **Addition and subtraction**, left to right\n\nSo 2 + 3 × 4 = **14**. You may know this as PEMDAS or BODMAS; they're the same rule with different names for the brackets."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the operations in the order you carry them out.",
+      "items": [
+        "Brackets",
+        "Exponents",
+        "Multiplication and division (left to right)",
+        "Addition and subtraction (left to right)"
+      ],
+      "explain": "Brackets come first because they exist precisely to say \"do this part first\". Powers come next, then the multiply/divide tier, then add/subtract."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Multiplication and division share one rank, and so do addition and subtraction. Within a rank, work **left to right**. 12 ÷ 3 × 2 = 4 × 2 = **8**, not 12 ÷ 6 = 2. The M-before-D in PEMDAS trips people up here."
+    },
+    {
+      "type": "example",
+      "problem": "Calculate 20 − 4 × (5 − 2)² ÷ 6.",
+      "steps": [
+        "Brackets: 5 − 2 = 3, giving 20 − 4 × 3² ÷ 6.",
+        "Exponents: 3² = 9, giving 20 − 4 × 9 ÷ 6.",
+        "Multiply and divide, left to right: 4 × 9 = 36, then 36 ÷ 6 = 6, giving 20 − 6.",
+        "Subtract: 20 − 6 = 14."
+      ],
+      "answer": "14"
+    },
+    {
+      "type": "text",
+      "md": "To **evaluate** an expression, replace each variable with its value, then follow the order of operations.\n\nOne habit saves a lot of errors: **put substituted values in brackets**, especially negatives. If x = −2, then x² becomes (−2)² = 4, not −2² = −4.\n\nA real formula to try: converting Celsius to Fahrenheit uses **F = 9C/5 + 32**. At C = 25, F = 9 × 25 ÷ 5 + 32 = 45 + 32 = 77."
+    },
+    {
+      "type": "slider",
+      "prompt": "Explore F = 9C/5 + 32. Slide C (degrees Celsius) and watch F. Can you find the one temperature where both scales read the same number?",
+      "var": {
+        "name": "C",
+        "min": -40,
+        "max": 100,
+        "step": 5,
+        "initial": 20
+      },
+      "expr": "9 * C / 5 + 32",
+      "outputLabel": "Fahrenheit",
+      "unit": "°F"
+    },
+    {
+      "type": "example",
+      "problem": "Evaluate 2x² − 3x + 1 when x = −2.",
+      "steps": [
+        "Substitute with brackets: 2(−2)² − 3(−2) + 1.",
+        "Exponent: (−2)² = 4, giving 2(4) − 3(−2) + 1.",
+        "Multiply: 2 × 4 = 8 and −3 × −2 = +6, giving 8 + 6 + 1.",
+        "Add: 15."
+      ],
+      "answer": "15"
+    },
+    {
+      "type": "fill",
+      "prompt": "Evaluate 5 + 2a when a = 3. Answer: ___",
+      "blanks": [
+        [
+          "11"
+        ]
+      ],
+      "explain": "2a = 2 × 3 = 6, and 5 + 6 = 11. Multiplying before adding matters: (5 + 2) × 3 would give 21.",
+      "hint": "2a means 2 × a."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Order: brackets, exponents, multiply/divide, add/subtract.",
+        "Within a tier, work left to right: 12 ÷ 3 × 2 = 8.",
+        "Evaluate by substituting each value, then following the order.",
+        "Wrap substituted negatives in brackets: (−2)² = 4."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "What is 18 ÷ 3 × 2?", "options": ["3", "12", "6", "36"], "answer": 1, "explain": "Division and multiplication share a rank, so go left to right: 18 ÷ 3 = 6, then 6 × 2 = 12.", "hint": "Same rank: work left to right." },
-    { "type": "mcq", "prompt": "Evaluate x² − x when x = −3.", "options": ["12", "6", "−12", "−6"], "answer": 0, "explain": "(−3)² − (−3) = 9 + 3 = 12. Subtracting a negative adds." },
-    { "type": "fill", "prompt": "3(4 + 1)² = ___", "blanks": [["75"]], "explain": "Brackets: 5. Exponent: 5² = 25. Multiply: 3 × 25 = 75." }
+    {
+      "type": "mcq",
+      "prompt": "What is 18 ÷ 3 × 2?",
+      "options": [
+        "3",
+        "12",
+        "6",
+        "36"
+      ],
+      "answer": 1,
+      "explain": "Division and multiplication share a rank, so go left to right: 18 ÷ 3 = 6, then 6 × 2 = 12.",
+      "hint": "Same rank: work left to right."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Evaluate x² − x when x = −3.",
+      "options": [
+        "12",
+        "6",
+        "−12",
+        "−6"
+      ],
+      "answer": 0,
+      "explain": "(−3)² − (−3) = 9 + 3 = 12. Subtracting a negative adds."
+    },
+    {
+      "type": "fill",
+      "prompt": "3(4 + 1)² = ___",
+      "blanks": [
+        [
+          "75"
+        ]
+      ],
+      "explain": "Brackets: 5. Exponent: 5² = 25. Multiply: 3 × 25 = 75.",
+      "hint": "Brackets first, then the power, then multiply."
+    }
   ]
 }

@@ -2,19 +2,137 @@
   "id": "m1-l2",
   "title": "Working with negative numbers",
   "blocks": [
-    { "type": "text", "md": "Algebra is full of negatives, so it pays to get fluent now. Picture a number line: zero in the middle, positives to the right, negatives to the left. A temperature of −4°C is 4 degrees below zero; a bank balance of −$30 is $30 owed.\n\nThe **absolute value** of a number is its distance from zero, ignoring direction. We write it with bars: |−4| = 4 and |4| = 4." },
-    { "type": "text", "md": "**Adding.** Think of moving along the number line.\n\n- Same signs: add the distances, keep the sign. −3 + (−5) = −8.\n- Different signs: subtract the smaller distance from the larger, keep the sign of the one farther from zero. −9 + 4 = −5.\n\n**Subtracting.** Subtracting a number is the same as adding its opposite:\n\n- 3 − 5 = 3 + (−5) = −2\n- 3 − (−5) = 3 + 5 = 8\n\n\"Minus a negative\" becomes \"plus\". Taking away a $5 debt leaves you $5 better off." },
-    { "type": "example", "problem": "At dawn it's −4°C. By noon the temperature has risen 9 degrees, then it drops 12 degrees by midnight. What's the midnight temperature?", "steps": ["Start at −4.", "Rise 9: −4 + 9. Different signs, so 9 − 4 = 5, and 9 is farther from zero, so the result is +5.", "Drop 12: 5 − 12 = 5 + (−12). Different signs: 12 − 5 = 7, and −12 is farther from zero, so the result is −7."], "answer": "−7°C at midnight." },
-    { "type": "fill", "prompt": "−6 + 10 = ___ and 2 − 9 = ___", "blanks": [["4", "+4"], ["-7", "−7"]], "explain": "−6 + 10: the 10 wins by 4, so +4. 2 − 9 = 2 + (−9): the −9 wins by 7, so −7.", "hint": "Different signs: subtract the distances and keep the sign of the bigger one." },
-    { "type": "text", "md": "**Multiplying and dividing** are simpler. Work with the plain numbers, then fix the sign:\n\n- Same signs → positive. (−3) × (−4) = 12, and −12 ÷ (−3) = 4.\n- Different signs → negative. (−3) × 4 = −12, and 12 ÷ (−3) = −4.\n\nWith several factors, count the negatives: an even count gives a positive answer, an odd count gives a negative one. (−1)(−2)(−3) has three negatives, so it's −6." },
-    { "type": "match", "prompt": "Match each calculation to its result.", "pairs": [["(−6) × (−2)", "12"], ["(−6) × 2", "−12"], ["−12 ÷ (−3)", "4"], ["12 ÷ (−3)", "−4"]], "explain": "Same signs give a positive result; different signs give a negative result. The sizes come from ordinary arithmetic." },
-    { "type": "callout", "variant": "warning", "md": "**−3² is not (−3)².** An exponent applies only to what it touches. In −3² the 2 touches only the 3, so it means −(3 × 3) = −9. In (−3)² the bracket makes the whole −3 get squared: (−3) × (−3) = 9. Use brackets whenever you square a negative." },
-    { "type": "mcq", "prompt": "What is −8 − (−3)?", "options": ["−11", "−5", "5", "11"], "answer": 1, "feedback": ["That treats it as −8 − 3. Subtracting a negative means adding.", "Right: −8 − (−3) = −8 + 3 = −5.", "Close, but −8 is farther from zero than 3, so the answer stays negative.", "That would be 8 + 3. The −8 keeps its sign."], "explain": "Rewrite as −8 + 3. Different signs: 8 − 3 = 5, and −8 is farther from zero, so −5." },
-    { "type": "recap", "points": ["Absolute value is distance from zero: |−7| = 7.", "Subtracting a number = adding its opposite, so − (−5) becomes + 5.", "Multiply or divide: same signs give positive, different signs give negative.", "−3² = −9 but (−3)² = 9: use brackets when squaring negatives."] }
+    {
+      "type": "text",
+      "md": "Algebra is full of negatives, so it pays to get fluent now. Picture a number line: zero in the middle, positives to the right, negatives to the left. A temperature of −4°C is 4 degrees below zero; a bank balance of −$30 is $30 owed.\n\nThe **absolute value** of a number is its distance from zero, ignoring direction. We write it with bars: |−4| = 4 and |4| = 4."
+    },
+    {
+      "type": "text",
+      "md": "**Adding.** Think of moving along the number line.\n\n- Same signs: add the distances, keep the sign. −3 + (−5) = −8.\n- Different signs: subtract the smaller distance from the larger, keep the sign of the one farther from zero. −9 + 4 = −5.\n\n**Subtracting.** Subtracting a number is the same as adding its opposite:\n\n- 3 − 5 = 3 + (−5) = −2\n- 3 − (−5) = 3 + 5 = 8\n\n\"Minus a negative\" becomes \"plus\". Taking away a $5 debt leaves you $5 better off."
+    },
+    {
+      "type": "example",
+      "problem": "At dawn it's −4°C. By noon the temperature has risen 9 degrees, then it drops 12 degrees by midnight. What's the midnight temperature?",
+      "steps": [
+        "Start at −4.",
+        "Rise 9: −4 + 9. Different signs, so 9 − 4 = 5, and 9 is farther from zero, so the result is +5.",
+        "Drop 12: 5 − 12 = 5 + (−12). Different signs: 12 − 5 = 7, and −12 is farther from zero, so the result is −7."
+      ],
+      "answer": "−7°C at midnight."
+    },
+    {
+      "type": "fill",
+      "prompt": "−6 + 10 = ___ and 2 − 9 = ___",
+      "blanks": [
+        [
+          "4",
+          "+4"
+        ],
+        [
+          "-7",
+          "−7"
+        ]
+      ],
+      "explain": "−6 + 10: the 10 wins by 4, so +4. 2 − 9 = 2 + (−9): the −9 wins by 7, so −7.",
+      "hint": "Different signs: subtract the distances and keep the sign of the bigger one."
+    },
+    {
+      "type": "text",
+      "md": "**Multiplying and dividing** are simpler. Work with the plain numbers, then fix the sign:\n\n- Same signs → positive. (−3) × (−4) = 12, and −12 ÷ (−3) = 4.\n- Different signs → negative. (−3) × 4 = −12, and 12 ÷ (−3) = −4.\n\nWith several factors, count the negatives: an even count gives a positive answer, an odd count gives a negative one. (−1)(−2)(−3) has three negatives, so it's −6."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each calculation to its result.",
+      "pairs": [
+        [
+          "(−6) × (−2)",
+          "12"
+        ],
+        [
+          "(−6) × 2",
+          "−12"
+        ],
+        [
+          "−12 ÷ (−3)",
+          "4"
+        ],
+        [
+          "12 ÷ (−3)",
+          "−4"
+        ]
+      ],
+      "explain": "Same signs give a positive result; different signs give a negative result. The sizes come from ordinary arithmetic."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "**−3² is not (−3)².** An exponent applies only to what it touches. In −3² the 2 touches only the 3, so it means −(3 × 3) = −9. In (−3)² the bracket makes the whole −3 get squared: (−3) × (−3) = 9. Use brackets whenever you square a negative."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is −8 − (−3)?",
+      "options": [
+        "−11",
+        "−5",
+        "5",
+        "11"
+      ],
+      "answer": 1,
+      "feedback": [
+        "That treats it as −8 − 3. Subtracting a negative means adding.",
+        "Right: −8 − (−3) = −8 + 3 = −5.",
+        "Close, but −8 is farther from zero than 3, so the answer stays negative.",
+        "That would be 8 + 3. The −8 keeps its sign."
+      ],
+      "explain": "Rewrite as −8 + 3. Different signs: 8 − 3 = 5, and −8 is farther from zero, so −5."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Absolute value is distance from zero: |−7| = 7.",
+        "Subtracting a number = adding its opposite, so − (−5) becomes + 5.",
+        "Multiply or divide: same signs give positive, different signs give negative.",
+        "−3² = −9 but (−3)² = 9: use brackets when squaring negatives."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "What is (−2) × (−3) × (−5)?", "options": ["30", "−30", "−10", "10"], "answer": 1, "explain": "2 × 3 × 5 = 30, and three negatives (an odd count) make the result negative: −30.", "hint": "Count the negative signs." },
-    { "type": "fill", "prompt": "|−15| = ___", "blanks": [["15", "+15"]], "explain": "−15 is 15 steps from zero, so its absolute value is 15." },
-    { "type": "mcq", "prompt": "Which statement is true?", "options": ["(−4)² = 16 and −4² = −16", "(−4)² = −16 and −4² = 16", "Both equal 16", "Both equal −16"], "answer": 0, "explain": "(−4)² = (−4)(−4) = 16. In −4² only the 4 is squared, then the negative applies: −16." }
+    {
+      "type": "mcq",
+      "prompt": "What is (−2) × (−3) × (−5)?",
+      "options": [
+        "30",
+        "−30",
+        "−10",
+        "10"
+      ],
+      "answer": 1,
+      "explain": "2 × 3 × 5 = 30, and three negatives (an odd count) make the result negative: −30.",
+      "hint": "Count the negative signs."
+    },
+    {
+      "type": "fill",
+      "prompt": "|−15| = ___",
+      "blanks": [
+        [
+          "15",
+          "+15"
+        ]
+      ],
+      "explain": "−15 is 15 steps from zero, so its absolute value is 15."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which statement is true?",
+      "options": [
+        "(−4)² = 16 and −4² = −16",
+        "(−4)² = −16 and −4² = 16",
+        "Both equal 16",
+        "Both equal −16"
+      ],
+      "answer": 0,
+      "explain": "(−4)² = (−4)(−4) = 16. In −4² only the 4 is squared, then the negative applies: −16.",
+      "hint": "Ask what the exponent actually touches in each case."
+    }
   ]
 }

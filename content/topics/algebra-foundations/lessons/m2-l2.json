@@ -2,19 +2,135 @@
   "id": "m2-l2",
   "title": "The distributive property",
   "blocks": [
-    { "type": "text", "md": "Four friends each order a $3 coffee and a $2 muffin. You can total the bill two ways:\n\n- Per person, then multiply: 4 × (3 + 2) = 4 × 5 = $20\n- Coffees, then muffins: 4 × 3 + 4 × 2 = 12 + 8 = $20\n\nSame answer, and that's the **distributive property**:\n\n**a(b + c) = ab + ac**\n\nThe number outside the bracket multiplies **every** term inside. Using it to remove brackets is called **expanding**. With a variable: 3(2x + 5) = 3 × 2x + 3 × 5 = **6x + 15**." },
-    { "type": "callout", "variant": "warning", "md": "The most common slip: 2(x + 3) = 2x + 3. The 2 has to reach the 3 as well, so it's **2x + 6**. Check with a number: if x = 1, then 2(1 + 3) = 8, and 2x + 6 = 8 ✓, but 2x + 3 = 5 ✗." },
-    { "type": "text", "md": "When the outside number is negative, it flips the sign of every term inside:\n\n**−2(x − 4) = −2x + 8**, because −2 × −4 = +8.\n\nA lone minus sign before a bracket acts like −1:\n\n**10 − (x + 3) = 10 − x − 3 = 7 − x**\n\nThe +3 inside became −3 when the bracket came off. Forgetting that is the second most common slip." },
-    { "type": "match", "prompt": "Expand each expression. Watch the signs.", "pairs": [["5(x + 2)", "5x + 10"], ["−5(x + 2)", "−5x − 10"], ["5(x − 2)", "5x − 10"], ["−5(x − 2)", "−5x + 10"]], "explain": "The size is always 5x and 10; only the signs change. A negative outside flips both signs inside." },
-    { "type": "example", "problem": "Simplify 4(x + 3) − 2(x − 1).", "steps": ["Expand the first bracket: 4x + 12.", "Expand the second with −2: −2 × x = −2x and −2 × (−1) = +2.", "Write it all out: 4x + 12 − 2x + 2.", "Combine like terms: 4x − 2x = 2x and 12 + 2 = 14."], "answer": "2x + 14" },
-    { "type": "text", "md": "**Factoring** runs the property backwards: spot a number that divides every term and pull it outside a bracket.\n\n6x + 9: both 6 and 9 are divisible by 3, so **6x + 9 = 3(2x + 3)**.\n\nAlways check by expanding: 3 × 2x + 3 × 3 = 6x + 9 ✓. To factor *fully*, pull out the largest such number. For 8x + 12 that's 4, giving 4(2x + 3)." },
-    { "type": "fill", "prompt": "Factor: 10y − 15 = 5(___ − 3)", "blanks": [["2y"]], "explain": "10y ÷ 5 = 2y and 15 ÷ 5 = 3, so 10y − 15 = 5(2y − 3). Expanding gets you back where you started.", "hint": "What do you multiply 5 by to get 10y?" },
-    { "type": "mcq", "prompt": "Simplify 3(x − 4) + 5.", "options": ["3x − 7", "3x + 1", "3x − 17", "3x − 9"], "answer": 0, "feedback": ["Right: 3x − 12 + 5 = 3x − 7.", "That multiplies only the x by 3. The 3 must also multiply the −4.", "−12 + 5 is −7, not −17: different signs, so subtract.", "Check the bracket: 3 × (−4) = −12, not −14."], "explain": "Expand: 3x − 12. Then −12 + 5 = −7. Result: 3x − 7." },
-    { "type": "recap", "points": ["a(b + c) = ab + ac: the outside number multiplies every term inside.", "A negative outside the bracket flips every sign inside.", "−(x + 3) means −x − 3.", "Factoring pulls a common factor out; check it by expanding."] }
+    {
+      "type": "text",
+      "md": "Four friends each order a $3 coffee and a $2 muffin. You can total the bill two ways:\n\n- Per person, then multiply: 4 × (3 + 2) = 4 × 5 = $20\n- Coffees, then muffins: 4 × 3 + 4 × 2 = 12 + 8 = $20\n\nSame answer, and that's the **distributive property**:\n\n**a(b + c) = ab + ac**\n\nThe number outside the bracket multiplies **every** term inside. Using it to remove brackets is called **expanding**. With a variable: 3(2x + 5) = 3 × 2x + 3 × 5 = **6x + 15**."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "The most common slip: 2(x + 3) = 2x + 3. The 2 has to reach the 3 as well, so it's **2x + 6**. Check with a number: if x = 1, then 2(1 + 3) = 8, and 2x + 6 = 8 ✓, but 2x + 3 = 5 ✗."
+    },
+    {
+      "type": "text",
+      "md": "When the outside number is negative, it flips the sign of every term inside:\n\n**−2(x − 4) = −2x + 8**, because −2 × −4 = +8.\n\nA lone minus sign before a bracket acts like −1:\n\n**10 − (x + 3) = 10 − x − 3 = 7 − x**\n\nThe +3 inside became −3 when the bracket came off. Forgetting that is the second most common slip."
+    },
+    {
+      "type": "match",
+      "prompt": "Expand each expression. Watch the signs.",
+      "pairs": [
+        [
+          "5(x + 2)",
+          "5x + 10"
+        ],
+        [
+          "−5(x + 2)",
+          "−5x − 10"
+        ],
+        [
+          "5(x − 2)",
+          "5x − 10"
+        ],
+        [
+          "−5(x − 2)",
+          "−5x + 10"
+        ]
+      ],
+      "explain": "The size is always 5x and 10; only the signs change. A negative outside flips both signs inside."
+    },
+    {
+      "type": "example",
+      "problem": "Simplify 4(x + 3) − 2(x − 1).",
+      "steps": [
+        "Expand the first bracket: 4x + 12.",
+        "Expand the second with −2: −2 × x = −2x and −2 × (−1) = +2.",
+        "Write it all out: 4x + 12 − 2x + 2.",
+        "Combine like terms: 4x − 2x = 2x and 12 + 2 = 14."
+      ],
+      "answer": "2x + 14"
+    },
+    {
+      "type": "text",
+      "md": "**Factoring** runs the property backwards: spot a number that divides every term and pull it outside a bracket.\n\n6x + 9: both 6 and 9 are divisible by 3, so **6x + 9 = 3(2x + 3)**.\n\nAlways check by expanding: 3 × 2x + 3 × 3 = 6x + 9 ✓. To factor *fully*, pull out the largest such number. For 8x + 12 that's 4, giving 4(2x + 3)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Factor: 10y − 15 = 5(___ − 3)",
+      "blanks": [
+        [
+          "2y"
+        ]
+      ],
+      "explain": "10y ÷ 5 = 2y and 15 ÷ 5 = 3, so 10y − 15 = 5(2y − 3). Expanding gets you back where you started.",
+      "hint": "What do you multiply 5 by to get 10y?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Simplify 3(x − 4) + 5.",
+      "options": [
+        "3x − 7",
+        "3x + 1",
+        "3x − 17",
+        "3x − 9"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right: 3x − 12 + 5 = 3x − 7.",
+        "That multiplies only the x by 3. The 3 must also multiply the −4.",
+        "−12 + 5 is −7, not −17: different signs, so subtract.",
+        "Check the bracket: 3 × (−4) = −12, not −14."
+      ],
+      "explain": "Expand: 3x − 12. Then −12 + 5 = −7. Result: 3x − 7."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "a(b + c) = ab + ac: the outside number multiplies every term inside.",
+        "A negative outside the bracket flips every sign inside.",
+        "−(x + 3) means −x − 3.",
+        "Factoring pulls a common factor out; check it by expanding."
+      ]
+    }
   ],
   "check": [
-    { "type": "mcq", "prompt": "Which is equal to −(2x − 7)?", "options": ["−2x − 7", "−2x + 7", "2x + 7", "−2x − 7x"], "answer": 1, "explain": "The minus sign multiplies both terms by −1: −2x and +7.", "hint": "Treat the lone minus sign as −1." },
-    { "type": "fill", "prompt": "Simplify 2(3a + 1) − a = ___a + ___", "blanks": [["5"], ["2"]], "explain": "Expand: 6a + 2. Then 6a − a = 5a. Result: 5a + 2." },
-    { "type": "mcq", "prompt": "Factor fully: 14x + 21.", "options": ["7(2x + 3)", "7(2x + 21)", "2(7x + 21)", "14(x + 21)"], "answer": 0, "explain": "7 divides both 14 and 21: 14x ÷ 7 = 2x and 21 ÷ 7 = 3. Check: 7(2x + 3) = 14x + 21 ✓." }
+    {
+      "type": "mcq",
+      "prompt": "Which is equal to −(2x − 7)?",
+      "options": [
+        "−2x − 7",
+        "−2x + 7",
+        "2x + 7",
+        "−2x − 7x"
+      ],
+      "answer": 1,
+      "explain": "The minus sign multiplies both terms by −1: −2x and +7.",
+      "hint": "Treat the lone minus sign as −1."
+    },
+    {
+      "type": "fill",
+      "prompt": "Simplify 2(3a + 1) − a = ___a + ___",
+      "blanks": [
+        [
+          "5"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "explain": "Expand: 6a + 2. Then 6a − a = 5a. Result: 5a + 2.",
+      "hint": "Expand the bracket before combining like terms."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Factor fully: 14x + 21.",
+      "options": [
+        "7(2x + 3)",
+        "7(2x + 21)",
+        "2(7x + 21)",
+        "14(x + 21)"
+      ],
+      "answer": 0,
+      "explain": "7 divides both 14 and 21: 14x ÷ 7 = 2x and 21 ÷ 7 = 3. Check: 7(2x + 3) = 14x + 21 ✓."
+    }
   ]
 }
