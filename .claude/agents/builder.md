@@ -1,7 +1,8 @@
 ---
 name: builder
 description: Implements exactly one app backlog task end to end on its own branch, with tests, and opens a PR. Use once per task.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch
+tools: Read, Write, Edit, Glob, Grep, Bash
+disallowedTools: WebFetch, WebSearch
 model: opus
 isolation: worktree
 ---

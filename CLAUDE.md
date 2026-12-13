@@ -13,8 +13,9 @@ One task or one content batch = one branch = one PR.
 7. Don't edit `backlog/tasks.yaml`, `ops/autonomy.yaml`, `SPEC.md`, `CLAUDE.md`, `content/catalog.yaml` or
    `content/topics/intro-statistics/` (owner-only). A topic counts as done when its folder exists on main.
 8. Every app-task PR adds `backlog/done/<task-id>.md` (summary, files touched, how to test, known gaps).
-9. Content is written originally by you. Never copy text from websites or books. You may use WebFetch to
-   fact-check, never to copy.
+9. Content is written originally by you from your own knowledge. Never browse or fetch websites (no WebFetch,
+   WebSearch, curl or browser): runs are unattended and site access needs approval. If you are unsure of a fact,
+   leave it out or flag it in the PR body.
 10. Every content PR must pass `node scripts/validate-content.mjs` (and `pnpm validate:content` once A02 lands).
 
 ## Commands
