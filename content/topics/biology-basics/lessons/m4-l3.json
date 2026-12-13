@@ -115,7 +115,8 @@
         "Only one parent's chromosomes are used"
       ],
       "answer": 1,
-      "explain": "Swapping segments and randomly sorting each pair produce unique combinations."
+      "explain": "Swapping segments and randomly sorting each pair produce unique combinations.",
+      "hint": "Two shuffling processes happen during meiosis I."
     }
   ]
 }

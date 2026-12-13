@@ -1,0 +1,124 @@
+{
+  "id": "m6-l1",
+  "title": "Food chains and energy flow",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Almost every ecosystem runs on sunlight. Organisms get energy in one of three ways:\n\n- **Producers** make their own food, usually by photosynthesis: grass, trees, algae, and the microscopic **phytoplankton** that feed the oceans.\n- **Consumers** eat other organisms. **Primary consumers** eat producers (herbivores: rabbits, caterpillars). **Secondary consumers** eat primary consumers (a fox eating a rabbit). **Tertiary consumers** eat secondary consumers. Omnivores, like bears and humans, feed at several levels.\n- **Decomposers**, mainly fungi and bacteria, break down dead bodies and waste, returning nutrients to the soil.\n\nEach feeding step is a **trophic level**."
+    },
+    {
+      "type": "order",
+      "prompt": "Build the food chain from the energy source upward.",
+      "items": [
+        "Sunlight",
+        "Grass",
+        "Grasshopper",
+        "Frog",
+        "Snake",
+        "Hawk"
+      ],
+      "explain": "Arrows in a food chain point in the direction energy flows: from the thing eaten to the eater."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart BT\n  G[\"Grass - producer\"] --> R[\"Rabbit\"]\n  G --> GH[\"Grasshopper\"]\n  GH --> F[\"Frog\"]\n  GH --> M[\"Mouse\"]\n  G --> M\n  R --> FX[\"Fox\"]\n  M --> FX\n  F --> S[\"Snake\"]\n  M --> S\n  S --> H[\"Hawk\"]\n  M --> H",
+      "caption": "A small food web. Real ecosystems are webs, not single chains: most animals eat, and are eaten by, several species."
+    },
+    {
+      "type": "text",
+      "md": "Here's the catch: only about **10%** of the energy at one trophic level ends up stored in the next. The other ~90% is used for moving, keeping warm and other life processes (released as **heat** during respiration), or is never eaten or digested at all.\n\nThat's the **10% rule**. It's a rough average: real figures vary, but they're usually small.\n\nSo energy **flows one way** through an ecosystem and drains away at each step. That's why food chains rarely have more than four or five levels: there isn't enough energy left to support another one."
+    },
+    {
+      "type": "example",
+      "problem": "A field's grass captures 10,000 kcal of energy. How much reaches a hawk in the chain grass → grasshopper → frog → snake → hawk?",
+      "steps": [
+        "Grasshoppers (level 2): 10% of 10,000 = 1,000 kcal.",
+        "Frogs (level 3): 10% of 1,000 = 100 kcal.",
+        "Snakes (level 4): 10% of 100 = 10 kcal.",
+        "Hawks (level 5): 10% of 10 = 1 kcal."
+      ],
+      "answer": "About 1 kcal: just 0.01% of what the grass captured."
+    },
+    {
+      "type": "slider",
+      "prompt": "Starting with 10,000 kcal in the producers, how much energy is left at trophic level n?",
+      "var": {
+        "name": "n",
+        "min": 1,
+        "max": 6,
+        "step": 1,
+        "initial": 1
+      },
+      "expr": "10000 * 0.1 ^ (n - 1)",
+      "outputLabel": "Energy available",
+      "unit": "kcal"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why can the same area of farmland feed more people on a plant-based diet than on a beef-based one?",
+      "options": [
+        "Plants contain more energy per gram than meat",
+        "Eating plants skips a trophic level, avoiding the ~90% energy loss in the cattle",
+        "Cattle don't use energy",
+        "Plants grow faster than cattle eat"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Meat is often more energy-dense per gram. The issue is how much crop energy is lost getting there.",
+        "Right. Feeding crops to cattle first means most of the crops' energy is spent keeping the cattle alive.",
+        "Cattle use most of the energy they eat for living, which is exactly the problem.",
+        "Growth speed isn't the point; energy loss between levels is."
+      ],
+      "explain": "Every extra trophic level multiplies the energy lost along the way.",
+      "hint": "Count the trophic levels between the sunlight and your plate."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Producers make food from sunlight; consumers eat other organisms; decomposers recycle dead matter.",
+        "Trophic levels: producer → primary → secondary → tertiary consumer.",
+        "Only about 10% of energy passes to the next level; the rest is used or lost as heat.",
+        "Energy flows one way, so food chains are short and top predators are few.",
+        "Real ecosystems are food webs of many interlinked chains."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "In the chain algae → krill → penguin → leopard seal, the penguin is a…",
+      "options": [
+        "Producer",
+        "Primary consumer",
+        "Secondary consumer",
+        "Decomposer"
+      ],
+      "answer": 2,
+      "explain": "Algae are producers, krill eat them (primary), penguins eat krill (secondary), leopard seals eat penguins (tertiary).",
+      "hint": "Count the steps from the producer."
+    },
+    {
+      "type": "fill",
+      "prompt": "If mice in a meadow hold 5,000 kcal of energy, about ___ kcal is passed on to the owls that eat them.",
+      "blanks": [
+        [
+          "500",
+          "500 kcal"
+        ]
+      ],
+      "explain": "10% of 5,000 = 500 kcal."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What happens to most of the energy that is NOT passed to the next trophic level?",
+      "options": [
+        "It is stored permanently in the soil",
+        "It is used for life processes and lost as heat, or never eaten",
+        "It flows back to the producers",
+        "It is destroyed"
+      ],
+      "answer": 1,
+      "explain": "Energy isn't destroyed. It's spent on living and ends up as heat that leaves the ecosystem, or stays in uneaten material for decomposers."
+    }
+  ]
+}

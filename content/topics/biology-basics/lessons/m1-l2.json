@@ -100,7 +100,8 @@
           "system"
         ]
       ],
-      "explain": "Organs that cooperate on one big job form an organ system."
+      "explain": "Organs that cooperate on one big job form an organ system.",
+      "hint": "It's the level just above 'organ'."
     }
   ]
 }

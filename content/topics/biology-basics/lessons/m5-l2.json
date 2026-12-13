@@ -66,6 +66,31 @@
       "explain": "Each kind of evidence is independent, and they all agree on the same family tree."
     },
     {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Transitional fossil",
+          "back": "A fossil showing features of both an older and a newer group, like Tiktaalik (fish with limb-like fins)."
+        },
+        {
+          "front": "Homologous structures",
+          "back": "Same underlying structure, different uses, inherited from a common ancestor (human arm, bat wing)."
+        },
+        {
+          "front": "Analogous structures",
+          "back": "Similar use, different structure and origin (bird wing, butterfly wing)."
+        },
+        {
+          "front": "Convergent evolution",
+          "back": "Unrelated lineages evolving similar traits because they face similar challenges."
+        },
+        {
+          "front": "Vestigial structure",
+          "back": "A leftover with little or no remaining function, such as a whale's hip bones."
+        }
+      ]
+    },
+    {
       "type": "recap",
       "points": [
         "Fossils show change through time, including transitional forms like Tiktaalik and Archaeopteryx.",

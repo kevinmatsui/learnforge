@@ -116,7 +116,8 @@
         "Horses and donkeys belong to different kingdoms"
       ],
       "answer": 1,
-      "explain": "Members of one species produce fertile offspring. Sterile hybrids mark a species boundary."
+      "explain": "Members of one species produce fertile offspring. Sterile hybrids mark a species boundary.",
+      "hint": "Recall the definition of a species."
     }
   ]
 }

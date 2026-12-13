@@ -125,7 +125,8 @@
         "It is faster than diffusion"
       ],
       "answer": 1,
-      "explain": "Diffusion runs downhill for free; active transport pushes uphill and spends ATP."
+      "explain": "Diffusion runs downhill for free; active transport pushes uphill and spends ATP.",
+      "hint": "Think downhill versus uphill."
     },
     {
       "type": "fill",

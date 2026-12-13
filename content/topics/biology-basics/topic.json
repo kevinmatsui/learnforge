@@ -180,7 +180,8 @@
             2,
             3
           ],
-          "explain": "Plants AND animals have mitochondria and ribosomes. The wall, chloroplasts and big central vacuole are plant extras."
+          "explain": "Plants AND animals have mitochondria and ribosomes. The wall, chloroplasts and big central vacuole are plant extras.",
+          "hint": "Plants make their own food and need rigid support."
         },
         {
           "type": "mcq",
@@ -282,7 +283,8 @@
             "Chloroplast"
           ],
           "answer": 0,
-          "explain": "Glycolysis splits glucose in the cytoplasm. The Krebs cycle and electron transport chain follow inside the mitochondrion."
+          "explain": "Glycolysis splits glucose in the cytoplasm. The Krebs cycle and electron transport chain follow inside the mitochondrion.",
+          "hint": "'Glyco-lysis' means sugar-splitting, and it happens before anything enters the mitochondrion."
         },
         {
           "type": "multi",
@@ -364,15 +366,15 @@
         },
         {
           "type": "mcq",
-          "prompt": "A DNA template strand reads TAC. What mRNA codon is transcribed from it?",
+          "prompt": "A DNA template strand reads TTC. What mRNA codon is transcribed from it?",
           "options": [
-            "ATG",
-            "AUG",
-            "UAC",
-            "TAC"
+            "UUC",
+            "AAG",
+            "AAC",
+            "TTG"
           ],
           "answer": 1,
-          "explain": "T pairs with A, A with U (RNA has uracil, not thymine), C with G: TAC → AUG, the start codon."
+          "explain": "T pairs with A, T with A, C with G: TTC → AAG. RNA uses U only where the template has A."
         },
         {
           "type": "mcq",
@@ -384,7 +386,8 @@
             "46 chromosomes, genetically different"
           ],
           "answer": 1,
-          "explain": "Mitosis makes two identical copies of the parent cell. Halving the number and shuffling genes is meiosis."
+          "explain": "Mitosis makes two identical copies of the parent cell. Halving the number and shuffling genes is meiosis.",
+          "hint": "'Mitosis' is for growth and repair: copies, not shuffles."
         },
         {
           "type": "mcq",
@@ -553,7 +556,8 @@
             2,
             3
           ],
-          "explain": "Respiration, decomposition and combustion all release CO₂. Photosynthesis removes it."
+          "explain": "Respiration, decomposition and combustion all release CO₂. Photosynthesis removes it.",
+          "hint": "Which of these is the only one that builds sugar?"
         },
         {
           "type": "mcq",
@@ -612,7 +616,8 @@
         "Organ, tissue, cell, organ system"
       ],
       "answer": 0,
-      "explain": "Cells form tissues, tissues form organs, and organs work together as organ systems."
+      "explain": "Cells form tissues, tissues form organs, and organs work together as organ systems.",
+      "hint": "Tissues are groups of similar cells."
     },
     {
       "id": "p3",
@@ -801,6 +806,22 @@
     },
     {
       "id": "p15",
+      "module": "m5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Lions (Panthera leo) and tigers (Panthera tigris) share which classification level that lions and house cats (Felis catus) do not?",
+      "options": [
+        "Family",
+        "Order",
+        "Genus",
+        "Class"
+      ],
+      "answer": 2,
+      "explain": "The first word of a scientific name is the genus. Lions and tigers share Panthera; all three share the cat family.",
+      "hint": "Look at the first word of each scientific name."
+    },
+    {
+      "id": "p16",
       "module": "m6",
       "difficulty": 1,
       "type": "mcq",
@@ -815,7 +836,7 @@
       "explain": "Fungi break down dead material and return nutrients to the soil."
     },
     {
-      "id": "p16",
+      "id": "p17",
       "module": "m6",
       "difficulty": 2,
       "type": "mcq",
@@ -827,22 +848,23 @@
         "Predators don't need energy"
       ],
       "answer": 1,
-      "explain": "Most energy at each level is used for living or lost as heat, so each level up supports much less life."
+      "explain": "Most energy at each level is used for living or lost as heat, so each level up supports much less life.",
+      "hint": "Think about what happens to energy at each step of a food chain."
     },
     {
-      "id": "p17",
+      "id": "p18",
       "module": "m6",
       "difficulty": 3,
       "type": "mcq",
-      "prompt": "Bacteria in a flask double every 20 minutes. Starting from one cell with unlimited food, about how many are there after 2 hours?",
+      "prompt": "Bacteria in a flask double every 20 minutes. Starting from one cell with unlimited food, about how many are there after 100 minutes?",
       "options": [
-        "12",
-        "64",
-        "120",
-        "4,096"
+        "10",
+        "32",
+        "100",
+        "5"
       ],
       "answer": 1,
-      "explain": "2 hours = 6 doublings: 2⁶ = 64. That's exponential growth.",
+      "explain": "100 minutes = 5 doublings: 2⁵ = 32. That's exponential growth.",
       "hint": "How many 20-minute periods fit into 2 hours?"
     }
   ],
