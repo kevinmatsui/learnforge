@@ -1,0 +1,81 @@
+{
+  "id": "m1-l3",
+  "title": "Attackers and the attack surface",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Knowing *who* might attack helps you guess *how*. Defenders usually group **threat actors** like this:\n\n- **Cybercriminals** — want money. Ransomware, card theft, invoice fraud. By far the most common threat to ordinary organizations.\n- **Nation-state groups** — want intelligence or disruption. Well-funded and patient.\n- **Hacktivists** — want attention for a cause. Defacing sites, leaking documents.\n- **Insiders** — current or former staff. Some malicious, many simply careless.\n- **Opportunists** — low-skill attackers running ready-made tools against anything that responds."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each threat actor to its most typical goal.",
+      "pairs": [
+        ["Cybercriminal gang", "Financial gain"],
+        ["Nation-state group", "Espionage or strategic disruption"],
+        ["Hacktivist", "Publicity for a political or social cause"],
+        ["Disgruntled former employee", "Revenge against the organization"]
+      ],
+      "explain": "Motives shape tactics: criminals go after whatever pays fastest, while state groups may wait months inside a network to gather information."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "\"We're too small to be a target\" is a myth. Most criminal attacks are **automated and untargeted**: tools sweep the internet for any weak password or unpatched device. A bakery with a vulnerable router looks the same to a scanner as a bank."
+    },
+    {
+      "type": "text",
+      "md": "Your **attack surface** is every place an attacker could try to get in:\n\n- **Digital** — internet-facing servers, websites, email, cloud accounts, remote-access tools.\n- **Human** — every person who can be tricked into clicking, paying or sharing a password.\n- **Physical** — offices, laptops, USB ports, the server cupboard.\n\nEvery forgotten test server, unused account and unneeded app adds surface. Shrinking it is one of the cheapest defenses there is: you can't attack what isn't there."
+    },
+    {
+      "type": "multi",
+      "prompt": "A 30-person design agency wants to shrink its attack surface this week. Which actions help?",
+      "options": [
+        "Delete the accounts of four freelancers whose contracts ended last year",
+        "Shut down an old file-sharing server still reachable from the internet",
+        "Uninstall remote-control software nobody has used in months",
+        "Add a security slogan to email signatures",
+        "Close a remote-desktop port that was opened 'temporarily' in 2021"
+      ],
+      "answers": [0, 1, 2, 4],
+      "explain": "Each removed account, server, app or open port is one less entry point. A slogan changes nothing an attacker can touch.",
+      "hint": "Which options actually remove something an attacker could reach?"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "This course explains attacks so you can **defend** against them. Probing or testing systems you don't own, without written permission, is illegal in most countries — even with good intentions. Security professionals always work under an explicit, signed scope."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Main threat actors: cybercriminals, nation-states, hacktivists, insiders, opportunists.",
+        "Motive predicts method; money-driven criminals are the most common threat.",
+        "Most attacks are automated — size doesn't make you invisible.",
+        "Attack surface = digital + human + physical entry points; shrink it by removing what you don't need."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which threat actor is the most common danger for a typical small business?",
+      "options": ["Nation-state groups", "Financially motivated cybercriminals", "Hacktivists", "Rival companies"],
+      "answer": 1,
+      "explain": "Automated, money-driven attacks like ransomware and invoice fraud hit organizations of every size.",
+      "hint": "Which motive applies to almost every organization?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "An employee who accidentally emails a customer list to the wrong address is best described as…",
+      "options": ["A careless insider", "A hacktivist", "A nation-state actor", "Not a security concern"],
+      "answer": 0,
+      "explain": "Insiders include well-meaning people who make mistakes. Accidental exposure is still a confidentiality incident."
+    },
+    {
+      "type": "fill",
+      "prompt": "All the points where an attacker could try to get into a system are together called the attack ___.",
+      "blanks": [["surface"]],
+      "explain": "The attack surface covers digital, human and physical entry points."
+    }
+  ]
+}

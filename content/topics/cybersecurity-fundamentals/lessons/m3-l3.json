@@ -1,0 +1,93 @@
+{
+  "id": "m3-l3",
+  "title": "Authorization and least privilege",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Two words that sound alike:\n\n- **Authentication** — *who are you?* (password, MFA)\n- **Authorization** — *what are you allowed to do?* (read payroll, approve refunds, delete servers)\n\nAuthentication happens once at login. Authorization is checked on **every** action. A hotel analogy: the front desk checks your ID (authentication), then your key card opens room 412 and the gym but not room 413 (authorization)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Dana logs in successfully, then changes the URL from `/invoices/1041` to `/invoices/1042` and sees another customer's invoice. Which control failed?",
+      "options": ["Authentication", "Authorization", "Encryption", "Availability"],
+      "answer": 1,
+      "feedback": [
+        "Dana really is Dana — login worked correctly.",
+        "Right. The app never checked whether Dana is allowed to see invoice 1042.",
+        "The data may well be encrypted in transit; the problem is who's allowed to request it.",
+        "The system is up and responding — too generously."
+      ],
+      "explain": "Missing per-request permission checks, often called broken access control, consistently rank among the most common serious web flaws.",
+      "hint": "Was the problem proving who Dana is, or deciding what Dana may see?"
+    },
+    {
+      "type": "text",
+      "md": "The guiding rule is **least privilege**: every account gets only the access its job requires, and only for as long as it needs it.\n\nWhy it matters: when an account is phished or a laptop is infected, the attacker inherits that account's permissions. A receptionist account that can read only the calendar limits the damage; one with domain-admin rights hands over the whole company.\n\nRelated habit: admins use a **separate admin account** for admin work and a normal account for email and browsing."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n    A[\"Aisha\"] --> R1[\"Role: Accounts payable\"]\n    B[\"Ben\"] --> R1\n    C[\"Chen\"] --> R2[\"Role: Finance manager\"]\n    R1 --> P1[\"Enter invoices\"]\n    R1 --> P2[\"View supplier list\"]\n    R2 --> P2\n    R2 --> P3[\"Approve payments\"]",
+      "caption": "Role-based access control (RBAC): permissions attach to roles, and people are assigned roles. Change the role once and everyone in it updates."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each access-control idea to its description.",
+      "pairs": [
+        ["Least privilege", "Only the access the job needs"],
+        ["Role-based access control", "Permissions grouped into job roles"],
+        ["Separation of duties", "No single person can both create and approve a payment"],
+        ["Privilege creep", "Access piling up as people change jobs and never lose old rights"],
+        ["Access review", "Periodically confirming each person still needs their access"]
+      ],
+      "explain": "Separation of duties stops one compromised (or dishonest) account from completing a fraud alone; reviews catch privilege creep."
+    },
+    {
+      "type": "order",
+      "prompt": "An employee moves from Sales to Marketing. Put the access steps in a sensible order.",
+      "items": [
+        "Manager requests the Marketing role for the employee",
+        "The owner of the Marketing systems approves the request",
+        "IT adds the Marketing role and removes the Sales role in the same change",
+        "The next quarterly access review confirms only Marketing access remains"
+      ],
+      "explain": "Forgetting the removal step is exactly how privilege creep happens. When someone leaves entirely, all access should be disabled on their last day."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Authentication = who you are; authorization = what you may do, checked on every action.",
+        "Least privilege limits what an attacker inherits from a compromised account.",
+        "RBAC assigns permissions to roles, then people to roles.",
+        "Separation of duties and regular access reviews stop fraud and privilege creep."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which setup best follows least privilege for an IT admin?",
+      "options": [
+        "One admin account used for everything, including email",
+        "A normal account for daily work and a separate admin account used only for admin tasks",
+        "Sharing the admin password with the help desk to save time",
+        "Giving every employee admin rights so IT gets fewer tickets"
+      ],
+      "answer": 1,
+      "explain": "If the admin opens a malicious email in their everyday account, the attacker doesn't instantly get admin rights.",
+      "hint": "Which option keeps powerful rights out of the riskiest daily activity?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "A fraud policy says the person who adds a new supplier can't also approve payments to that supplier. This is…",
+      "options": ["Separation of duties", "Multi-factor authentication", "Encryption", "Risk transfer"],
+      "answer": 0,
+      "explain": "Splitting a sensitive process across people means one bad actor can't complete it alone."
+    },
+    {
+      "type": "fill",
+      "prompt": "Checking what a logged-in user is allowed to do is called ___.",
+      "blanks": [["authorization", "authorisation"]],
+      "explain": "Authorization decides permissions; authentication confirms identity."
+    }
+  ]
+}

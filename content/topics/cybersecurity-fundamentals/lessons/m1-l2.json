@@ -1,0 +1,85 @@
+{
+  "id": "m1-l2",
+  "title": "Threats, vulnerabilities and risk",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Three words get mixed up constantly. Keep them straight and every security conversation gets clearer.\n\n- A **threat** is who or what could cause harm: a ransomware gang, a careless employee, a power cut.\n- A **vulnerability** is a weakness the threat could use: an unpatched server, a reused password, a door propped open.\n- **Risk** is the combination: how *likely* it is that a threat exploits a vulnerability, and how bad the *impact* would be.\n\nNo vulnerability, no risk from that threat. No threat interested in you, little risk from that vulnerability."
+    },
+    {
+      "type": "match",
+      "prompt": "A café runs its card payments on an old tablet. Label each piece.",
+      "pairs": [
+        ["Criminals who scan the internet for outdated devices", "Threat"],
+        ["The tablet hasn't had a security update in three years", "Vulnerability"],
+        ["The chance criminals compromise the tablet, times the cost of stolen card data and fines", "Risk"],
+        ["Replacing the tablet with a supported card reader", "Control"]
+      ],
+      "explain": "A **control** is anything that reduces risk — here, removing the vulnerability."
+    },
+    {
+      "type": "text",
+      "md": "You can't fix everything at once, so teams rank risks. The simplest method: score **likelihood** and **impact** from 1 to 5 and multiply.\n\n**Risk score = likelihood × impact**\n\nA laptop left in a taxi might be likely (4) but low-impact if it's encrypted (2): score 8. A breach of the customer database might be less likely (2) but devastating (5): score 10. The second one gets attention first, even though it's rarer."
+    },
+    {
+      "type": "slider",
+      "prompt": "The customer-database breach has impact 5. Drag its likelihood (1–5) and watch the risk score. Scores of 15+ are usually treated as 'fix now'.",
+      "var": { "name": "likelihood", "min": 1, "max": 5, "step": 1, "initial": 2 },
+      "expr": "likelihood * 5",
+      "outputLabel": "Risk score (out of 25)",
+      "unit": ""
+    },
+    {
+      "type": "text",
+      "md": "Once a risk is ranked, you choose one of four **responses**:\n\n- **Reduce (mitigate)** — add a control. Patch the server, turn on MFA.\n- **Transfer** — shift the financial impact to someone else, e.g. cyber insurance or an outsourced payment processor.\n- **Avoid** — stop doing the risky thing. Don't store card numbers at all.\n- **Accept** — consciously live with it, because fixing costs more than the expected loss. Write the decision down."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each decision to its risk response.",
+      "pairs": [
+        ["Turning on disk encryption for every company laptop", "Reduce"],
+        ["Buying a cyber insurance policy", "Transfer"],
+        ["Deciding to stop collecting customers' birth dates you never used", "Avoid"],
+        ["Leaving an old internal wiki as-is because it holds nothing sensitive, and noting why", "Accept"]
+      ],
+      "explain": "Notice that transfer doesn't stop the incident — it only changes who pays. Avoidance removes the risk entirely by removing the activity."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Accepting a risk is legitimate only when it's a **deliberate, documented** decision by someone with authority. Ignoring a risk nobody assessed isn't acceptance — it's an unmanaged risk."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Threat = who/what could harm; vulnerability = the weakness; risk = likelihood × impact.",
+        "A control is anything that reduces risk.",
+        "Rank risks by multiplying likelihood and impact scores.",
+        "Four responses: reduce, transfer, avoid, accept (and document acceptance)."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A staff member uses the same password for work and for a gaming forum. What is that, in risk terms?",
+      "options": ["A threat", "A vulnerability", "A risk response", "A control"],
+      "answer": 1,
+      "explain": "Password reuse is a weakness. The threat would be criminals who try leaked forum passwords on work logins.",
+      "hint": "Is it the attacker, or the weakness the attacker would use?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Risk P: likelihood 3, impact 3. Risk Q: likelihood 5, impact 1. Which should be handled first?",
+      "options": ["P (score 9)", "Q (score 5)", "Q, because it's the most likely", "They're equal"],
+      "answer": 0,
+      "explain": "P = 3 × 3 = 9 and Q = 5 × 1 = 5. Q happens often but barely matters; P is the bigger risk."
+    },
+    {
+      "type": "fill",
+      "prompt": "Deciding to stop offering a risky feature entirely is risk ___.",
+      "blanks": [["avoidance", "avoid", "avoiding"]],
+      "explain": "Avoidance removes the activity that creates the risk."
+    }
+  ]
+}

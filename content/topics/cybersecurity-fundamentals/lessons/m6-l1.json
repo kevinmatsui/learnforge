@@ -1,0 +1,88 @@
+{
+  "id": "m6-l1",
+  "title": "Logging, monitoring and alerts",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Prevention eventually fails, so defenders also need to **detect**. That starts with **logs**: timestamped records of what happened. The most useful security logs record:\n\n- Sign-ins — successes, failures, MFA prompts, and from where.\n- Account and permission changes — new admins, new mailbox forwarding rules.\n- Firewall and VPN connections.\n- Process activity on laptops and servers, collected by **EDR** (endpoint detection and response) tools.\n\nA **SIEM** (security information and event management system) gathers logs from everywhere into one place, so analysts can search them and rules can raise **alerts**."
+    },
+    {
+      "type": "code",
+      "language": "js",
+      "prompt": "Here's a tiny detection rule. It counts failed logins per IP address and prints an `ALERT` line for any IP at or above `THRESHOLD`. Right now the threshold is so high that nothing fires. Change `THRESHOLD` to `3` and run it again.",
+      "starter": "const log = [\n  '09:01 FAIL user=maria ip=203.0.113.5',\n  '09:01 FAIL user=admin ip=198.51.100.7',\n  '09:02 FAIL user=admin ip=198.51.100.7',\n  '09:02 OK   user=maria ip=203.0.113.5',\n  '09:02 FAIL user=root ip=198.51.100.7',\n  '09:03 FAIL user=admin ip=198.51.100.7',\n  '09:04 OK   user=admin ip=198.51.100.7'\n];\n\nconst THRESHOLD = 100; // <- change this to 3\n\nconst failures = {};\nfor (const line of log) {\n  if (!line.includes('FAIL')) continue;\n  const ip = line.split('ip=')[1];\n  failures[ip] = (failures[ip] || 0) + 1;\n}\n\nfor (const [ip, count] of Object.entries(failures)) {\n  if (count >= THRESHOLD) console.log('ALERT ' + ip + ' ' + count);\n}\n",
+      "expectedOutput": "ALERT 198.51.100.7 4"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Look at the last log line again: after four failures, **198.51.100.7 logged in successfully as admin**. A good rule would escalate \"many failures, then a success\" above failures alone — it suggests a password was guessed. Detection is about patterns, not single events."
+    },
+    {
+      "type": "text",
+      "md": "Every alert rule makes two kinds of mistakes:\n\n- **False positive** — it fires, but nothing bad happened (the nightly backup job looks like data theft).\n- **False negative** — something bad happened, and it stayed silent.\n\nTighten a rule to catch more attacks and it usually raises more false alarms. Too many false positives cause **alert fatigue**: analysts start skimming, and the real attack slips by in the noise. Tuning rules is a constant balancing act."
+    },
+    {
+      "type": "match",
+      "prompt": "Classify each outcome.",
+      "pairs": [
+        ["Alert fires on an attacker's login from a new country — it really was an attacker", "True positive"],
+        ["Alert fires because the CFO logged in from a holiday abroad", "False positive"],
+        ["An attacker quietly copied files and no alert fired", "False negative"],
+        ["Normal day, normal logins, no alert", "True negative"]
+      ],
+      "explain": "'Positive' and 'negative' describe whether the alert fired; 'true' and 'false' describe whether it was right."
+    },
+    {
+      "type": "slider",
+      "prompt": "A company's systems produce 1,000,000 harmless events a day. Drag the rule's false-positive rate (in %) to see how many false alarms analysts must review daily.",
+      "var": { "name": "rate", "min": 0.01, "max": 1, "step": 0.01, "initial": 0.1 },
+      "expr": "round(1000000 * rate / 100)",
+      "outputLabel": "False alarms per day",
+      "unit": "alerts"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Log sign-ins, permission changes, network connections and endpoint activity.",
+        "A SIEM centralizes logs and runs alert rules; EDR watches devices.",
+        "Patterns (many failures then a success) beat single events.",
+        "False positives cause alert fatigue; false negatives are missed attacks.",
+        "Even a tiny false-positive rate is huge at scale, so rules need tuning."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why is a 0.1% false-positive rate a problem for a busy network?",
+      "options": [
+        "It isn't — 0.1% is tiny",
+        "At a million events a day it means about 1,000 false alarms, burying real ones",
+        "It means 0.1% of attacks are missed",
+        "It makes the SIEM run slowly"
+      ],
+      "answer": 1,
+      "explain": "1,000,000 × 0.001 = 1,000. Small rates times huge volumes create alert fatigue.",
+      "hint": "Multiply the rate by the daily volume."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which single log event deserves the closest look?",
+      "options": [
+        "A user's successful login from their usual laptop",
+        "A new rule auto-forwarding the CEO's email to an outside address",
+        "A failed login caused by a typo, followed by success",
+        "A scheduled backup completing"
+      ],
+      "answer": 1,
+      "explain": "Attackers who take over a mailbox often add forwarding rules to keep reading mail quietly. It's a high-signal event."
+    },
+    {
+      "type": "fill",
+      "prompt": "An alert that never fires during a real attack is a false ___.",
+      "blanks": [["negative"]],
+      "explain": "False negatives are missed detections."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "m3-l2",
+  "title": "Password strength and safe storage",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A password's strength against guessing is measured in **bits of entropy**. For a password chosen *at random*:\n\n**bits = length × log₂(pool size)**\n\nwhere the pool is how many symbols each position could be. Lowercase letters give log₂(26) ≈ 4.7 bits per character; upper + lower + digits (62 symbols) give ≈ 5.95 bits.\n\nEach extra bit **doubles** the guesses needed. So adding length helps far more than swapping an *a* for an *@*, a trick cracking tools try in the first second."
+    },
+    {
+      "type": "slider",
+      "prompt": "A random password drawn from upper- and lowercase letters and digits (62 symbols). Drag the length and watch the entropy. Around 70+ bits is comfortably beyond online and most offline guessing.",
+      "var": { "name": "length", "min": 4, "max": 20, "step": 1, "initial": 8 },
+      "expr": "round(length * 5.954)",
+      "outputLabel": "Entropy",
+      "unit": "bits"
+    },
+    {
+      "type": "code",
+      "language": "js",
+      "prompt": "Finish `entropyBits` so it returns length × log₂(poolSize). Then compare 8 random printable characters (95 symbols) with 5 random words from a 7,776-word list.",
+      "starter": "function entropyBits(length, poolSize) {\n  // Each symbol picked from poolSize options adds log2(poolSize) bits.\n  return 0; // TODO: return length * Math.log2(poolSize)\n}\n\nconsole.log(Math.round(entropyBits(8, 95)));   // e.g. k#9Lp!2v\nconsole.log(Math.round(entropyBits(5, 7776))); // e.g. cobalt violin tundra pickle orbit",
+      "expectedOutput": "53\n65"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "The formula only holds for **randomly generated** passwords. A human-chosen \"Summer2024!\" scores high on paper but sits near the top of every cracking list. That's why the best everyday setup is a **password manager**: it generates and remembers a long random password for every site, and you memorize one strong passphrase to unlock it."
+    },
+    {
+      "type": "text",
+      "md": "Now the server side. A site should **never store your actual password**. Instead it stores a hash and, at login, hashes what you type and compares.\n\nTwo extra ingredients make this safe:\n\n- A **salt** — a unique random value per user, mixed in before hashing. Two people with the same password get different hashes, and precomputed lookup tables become useless.\n- A **slow** password-hashing function — **Argon2**, **bcrypt**, **scrypt** or **PBKDF2**. They're deliberately expensive, so an attacker who steals the database can try far fewer guesses per second."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which practices match modern password guidance (such as NIST's)?",
+      "options": [
+        "Favor long passwords and passphrases",
+        "Check new passwords against lists of known-breached passwords",
+        "Force everyone to change passwords every 30 days",
+        "Allow pasting so password managers work",
+        "Require exactly one symbol and one capital letter"
+      ],
+      "answers": [0, 1, 3],
+      "explain": "Forced frequent changes and rigid composition rules push people toward predictable patterns like Password1! → Password2!. Change a password when there's evidence it's compromised.",
+      "hint": "Which rules lead to longer, less predictable passwords, and which lead to predictable tweaks?"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "**Credential stuffing**: when one site is breached, criminals automatically try the leaked email-and-password pairs on thousands of other sites. Reusing a password turns one breach into many. Unique passwords per site make each leak a dead end."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Random password entropy = length × log₂(pool size); each bit doubles the work.",
+        "Length beats clever substitutions; human-chosen patterns are weak regardless of the math.",
+        "Use a password manager and a unique password for every site.",
+        "Sites should store salted hashes made with slow functions like Argon2 or bcrypt.",
+        "Reuse enables credential stuffing."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A random 6-digit PIN (digits 0–9) has about how many bits of entropy?",
+      "options": ["6", "About 20", "60", "About 36"],
+      "answer": 1,
+      "explain": "log₂(10) ≈ 3.32 bits per digit; 6 × 3.32 ≈ 19.9 bits — about a million possibilities.",
+      "hint": "Each digit carries about 3.3 bits."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A breach exposes a database of unsalted SHA-256 password hashes. Why is that worse than salted Argon2 hashes?",
+      "options": [
+        "SHA-256 is reversible",
+        "Fast unsalted hashes let attackers test billions of guesses per second and crack identical passwords all at once",
+        "Argon2 hashes are encrypted",
+        "SHA-256 hashes include the password in plain text"
+      ],
+      "answer": 1,
+      "explain": "SHA-256 is built to be fast, which helps attackers here, and without salt one guess checks every user at once."
+    },
+    {
+      "type": "fill",
+      "prompt": "A unique random value added to each password before hashing is called a ___.",
+      "blanks": [["salt"]],
+      "explain": "Salts make identical passwords produce different hashes."
+    }
+  ]
+}
