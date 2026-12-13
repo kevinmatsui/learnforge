@@ -17,8 +17,8 @@
         "initial": 50
       },
       "expr": "2 * (1 + increase / 100)",
-      "outputLabel": "New risk (people per 1,000)",
-      "unit": ""
+      "outputLabel": "New risk",
+      "unit": "per 1,000"
     },
     {
       "type": "example",
@@ -55,7 +55,7 @@
         "What was the baseline absolute risk?",
         "How many cups a day were studied?",
         "Was it observational or a randomized trial?",
-        "What color mug did participants use?",
+        "Was the headline published by a well-known news outlet?",
         "Did coffee drinkers differ in other ways, like alcohol intake?"
       ],
       "answers": [
@@ -64,7 +64,7 @@
         2,
         4
       ],
-      "explain": "Baseline risk, dose, study type and confounders all change what a headline means. Mug color doesn't."
+      "explain": "Baseline risk, dose, study type and confounders all change what a headline means. A famous outlet can still report a weak study, so where the headline appeared doesn't tell you how strong the evidence is."
     },
     {
       "type": "recap",

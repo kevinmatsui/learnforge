@@ -34,7 +34,7 @@
     {
       "type": "callout",
       "variant": "tip",
-      "md": "Watch packages that *look* like one portion but aren't: a large muffin, a 600 mL bottle of soda or a \"share size\" chocolate bar often lists 2 or more servings. Many US labels now include a **dual column** showing both per-serving and per-package numbers for these."
+      "md": "Watch packages that *look* like one portion but hold more. On current US labels, a container you'd usually finish in one go, such as a 20 oz (about 600 mL) bottle of soda, is labeled as a single serving. Bigger packages, such as a 24 oz (710 mL) bottle of soda, a pint of ice cream or a share-size bag of chips, often list 2 or 3 servings and may carry a **dual column** showing both per-serving and per-package numbers. Older labels and labels in other countries may split even a single bottle into servings, so always check."
     },
     {
       "type": "fill",
@@ -59,14 +59,14 @@
         "Cereal A",
         "Cereal B",
         "They're the same",
-        "Can't tell without the price"
+        "Can't tell, because the serving sizes are different"
       ],
       "answer": 1,
       "feedback": [
         "A has 9 ÷ 30 = 30 g sugar per 100 g, which is more.",
         "Right: B has 11 ÷ 45 ≈ 24 g per 100 g, versus A's 30 g per 100 g.",
         "Per 100 g they're 30 g and about 24 g, so they differ.",
-        "Price has nothing to do with the sugar content."
+        "You can: convert both to the same amount, such as grams of sugar per 100 g."
       ],
       "explain": "Per 100 g: A = 9 ÷ 30 × 100 = 30 g; B = 11 ÷ 45 × 100 ≈ 24 g. B looks sweeter per serving only because its serving is bigger.",
       "hint": "Convert both to grams of sugar per 100 g."
@@ -95,7 +95,7 @@
   "check": [
     {
       "type": "mcq",
-      "prompt": "A bottle of iced tea lists 90 kcal per serving and 2 servings per bottle. You drink it all. How many calories?",
+      "prompt": "A large bottle of iced tea lists 90 kcal per serving and 2 servings per bottle. You drink it all. How many calories?",
       "options": [
         "45 kcal",
         "90 kcal",

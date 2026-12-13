@@ -35,22 +35,22 @@
     },
     {
       "type": "mcq",
-      "prompt": "An observational study finds people who drink diet soda have higher rates of weight gain. Which is the most plausible confounding explanation?",
+      "prompt": "An observational study finds people who drink diet soda gain more weight over time. Which is the most plausible confounder?",
       "options": [
         "Diet soda contains hidden calories",
-        "People already worried about their weight may be more likely to choose diet soda",
-        "The study must have been faked",
-        "Weight gain causes people to like soda"
+        "People who are already heavier or prone to gaining weight are more likely to choose diet soda, and that same tendency predicts future weight gain",
+        "The artificial sweeteners must be directly causing the weight gain",
+        "The study followed too many people to be reliable"
       ],
       "answer": 1,
       "feedback": [
-        "Diet sodas have essentially no calories.",
-        "Right: existing weight concerns could drive both the choice and the outcome. This is often called reverse causation, a close cousin of confounding.",
-        "Unexpected results aren't evidence of fraud.",
-        "Preferences don't usually work that way; the issue is who chooses diet soda in the first place."
+        "Diet sodas have essentially no calories, and this wouldn't be a third factor anyway.",
+        "Right: an existing tendency to gain weight is a third factor linked to both the choice of diet soda and the outcome. That's exactly what a confounder is.",
+        "That's the cause-and-effect claim itself. An observational study can't show it on its own, and the question asks for a third factor.",
+        "Large samples make chance findings less likely. Size isn't the problem here; confounding is."
       ],
-      "explain": "The link might exist because of who chooses diet soda, not because diet soda causes weight gain. Only an RCT could separate the two.",
-      "hint": "Who is most likely to choose diet soda in the first place?"
+      "explain": "A confounder is linked to both the exposure and the outcome. Here, people's existing weight or weight-gain tendency may shape both who drinks diet soda and who gains weight. Only an RCT could separate the two.",
+      "hint": "What third factor might affect both who chooses diet soda and who gains weight?"
     },
     {
       "type": "diagram",

@@ -22,7 +22,7 @@
     },
     {
       "type": "text",
-      "md": "How much should you drink? There's no single magic number. US reference values for **total** water from all food and drink are about **2.7 liters a day for women and 3.7 liters for men**, and food typically supplies a meaningful share of that.\n\nNeeds rise with heat, exercise, illness with fever or vomiting, pregnancy and breastfeeding. The famous \"8 glasses a day\" is a rule of thumb, not a scientific requirement. Tea, coffee, milk and soup all count toward fluid."
+      "md": "How much should you drink? There's no single magic number. US reference values for **total** water from all food and drink are about **2.7 liters a day for women and 3.7 liters for men**, and food typically supplies a meaningful share of that.\n\nNeeds rise with heat, exercise, illness with fever or vomiting, pregnancy and breastfeeding. The famous \"8 glasses a day\" is a rule of thumb, not a scientific requirement. Tea, coffee, milk and soup all count toward fluid. Caffeine is a mild **diuretic** (something that makes your kidneys produce more urine), but in the amounts regular coffee and tea drinkers have, the effect is small and doesn't cancel out the fluid in the drink."
     },
     {
       "type": "text",
@@ -30,22 +30,21 @@
     },
     {
       "type": "multi",
-      "prompt": "Which of these count toward your daily water intake?",
+      "prompt": "Which statements about daily water intake are true?",
       "options": [
-        "A mug of coffee",
-        "A bowl of soup",
-        "Watermelon",
-        "A glass of milk",
-        "Plain water"
+        "Coffee and tea count toward fluid intake",
+        "Watery foods such as soup and watermelon count",
+        "A glass of milk counts",
+        "Only plain water counts",
+        "Needs rise in hot weather and during exercise"
       ],
       "answers": [
         0,
         1,
         2,
-        3,
         4
       ],
-      "explain": "All of them. Coffee's mild diuretic effect doesn't cancel out its fluid for regular drinkers, and watery foods count too."
+      "explain": "All drinks and watery foods count, so 'only plain water counts' is a myth. Caffeine's mild diuretic effect doesn't cancel out the fluid in coffee or tea for regular drinkers, and sweating in heat or exercise raises needs."
     },
     {
       "type": "example",
@@ -91,12 +90,12 @@
       "prompt": "Why can't the '8 glasses a day' rule be right for everyone?",
       "options": [
         "Water needs vary with body size, climate, activity and food",
-        "Glasses come in different colors",
+        "Thirst is never a reliable signal, so a fixed rule is needed",
         "Drinks other than water don't count",
         "The body doesn't need water every day"
       ],
       "answer": 0,
-      "explain": "A large person working outdoors in summer needs far more than a small person in a cool office, and food supplies part of the total."
+      "explain": "A large person working outdoors in summer needs far more than a small person in a cool office, and food supplies part of the total. For most healthy adults, thirst is a useful guide."
     },
     {
       "type": "fill",

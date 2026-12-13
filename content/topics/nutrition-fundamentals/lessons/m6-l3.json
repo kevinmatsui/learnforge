@@ -4,7 +4,7 @@
   "blocks": [
     {
       "type": "text",
-      "md": "Nutrition is a magnet for myths because everyone eats, results are slow, and there's money in quick fixes. You now know enough to test common claims against the basics from this course:\n\n- **\"Detox\" teas and cleanses**: your liver and kidneys already remove waste continuously. There's no good evidence these products remove \"toxins\"; many simply act as laxatives or diuretics.\n- **\"Fat makes you fat\"**: fat is energy-dense, but weight change depends on overall energy balance, and unsaturated fats are part of the healthiest patterns.\n- **\"Honey is healthier than sugar\"**: both are added sugars, and your body handles them in much the same way."
+      "md": "Nutrition is a magnet for myths because everyone eats, results are slow, and there's money in quick fixes. You now know enough to test common claims against the basics from this course:\n\n- **\"Detox\" teas and cleanses**: your liver and kidneys already remove waste continuously. There's no good evidence these products remove \"toxins\"; many simply act as laxatives or **diuretics** (substances that make your kidneys produce more urine), so any weight lost is mostly water and comes straight back.\n- **\"Fat makes you fat\"**: fat is energy-dense, but weight change depends on overall energy balance, and unsaturated fats are part of the healthiest patterns.\n- **\"Honey is healthier than sugar\"**: both are added sugars, and your body handles them in much the same way."
     },
     {
       "type": "match",
@@ -59,7 +59,7 @@
     },
     {
       "type": "text",
-      "md": "When you need advice for **your** situation, such as a health condition, pregnancy, a sport, or a big diet change, go to a qualified professional:\n\n- A **registered dietitian** (RD or RDN in the US) has accredited training, supervised practice and a licensing exam. The title is protected in many countries.\n- \"**Nutritionist**\" is not a protected title in many places, so anyone may be able to use it. Ask about qualifications.\n- Your **doctor** for anything medical, including blood tests before supplementing iron or vitamin D."
+      "md": "When you need advice for **your** situation, such as a health condition, pregnancy, a sport, or a big diet change, go to a qualified professional:\n\n- A **registered dietitian** (RD or RDN in the US) has accredited training, supervised practice and a national credentialing exam, and many US states also license dietitians. The title is protected in many countries.\n- \"**Nutritionist**\" is not a protected title in many places, so anyone may be able to use it. Ask about qualifications.\n- Your **doctor** for anything medical, including blood tests before supplementing iron or vitamin D."
     },
     {
       "type": "callout",

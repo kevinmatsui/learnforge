@@ -97,10 +97,10 @@
             "Digesting food",
             "Planned exercise",
             "Basal metabolism (keeping the body running at rest)",
-            "Thinking hard"
+            "Brain activity during mental work"
           ],
           "answer": 2,
-          "explain": "Basal or resting metabolism typically accounts for roughly 60–70% of the calories a person burns each day.",
+          "explain": "Basal or resting metabolism typically accounts for roughly 60–70% of the calories a person burns each day. Digestion is about 10%, and the extra energy used by hard mental work is very small.",
           "hint": "It's the energy you'd burn even lying in bed all day."
         },
         {
@@ -465,7 +465,7 @@
             "Drying adds sugar",
             "Drying removes water, concentrating the same sugar into less weight",
             "Raisins contain more fat",
-            "Grapes lose calories when washed"
+            "Raisins are made from a higher-calorie grape variety"
           ],
           "answer": 1,
           "explain": "Raisins are dried grapes. Removing water leaves the same calories in far fewer grams, so energy density rises.",
@@ -479,14 +479,14 @@
             "Mostly unsaturated fats such as olive oil, nuts and fish",
             "Eliminating all carbohydrates",
             "Limited added sugar and processed meat",
-            "Eating only one food group per meal"
+            "Strict rules about which foods can be eaten together"
           ],
           "answers": [
             0,
             1,
             3
           ],
-          "explain": "Patterns such as Mediterranean-style and DASH-style eating share a plant-rich base, mostly unsaturated fats, and limited added sugar and processed meat."
+          "explain": "Patterns such as Mediterranean-style and DASH-style eating share a plant-rich base, mostly unsaturated fats, and limited added sugar and processed meat. None of them needs carb elimination or food-combining rules."
         }
       ]
     },
@@ -822,6 +822,22 @@
       "hint": "Which vitamins are stored in body fat and the liver?"
     },
     {
+      "id": "p16",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A vegan eats spinach and lentils for iron. Which change would most help their body absorb that iron?",
+      "options": [
+        "Drinking black tea with the meal",
+        "Adding peppers or a squeeze of lemon (vitamin C) to the meal",
+        "Taking a calcium supplement with the meal",
+        "Boiling the lentils for longer"
+      ],
+      "answer": 1,
+      "explain": "Plant foods contain non-heme iron, which is absorbed less well than the heme iron in meat. Vitamin C eaten in the same meal improves its absorption, while tea and calcium taken with the meal can reduce it.",
+      "hint": "Which vitamin helps the body absorb plant iron?"
+    },
+    {
       "id": "p9",
       "module": "m4",
       "difficulty": 1,
@@ -878,10 +894,10 @@
         "A large bowl of pasta with butter",
         "Half salad and roasted vegetables, a quarter grilled fish, a quarter brown rice",
         "A burger, fries and a soft drink",
-        "Half the plate fruit juice, half the plate bread"
+        "A large fruit smoothie with a slice of white toast"
       ],
       "answer": 1,
-      "explain": "Half vegetables, a quarter protein and a quarter whole grains is exactly the plate-method layout."
+      "explain": "Half vegetables, a quarter protein and a quarter whole grains is exactly the plate-method layout. The pasta, burger and smoothie meals are each missing vegetables, protein or both."
     },
     {
       "id": "p13",
@@ -898,6 +914,22 @@
       "answer": 0,
       "explain": "Energy density = calories ÷ grams = 100 ÷ 250 = 0.4 kcal/g, a very low density.",
       "hint": "Divide calories by grams."
+    },
+    {
+      "id": "p17",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "About 150 kcal buys you roughly 500 g of strawberries or roughly 28 g of milk chocolate. Why is the strawberry snack likely to be more filling?",
+      "options": [
+        "Its energy density is far lower (about 0.3 vs 5 kcal/g), so you get much more volume, water and fiber for the same calories",
+        "Strawberries contain no sugar",
+        "Chocolate calories aren't absorbed",
+        "Fruit calories don't count toward daily intake"
+      ],
+      "answer": 0,
+      "explain": "150 ÷ 500 ≈ 0.3 kcal/g for the strawberries; 150 ÷ 28 ≈ 5.4 kcal/g for the chocolate. Lower energy density means a much bigger portion, with more water and fiber, for the same calories. Strawberries do contain natural sugar, and all calories count.",
+      "hint": "Divide calories by grams for each snack."
     },
     {
       "id": "p14",

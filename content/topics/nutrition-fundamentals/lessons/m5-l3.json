@@ -57,7 +57,7 @@
     {
       "type": "callout",
       "variant": "key",
-      "md": "Large observational studies link diets high in ultra-processed food with worse health outcomes, and a small, tightly controlled feeding study found people ate more calories when given ultra-processed meals. But **processed doesn't automatically mean unhealthy**: frozen vegetables, canned beans, plain yogurt and whole-grain bread are processed, convenient and nutritious."
+      "md": "Large observational studies link diets high in ultra-processed food with worse health outcomes, and a small, tightly controlled feeding study found people ate more calories when given ultra-processed meals. But **processed doesn't automatically mean unhealthy**: canned beans, canned fish and simple whole-grain bakery bread are processed, convenient and nutritious."
     },
     {
       "type": "example",
@@ -119,7 +119,7 @@
       "options": [
         "They're right: all processed food is unhealthy",
         "Canned beans are processed but still nutritious; rinsing them cuts some of the added salt",
-        "Beans are only healthy raw",
+        "Only home-cooked dried beans are healthy; canned ones should be avoided",
         "Canned food has no nutrients"
       ],
       "answer": 1,

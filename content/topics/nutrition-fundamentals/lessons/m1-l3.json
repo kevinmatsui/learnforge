@@ -144,14 +144,14 @@
       "options": [
         "Metabolism stops completely",
         "A smaller body burns fewer calories, so the gap between in and out shrinks",
-        "Calories stop counting after a few months",
+        "Muscle gained while dieting cancels out the fat lost",
         "Fat turns into muscle"
       ],
       "answer": 1,
       "feedback": [
         "Metabolism never stops; it just adjusts.",
         "Right: expenditure falls as weight falls, so the same intake creates a smaller deficit.",
-        "Energy balance always applies.",
+        "Muscle gain during weight loss is usually small, and it can't explain a steady slowdown.",
         "Fat and muscle are different tissues; one can't turn into the other."
       ],
       "explain": "As weight falls, energy expenditure falls too, shrinking the deficit."

@@ -132,11 +132,11 @@
       "options": [
         "Insoluble fiber",
         "Soluble fiber",
-        "Refined fiber",
-        "Animal fiber"
+        "Neither: oats are a refined grain with little fiber",
+        "Neither: all fiber works the same way"
       ],
       "answer": 1,
-      "explain": "Oats and barley are rich in soluble fiber, which forms a gel and can help lower LDL cholesterol."
+      "explain": "Oats are a whole grain rich in soluble fiber, which forms a gel and can help lower LDL cholesterol. Soluble and insoluble fiber do different jobs."
     }
   ]
 }

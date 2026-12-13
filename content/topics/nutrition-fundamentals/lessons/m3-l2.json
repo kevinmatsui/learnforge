@@ -4,7 +4,7 @@
   "blocks": [
     {
       "type": "text",
-      "md": "**Minerals** are elements from the earth that end up in food: rock to soil to plants to animals to you. Unlike vitamins, heat can't destroy them.\n\n- **Major minerals** are needed in amounts over about 100 mg a day: calcium, phosphorus, magnesium, sodium, potassium and chloride.\n- **Trace minerals** are needed in tiny amounts: iron, zinc, iodine, selenium, copper and others.\n\n\"Trace\" doesn't mean unimportant. Iodine shortage, for example, impairs the thyroid, which is why many countries iodize salt."
+      "md": "**Minerals** are elements from the earth that end up in food: rock to soil to plants to animals to you. Unlike vitamins, heat can't destroy them.\n\n- **Major minerals** are needed in amounts over about 100 mg a day, such as calcium, phosphorus, magnesium, sodium, potassium and chloride.\n- **Trace minerals** are needed in tiny amounts, such as iron, zinc, iodine, selenium and copper.\n\n\"Trace\" doesn't mean unimportant. Iodine shortage, for example, impairs the thyroid, which is why many countries iodize salt."
     },
     {
       "type": "match",
@@ -28,14 +28,14 @@
         ],
         [
           "Potassium",
-          "Balancing sodium's effect on blood pressure"
+          "Muscle contraction, including the heartbeat"
         ]
       ],
       "explain": "Most minerals have several jobs; these are the headline ones."
     },
     {
       "type": "text",
-      "md": "**Sodium** is essential, but most adults eat far more than needed, and high intake raises blood pressure in many people. US guidelines suggest staying **under 2,300 mg** of sodium a day; the WHO suggests under 2,000 mg.\n\nTable salt is about **40% sodium**, so 1 g of salt carries about 400 mg of sodium, and a level teaspoon of salt (about 6 g) holds roughly 2,300 mg. Most sodium comes not from the salt shaker but from **bread, cured meats, cheese, soups, sauces, pizza and restaurant meals**.\n\n**Potassium** works the other way, and most people eat too little. Fruit, vegetables, beans, potatoes and yogurt are rich sources."
+      "md": "**Sodium** is essential, but most adults eat far more than needed, and high intake raises blood pressure in many people. US guidelines suggest staying **under 2,300 mg** of sodium a day; the WHO suggests under 2,000 mg.\n\nTable salt is about **40% sodium**, so 1 g of salt carries about 400 mg of sodium, and a level teaspoon of salt (about 6 g) holds roughly 2,300 mg. Most sodium comes not from the salt shaker but from **bread, cured meats, cheese, soups, sauces, pizza and restaurant meals**.\n\n**Potassium** helps nerves and muscles (including the heart) work, and diets rich in potassium tend to blunt sodium's effect on blood pressure. Most people eat too little (people with kidney disease are the exception and may need to limit it, so follow their doctor's advice). Fruit, vegetables, beans, potatoes and yogurt are rich sources."
     },
     {
       "type": "slider",
@@ -94,7 +94,7 @@
       "points": [
         "Major minerals are needed in larger amounts; trace minerals in tiny amounts, but both matter.",
         "Most sodium comes from packaged and restaurant food; salt is about 40% sodium.",
-        "Potassium from plants helps balance sodium, and most people need more.",
+        "Potassium-rich plant foods help counter sodium's effect on blood pressure, and most people need more.",
         "Heme iron (meat) absorbs better; pair non-heme iron with vitamin C and keep tea away from meals."
       ]
     }
