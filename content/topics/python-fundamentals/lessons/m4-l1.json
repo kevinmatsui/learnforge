@@ -1,0 +1,121 @@
+{
+  "id": "m4-l1",
+  "title": "while loops",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A `while` loop repeats its indented block **as long as** a condition stays True:\n\n```python\ncount = 3\nwhile count > 0:\n    print(count)\n    count -= 1\nprint(\"Liftoff!\")\n```\n\nOutput: `3`, `2`, `1`, `Liftoff!`.\n\nIt's an `if` that keeps going back to the top. Each pass through the block is one **iteration**. Before every iteration Python re-checks the condition; the moment it's False, the loop ends and the program continues below it."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps of how Python runs a while loop in order.",
+      "items": [
+        "Check the condition",
+        "If it's False, skip past the loop and continue",
+        "If it's True, run the indented block once",
+        "Go back to the top and check the condition again"
+      ],
+      "explain": "The condition is checked before every iteration — including the very first. If it's False from the start, the body never runs at all."
+    },
+    {
+      "type": "example",
+      "problem": "Trace this loop. How many times does the body run, and what's printed at the end?\n\n```python\nn = 1\nsteps = 0\nwhile n < 100:\n    n = n * 2\n    steps += 1\nprint(n, steps)\n```",
+      "steps": [
+        "n doubles each pass: 1 → 2 → 4 → 8 → 16 → 32 → 64 → 128.",
+        "Count the passes: 7 doublings get from 1 to 128, so steps reaches 7.",
+        "Before an 8th pass, Python checks 128 < 100, which is False, so the loop stops.",
+        "The print runs once, after the loop."
+      ],
+      "answer": "It prints `128 7`. A while loop is perfect when you don't know in advance how many iterations you'll need."
+    },
+    {
+      "type": "slider",
+      "prompt": "Starting from `saved = 0` and `weeks = 0`, you save $25 a week toward a goal with `while saved < goal: saved += 25; weeks += 1`. Drag the goal to see how many iterations (weeks) the loop runs.",
+      "var": {
+        "name": "goal",
+        "min": 25,
+        "max": 1000,
+        "step": 25,
+        "initial": 300
+      },
+      "expr": "goal / 25",
+      "outputLabel": "Weeks (loop iterations)",
+      "unit": "weeks"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "If nothing inside the loop ever makes the condition False, you get an **infinite loop** and the program hangs. Forgetting the `count -= 1` line above would print `3` forever. Press **Ctrl+C** in the terminal to stop a runaway program, then check that every loop moves toward its exit."
+    },
+    {
+      "type": "text",
+      "md": "A common real use: keep asking until the input is acceptable.\n\n```python\nanswer = input(\"Continue? (y/n) \")\nwhile answer != \"y\" and answer != \"n\":\n    answer = input(\"Please type y or n: \")\nprint(\"Thanks!\")\n```\n\nYou can't know how many tries the user will need, which is exactly when `while` shines."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What does this print?\n\n```python\nc = 10\nwhile c > 0:\n    c -= 3\nprint(c)\n```",
+      "options": [
+        "0",
+        "1",
+        "-2",
+        "It loops forever"
+      ],
+      "answer": 2,
+      "feedback": [
+        "c jumps by 3, so it never lands on exactly 0.",
+        "When c is 1, 1 > 0 is still True, so the loop runs once more.",
+        "Right — 10 → 7 → 4 → 1 → -2. Now -2 > 0 is False and the loop stops.",
+        "c decreases every pass, so it eventually drops to 0 or below."
+      ],
+      "explain": "The loop stops the first time the condition is checked and found False — here, when c is -2.",
+      "hint": "Write down c after each pass."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "while condition: repeats the block as long as the condition is True.",
+        "The condition is checked before every iteration, including the first.",
+        "Something in the body must move toward making the condition False.",
+        "Ctrl+C stops an infinite loop.",
+        "Use while when you don't know in advance how many repeats you need."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "How many times does the body of `x = 5` / `while x < 5: x += 1` run?",
+      "options": [
+        "0",
+        "1",
+        "5",
+        "Forever"
+      ],
+      "answer": 0,
+      "explain": "5 < 5 is False on the very first check, so the body never runs.",
+      "hint": "When is the condition first checked?"
+    },
+    {
+      "type": "fill",
+      "prompt": "A loop whose condition never becomes False is called an ___ loop.",
+      "blanks": [
+        [
+          "infinite",
+          "endless"
+        ]
+      ],
+      "explain": "Stop one with Ctrl+C, then fix the update step inside the loop."
+    },
+    {
+      "type": "fill",
+      "prompt": "Complete the loop so it prints 2, 4 and 6:\n\n```python\nn = 2\nwhile n ___ 6:\n    print(n)\n    n += 2\n```",
+      "blanks": [
+        [
+          "<="
+        ]
+      ],
+      "explain": "With <=, the loop still runs when n is 6. With <, it would stop after printing 4.",
+      "hint": "6 itself must be printed."
+    }
+  ]
+}

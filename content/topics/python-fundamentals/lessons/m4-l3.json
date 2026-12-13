@@ -1,0 +1,118 @@
+{
+  "id": "m4-l3",
+  "title": "Loop patterns: accumulate, count, break, continue",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Most useful loops follow a few patterns. The first is the **accumulator**: a variable that starts empty and grows a bit each iteration.\n\n```python\ntotal = 0                 # 1. start at a neutral value\nfor n in range(1, 6):     # 2. loop\n    total += n            # 3. fold each item in\nprint(total)              # 4. use the result after the loop\n```\n\nThis prints `15` (1 + 2 + 3 + 4 + 5). Start a sum at `0`, a product at `1`, and a string you're building at `\"\"`."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the parts of the accumulator pattern in order.",
+      "items": [
+        "Create the accumulator before the loop, e.g. total = 0",
+        "Start the loop",
+        "Inside the loop, update the accumulator with the current item",
+        "After the loop, use the final value"
+      ],
+      "explain": "A classic bug is putting total = 0 inside the loop, which resets it every iteration."
+    },
+    {
+      "type": "slider",
+      "prompt": "The loop `for i in range(1, n + 1): total += i` adds up 1 through n. Drag n to see the total. (Mathematicians have a shortcut: n × (n + 1) / 2.)",
+      "var": {
+        "name": "n",
+        "min": 1,
+        "max": 100,
+        "step": 1,
+        "initial": 5
+      },
+      "expr": "n * (n + 1) / 2",
+      "outputLabel": "total",
+      "unit": ""
+    },
+    {
+      "type": "example",
+      "problem": "Count the vowels in the word \"programming\".",
+      "steps": [
+        "Counter pattern: start `count = 0` before the loop.",
+        "Loop over each character: `for ch in \"programming\":`",
+        "Only count some items: `if ch in \"aeiou\":` then `count += 1`.",
+        "The characters that match are o, a and i.",
+        "After the loop, `print(count)`."
+      ],
+      "answer": "`count` ends at 3. A counter is an accumulator that adds 1 whenever a condition holds."
+    },
+    {
+      "type": "text",
+      "md": "Two keywords change a loop's flow:\n\n- `break` — leave the loop **immediately**. Great for searches: stop once you've found what you need.\n- `continue` — skip the rest of **this** iteration and jump to the next one.\n\n```python\nfor n in range(1, 8):\n    if n % 3 == 0:\n        continue        # skip multiples of 3\n    print(n)            # 1 2 4 5 7\n```"
+    },
+    {
+      "type": "mcq",
+      "prompt": "What does this print?\n\n```python\nfor ch in \"abc!de\":\n    if ch == \"!\":\n        break\n    print(ch)\n```",
+      "options": [
+        "a, b, c",
+        "a, b, c, !",
+        "a, b, c, d, e",
+        "a, b, c, !, d, e"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right — break fires on \"!\" before it's printed, and d and e are never reached.",
+        "break runs before the print line for \"!\".",
+        "That's what continue would do: skip \"!\" but keep going.",
+        "break ends the loop at \"!\"."
+      ],
+      "explain": "break exits the loop on the spot; nothing after it in the loop runs again.",
+      "hint": "break or continue — which one ends the loop?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Accumulator: set a starting value before the loop, update it inside, use it after.",
+        "A counter adds 1 each time a condition holds.",
+        "break leaves the loop immediately.",
+        "continue skips to the next iteration.",
+        "Never reset the accumulator inside the loop."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "To multiply numbers together in a loop, start the accumulator at ___.",
+      "blanks": [
+        [
+          "1",
+          "one"
+        ]
+      ],
+      "explain": "Starting at 0 would make every product 0. 1 is the neutral value for multiplication.",
+      "hint": "What number doesn't change a product?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is `total` after this runs?\n\n```python\ntotal = 0\nfor n in range(5):\n    if n == 2:\n        continue\n    total += n\n```",
+      "options": [
+        "10",
+        "8",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "range(5) is 0–4. Skipping 2 leaves 0 + 1 + 3 + 4 = 8."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Where's the bug?\n\n```python\nfor n in range(1, 4):\n    total = 0\n    total += n\nprint(total)\n```",
+      "options": [
+        "total = 0 is inside the loop, so it resets every time and prints 3",
+        "range(1, 4) should be range(4)",
+        "+= doesn't work on numbers",
+        "There's no bug; it prints 6"
+      ],
+      "answer": 0,
+      "explain": "Move total = 0 above the loop so it's created once."
+    }
+  ]
+}

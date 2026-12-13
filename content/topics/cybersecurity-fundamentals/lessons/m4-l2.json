@@ -1,0 +1,108 @@
+{
+  "id": "m4-l2",
+  "title": "Malware and ransomware",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Malware** is any software built to cause harm. The classic types differ mainly in **how they spread** and **what they do**:\n\n- **Virus** — attaches to a file or program and spreads when that host is run.\n- **Worm** — spreads by itself across networks, usually through an unpatched flaw. No clicks needed.\n- **Trojan** — pretends to be something useful (a cracked game, a fake invoice viewer) so you install it.\n- **Spyware / infostealer** — quietly collects passwords, browser cookies and keystrokes.\n- **Rootkit** — hides itself deep in the system so other malware stays invisible.\n- **Ransomware** — encrypts or steals data and demands payment."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each description to the malware type.",
+      "pairs": [
+        ["Spread to hundreds of thousands of unpatched computers within days, with no one clicking anything", "Worm"],
+        ["A free 'PDF converter' download that secretly opens a back door", "Trojan"],
+        ["Copies saved browser passwords and session cookies to a criminal's server", "Infostealer"],
+        ["Encrypts every file on a shared drive and leaves a payment note", "Ransomware"]
+      ],
+      "explain": "Worms exploit software flaws; trojans exploit trust. That's why patching and caution about downloads defend against different things."
+    },
+    {
+      "type": "text",
+      "md": "Modern ransomware is rarely a single click-and-encrypt event. It's usually a **multi-day operation** by a criminal team, and the encryption is the *last* step. That's good news for defenders: there are several chances to catch it first.\n\nMany gangs now practice **double extortion**: they copy your data before encrypting it, then threaten to publish it if you restore from backups instead of paying."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the typical stages of a ransomware attack in order.",
+      "items": [
+        "Initial access: a phished password, an exposed remote-access service or an unpatched server",
+        "Foothold: malware or remote tools are installed on the first machine",
+        "Spread: the attackers gain admin rights and move to other machines",
+        "Sabotage: backups are deleted and data is copied out",
+        "Impact: files are encrypted and a ransom note appears"
+      ],
+      "explain": "Every stage before the last is a detection opportunity. Admin rights and reachable backups are what turn one infected laptop into a company-wide outage."
+    },
+    {
+      "type": "mcq",
+      "prompt": "An attacker's malware lands on one employee's laptop. Which control from earlier modules most limits how far it can spread?",
+      "options": [
+        "A strong, unique password on the employee's account",
+        "Least privilege: the employee's account has no admin rights on other machines",
+        "Using HTTPS on the company website",
+        "Full-disk encryption on the employee's laptop"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Good practice, but the malware is already running as that user — the password has done its job and can't limit what happens next.",
+        "Right. Malware runs with the victim's permissions; without admin rights, the 'spread' stage gets much harder.",
+        "HTTPS protects web traffic in transit, not laptops on the internal network.",
+        "Disk encryption protects a lost or stolen laptop. While the laptop is on and unlocked, the malware sees the files decrypted like any other program."
+      ],
+      "explain": "Least privilege and MFA on admin accounts directly attack the 'spread' stage.",
+      "hint": "Malware can only do what the infected account is allowed to do."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        { "front": "Virus vs worm", "back": "A virus needs its host file to be run; a worm spreads by itself over the network." },
+        { "front": "Trojan", "back": "Malware disguised as something useful, installed by a fooled user." },
+        { "front": "Infostealer", "back": "Malware that harvests saved passwords, cookies and other credentials." },
+        { "front": "Double extortion", "back": "Stealing data before encrypting it, then threatening to leak it as well." },
+        { "front": "Best defenses against malware", "back": "Patching, least privilege, endpoint protection (EDR), email filtering, and offline backups." }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Paying a ransom doesn't guarantee working decryption, doesn't un-steal copied data, may break sanctions laws, and marks you as a payer. Victims should bring in incident responders and their legal counsel and report to law enforcement. The real answer is preparation: tested backups and an incident plan — both later in this course."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Viruses need a host, worms self-spread, trojans trick you into installing them.",
+        "Infostealers harvest passwords and session cookies.",
+        "Ransomware attacks unfold over stages; encryption comes last.",
+        "Least privilege, patching, EDR and offline backups break the chain."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why do ransomware groups try to delete backups before encrypting files?",
+      "options": [
+        "Backups slow the encryption down",
+        "Without backups, the victim can't restore and is more likely to pay",
+        "Backup software would notice the encryption and raise an alert",
+        "Deleting backups hides how the attacker got in"
+      ],
+      "answer": 1,
+      "explain": "Working backups are the victim's best alternative to paying, so attackers target them first.",
+      "hint": "What is the victim's main alternative to paying?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which malware type is defended against mainly by prompt patching, since it needs no user action?",
+      "options": ["Trojan", "Worm", "Phishing email", "Spyware bundled in a fake app"],
+      "answer": 1,
+      "explain": "Worms exploit unpatched vulnerabilities to spread automatically."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ransomware that both encrypts files and threatens to leak stolen copies is using double ___.",
+      "blanks": [["extortion"]],
+      "explain": "Double extortion adds a confidentiality threat to the availability attack."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "m4-l2",
+  "title": "for loops and range()",
+  "blocks": [
+    { "type": "text", "md": "A `for` loop runs its block **once for each item** in a sequence. Strings are sequences of characters:\n\n```python\nfor letter in \"hey\":\n    print(letter.upper())\n```\n\nOutput: `H`, `E`, `Y`.\n\nOn each iteration, the **loop variable** (`letter` here) refers to the next item. You pick its name. There's no counter to update and no condition to get wrong, so `for` loops are much harder to make run forever by accident." },
+    { "type": "text", "md": "To repeat something a set number of times, loop over `range()`, which produces a sequence of whole numbers:\n\n- `range(5)` → 0, 1, 2, 3, 4 (starts at 0, stops **before** 5)\n- `range(2, 6)` → 2, 3, 4, 5\n- `range(0, 10, 3)` → 0, 3, 6, 9 (third number is the step)\n- `range(5, 0, -1)` → 5, 4, 3, 2, 1 (negative step counts down)\n\nThe stop value is never included — just like slicing. `range(n)` gives exactly n numbers." },
+    { "type": "match", "prompt": "Match each range to the numbers it produces.", "pairs": [["range(3)", "0, 1, 2"], ["range(1, 4)", "1, 2, 3"], ["range(2, 11, 2)", "2, 4, 6, 8, 10"], ["range(10, 0, -3)", "10, 7, 4, 1"]], "explain": "Start at the first number, move by the step, and stop before reaching the stop value. 11 isn't included, but 10 is below it so it appears." },
+    { "type": "example", "problem": "Print the 7 times table from 7 × 1 to 7 × 10.", "steps": ["You need the numbers 1 through 10, so the stop must be 11: `range(1, 11)`.", "Loop: `for i in range(1, 11):`", "Inside, use an f-string: `print(f\"7 x {i} = {7 * i}\")`.", "First iteration prints `7 x 1 = 7`; the last prints `7 x 10 = 70`."], "answer": "```python\nfor i in range(1, 11):\n    print(f\"7 x {i} = {7 * i}\")\n```" },
+    { "type": "fill", "prompt": "To loop over the numbers 1, 2, 3, 4, 5, write `for n in range(1, ___):`.", "blanks": [["6", "six"]], "explain": "The stop value is excluded, so you need one past the last number you want.", "hint": "The stop value is never included." },
+    { "type": "callout", "variant": "tip", "md": "**for or while?** Use `for` when you're going through a known collection or a known number of repeats (each letter, each of 10 rounds). Use `while` when you're waiting for something to happen (valid input, a balance reaching a goal)." },
+    { "type": "mcq", "prompt": "What does this print?\n\n```python\nfor c in \"abc\":\n    print(c * 2)\n```", "options": ["aa, bb, cc on three lines", "abcabc", "a, b, c on three lines", "An error: you can't multiply a letter"], "answer": 0, "feedback": ["Right — each character is repeated twice and printed on its own line.", "That would be print(\"abc\" * 2), with no loop.", "c * 2 repeats each letter.", "Strings can be multiplied by an int to repeat them."], "explain": "The loop variable c is 'a', then 'b', then 'c', and each is doubled before printing." },
+    { "type": "recap", "points": ["for item in sequence: runs once per item.", "Strings are sequences, so for can walk through each character.", "range(stop), range(start, stop), range(start, stop, step) — stop is excluded.", "A negative step counts down: range(5, 0, -1).", "Use for for known sequences, while for waiting on a condition."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "How many numbers does `range(4, 10)` produce?", "options": ["4", "6", "7", "10"], "answer": 1, "explain": "4, 5, 6, 7, 8, 9 — that's 10 − 4 = 6 numbers.", "hint": "stop − start." },
+    { "type": "mcq", "prompt": "Which call produces 10, 8, 6, 4, 2?", "options": ["range(10, 0, -2)", "range(10, 2, -2)", "range(2, 10, 2)", "range(10, 2)"], "answer": 0, "explain": "Start at 10, step -2, and stop before 0. range(10, 2, -2) would stop before 2, giving 10, 8, 6, 4." },
+    { "type": "fill", "prompt": "`for ch in \"loop\":` runs its body ___ times.", "blanks": [["4", "four"]], "explain": "Once per character: l, o, o, p." }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "m2-l1",
+  "title": "String basics",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Strings are everywhere: names, messages, file paths, emails. Two operators work on them:\n\n- `+` **concatenates** (joins) strings: `\"sun\" + \"flower\"` → `\"sunflower\"`\n- `*` **repeats** a string: `\"ab\" * 3` → `\"ababab\"`\n\nJoining doesn't add spaces for you. `\"Hello\" + \"Sam\"` gives `\"HelloSam\"`; you need `\"Hello \" + \"Sam\"` or `\"Hello\" + \" \" + \"Sam\"`."
+    },
+    {
+      "type": "mcq",
+      "prompt": "`first = \"Grace\"` and `last = \"Hopper\"`. Which expression gives `\"Grace Hopper\"`?",
+      "options": [
+        "first + last",
+        "first + \" \" + last",
+        "first, last",
+        "first * last"
+      ],
+      "answer": 1,
+      "feedback": [
+        "That gives \"GraceHopper\" — + never inserts a space.",
+        "Right — the middle string supplies the space.",
+        "Inside print() a comma adds a space, but as an expression this makes a pair of values, not one string.",
+        "You can't multiply a string by another string — only by an int."
+      ],
+      "explain": "Concatenation glues strings exactly as they are, so add the space yourself.",
+      "hint": "Where does the space come from?"
+    },
+    {
+      "type": "text",
+      "md": "`len()` tells you how many characters a string has. Spaces and punctuation count:\n\n```python\nlen(\"hi\")           # 2\nlen(\"hello world\")  # 11\nlen(\"\")             # 0 — the empty string\n```\n\nThis is handy for checks like \"is this password at least 8 characters?\" or \"does this tweet fit?\"."
+    },
+    {
+      "type": "slider",
+      "prompt": "A program prints a laugh: `\"Ho\" * n + \"!\"`. Drag n and watch the length of the resulting string.",
+      "var": {
+        "name": "n",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "initial": 3
+      },
+      "expr": "2 * n + 1",
+      "outputLabel": "len(\"Ho\" * n + \"!\")",
+      "unit": "characters"
+    },
+    {
+      "type": "text",
+      "md": "Some characters are hard to type inside a string, so Python uses **escape sequences** — a backslash plus a letter:\n\n- `\\n` — new line\n- `\\t` — tab\n- `\\\"` — a double quote inside a double-quoted string\n- `\\\\` — a literal backslash\n\n```python\nprint(\"Line one\\nLine two\")\n```\n\nprints two lines. Another option for quotes: wrap the string in the *other* kind, as in `'She said \"hi\"'`. For multi-line text, triple quotes (`\"\"\"...\"\"\"`) keep the line breaks you type."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each escape sequence to what it produces.",
+      "pairs": [
+        [
+          "\\n",
+          "A line break"
+        ],
+        [
+          "\\t",
+          "A tab"
+        ],
+        [
+          "\\\"",
+          "A double quote character"
+        ],
+        [
+          "\\\\",
+          "One backslash"
+        ]
+      ],
+      "explain": "The backslash tells Python 'the next character is special'. To get a real backslash, escape it with another one."
+    },
+    {
+      "type": "fill",
+      "prompt": "`len(\"New York\")` is ___.",
+      "blanks": [
+        [
+          "8",
+          "eight"
+        ]
+      ],
+      "explain": "N-e-w is 3, the space is 1, Y-o-r-k is 4: 3 + 1 + 4 = 8.",
+      "hint": "Don't forget the space."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "+ joins strings exactly as they are — add spaces yourself.",
+        "* repeats a string a whole number of times.",
+        "len() counts characters, including spaces.",
+        "Escape sequences like \\n and \\t put special characters in a string."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What does `print(\"-\" * 5 + \"5\")` show?",
+      "options": [
+        "-----5",
+        "-5-5-5-5-5",
+        "0",
+        "A TypeError"
+      ],
+      "answer": 0,
+      "explain": "\"-\" * 5 is \"-----\", then + \"5\" joins one more character. Both sides are strings, so no error.",
+      "hint": "* happens before +."
+    },
+    {
+      "type": "mcq",
+      "prompt": "How many lines does `print(\"a\\nb\\nc\")` display?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "Each \\n starts a new line: a, b and c each get their own line.",
+      "hint": "Count the \\n characters, then add one."
+    },
+    {
+      "type": "fill",
+      "prompt": "`\"na\" * 2 + \" batman\"` produces the string ___.",
+      "blanks": [
+        [
+          "nana batman",
+          "\"nana batman\"",
+          "'nana batman'"
+        ]
+      ],
+      "explain": "\"na\" * 2 is \"nana\", then + joins \" batman\" (which starts with a space)."
+    }
+  ]
+}

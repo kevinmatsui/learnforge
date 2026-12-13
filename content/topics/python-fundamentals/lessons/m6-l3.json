@@ -1,0 +1,107 @@
+{
+  "id": "m6-l3",
+  "title": "Scope: where variables live",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Variables created inside a function — including its parameters — are **local**. They exist only while that call runs, and code outside can't see them:\n\n```python\ndef make_total():\n    total = 42\n\nmake_total()\nprint(total)   # NameError: name 'total' is not defined\n```\n\nThis is a feature: you can use names like `total` or `i` inside a function without worrying about clashing with names elsewhere. Each call starts with fresh local variables."
+    },
+    {
+      "type": "text",
+      "md": "Variables created at the top level of a file are **global**. A function can *read* a global:\n\n```python\nrate = 0.2\ndef add_tax(price):\n    return price * (1 + rate)   # reads the global rate\n```\n\nBut **assigning** to a name inside a function creates a new local variable — even if a global has the same name:\n\n```python\nx = 10\ndef change():\n    x = 99      # a new local x; the global is untouched\nchange()\nprint(x)        # 10\n```"
+    },
+    {
+      "type": "diagram",
+      "mermaid": "graph TB\n  subgraph G[\"Global scope\"]\n    gx[\"x = 10\"]\n    grate[\"rate = 0.2\"]\n    subgraph L[\"Local scope of change() — exists only during the call\"]\n      lx[\"x = 99\"]\n    end\n  end",
+      "caption": "The function's local scope sits inside the global scope. Reading a name looks locally first, then globally; assigning inside a function creates a local name."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What happens here?\n\n```python\ncount = 0\ndef increment():\n    count += 1\n\nincrement()\n```",
+      "options": [
+        "count becomes 1",
+        "UnboundLocalError: count is local but has no value yet",
+        "Nothing happens",
+        "count becomes 0"
+      ],
+      "answer": 1,
+      "feedback": [
+        "count += 1 is an assignment, which makes count local to the function.",
+        "Right — the assignment makes count local, and Python can't read a local that hasn't been set yet.",
+        "Python raises an error when it tries to read count.",
+        "An error is raised before anything changes."
+      ],
+      "explain": "Because the function assigns to count, Python treats count as local throughout the function, and count += 1 tries to read it before it exists.",
+      "hint": "count += 1 is an assignment."
+    },
+    {
+      "type": "text",
+      "md": "You *can* write `global count` at the top of the function to let it change the global, but it makes programs hard to follow: any function might secretly change any variable.\n\nThe cleaner habit: **pass values in as arguments and send results out with return.**\n\n```python\ndef increment(count):\n    return count + 1\n\ncount = 0\ncount = increment(count)   # 1\n```\n\nNow everything the function depends on is visible in its call."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements about scope are true?",
+      "options": [
+        "Parameters are local variables",
+        "A function can read a global variable",
+        "Assigning to a name inside a function changes the global with that name",
+        "Local variables disappear when the call ends",
+        "Passing values in and returning results is preferred over global"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explain": "Assigning inside a function creates a local name unless you declare global — it doesn't change the global."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Variables made inside a function (and its parameters) are local to each call.",
+        "Functions can read globals, but assigning creates a new local.",
+        "count += 1 on a global inside a function raises UnboundLocalError.",
+        "global exists, but prefer arguments in, return value out."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What does this print?\n\n```python\nname = \"Ana\"\ndef rename():\n    name = \"Ben\"\n    print(name)\n\nrename()\nprint(name)\n```",
+      "options": [
+        "Ben then Ana",
+        "Ben then Ben",
+        "Ana then Ana",
+        "An error"
+      ],
+      "answer": 0,
+      "explain": "Inside rename, name is a new local ('Ben'). The global name is still 'Ana'.",
+      "hint": "The assignment inside the function creates a local variable."
+    },
+    {
+      "type": "mcq",
+      "prompt": "`def f(): secret = 7` then `f()` then `print(secret)`. Result?",
+      "options": [
+        "7",
+        "None",
+        "A NameError",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "secret was local to f and vanished when the call ended, so there's no global named secret.",
+      "hint": "Where was secret created?"
+    },
+    {
+      "type": "fill",
+      "prompt": "The keyword that lets a function reassign a global variable is ___.",
+      "blanks": [
+        [
+          "global"
+        ]
+      ],
+      "explain": "It works, but returning a new value is usually clearer."
+    }
+  ]
+}
