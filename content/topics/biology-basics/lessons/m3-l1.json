@@ -51,14 +51,14 @@
       "options": [
         "It works even faster",
         "It stops working well because its shape changes",
-        "It turns into amylase",
+        "It keeps working at the same rate, since enzymes aren't used up",
         "It is unaffected; only temperature matters"
       ],
       "answer": 1,
       "feedback": [
         "Higher pH isn't better for every enzyme. Pepsin's optimum is acidic.",
         "Right. Far from its optimum pH, pepsin's shape distorts and its active site no longer fits.",
-        "Enzymes don't change identity. Each is a specific protein.",
+        "Enzymes aren't used up, but that doesn't protect them from pH. Their shape, and so their activity, still depends on it.",
         "pH matters as much as temperature for an enzyme's shape."
       ],
       "explain": "Every enzyme has its own optimum pH, matched to where it works in the body."

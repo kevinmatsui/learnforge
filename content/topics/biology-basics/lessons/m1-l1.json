@@ -9,7 +9,7 @@
     {
       "type": "callout",
       "variant": "key",
-      "md": "One trait is never enough. Fire grows and uses energy, but it has no cells and no DNA. Life is the **whole checklist** together."
+      "md": "One trait is never enough. Fire grows and uses energy, but it has no cells and no DNA. A salt **crystal** grows too, by adding more particles to its surface, yet it has no cells, no metabolism and no DNA. Life is the **whole checklist** together."
     },
     {
       "type": "match",
@@ -68,7 +68,7 @@
         "It is made of cells",
         "It carries out a very slow metabolism",
         "It will grow into a plant when given water",
-        "It is hard"
+        "It has a tough outer seed coat"
       ],
       "answers": [
         0,
@@ -76,7 +76,7 @@
         2,
         3
       ],
-      "explain": "A dormant seed is alive but 'paused': its cells keep a very low metabolism until water triggers growth. Hardness tells you nothing."
+      "explain": "A dormant seed is alive but 'paused': its cells keep a very low metabolism until water triggers growth. A tough coat protects the seed, but non-living things like shells and stones can be tough too, so it isn't evidence of life."
     },
     {
       "type": "recap",

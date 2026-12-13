@@ -721,7 +721,7 @@
         "Stop making ATP completely",
         "Switch to lactic acid fermentation, making a little ATP fast",
         "Make alcohol like yeast does",
-        "Start photosynthesis"
+        "Speed up the electron transport chain to make extra ATP"
       ],
       "answer": 1,
       "explain": "Without enough oxygen, muscle cells keep glycolysis going via lactic acid fermentation: only 2 ATP per glucose, but quickly.",
@@ -750,12 +750,12 @@
       "prompt": "Which statement about meiosis is true?",
       "options": [
         "It makes two identical body cells",
-        "It makes four cells with half the chromosome number, used as sex cells",
+        "It makes cells with half the chromosome number, which become sex cells",
         "It happens in every cell when you grow",
         "It doubles the chromosome number"
       ],
       "answer": 1,
-      "explain": "Meiosis has two divisions, giving four genetically different haploid cells: eggs or sperm."
+      "explain": "Meiosis has two divisions, giving genetically different haploid cells: four sperm in males, or one egg (plus tiny cells that break down) in females."
     },
     {
       "id": "p12",
@@ -842,10 +842,10 @@
       "type": "mcq",
       "prompt": "Why are there usually far fewer top predators than herbivores in an ecosystem?",
       "options": [
-        "Predators reproduce more slowly by choice",
+        "Top predators need less food than herbivores",
         "Only about 10% of energy passes up each trophic level, so less energy reaches the top",
-        "Herbivores eat the predators",
-        "Predators don't need energy"
+        "Most of the energy in plants ends up in the top predators",
+        "Herbivores are better at hiding than predators are at hunting"
       ],
       "answer": 1,
       "explain": "Most energy at each level is used for living or lost as heat, so each level up supports much less life.",
@@ -865,7 +865,7 @@
       ],
       "answer": 1,
       "explain": "100 minutes = 5 doublings: 2⁵ = 32. That's exponential growth.",
-      "hint": "How many 20-minute periods fit into 2 hours?"
+      "hint": "How many 20-minute periods fit into 100 minutes?"
     }
   ],
   "glossary": [
@@ -963,7 +963,7 @@
     },
     {
       "term": "Meiosis",
-      "definition": "Cell division that produces four genetically different cells with half the chromosomes: eggs and sperm."
+      "definition": "Cell division that produces genetically different cells with half the chromosomes, which become eggs or sperm."
     },
     {
       "term": "Allele",
@@ -988,6 +988,18 @@
     {
       "term": "Carrying capacity",
       "definition": "The largest population of a species an environment can support over the long term."
+    },
+    {
+      "term": "Energy carrier",
+      "definition": "A small molecule that picks up energy in one reaction and delivers it to another. ATP is the best known; photosynthesis and respiration also use carriers named NADPH, NADH and FADH₂."
+    },
+    {
+      "term": "Chitin",
+      "definition": "A tough, flexible carbohydrate that builds the cell walls of fungi and the outer skeletons of insects and crabs."
+    },
+    {
+      "term": "Keystone species",
+      "definition": "A species whose effect on its ecosystem is much larger than its numbers suggest; removing it changes the whole community."
     }
   ]
 }

@@ -57,14 +57,14 @@
         "Legumes remove nitrogen so wheat grows taller",
         "Bacteria in legume root nodules add usable nitrogen to the soil",
         "Legumes release oxygen into the soil",
-        "Legumes kill all soil bacteria"
+        "Legumes shade out the weeds that would compete with wheat"
       ],
       "answer": 1,
       "feedback": [
         "The opposite. Legumes enrich soil with nitrogen.",
         "Right. Nitrogen-fixing bacteria in the nodules turn N₂ into ammonia, which ends up enriching the soil when the plants are plowed in or decay.",
         "Roots actually use oxygen. The benefit is nitrogen.",
-        "Legumes depend on partnerships with bacteria."
+        "Shading weeds isn't the main reason. The real benefit is the nitrogen added by bacteria living in the legumes' roots."
       ],
       "explain": "Rotating legumes with other crops is a natural way to restore soil nitrogen.",
       "hint": "What lives in those root nodules?"
@@ -111,10 +111,10 @@
         "There is too little nitrogen in air",
         "N₂ has a very strong triple bond that animals can't break",
         "Nitrogen is poisonous",
-        "Lungs filter out nitrogen"
+        "Nitrogen gas never gets into the blood"
       ],
       "answer": 1,
-      "explain": "Only some bacteria (and lightning or industrial processes) can break N₂'s triple bond. Animals get nitrogen by eating."
+      "explain": "N₂ does dissolve in your blood, but it passes through unused: only some bacteria (and lightning or industrial processes) can break its triple bond. Animals get nitrogen by eating."
     }
   ]
 }

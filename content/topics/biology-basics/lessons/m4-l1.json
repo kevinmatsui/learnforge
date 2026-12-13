@@ -39,7 +39,7 @@
     },
     {
       "type": "text",
-      "md": "How does it all fit together?\n\n- A **gene** is a stretch of DNA with the instructions for one product, usually a protein. Humans have roughly 20,000 protein-coding genes.\n- A **chromosome** is one very long DNA molecule, wound around proteins and packed tight, carrying hundreds to thousands of genes.\n- Most human cells have **46 chromosomes** in **23 pairs**: one set from your mother, one from your father. Pair 23 is the sex chromosomes, typically XX or XY.\n\nUnwound, the DNA in one human cell would stretch about 2 metres, yet it fits in a nucleus a few micrometres wide."
+      "md": "How does it all fit together?\n\n- A **gene** is a stretch of DNA with the instructions for one product, usually a protein. Humans have roughly 20,000 protein-coding genes.\n- A **chromosome** is one very long DNA molecule, wound around proteins and packed tight, carrying anywhere from dozens to thousands of genes.\n- Most human cells have **46 chromosomes** in **23 pairs**: one set from your mother, one from your father. Pair 23 is the sex chromosomes, typically XX or XY.\n\nUnwound, the DNA in one human cell would stretch about 2 metres, yet it fits in a nucleus a few micrometres wide."
     },
     {
       "type": "match",

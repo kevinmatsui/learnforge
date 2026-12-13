@@ -56,7 +56,7 @@
     },
     {
       "type": "text",
-      "md": "A **mutation** is a change in the DNA sequence. Its effect depends on what kind:\n\n- **Substitution**: one base swapped for another. It may change one amino acid, or nothing at all, since several codons can code for the same amino acid. In **sickle-cell disease**, one substituted base changes a single amino acid in hemoglobin, and red blood cells can bend into a sickle shape.\n- **Insertion or deletion**: a base added or lost. Because codons are read in threes, every codon after it shifts. This **frameshift** usually wrecks the protein.\n\nRead in threes: THE CAT ATE THE RAT. Delete the first E: THC ATA TET HER AT. Gibberish from that point on."
+      "md": "A **mutation** is a change in the DNA sequence. Its effect depends on what kind:\n\n- **Substitution**: one base swapped for another. It may change one amino acid, or nothing at all, since several codons can code for the same amino acid. But if the swap turns a codon into a **stop codon** (a **nonsense mutation**), translation ends early and the protein is cut short, which often wrecks it. In **sickle-cell disease**, one substituted base changes a single amino acid in hemoglobin, and red blood cells can bend into a sickle shape.\n- **Insertion or deletion**: a base added or lost. Because codons are read in threes, every codon after it shifts. This **frameshift** usually wrecks the protein.\n\nRead in threes: THE CAT ATE THE RAT. Delete the first E: THC ATA TET HER AT. Gibberish from that point on."
     },
     {
       "type": "mcq",
@@ -70,7 +70,7 @@
       "answer": 2,
       "feedback": [
         "Both codons give the same amino acid, so this is a silent mutation with no effect on the protein.",
-        "It changes at most one amino acid near the end, often a minor effect.",
+        "Most substitutions change one amino acid or none. Even one that creates a stop codon this late only trims a little off the end, so the effect is often minor.",
         "Right. A single deletion near the start shifts the reading frame for almost every codon after it.",
         "Removing three bases removes one whole codon. The protein loses one amino acid, but the frame stays intact."
       ],
@@ -83,7 +83,7 @@
         "RNA uses ribose and uracil (U) instead of thymine, so A pairs with U.",
         "Transcription in the nucleus makes mRNA; translation at a ribosome reads codons of three bases.",
         "AUG starts translation; UAA, UAG and UGA stop it.",
-        "Substitutions change at most one amino acid; insertions and deletions cause frameshifts."
+        "Substitutions usually change one amino acid or none, but one that creates a stop codon cuts the protein short; insertions and deletions cause frameshifts."
       ]
     }
   ],

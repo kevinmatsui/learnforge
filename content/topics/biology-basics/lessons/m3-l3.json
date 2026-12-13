@@ -13,7 +13,7 @@
     },
     {
       "type": "text",
-      "md": "Aerobic respiration happens in three main stages:\n\n1. **Glycolysis** (cytoplasm): glucose is split into two smaller molecules of **pyruvate**. Net gain: **2 ATP**. No oxygen needed.\n2. **Krebs cycle**, also called the citric acid cycle (mitochondrial **matrix**, the inner fluid): pyruvate is taken apart. Its carbon leaves as **CO₂**, the CO₂ you exhale. Energy is loaded onto carrier molecules (NADH and FADH₂).\n3. **Electron transport chain** (inner mitochondrial **membrane**): the carriers hand over their electrons, driving production of **most of the ATP**. **Oxygen** waits at the end to accept the electrons, forming **water**.\n\nTotal: roughly **30–32 ATP per glucose**."
+      "md": "Aerobic respiration happens in three main stages:\n\n1. **Glycolysis** (cytoplasm): glucose is split into two smaller molecules of **pyruvate**. Net gain: **2 ATP**. No oxygen needed.\n2. **Krebs cycle**, also called the citric acid cycle (mitochondrial **matrix**, the inner fluid): pyruvate is taken apart. Its carbon leaves as **CO₂**, the CO₂ you exhale. Energy is loaded onto small **energy-carrier molecules**, which ferry it to the next stage.\n3. **Electron transport chain** (inner mitochondrial **membrane**): the carriers hand over their electrons, driving production of **most of the ATP**. **Oxygen** waits at the end to accept the electrons, forming **water**.\n\nTotal: roughly **30–32 ATP per glucose**."
     },
     {
       "type": "order",

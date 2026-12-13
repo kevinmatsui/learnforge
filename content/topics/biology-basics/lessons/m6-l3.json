@@ -37,7 +37,7 @@
     },
     {
       "type": "text",
-      "md": "Populations also shape each other. Species interactions are named by **who benefits (+), who is harmed (−) and who is unaffected (0)**:\n\n- **Predation (+/−)**: a lynx eats a snowshoe hare. Their populations rise and fall in linked cycles.\n- **Competition (−/−)**: lions and hyenas chasing the same prey. Both lose some food.\n- **Mutualism (+/+)**: bees get nectar, flowers get pollinated. Clownfish shelter in sea anemones and help keep them clean.\n- **Commensalism (+/0)**: barnacles ride on a whale, getting transport to food; the whale is largely unaffected.\n- **Parasitism (+/−)**: a tick feeds on a dog's blood. Unlike predators, parasites usually don't kill their host quickly."
+      "md": "Populations also shape each other. Species interactions are named by **who benefits (+), who is harmed (−) and who is unaffected (0)**:\n\n- **Predation (+/−)**: a lynx eats a snowshoe hare. Their populations rise and fall in linked cycles.\n- **Competition (−/−)**: lions and hyenas chasing the same prey. Both lose some food.\n- **Mutualism (+/+)**: bees get nectar, flowers get pollinated. Clownfish shelter among a sea anemone's stinging tentacles; in return they chase off fish that would nibble the anemone, and their waste helps feed it.\n- **Commensalism (+/0)**: barnacles ride on a whale, getting transport to food; the whale is largely unaffected.\n- **Parasitism (+/−)**: a tick feeds on a dog's blood. Unlike predators, parasites usually don't kill their host quickly."
     },
     {
       "type": "match",
@@ -86,12 +86,17 @@
       "hint": "Follow the chain: otter → urchin → kelp."
     },
     {
+      "type": "callout",
+      "variant": "key",
+      "md": "Sea otters are a **keystone species**: a species whose effect on its ecosystem is much larger than its numbers suggest. The name comes from the keystone at the top of a stone arch; pull it out and the arch collapses."
+    },
+    {
       "type": "recap",
       "points": [
         "With unlimited resources, populations grow exponentially (J-curve).",
         "Limiting factors slow growth toward the carrying capacity (S-curve, logistic growth).",
         "Interactions: predation and parasitism (+/−), competition (−/−), mutualism (+/+), commensalism (+/0).",
-        "Keystone species, like sea otters, hold whole ecosystems together."
+        "A keystone species, like the sea otter, has an effect far larger than its numbers suggest; removing it reshapes the whole community."
       ]
     }
   ],

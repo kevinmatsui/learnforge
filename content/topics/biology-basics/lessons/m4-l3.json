@@ -4,7 +4,7 @@
   "blocks": [
     {
       "type": "text",
-      "md": "You began as a single fertilized egg. Today you're tens of trillions of cells, and you replace millions of skin and blood cells every day. All of that comes from cell division, and there are two kinds:\n\n- **Mitosis** makes **two identical cells**: for growth, repair and replacing worn-out cells.\n- **Meiosis** makes **four sex cells** (eggs or sperm) with **half** the chromosomes, each genetically unique.\n\nBefore either kind begins, the cell spends most of its life in **interphase**, growing and **copying its DNA**. After copying, each chromosome is a pair of identical **sister chromatids** joined at a pinched middle point, the **centromere**: the familiar X shape."
+      "md": "You began as a single fertilized egg. Today you're tens of trillions of cells, and you replace billions of cells every day, especially in your blood, skin and gut lining. All of that comes from cell division, and there are two kinds:\n\n- **Mitosis** makes **two identical cells**: for growth, repair and replacing worn-out cells.\n- **Meiosis** makes **sex cells** (sperm or eggs) with **half** the chromosomes, each genetically unique. In males one meiosis gives four sperm; in females it gives one large egg, and the other three small cells break down.\n\nBefore either kind begins, the cell spends most of its life in **interphase**, growing and **copying its DNA**. After copying, each chromosome is a pair of identical **sister chromatids** joined at a pinched middle point, the **centromere**: the familiar X shape."
     },
     {
       "type": "text",
@@ -73,7 +73,7 @@
       "points": [
         "Interphase copies DNA; each chromosome becomes two sister chromatids.",
         "Mitosis (PMAT + cytokinesis) gives two identical diploid cells for growth and repair.",
-        "Meiosis has two divisions and gives four unique haploid sex cells.",
+        "Meiosis has two divisions and gives genetically unique haploid sex cells: four sperm, or one egg.",
         "Crossing over and independent assortment create genetic variety.",
         "Fertilization joins two haploid cells, restoring the diploid number."
       ]
