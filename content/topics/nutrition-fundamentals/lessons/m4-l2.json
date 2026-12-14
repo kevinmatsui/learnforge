@@ -1,0 +1,132 @@
+{
+  "id": "m4-l2",
+  "title": "% Daily Value and the 5/20 rule",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Is 640 mg of sodium a lot? Is 3 g of fiber good? Raw numbers are hard to judge, so labels add a **% Daily Value (%DV)**: how much one serving contributes toward a reference amount for the day.\n\nOn US labels the reference amounts are set for a general **2,000-calorie diet**. A few examples:\n\n- Sodium: **2,300 mg**\n- Saturated fat: **20 g**\n- Added sugars: **50 g**\n- Dietary fiber: **28 g**\n\nSo 640 mg of sodium is 640 ÷ 2,300 ≈ 28% DV."
+    },
+    {
+      "type": "slider",
+      "prompt": "Drag the sodium in one serving and watch its %DV (Daily Value 2,300 mg).",
+      "var": {
+        "name": "sodium",
+        "min": 0,
+        "max": 2300,
+        "step": 50,
+        "initial": 640
+      },
+      "expr": "round(sodium / 2300 * 100)",
+      "outputLabel": "Sodium",
+      "unit": "% DV"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "**The 5/20 rule:** for any nutrient, **5% DV or less is low** and **20% DV or more is high**. You don't need to memorize gram amounts; just glance at the percentage."
+    },
+    {
+      "type": "text",
+      "md": "Then ask: is this a nutrient I want **more** of, or **less** of?\n\n- **Aim high (20%+)**: dietary fiber, vitamin D, calcium, iron, potassium. Most people fall short on several of these.\n- **Aim low (5% or less)**: saturated fat, sodium, added sugars. Most people get more than recommended.\n\nA food doesn't have to be \"low\" in everything. A bowl of soup at 30% DV sodium can still fit a day if your other meals are low in sodium."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each label reading to the right verdict.",
+      "pairs": [
+        [
+          "Fiber 25% DV",
+          "High: good"
+        ],
+        [
+          "Sodium 3% DV",
+          "Low: good"
+        ],
+        [
+          "Saturated fat 30% DV",
+          "High: worth limiting"
+        ],
+        [
+          "Calcium 2% DV",
+          "Low: not a useful source"
+        ]
+      ],
+      "explain": "Use 5/20 to decide low or high, then whether that nutrient is one to get more or less of."
+    },
+    {
+      "type": "example",
+      "problem": "A can of soup lists 890 mg sodium and 4 g fiber per serving. Use the Daily Values (sodium 2,300 mg, fiber 28 g) and the 5/20 rule to judge it.",
+      "steps": [
+        "Sodium %DV: 890 ÷ 2,300 ≈ 0.39, so 39% DV.",
+        "39% is well above 20%: high in sodium.",
+        "Fiber %DV: 4 ÷ 28 ≈ 0.14, so 14% DV.",
+        "14% is between 5% and 20%: a moderate source of fiber."
+      ],
+      "answer": "High in sodium (39% DV) and a moderate fiber source (14% DV). A lower-sodium version, or pairing it with low-sodium foods, would help."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A yogurt shows added sugars 24% DV and calcium 15% DV. Which summary is most accurate?",
+      "options": [
+        "High in added sugars, moderate in calcium",
+        "Low in added sugars, high in calcium",
+        "High in both",
+        "Low in both"
+      ],
+      "answer": 0,
+      "explain": "24% is above 20%, so high in added sugars. 15% is between 5% and 20%, so moderate for calcium.",
+      "hint": "Apply 5/20 to each number separately."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "%DV shows how much of a reference daily amount one serving provides.",
+        "5% DV or less is low; 20% DV or more is high.",
+        "Aim high for fiber, vitamin D, calcium, iron, potassium; aim low for saturated fat, sodium, added sugars.",
+        "DVs are general reference points, not personal targets."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Crackers show 2% DV for saturated fat. That is…",
+      "options": [
+        "Low",
+        "Moderate",
+        "High",
+        "Impossible to say"
+      ],
+      "answer": 0,
+      "explain": "5% DV or less counts as low."
+    },
+    {
+      "type": "fill",
+      "prompt": "A snack with 10 g of added sugar provides ___% of the 50 g Daily Value.",
+      "blanks": [
+        [
+          "20",
+          "20%"
+        ]
+      ],
+      "explain": "10 ÷ 50 = 0.20, so 20% DV: right at the 'high' line.",
+      "hint": "Divide by 50, then convert to a percentage."
+    },
+    {
+      "type": "multi",
+      "prompt": "For which of these would you generally want a HIGH %DV?",
+      "options": [
+        "Dietary fiber",
+        "Sodium",
+        "Potassium",
+        "Added sugars",
+        "Iron"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Fiber, potassium and iron are nutrients most people should get more of. Sodium and added sugars are ones to limit."
+    }
+  ]
+}

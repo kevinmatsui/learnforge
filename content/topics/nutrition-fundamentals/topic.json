@@ -1,0 +1,966 @@
+{
+  "slug": "nutrition-fundamentals",
+  "title": "Nutrition Fundamentals",
+  "category": "health",
+  "emoji": "🥗",
+  "tier": "A",
+  "tagline": "Understand what's in your food, read any label, and see through diet hype.",
+  "description": "A practical, evidence-based first course in nutrition. You'll learn what calories and the macronutrients actually are, why vitamins, minerals and water matter, how to read a Nutrition Facts label in seconds, and how to build balanced meals. You'll finish by learning to judge nutrition headlines and diet claims for yourself. This is general education, not personal medical or dietary advice.",
+  "estHours": 4,
+  "levels": [
+    "beginner"
+  ],
+  "prerequisites": [
+    "Basic arithmetic (multiply, divide, percentages)"
+  ],
+  "outcomes": [
+    "Calculate the calories in a food from its grams of carbohydrate, protein and fat",
+    "Explain what carbohydrates, protein, fats, vitamins, minerals and water each do in the body",
+    "Read a Nutrition Facts label using serving size, % Daily Value and the ingredient list",
+    "Build a balanced, filling meal using the plate method and energy density",
+    "Evaluate a nutrition headline or diet claim using study type, absolute risk and red flags"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Food, energy and calories",
+      "summary": "What nutrients are, what a calorie measures, and how energy in and energy out shape body weight.",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "What food does for you",
+          "minutes": 5,
+          "objectives": [
+            "Name the six classes of nutrients",
+            "Tell macronutrients from micronutrients",
+            "Explain what makes a nutrient essential"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Calories: the energy in food",
+          "minutes": 6,
+          "objectives": [
+            "Explain what a food calorie measures",
+            "Calculate calories from grams of carbohydrate, protein, fat and alcohol"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "Energy balance",
+          "minutes": 7,
+          "objectives": [
+            "Describe the parts of daily energy expenditure",
+            "Estimate daily energy needs from a basal rate and activity level",
+            "Explain why weight change isn't perfectly predictable from calories"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A snack has 12 g of carbohydrate, 5 g of protein and 10 g of fat. About how many calories does it contain?",
+          "options": [
+            "108 kcal",
+            "158 kcal",
+            "243 kcal",
+            "27 kcal"
+          ],
+          "answer": 1,
+          "explain": "(12 × 4) + (5 × 4) + (10 × 9) = 48 + 20 + 90 = 158 kcal.",
+          "hint": "Carbs and protein are 4 kcal per gram; fat is 9."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are macronutrients?",
+          "options": [
+            "Protein",
+            "Vitamin C",
+            "Fat",
+            "Iron",
+            "Carbohydrate"
+          ],
+          "answers": [
+            0,
+            2,
+            4
+          ],
+          "explain": "Carbohydrate, protein and fat are needed in gram amounts and supply energy. Vitamin C and iron are micronutrients, needed in milligrams."
+        },
+        {
+          "type": "mcq",
+          "prompt": "For most people, which part of daily energy expenditure is the largest?",
+          "options": [
+            "Digesting food",
+            "Planned exercise",
+            "Basal metabolism (keeping the body running at rest)",
+            "Brain activity during mental work"
+          ],
+          "answer": 2,
+          "explain": "Basal or resting metabolism typically accounts for roughly 60–70% of the calories a person burns each day. Digestion is about 10%, and the extra energy used by hard mental work is very small.",
+          "hint": "It's the energy you'd burn even lying in bed all day."
+        },
+        {
+          "type": "fill",
+          "prompt": "A food 'Calorie' on a label is the same as 1 ___ (abbreviation).",
+          "blanks": [
+            [
+              "kcal",
+              "kilocalorie",
+              "kilocalories"
+            ]
+          ],
+          "explain": "Food labels use 'calorie' to mean a kilocalorie (kcal): the energy to warm 1 kg of water by 1 °C."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "The macronutrients",
+      "summary": "Carbohydrates and fiber, protein and amino acids, and the different kinds of fat.",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "Carbohydrates and fiber",
+          "minutes": 7,
+          "objectives": [
+            "Distinguish sugars, starches and fiber",
+            "Explain why whole grains and fiber matter"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l2",
+          "title": "Protein and amino acids",
+          "minutes": 7,
+          "objectives": [
+            "Explain essential amino acids and complete proteins",
+            "Estimate a baseline daily protein need from body weight"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l3",
+          "title": "Fats: the good, the bad and the essential",
+          "minutes": 7,
+          "objectives": [
+            "Classify fats as saturated, unsaturated or trans",
+            "Name common food sources of each type",
+            "Explain why omega-3 and omega-6 fats are essential"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Which food supplies most of its calories from fat?",
+          "options": [
+            "Lentils",
+            "Chicken breast",
+            "Almonds",
+            "White rice"
+          ],
+          "answer": 2,
+          "explain": "Almonds are rich in unsaturated fat, which supplies most of their calories. Lentils and rice are mostly carbohydrate; skinless chicken breast is mostly protein.",
+          "feedback": [
+            "Lentils are mostly carbohydrate by calories, with lots of protein and fiber.",
+            "Skinless chicken breast gets most of its calories from protein.",
+            "Right: nuts are fat-rich, and at 9 kcal per gram that fat dominates their calories.",
+            "White rice is mostly starch, a carbohydrate."
+          ]
+        },
+        {
+          "type": "mcq",
+          "prompt": "Using the baseline recommendation of 0.8 g per kg of body weight, how much protein does an 80 kg adult need per day?",
+          "options": [
+            "40 g",
+            "64 g",
+            "80 g",
+            "100 g"
+          ],
+          "answer": 1,
+          "explain": "80 × 0.8 = 64 g per day. Active people often aim higher.",
+          "hint": "Multiply body weight in kg by 0.8."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which type of fat do health authorities most strongly recommend keeping as close to zero as possible?",
+          "options": [
+            "Monounsaturated fat",
+            "Omega-3 fat",
+            "Artificial trans fat",
+            "Polyunsaturated fat"
+          ],
+          "answer": 2,
+          "explain": "Artificial trans fats from partially hydrogenated oils raise LDL cholesterol and lower HDL; many countries now ban or restrict them."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which statements about fiber are true?",
+          "options": [
+            "It's a type of carbohydrate",
+            "Humans fully digest it for energy like sugar",
+            "Oats and beans are good sources",
+            "Most adults eat less than recommended",
+            "It's found mainly in meat"
+          ],
+          "answers": [
+            0,
+            2,
+            3
+          ],
+          "explain": "Fiber is a carbohydrate our own enzymes can't break down. It comes from plants, and most adults fall short of recommendations.",
+          "hint": "Fiber comes from plants and passes through largely undigested."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Micronutrients and water",
+      "summary": "Vitamins, minerals and hydration: small amounts, big jobs.",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "Vitamins",
+          "minutes": 6,
+          "objectives": [
+            "Sort vitamins into fat-soluble and water-soluble",
+            "Link key vitamins to their main jobs and food sources"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l2",
+          "title": "Minerals: sodium, potassium, calcium and iron",
+          "minutes": 7,
+          "objectives": [
+            "Name major and trace minerals",
+            "Explain why most people should watch sodium and eat more potassium",
+            "Improve iron absorption from plant foods"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l3",
+          "title": "Water and hydration",
+          "minutes": 5,
+          "objectives": [
+            "Explain where the body gets water and how it loses it",
+            "Use simple signs to judge hydration"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "multi",
+          "prompt": "Which vitamins are fat-soluble?",
+          "options": [
+            "Vitamin A",
+            "Vitamin C",
+            "Vitamin D",
+            "Vitamin B12",
+            "Vitamin K"
+          ],
+          "answers": [
+            0,
+            2,
+            4
+          ],
+          "explain": "The fat-soluble vitamins are A, D, E and K. C and the B vitamins are water-soluble.",
+          "hint": "Remember the acronym ADEK."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where does most of the sodium in a typical Western diet come from?",
+          "options": [
+            "The salt shaker at the table",
+            "Packaged and restaurant foods",
+            "Fresh vegetables",
+            "Drinking water"
+          ],
+          "answer": 1,
+          "explain": "Most sodium is already in processed, packaged and restaurant food before it reaches the table."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which drink would best help a vegetarian absorb iron from a lentil dinner?",
+          "options": [
+            "Black tea",
+            "Coffee",
+            "Orange juice",
+            "A glass of milk"
+          ],
+          "answer": 2,
+          "explain": "Vitamin C helps the body absorb non-heme iron from plant foods. Tea and coffee contain compounds that reduce absorption, and calcium can compete with iron.",
+          "hint": "Which vitamin helps absorb plant iron?"
+        },
+        {
+          "type": "fill",
+          "prompt": "For most healthy people, pale ___ urine is a sign of being well hydrated.",
+          "blanks": [
+            [
+              "yellow",
+              "straw",
+              "straw-colored",
+              "straw colored"
+            ]
+          ],
+          "explain": "Pale yellow (straw-colored) urine usually means you're well hydrated; dark yellow suggests you need more fluid."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Reading food labels",
+      "summary": "Serving sizes, % Daily Value and the ingredient list, so a label takes seconds instead of minutes.",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "Serving size comes first",
+          "minutes": 5,
+          "objectives": [
+            "Scale label numbers to the amount you actually eat",
+            "Spot packages that hold more than one serving"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l2",
+          "title": "% Daily Value and the 5/20 rule",
+          "minutes": 6,
+          "objectives": [
+            "Explain what % Daily Value means",
+            "Use the 5/20 rule to judge low and high amounts"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l3",
+          "title": "Ingredient lists and added sugars",
+          "minutes": 6,
+          "objectives": [
+            "Use ingredient order to see what a food is mostly made of",
+            "Recognize added sugars under their many names"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A bag of chips lists 160 kcal per serving and 2.5 servings per bag. How many calories are in the whole bag?",
+          "options": [
+            "160 kcal",
+            "320 kcal",
+            "400 kcal",
+            "64 kcal"
+          ],
+          "answer": 2,
+          "explain": "160 × 2.5 = 400 kcal.",
+          "hint": "Multiply calories per serving by servings per container."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A soup has 35% DV for sodium per serving. Using the 5/20 rule, that is…",
+          "options": [
+            "Low in sodium",
+            "Moderate in sodium",
+            "High in sodium",
+            "Impossible to judge"
+          ],
+          "answer": 2,
+          "explain": "20% DV or more is high. 35% DV is well above that.",
+          "hint": "Compare 35% with the 20% line."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A granola's ingredients begin: 'Whole grain oats, cane sugar, brown rice syrup, honey…'. What does this tell you?",
+          "options": [
+            "It contains no added sugar",
+            "Oats are the largest single ingredient by weight, and there are several added sugars",
+            "Honey is the main ingredient",
+            "Sugar is less than 1% of the product"
+          ],
+          "answer": 1,
+          "explain": "Ingredients are listed by weight, heaviest first. Cane sugar, brown rice syrup and honey are three different added sugars; together they may add up to a lot.",
+          "hint": "Ingredients are listed heaviest first, and sugar has many names."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are names for added sugar on an ingredient list?",
+          "options": [
+            "Dextrose",
+            "High-fructose corn syrup",
+            "Rolled oats",
+            "Agave nectar",
+            "Sea salt"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explain": "Dextrose, high-fructose corn syrup and agave nectar are all added sugars. Oats are a grain; sea salt is salt."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Building balanced meals",
+      "summary": "Turn the science into plates: proportions, fullness and eating patterns that last.",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "The plate method",
+          "minutes": 5,
+          "objectives": [
+            "Build a meal using half-quarter-quarter plate proportions",
+            "Adapt the plate to different cuisines and diets"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l2",
+          "title": "Fullness and energy density",
+          "minutes": 6,
+          "objectives": [
+            "Calculate energy density in calories per gram",
+            "Use protein, fiber and water to make meals more filling"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l3",
+          "title": "Eating patterns over perfect foods",
+          "minutes": 6,
+          "objectives": [
+            "Describe the shared features of well-studied healthy eating patterns",
+            "Explain the levels of food processing"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Using the plate method, roughly how much of the plate should be vegetables and fruit?",
+          "options": [
+            "A quarter",
+            "A third",
+            "Half",
+            "Three quarters"
+          ],
+          "answer": 2,
+          "explain": "Half vegetables and fruit, a quarter protein, a quarter grains or starchy foods."
+        },
+        {
+          "type": "mcq",
+          "prompt": "100 g of grapes has about 70 kcal; 100 g of raisins has about 300 kcal. Why are raisins so much more energy-dense?",
+          "options": [
+            "Drying adds sugar",
+            "Drying removes water, concentrating the same sugar into less weight",
+            "Raisins contain more fat",
+            "Raisins are made from a higher-calorie grape variety"
+          ],
+          "answer": 1,
+          "explain": "Raisins are dried grapes. Removing water leaves the same calories in far fewer grams, so energy density rises.",
+          "hint": "What's the main difference between a grape and a raisin?"
+        },
+        {
+          "type": "multi",
+          "prompt": "Which features are shared by most well-studied healthy eating patterns?",
+          "options": [
+            "Plenty of vegetables, fruit, legumes and whole grains",
+            "Mostly unsaturated fats such as olive oil, nuts and fish",
+            "Eliminating all carbohydrates",
+            "Limited added sugar and processed meat",
+            "Strict rules about which foods can be eaten together"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explain": "Patterns such as Mediterranean-style and DASH-style eating share a plant-rich base, mostly unsaturated fats, and limited added sugar and processed meat. None of them needs carb elimination or food-combining rules."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Judging nutrition claims",
+      "summary": "How nutrition research works, and how to spot misleading headlines and diet hype.",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "How nutrition science knows things",
+          "minutes": 7,
+          "objectives": [
+            "Tell observational studies from randomized controlled trials",
+            "Explain confounding with a food example"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l2",
+          "title": "Reading headlines: relative vs absolute risk",
+          "minutes": 6,
+          "objectives": [
+            "Convert a relative risk claim into absolute numbers"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l3",
+          "title": "Diet myths and red flags",
+          "minutes": 6,
+          "objectives": [
+            "Recognize common warning signs in diet and supplement marketing",
+            "Know when and where to get qualified individual advice"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A study follows 50,000 people for 10 years and finds nut eaters have fewer heart attacks. What can it show on its own?",
+          "options": [
+            "That nuts cause fewer heart attacks",
+            "An association that might be explained by other habits of nut eaters",
+            "Nothing at all",
+            "That everyone should eat exactly 30 g of nuts"
+          ],
+          "answer": 1,
+          "explain": "This is an observational study. It can reveal associations, but nut eaters may differ in other ways (exercise, smoking, income) that also affect heart health.",
+          "hint": "Did researchers assign the nuts, or just observe who ate them?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "A headline says a food 'raises your risk by 50%'. The risk goes from 4 in 10,000 to 6 in 10,000. What's the absolute increase?",
+          "options": [
+            "50 percentage points",
+            "2 in 10,000",
+            "6 in 10,000",
+            "50 in 10,000"
+          ],
+          "answer": 1,
+          "explain": "6 − 4 = 2 extra cases per 10,000 people. That's a 50% relative increase but a small absolute change.",
+          "hint": "Subtract the old risk from the new one."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which are red flags in a diet product's marketing?",
+          "options": [
+            "Promises of rapid, effortless weight loss",
+            "Claims that it 'detoxes' your organs",
+            "It cites several large randomized trials with modest results",
+            "It relies mainly on before-and-after testimonials",
+            "It's sold with a 'secret' the medical establishment hides"
+          ],
+          "answers": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "explain": "Fast effortless results, detox claims, testimonial-driven marketing and 'secret knowledge' are classic warning signs. Modest results from real trials are what honest evidence usually looks like."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Nutrient",
+      "definition": "A substance in food that the body uses for energy, building and repairing tissue, or regulating processes."
+    },
+    {
+      "term": "Essential nutrient",
+      "definition": "A nutrient the body can't make (or can't make enough of), so it must come from food."
+    },
+    {
+      "term": "Macronutrient",
+      "definition": "A nutrient needed in large (gram) amounts that supplies energy: carbohydrate, protein and fat."
+    },
+    {
+      "term": "Micronutrient",
+      "definition": "A nutrient needed in small (milligram or microgram) amounts: vitamins and minerals."
+    },
+    {
+      "term": "Calorie (kcal)",
+      "definition": "A unit of energy. A food 'Calorie' is a kilocalorie: the energy to raise 1 kg of water by 1 °C."
+    },
+    {
+      "term": "Energy balance",
+      "definition": "The relationship between calories eaten and calories burned, which drives weight gain, loss or maintenance over time."
+    },
+    {
+      "term": "Basal metabolic rate (BMR)",
+      "definition": "The energy your body burns at complete rest just to stay alive: breathing, circulation, keeping cells running."
+    },
+    {
+      "term": "TDEE",
+      "definition": "Total daily energy expenditure: basal metabolism plus digestion plus all physical activity."
+    },
+    {
+      "term": "Thermic effect of food",
+      "definition": "The energy used to digest, absorb and process food, roughly 10% of daily expenditure."
+    },
+    {
+      "term": "Carbohydrate",
+      "definition": "A macronutrient made of sugar units, including sugars, starches and fiber. Supplies 4 kcal per gram."
+    },
+    {
+      "term": "Fiber",
+      "definition": "Carbohydrate from plants that human enzymes can't digest. Supports gut health and fullness."
+    },
+    {
+      "term": "Whole grain",
+      "definition": "A grain that keeps all three parts of the kernel (bran, germ and endosperm), so it retains its fiber and nutrients."
+    },
+    {
+      "term": "Protein",
+      "definition": "A macronutrient made of amino acids, used to build and repair tissue. Supplies 4 kcal per gram."
+    },
+    {
+      "term": "Essential amino acid",
+      "definition": "One of nine amino acids the body can't make, so they must come from food."
+    },
+    {
+      "term": "Complete protein",
+      "definition": "A protein source that contains all nine essential amino acids in useful amounts, such as eggs, meat, dairy and soy."
+    },
+    {
+      "term": "Saturated fat",
+      "definition": "Fat with no double bonds in its carbon chains, mostly solid at room temperature; found in butter, fatty meat and coconut oil."
+    },
+    {
+      "term": "Unsaturated fat",
+      "definition": "Fat with one (mono) or more (poly) double bonds, usually liquid at room temperature; found in olive oil, nuts, seeds and fish."
+    },
+    {
+      "term": "Trans fat",
+      "definition": "A fat type, mostly made industrially by partially hydrogenating oils, that raises LDL and lowers HDL cholesterol."
+    },
+    {
+      "term": "Omega-3 fatty acid",
+      "definition": "A polyunsaturated fat family the body needs; found in fatty fish, flaxseed, chia and walnuts."
+    },
+    {
+      "term": "Fat-soluble vitamin",
+      "definition": "Vitamins A, D, E and K, which are absorbed with fat and can be stored in the body."
+    },
+    {
+      "term": "Water-soluble vitamin",
+      "definition": "Vitamin C and the B vitamins, which dissolve in water; most excess is excreted in urine."
+    },
+    {
+      "term": "Sodium",
+      "definition": "A mineral that regulates fluid balance; most people eat more than recommended, mainly from processed food."
+    },
+    {
+      "term": "Heme iron",
+      "definition": "The form of iron in meat, poultry and fish, absorbed more easily than the non-heme iron in plants."
+    },
+    {
+      "term": "Serving size",
+      "definition": "The reference amount that all the numbers on a nutrition label describe; not a recommendation of how much to eat."
+    },
+    {
+      "term": "% Daily Value (%DV)",
+      "definition": "How much one serving contributes to a reference daily amount of a nutrient. 5% or less is low; 20% or more is high."
+    },
+    {
+      "term": "Added sugar",
+      "definition": "Sugar or syrup added during processing or preparation, as opposed to sugar naturally present in fruit or milk."
+    },
+    {
+      "term": "Energy density",
+      "definition": "Calories per gram of food. Low-density foods let you eat more volume for the same calories."
+    },
+    {
+      "term": "Ultra-processed food",
+      "definition": "Industrial products made mostly from refined ingredients and additives, such as soft drinks, packaged snacks and instant noodles."
+    },
+    {
+      "term": "Confounding",
+      "definition": "When a third factor linked to both a food and a health outcome makes the food look like the cause."
+    },
+    {
+      "term": "Randomized controlled trial (RCT)",
+      "definition": "A study that randomly assigns people to groups, so differences in outcome can be attributed to the intervention."
+    }
+  ],
+  "placement": [
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which of these is a micronutrient?",
+      "options": [
+        "Protein",
+        "Fat",
+        "Calcium",
+        "Carbohydrate"
+      ],
+      "answer": 2,
+      "explain": "Calcium is a mineral, needed in milligram amounts. The other three are macronutrients."
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "How many calories are in 10 g of fat?",
+      "options": [
+        "40 kcal",
+        "70 kcal",
+        "90 kcal",
+        "100 kcal"
+      ],
+      "answer": 2,
+      "explain": "Fat supplies 9 kcal per gram: 10 × 9 = 90 kcal.",
+      "hint": "Fat has more than twice the calories per gram of carbohydrate."
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Someone's basal metabolic rate is 1,500 kcal and their activity factor is 1.5. What's their estimated daily energy need?",
+      "options": [
+        "1,000 kcal",
+        "1,500 kcal",
+        "2,250 kcal",
+        "3,000 kcal"
+      ],
+      "answer": 2,
+      "explain": "Estimated daily need = BMR × activity factor = 1,500 × 1.5 = 2,250 kcal.",
+      "hint": "Multiply the basal rate by the activity factor."
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which food is the best source of fiber?",
+      "options": [
+        "Black beans",
+        "Chicken breast",
+        "White bread",
+        "Cheddar cheese"
+      ],
+      "answer": 0,
+      "explain": "Beans are among the richest fiber sources. Animal foods have no fiber, and refined white bread has had most of it removed."
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Why are rice and beans often described as a good protein pairing?",
+      "options": [
+        "Together they supply all the essential amino acids in good amounts",
+        "Beans cancel out the carbohydrates in rice",
+        "Rice contains no protein, so beans replace it",
+        "They must be eaten in the same bite to work"
+      ],
+      "answer": 0,
+      "explain": "Grains tend to be low in lysine, legumes in methionine. Together they complement each other, and they don't have to be eaten at the same meal.",
+      "hint": "Think about essential amino acids."
+    },
+    {
+      "id": "p6",
+      "module": "m2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Which fat is solid at room temperature mainly because it's high in saturated fat?",
+      "options": [
+        "Olive oil",
+        "Coconut oil",
+        "Canola oil",
+        "Sunflower oil"
+      ],
+      "answer": 1,
+      "explain": "Coconut oil is unusual among plant oils: it's mostly saturated fat, which is why it's solid in a cool room. The others are mostly unsaturated.",
+      "hint": "Most plant oils are liquid; one tropical oil is a well-known exception."
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which vitamin can your skin make when exposed to sunlight?",
+      "options": [
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K",
+        "Vitamin B12"
+      ],
+      "answer": 1,
+      "explain": "Skin makes vitamin D when exposed to UVB light."
+    },
+    {
+      "id": "p8",
+      "module": "m3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Why are megadoses of vitamin A supplements riskier than megadoses of vitamin C?",
+      "options": [
+        "Vitamin A is fat-soluble and can build up in the body",
+        "Vitamin C is not a real vitamin",
+        "Vitamin A is water-soluble and floods the kidneys",
+        "There's no difference"
+      ],
+      "answer": 0,
+      "explain": "Fat-soluble vitamins (A, D, E, K) are stored in body tissues, so excess can accumulate to toxic levels. Most excess vitamin C is excreted.",
+      "hint": "Which vitamins are stored in body fat and the liver?"
+    },
+    {
+      "id": "p16",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A vegan eats spinach and lentils for iron. Which change would most help their body absorb that iron?",
+      "options": [
+        "Drinking black tea with the meal",
+        "Adding peppers or a squeeze of lemon (vitamin C) to the meal",
+        "Taking a calcium supplement with the meal",
+        "Boiling the lentils for longer"
+      ],
+      "answer": 1,
+      "explain": "Plant foods contain non-heme iron, which is absorbed less well than the heme iron in meat. Vitamin C eaten in the same meal improves its absorption, while tea and calcium taken with the meal can reduce it.",
+      "hint": "Which vitamin helps the body absorb plant iron?"
+    },
+    {
+      "id": "p9",
+      "module": "m4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "On a Nutrition Facts label, all the nutrient numbers refer to…",
+      "options": [
+        "The whole package",
+        "100 g of the food",
+        "One serving, as stated at the top",
+        "A full day's diet"
+      ],
+      "answer": 2,
+      "explain": "US-style labels describe one serving. (Many other countries also show per-100 g columns.)"
+    },
+    {
+      "id": "p10",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A cereal has 4% DV of saturated fat and 25% DV of fiber per serving. Using the 5/20 rule, it is…",
+      "options": [
+        "High in saturated fat and low in fiber",
+        "Low in saturated fat and high in fiber",
+        "Low in both",
+        "High in both"
+      ],
+      "answer": 1,
+      "explain": "5% DV or less is low; 20% DV or more is high. 4% saturated fat is low; 25% fiber is high.",
+      "hint": "5% or less is low; 20% or more is high."
+    },
+    {
+      "id": "p11",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A label says 8 g added sugars per serving with 3 servings per bottle. You drink the whole bottle. Using the 50 g Daily Value, roughly what %DV of added sugar did you get?",
+      "options": [
+        "16%",
+        "24%",
+        "48%",
+        "8%"
+      ],
+      "answer": 2,
+      "explain": "8 g × 3 servings = 24 g. 24 ÷ 50 = 0.48, so 48% DV.",
+      "hint": "First find the total grams for the whole bottle."
+    },
+    {
+      "id": "p12",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which meal best matches the plate method?",
+      "options": [
+        "A large bowl of pasta with butter",
+        "Half salad and roasted vegetables, a quarter grilled fish, a quarter brown rice",
+        "A burger, fries and a soft drink",
+        "A large fruit smoothie with a slice of white toast"
+      ],
+      "answer": 1,
+      "explain": "Half vegetables, a quarter protein and a quarter whole grains is exactly the plate-method layout. The pasta, burger and smoothie meals are each missing vegetables, protein or both."
+    },
+    {
+      "id": "p13",
+      "module": "m5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A 250 g bowl of vegetable soup has 100 kcal. What is its energy density?",
+      "options": [
+        "0.4 kcal/g",
+        "2.5 kcal/g",
+        "25 kcal/g",
+        "150 kcal/g"
+      ],
+      "answer": 0,
+      "explain": "Energy density = calories ÷ grams = 100 ÷ 250 = 0.4 kcal/g, a very low density.",
+      "hint": "Divide calories by grams."
+    },
+    {
+      "id": "p17",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "About 150 kcal buys you roughly 500 g of strawberries or roughly 28 g of milk chocolate. Why is the strawberry snack likely to be more filling?",
+      "options": [
+        "Its energy density is far lower (about 0.3 vs 5 kcal/g), so you get much more volume, water and fiber for the same calories",
+        "Strawberries contain no sugar",
+        "Chocolate calories aren't absorbed",
+        "Fruit calories don't count toward daily intake"
+      ],
+      "answer": 0,
+      "explain": "150 ÷ 500 ≈ 0.3 kcal/g for the strawberries; 150 ÷ 28 ≈ 5.4 kcal/g for the chocolate. Lower energy density means a much bigger portion, with more water and fiber, for the same calories. Strawberries do contain natural sugar, and all calories count.",
+      "hint": "Divide calories by grams for each snack."
+    },
+    {
+      "id": "p14",
+      "module": "m6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which kind of study gives the strongest evidence that a diet change causes a health effect?",
+      "options": [
+        "A survey of what people remember eating",
+        "A randomized controlled trial",
+        "A celebrity's personal story",
+        "A study in a petri dish"
+      ],
+      "answer": 1,
+      "explain": "Random assignment balances other factors between groups, so differences in outcome can be credited to the diet change."
+    },
+    {
+      "id": "p15",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "In a hypothetical study, coffee drinkers had more lung cancer, but the link vanished after accounting for smoking. Smoking was acting as a…",
+      "options": [
+        "Placebo",
+        "Confounder",
+        "Control group",
+        "Sample size"
+      ],
+      "answer": 1,
+      "explain": "Smoking was linked to both coffee drinking and lung cancer, making coffee look guilty. That's confounding.",
+      "hint": "Smoking was linked to both coffee drinking and lung cancer."
+    }
+  ]
+}

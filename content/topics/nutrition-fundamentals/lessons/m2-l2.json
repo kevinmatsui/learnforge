@@ -1,0 +1,128 @@
+{
+  "id": "m2-l2",
+  "title": "Protein and amino acids",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Protein** is your body's construction and machinery material. Muscle, skin, enzymes, many hormones, antibodies and the hemoglobin that carries oxygen are all proteins. Your body breaks down and rebuilds them every day, so it needs a steady supply.\n\nProteins are chains of **amino acids**. Human proteins use 20 of them. Your body can make 11 from other material; the other **9 are essential amino acids** that must come from food."
+    },
+    {
+      "type": "text",
+      "md": "A **complete protein** contains all nine essential amino acids in useful amounts. Meat, fish, eggs, dairy and soy are complete; so is quinoa.\n\nMost other plant proteins are low in one or two. Grains tend to be low in **lysine**; legumes (beans, lentils, peas) tend to be low in **methionine**. Eat both and they cover each other's gaps: rice and beans, hummus and pita, peanut butter on whole-grain toast. These **don't need to be in the same meal**; variety across the day does the job."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A vegan eats lentil soup at lunch and brown rice at dinner. What happens to their essential amino acid intake?",
+      "options": [
+        "Nothing useful: complementary proteins must be eaten in the same bite",
+        "The two meals complement each other over the day",
+        "Lentils alone are a complete protein, so the rice is irrelevant",
+        "Plant protein can't be used by the body"
+      ],
+      "answer": 1,
+      "feedback": [
+        "This was an old belief; the body draws on amino acids from the whole day's intake.",
+        "Right: legumes and grains cover each other's gaps across the day.",
+        "Lentils are low in methionine, so the grain helps.",
+        "Plant protein is perfectly usable; it just needs variety."
+      ],
+      "explain": "Complementary proteins work across the day, not just within one meal.",
+      "hint": "Do complementary proteins need to be eaten in the same meal?"
+    },
+    {
+      "type": "text",
+      "md": "How much? The standard adult recommendation (RDA) is **0.8 g of protein per kg of body weight per day**. That's a floor that covers nearly all healthy adults, not an optimum for everyone.\n\nSports nutrition guidelines commonly suggest **1.2–2.0 g/kg** for people who train regularly, especially for strength. Pregnancy and some medical conditions change needs too, which is a conversation for a health professional."
+    },
+    {
+      "type": "slider",
+      "prompt": "Baseline protein need at 0.8 g per kg. Drag body weight.",
+      "var": {
+        "name": "weight",
+        "min": 40,
+        "max": 140,
+        "step": 1,
+        "initial": 70
+      },
+      "expr": "0.8 * weight",
+      "outputLabel": "Protein per day",
+      "unit": "g"
+    },
+    {
+      "type": "example",
+      "problem": "A 70 kg person who lifts weights wants about 1.2 g/kg. Do these meals get there? Greek yogurt (~15 g), 1 cup cooked lentils (~18 g), 120 g cooked chicken breast (~37 g), 2 eggs (~12 g).",
+      "steps": [
+        "Target: 70 × 1.2 = 84 g.",
+        "Breakfast and lunch: 15 + 18 = 33 g.",
+        "Add dinner: 33 + 37 = 70 g.",
+        "Add the eggs as a snack: 70 + 12 = 82 g.",
+        "82 g is about 98% of 84 g: close enough, since food values are approximations anyway."
+      ],
+      "answer": "About 82 g, essentially on target, spread across four eating occasions."
+    },
+    {
+      "type": "order",
+      "prompt": "Order these typical servings from most to least protein.",
+      "items": [
+        "120 g cooked chicken breast",
+        "1 cup cooked lentils",
+        "1 large egg",
+        "1 slice of bread",
+        "1 medium apple"
+      ],
+      "explain": "Roughly 37 g, 18 g, 6 g, 3–4 g and under 1 g. Lentils are one of the most protein-dense plant foods."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Protein builds and maintains tissue, enzymes, hormones and antibodies.",
+        "9 of the 20 amino acids are essential and must come from food.",
+        "Animal foods and soy are complete; grains plus legumes complement each other across the day.",
+        "Baseline: 0.8 g per kg body weight; regular training often calls for 1.2–2.0 g/kg."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "There are ___ essential amino acids.",
+      "blanks": [
+        [
+          "9",
+          "nine"
+        ]
+      ],
+      "explain": "Nine amino acids must come from food; the body makes the other eleven."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A 55 kg adult wants to meet the RDA for protein. How much do they need per day?",
+      "options": [
+        "About 34 g",
+        "About 44 g",
+        "About 55 g",
+        "About 69 g"
+      ],
+      "answer": 1,
+      "explain": "55 × 0.8 = 44 g per day.",
+      "hint": "Multiply kg by 0.8."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which are complete proteins?",
+      "options": [
+        "Eggs",
+        "Tofu",
+        "Plain white rice",
+        "Greek yogurt",
+        "Kidney beans"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Eggs, soy (tofu) and dairy are complete. Rice is low in lysine; kidney beans are low in methionine. Together, though, they complement each other.",
+      "hint": "Soy is the standout plant source."
+    }
+  ]
+}

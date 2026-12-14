@@ -1,0 +1,128 @@
+{
+  "id": "m2-l3",
+  "title": "Fats: the good, the bad and the essential",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Fat isn't just stored energy. You need dietary fat to build cell membranes, make some hormones, and **absorb vitamins A, D, E and K**, which only dissolve in fat. A salad with zero fat in the dressing delivers less of the vitamin A from its carrots.\n\nFats are made of **fatty acids**: chains of carbon atoms. The key difference between types is whether those chains have **double bonds**, which put kinks in the chain."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n  F[Dietary fats] --> S[Saturated<br/>no double bonds, solid at room temp]\n  F --> U[Unsaturated<br/>kinked chains, liquid at room temp]\n  F --> T[Trans<br/>mostly from partially hydrogenated oils]\n  U --> MO[Monounsaturated<br/>one double bond]\n  U --> PO[Polyunsaturated<br/>two or more double bonds]\n  PO --> O3[Omega-3]\n  PO --> O6[Omega-6]",
+      "caption": "How dietary fats are classified."
+    },
+    {
+      "type": "text",
+      "md": "- **Saturated**: straight chains pack tightly, so they're solid at room temperature. Butter, cheese, fatty meat, and the plant exceptions coconut and palm oil.\n- **Monounsaturated**: olive oil, avocado, almonds, canola oil.\n- **Polyunsaturated**: sunflower and soybean oil, walnuts, flaxseed, and fatty fish like salmon and sardines.\n- **Trans**: created industrially by *partially hydrogenating* oils to make them solid and shelf-stable. Many countries have banned or restricted them."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each food to the fat type it's richest in.",
+      "pairs": [
+        [
+          "Butter",
+          "Saturated"
+        ],
+        [
+          "Olive oil",
+          "Monounsaturated"
+        ],
+        [
+          "Walnuts",
+          "Polyunsaturated"
+        ],
+        [
+          "Old-style stick margarine made with partially hydrogenated oil",
+          "Trans"
+        ]
+      ],
+      "explain": "Every fat is a mixture, but each food is dominated by one type. Modern margarines are usually made without partially hydrogenated oils."
+    },
+    {
+      "type": "text",
+      "md": "What does the evidence say? Trans fat raises **LDL** (\"bad\") cholesterol and lowers **HDL** (\"good\") cholesterol, so the advice is: as close to zero as possible. Replacing **saturated** fat with **unsaturated** fat, especially polyunsaturated, lowers LDL and is linked to lower heart disease risk. Many guidelines suggest keeping saturated fat **under 10% of calories**.\n\nTwo polyunsaturated fats are **essential**: linoleic acid (an omega-6) and alpha-linolenic acid (ALA, an omega-3). Fatty fish also supply the omega-3s **EPA and DHA**, which the body makes from ALA only in small amounts."
+    },
+    {
+      "type": "example",
+      "problem": "Someone eats about 2,000 kcal a day. What's the maximum grams of saturated fat under a 10%-of-calories guideline?",
+      "steps": [
+        "10% of 2,000 kcal = 200 kcal.",
+        "Fat has 9 kcal per gram.",
+        "200 ÷ 9 ≈ 22 g."
+      ],
+      "answer": "About 22 g of saturated fat per day. For scale, a tablespoon of butter has roughly 7 g."
+    },
+    {
+      "type": "fill",
+      "prompt": "Using the same method, the 10% saturated fat limit for someone eating 2,400 kcal is about ___ g.",
+      "blanks": [
+        [
+          "27",
+          "26.7",
+          "27 g"
+        ]
+      ],
+      "explain": "10% of 2,400 = 240 kcal; 240 ÷ 9 ≈ 26.7, so about 27 g.",
+      "hint": "Take 10% of the calories, then divide by 9."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Fat builds membranes and hormones and carries vitamins A, D, E and K.",
+        "Saturated fats are mostly solid; unsaturated fats (mono and poly) are mostly liquid.",
+        "Swap saturated for unsaturated fats; keep artificial trans fat near zero.",
+        "Omega-3 (ALA) and omega-6 (linoleic acid) are essential; fatty fish add EPA and DHA."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why is olive oil liquid at room temperature while butter is solid?",
+      "options": [
+        "Olive oil has more water",
+        "Olive oil is mostly unsaturated, and kinked chains don't pack tightly",
+        "Butter contains trans fat",
+        "Butter has more calories per gram"
+      ],
+      "answer": 1,
+      "explain": "Double bonds kink fatty acid chains so they can't stack neatly, keeping the oil liquid.",
+      "hint": "Think about the shape of the chains."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which food is the best direct source of the omega-3s EPA and DHA?",
+      "options": [
+        "Sardines",
+        "Flaxseed",
+        "Coconut oil",
+        "White bread"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right: fatty fish supply EPA and DHA directly.",
+        "Flax supplies ALA, which the body converts to EPA and DHA only in small amounts.",
+        "Coconut oil is mostly saturated fat.",
+        "White bread has almost no omega-3 fats."
+      ],
+      "explain": "Fatty fish such as sardines, salmon and mackerel provide EPA and DHA directly."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which are especially high in saturated fat?",
+      "options": [
+        "Coconut oil",
+        "Canola oil",
+        "Butter",
+        "Avocado",
+        "Palm oil"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Coconut oil (mostly saturated) and palm oil (about half saturated) are the plant exceptions, alongside butter. Canola and avocado are mostly monounsaturated."
+    }
+  ]
+}

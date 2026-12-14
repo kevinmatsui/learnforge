@@ -1,0 +1,113 @@
+{
+  "id": "m3-l3",
+  "title": "Water and hydration",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Water makes up roughly **50–60%** of an adult's body weight. It carries nutrients and waste, cushions joints, and cools you down: when sweat evaporates from your skin, it takes heat with it.\n\nYou **lose** water constantly through urine, sweat, breathing and stool. You **gain** it from drinks, from food (cucumbers, watermelon and soups are mostly water), and a little from metabolism itself."
+    },
+    {
+      "type": "slider",
+      "prompt": "Roughly how much of you is water? Drag body weight (using 60%).",
+      "var": {
+        "name": "weight",
+        "min": 40,
+        "max": 140,
+        "step": 1,
+        "initial": 70
+      },
+      "expr": "0.6 * weight",
+      "outputLabel": "Body water",
+      "unit": "kg (≈ liters)"
+    },
+    {
+      "type": "text",
+      "md": "How much should you drink? There's no single magic number. US reference values for **total** water from all food and drink are about **2.7 liters a day for women and 3.7 liters for men**, and food typically supplies a meaningful share of that.\n\nNeeds rise with heat, exercise, illness with fever or vomiting, pregnancy and breastfeeding. The famous \"8 glasses a day\" is a rule of thumb, not a scientific requirement. Tea, coffee, milk and soup all count toward fluid. Caffeine is a mild **diuretic** (something that makes your kidneys produce more urine), but in the amounts regular coffee and tea drinkers have, the effect is small and doesn't cancel out the fluid in the drink."
+    },
+    {
+      "type": "text",
+      "md": "For most healthy adults, two simple signals work well:\n\n1. **Thirst**: drink when you're thirsty, and a bit more in heat or during exercise.\n2. **Urine color**: pale yellow (straw-colored) suggests you're well hydrated; dark yellow or amber suggests you need more.\n\nMild dehydration can bring headaches, tiredness and poorer concentration. Older adults feel thirst less strongly, so they may need to drink more deliberately."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements about daily water intake are true?",
+      "options": [
+        "Coffee and tea count toward fluid intake",
+        "Watery foods such as soup and watermelon count",
+        "A glass of milk counts",
+        "Only plain water counts",
+        "Needs rise in hot weather and during exercise"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explain": "All drinks and watery foods count, so 'only plain water counts' is a myth. Caffeine's mild diuretic effect doesn't cancel out the fluid in coffee or tea for regular drinkers, and sweating in heat or exercise raises needs."
+    },
+    {
+      "type": "example",
+      "problem": "A runner weighs 70.0 kg before an hour-long run on a hot day and 69.2 kg after. They drank 0.3 L during the run. Estimate how much they sweated.",
+      "steps": [
+        "Weight lost: 70.0 − 69.2 = 0.8 kg.",
+        "Short-term weight loss during exercise is almost all water, and 1 kg of water ≈ 1 liter, so that's 0.8 L.",
+        "Add the fluid they drank, which also left as sweat: 0.8 + 0.3 = 1.1 L."
+      ],
+      "answer": "About 1.1 liters of sweat in an hour, useful for planning drinks on future hot runs."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Too much water can be dangerous too. Drinking far beyond thirst, especially during long endurance events, can dilute blood sodium to dangerous levels (**hyponatremia**). Drinking to thirst is the safer default for most people."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Water is about 50–60% of body weight and handles transport, cushioning and cooling.",
+        "Total needs (food plus drink) are roughly 2.7 L for women and 3.7 L for men, more in heat and exercise.",
+        "All drinks and watery foods count; '8 glasses' is only a rule of thumb.",
+        "Use thirst and pale yellow urine as everyday guides; don't overdrink."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which urine color most suggests you need to drink more?",
+      "options": [
+        "Clear to pale yellow",
+        "Straw-colored",
+        "Dark yellow or amber",
+        "Color tells you nothing"
+      ],
+      "answer": 2,
+      "explain": "Dark yellow or amber urine usually means concentrated urine, a sign you need more fluid.",
+      "hint": "Concentrated urine is darker."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why can't the '8 glasses a day' rule be right for everyone?",
+      "options": [
+        "Water needs vary with body size, climate, activity and food",
+        "Thirst is never a reliable signal, so a fixed rule is needed",
+        "Drinks other than water don't count",
+        "The body doesn't need water every day"
+      ],
+      "answer": 0,
+      "explain": "A large person working outdoors in summer needs far more than a small person in a cool office, and food supplies part of the total. For most healthy adults, thirst is a useful guide."
+    },
+    {
+      "type": "fill",
+      "prompt": "A dangerously low blood sodium level from drinking too much water is called ___.",
+      "blanks": [
+        [
+          "hyponatremia",
+          "hyponatraemia"
+        ]
+      ],
+      "explain": "Hyponatremia: 'hypo' (low) + 'natr' (sodium) + 'emia' (in the blood).",
+      "hint": "Hypo- means low; natrium is Latin for sodium."
+    }
+  ]
+}

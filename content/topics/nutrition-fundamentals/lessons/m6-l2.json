@@ -1,0 +1,118 @@
+{
+  "id": "m6-l2",
+  "title": "Reading headlines: relative vs absolute risk",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "\"Eating X **doubles** your risk of Y!\" sounds terrifying. But doubled from what?\n\n- **Relative risk** compares two groups as a ratio: \"50% higher\", \"twice the risk\".\n- **Absolute risk** is the actual chance of the outcome: \"2 in 1,000 people\", \"5%\".\n\nA doubling from 1 in 10,000 to 2 in 10,000 is a 100% relative increase but just **1 extra case per 10,000 people**. A doubling from 10 in 100 to 20 in 100 is the same relative increase and a huge absolute one. Headlines usually report relative risk because it sounds bigger."
+    },
+    {
+      "type": "slider",
+      "prompt": "The baseline risk of a condition is 2 in 1,000. Drag the relative increase a headline reports.",
+      "var": {
+        "name": "increase",
+        "min": 0,
+        "max": 200,
+        "step": 10,
+        "initial": 50
+      },
+      "expr": "2 * (1 + increase / 100)",
+      "outputLabel": "New risk",
+      "unit": "per 1,000"
+    },
+    {
+      "type": "example",
+      "problem": "A (hypothetical) headline: 'Daily sugary drinks raise risk of a disease by 20%.' The study shows the lifetime risk is 5 in 100 among people who rarely drink them. What does the 20% mean in absolute terms?",
+      "steps": [
+        "Baseline absolute risk: 5 in 100 (5%).",
+        "A 20% relative increase multiplies it by 1.2: 5 × 1.2 = 6.",
+        "New absolute risk: 6 in 100 (6%).",
+        "Absolute increase: 6 − 5 = 1 extra case per 100 people.",
+        "Equivalently: if 100 people drank them daily for life, about 1 more would develop the disease than in a similar group that didn't."
+      ],
+      "answer": "From 5% to 6%: one extra case per 100 people. Real, worth knowing, and much less alarming than '20%' sounds without context."
+    },
+    {
+      "type": "fill",
+      "prompt": "A food 'cuts risk by 25%'. If the baseline risk is 8 in 1,000, the new risk is ___ in 1,000.",
+      "blanks": [
+        [
+          "6",
+          "six"
+        ]
+      ],
+      "explain": "8 × (1 − 0.25) = 8 × 0.75 = 6 in 1,000: an absolute drop of 2 in 1,000.",
+      "hint": "A 25% cut means multiplying by 0.75."
+    },
+    {
+      "type": "text",
+      "md": "Relative risk isn't useless: for a **common** condition, a modest relative change affects many people. Heart disease is common, so a 10% relative reduction across a population matters a lot.\n\nWhen you read a headline, ask a few questions:\n\n1. **Risk of what**, and starting from what baseline?\n2. **How much** of the food, for how long? \"Risk rises\" at 5 servings a day tells you little about one serving a week.\n3. **What kind of study**: observational or randomized?\n4. **Compared with what?** Swapping red meat for beans isn't the same as swapping it for doughnuts."
+    },
+    {
+      "type": "multi",
+      "prompt": "A (hypothetical) headline says 'Coffee linked to 15% lower risk of liver disease'. Which questions should you ask before changing your habits?",
+      "options": [
+        "What was the baseline absolute risk?",
+        "How many cups a day were studied?",
+        "Was it observational or a randomized trial?",
+        "Was the headline published by a well-known news outlet?",
+        "Did coffee drinkers differ in other ways, like alcohol intake?"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explain": "Baseline risk, dose, study type and confounders all change what a headline means. A famous outlet can still report a weak study, so where the headline appeared doesn't tell you how strong the evidence is."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Relative risk is a ratio; absolute risk is the actual chance.",
+        "New absolute risk = baseline × (1 + relative change).",
+        "Small baselines make big percentages mean few extra cases.",
+        "Ask: risk of what, how much, what study type, compared with what?"
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Risk goes from 1 in 1,000 to 3 in 1,000. How would a headline most likely describe this?",
+      "options": [
+        "'Risk rises by 2'",
+        "'Risk triples' or 'rises 200%'",
+        "'Risk rises 0.2%'",
+        "'No change in risk'"
+      ],
+      "answer": 1,
+      "explain": "3 ÷ 1 = 3 times the risk, a 200% relative increase. The absolute increase is only 2 in 1,000 (0.2 percentage points).",
+      "hint": "Compare the new risk to the old as a ratio."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why is relative risk alone not enough to judge a finding?",
+      "options": [
+        "It's always calculated wrongly",
+        "Without the baseline, you can't tell how many people are actually affected",
+        "It only applies to animals",
+        "Absolute risk is always larger"
+      ],
+      "answer": 1,
+      "explain": "The same relative change can mean 1 extra case in a million or 1 in 10, depending on the baseline."
+    },
+    {
+      "type": "fill",
+      "prompt": "Baseline risk 10 in 100; relative increase 30%. The new absolute risk is ___ in 100.",
+      "blanks": [
+        [
+          "13",
+          "thirteen"
+        ]
+      ],
+      "explain": "10 × 1.3 = 13 in 100: an absolute increase of 3 in 100.",
+      "hint": "A 30% increase means multiplying by 1.3."
+    }
+  ]
+}

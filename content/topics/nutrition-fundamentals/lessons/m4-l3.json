@@ -1,0 +1,133 @@
+{
+  "id": "m4-l3",
+  "title": "Ingredient lists and added sugars",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "The **ingredient list** tells you what a food is actually made of. The key rule: ingredients are listed **in descending order by weight**. Whatever comes first is the largest ingredient; the last items are present in the smallest amounts.\n\nSo a \"strawberry yogurt\" whose list reads *milk, sugar, strawberries…* contains more added sugar than strawberries by weight."
+    },
+    {
+      "type": "order",
+      "prompt": "A granola bar recipe uses: 15% almonds, 40% oats, 5% cranberries, 20% honey, 10% brown rice syrup. Arrange the ingredients as they'd appear on the label.",
+      "items": [
+        "Oats (40%)",
+        "Honey (20%)",
+        "Almonds (15%)",
+        "Brown rice syrup (10%)",
+        "Cranberries (5%)"
+      ],
+      "explain": "Heaviest first. Notice that honey and brown rice syrup together make up 30% of the bar: more than the almonds."
+    },
+    {
+      "type": "text",
+      "md": "**Added sugars** are sugars and syrups put in during processing or cooking. They're different from sugars naturally present in whole fruit or plain milk, which come packaged with fiber, water, protein or other nutrients.\n\nUS guidelines suggest keeping added sugars **under 10% of daily calories**; the WHO makes a similar recommendation for \"free sugars\" and suggests under 5% brings further benefits. Newer US labels show added sugars on their own line: \"Includes X g Added Sugars\"."
+    },
+    {
+      "type": "example",
+      "problem": "How many grams of added sugar is 10% of a 2,000-kcal day? How does a 355 mL can of regular cola, with about 39 g of sugar, compare?",
+      "steps": [
+        "10% of 2,000 kcal = 200 kcal.",
+        "Sugar is a carbohydrate: 4 kcal per gram, so 200 ÷ 4 = 50 g.",
+        "That matches the 50 g Daily Value for added sugars on US labels.",
+        "One can of cola: 39 ÷ 50 = 0.78, so 78% of the limit.",
+        "In teaspoons (about 4 g each): 39 ÷ 4 ≈ 10 teaspoons."
+      ],
+      "answer": "The limit is about 50 g a day. One can of cola uses roughly 78% of it: about 10 teaspoons of sugar."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these are added sugars when they appear on an ingredient list?",
+      "options": [
+        "Evaporated cane juice",
+        "Maltose",
+        "Whole wheat flour",
+        "Fruit juice concentrate",
+        "Molasses",
+        "Milk"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explain": "Cane juice, maltose, juice concentrate and molasses are all added sugars. Flour is a grain; milk's sugar (lactose) is naturally present, not added."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Watch for **sugar splitting**: a product that uses three or four different sweeteners (cane sugar, honey, glucose syrup…) can push each one lower down the list, so sugar never appears first, even when the combined total would top the list."
+    },
+    {
+      "type": "text",
+      "md": "The front of a package is marketing; the back is information. Some front-of-pack words that sound better than they are:\n\n- **\"Multigrain\"** means several grains, not necessarily *whole* grains. Look for \"whole\" as the first word of the first ingredient.\n- **\"Made with real fruit\"** can mean a small amount of fruit, far down the list.\n- **\"Natural\"** has little or no strict legal definition in many places for most foods.\n\nWhen in doubt, turn the package over."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A bread labeled 'Multigrain' lists: enriched wheat flour, water, whole oats, sugar… What's the main grain?",
+      "options": [
+        "Whole oats",
+        "Refined (enriched) wheat flour",
+        "A balanced mix of whole grains",
+        "Sugar"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Oats are third, behind water.",
+        "Right: enriched wheat flour is first, so the bread is mostly refined flour.",
+        "'Multigrain' says several grains are present, not that they're whole or balanced.",
+        "Sugar is listed after the oats."
+      ],
+      "explain": "The first ingredient is refined wheat flour. 'Enriched' means some vitamins and iron were added back, not the fiber.",
+      "hint": "Look at the very first ingredient."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Ingredients are listed by weight, heaviest first.",
+        "Added sugars hide under many names; several small ones can add up to a lot.",
+        "Keep added sugars under about 10% of calories: about 50 g on a 2,000-kcal day.",
+        "Front-of-pack words like 'multigrain' or 'natural' don't replace reading the back."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "An ingredient list reads: 'Sugar, cocoa butter, milk powder, hazelnuts…'. What's the largest ingredient by weight?",
+      "options": [
+        "Hazelnuts",
+        "Cocoa butter",
+        "Sugar",
+        "Milk powder"
+      ],
+      "answer": 2,
+      "explain": "The first ingredient listed is the heaviest one.",
+      "hint": "Ingredient lists go from heaviest to lightest."
+    },
+    {
+      "type": "fill",
+      "prompt": "On a 2,400-kcal day, keeping added sugar under 10% of calories means under ___ g.",
+      "blanks": [
+        [
+          "60",
+          "60 g"
+        ]
+      ],
+      "explain": "10% of 2,400 = 240 kcal; 240 ÷ 4 = 60 g.",
+      "hint": "Sugar has 4 kcal per gram."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which sugar would NOT count as added sugar?",
+      "options": [
+        "Honey stirred into tea",
+        "The natural sugar in a whole apple",
+        "Syrup in a canned peach",
+        "Dextrose in a sports drink"
+      ],
+      "answer": 1,
+      "explain": "Sugar naturally present in whole fruit isn't 'added'. Honey, syrup and dextrose all count as added sugars when put into foods and drinks."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "m2-l1",
+  "title": "Carbohydrates and fiber",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Carbohydrates** are built from sugar units. They come in three forms:\n\n- **Sugars**: one or two units. Glucose, fructose (fruit, honey), sucrose (table sugar), lactose (milk).\n- **Starches**: long chains of glucose. Bread, rice, pasta, potatoes, oats, beans.\n- **Fiber**: chains your own enzymes can't break apart.\n\nDigestion breaks sugars and starches down to single sugars, mainly glucose, which enters the blood. Glucose is the body's go-to fuel, and the brain relies on it heavily."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each carbohydrate to a typical source.",
+      "pairs": [
+        [
+          "Lactose",
+          "Milk and yogurt"
+        ],
+        [
+          "Fructose",
+          "Fruit and honey"
+        ],
+        [
+          "Sucrose",
+          "Table sugar"
+        ],
+        [
+          "Starch",
+          "Potatoes and rice"
+        ],
+        [
+          "Fiber",
+          "Beans and whole grains"
+        ]
+      ],
+      "explain": "All are carbohydrates, but they behave differently. Starch and sugars become glucose; fiber passes through largely undigested."
+    },
+    {
+      "type": "text",
+      "md": "A grain kernel has three parts: the fiber-rich **bran** (outer layer), the nutrient-packed **germ**, and the starchy **endosperm**.\n\n**Whole grains** (oats, brown rice, whole-wheat flour) keep all three. **Refined grains** (white flour, white rice) keep mostly the endosperm, losing much of the fiber, B vitamins, iron and minerals. Some nutrients are added back (\"enriched\"), but the fiber usually isn't.\n\nLarge studies consistently link diets higher in whole grains and fiber with lower rates of heart disease and type 2 diabetes."
+    },
+    {
+      "type": "text",
+      "md": "Fiber comes in two broad kinds:\n\n- **Soluble fiber** dissolves into a gel. Found in oats, barley, beans, apples and citrus. It can help lower LDL cholesterol and slows digestion.\n- **Insoluble fiber** adds bulk and helps things move through the gut. Found in wheat bran, whole grains, nuts and vegetable skins.\n\nA common guideline is about **14 g of fiber per 1,000 kcal** eaten, which works out to roughly 25 g a day for many women and 38 g for many men. Most adults eat far less."
+    },
+    {
+      "type": "slider",
+      "prompt": "Fiber target at 14 g per 1,000 kcal. Drag daily calorie intake.",
+      "var": {
+        "name": "kcal",
+        "min": 1200,
+        "max": 3500,
+        "step": 100,
+        "initial": 2000
+      },
+      "expr": "14 * kcal / 1000",
+      "outputLabel": "Daily fiber target",
+      "unit": "g"
+    },
+    {
+      "type": "example",
+      "problem": "Does this day reach 25 g of fiber? A bowl of cooked oatmeal (~4 g), an apple with skin (~4 g), half a cup of black beans (~7 g), two slices of whole-wheat bread (~4 g), a cup of cooked broccoli (~5 g). Values are typical approximations.",
+      "steps": [
+        "Add the oatmeal and apple: 4 + 4 = 8 g.",
+        "Add the beans: 8 + 7 = 15 g.",
+        "Add the bread: 15 + 4 = 19 g.",
+        "Add the broccoli: 19 + 5 = 24 g.",
+        "Compare with the target: 24 g is just short of 25 g. One more piece of fruit or a handful of nuts would close the gap."
+      ],
+      "answer": "About 24 g: close to the target, and only because every meal included a plant food rich in fiber."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Increase fiber **gradually** over a couple of weeks and drink enough fluids. Jumping from 10 g to 40 g overnight often means bloating and gas while your gut bacteria adjust."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which swaps increase fiber?",
+      "options": [
+        "White rice → brown rice",
+        "Apple → apple juice",
+        "White bread → whole-wheat bread",
+        "Adding lentils to a soup",
+        "Peeled potatoes → potatoes with skin"
+      ],
+      "answers": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explain": "Juicing removes most of the fiber. The other swaps keep the bran, skin or legume that carries fiber."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Carbohydrates include sugars, starches and fiber.",
+        "Sugars and starches become glucose, the body's main fuel.",
+        "Whole grains keep the bran and germ; refined grains lose most fiber.",
+        "Aim for roughly 14 g fiber per 1,000 kcal, increased gradually."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which part of a grain kernel is removed to make white flour, taking most of the fiber with it?",
+      "options": [
+        "Endosperm",
+        "Bran",
+        "Starch",
+        "Gluten"
+      ],
+      "answer": 1,
+      "explain": "Milling removes the bran (and germ). The endosperm that remains is mostly starch.",
+      "hint": "It's the outer layer."
+    },
+    {
+      "type": "fill",
+      "prompt": "At 14 g per 1,000 kcal, someone eating 2,500 kcal a day would aim for about ___ g of fiber.",
+      "blanks": [
+        [
+          "35",
+          "35 g"
+        ]
+      ],
+      "explain": "14 × 2,500 ÷ 1,000 = 35 g.",
+      "hint": "Multiply 14 by the number of thousands of calories."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Oats are known for which type of fiber, linked to lower LDL cholesterol?",
+      "options": [
+        "Insoluble fiber",
+        "Soluble fiber",
+        "Neither: oats are a refined grain with little fiber",
+        "Neither: all fiber works the same way"
+      ],
+      "answer": 1,
+      "explain": "Oats are a whole grain rich in soluble fiber, which forms a gel and can help lower LDL cholesterol. Soluble and insoluble fiber do different jobs."
+    }
+  ]
+}

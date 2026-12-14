@@ -1,0 +1,138 @@
+{
+  "id": "m3-l1",
+  "title": "Vitamins",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Vitamins** are organic compounds you need in tiny amounts to keep chemical reactions running. They supply no calories, but many help your body *release* energy from the food that does.\n\nThere are **13** of them: vitamins A, C, D, E and K, plus eight **B vitamins** (including thiamin, riboflavin, niacin, folate and B12). They split into two groups based on what they dissolve in, and that decides how your body handles them."
+    },
+    {
+      "type": "text",
+      "md": "**Fat-soluble: A, D, E, K.** Absorbed along with dietary fat and **stored** in the liver and fatty tissue. Storage means you don't need them every single day, but it also means **excess can build up to toxic levels**, almost always from high-dose supplements rather than food.\n\n**Water-soluble: C and the B vitamins.** Dissolve in water; most excess leaves in urine, so a regular supply matters. B12 is the exception: the liver can store it for years."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Memory hook: **\"ADEK\" stays in the deck.** The fat-soluble four are stored; the rest wash out."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Vitamin A",
+          "back": "Vision (especially in dim light), immune function, skin. Sources: liver, eggs, dairy; beta-carotene in carrots, sweet potatoes and leafy greens."
+        },
+        {
+          "front": "Vitamin D",
+          "back": "Helps absorb calcium for bones. Made in skin with sunlight; also in fatty fish and fortified milk."
+        },
+        {
+          "front": "Vitamin E",
+          "back": "Antioxidant that protects cell membranes. Sources: nuts, seeds, vegetable oils."
+        },
+        {
+          "front": "Vitamin K",
+          "back": "Needed for blood clotting. Sources: leafy greens like kale and spinach."
+        },
+        {
+          "front": "Vitamin C",
+          "back": "Builds collagen, aids wound healing, boosts iron absorption. Sources: citrus, peppers, strawberries, broccoli."
+        },
+        {
+          "front": "Folate (B9)",
+          "back": "Cell division and making DNA; especially important before and in early pregnancy. Sources: leafy greens, legumes, fortified grains."
+        },
+        {
+          "front": "Vitamin B12",
+          "back": "Nerve function and red blood cells. Found naturally almost only in animal foods, so vegans need fortified foods or a supplement."
+        }
+      ]
+    },
+    {
+      "type": "match",
+      "prompt": "Match each deficiency to the vitamin involved.",
+      "pairs": [
+        [
+          "Scurvy: bleeding gums, poor wound healing",
+          "Vitamin C"
+        ],
+        [
+          "Rickets: soft, bent bones in children",
+          "Vitamin D"
+        ],
+        [
+          "Night blindness",
+          "Vitamin A"
+        ],
+        [
+          "Problems with blood clotting",
+          "Vitamin K"
+        ]
+      ],
+      "explain": "Classic deficiency diseases are rare where food is varied and fortified, but they show what each vitamin does."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "More isn't better. For most healthy people a varied diet covers vitamin needs, and high-dose supplements can cause harm, especially vitamins A and D. Some groups do benefit from specific supplements (for example B12 for vegans), which is worth discussing with a doctor or dietitian."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "13 vitamins: A, C, D, E, K and eight B vitamins.",
+        "Fat-soluble A, D, E, K are stored and can accumulate to toxic levels.",
+        "Water-soluble C and B vitamins mostly wash out, except B12, which is stored.",
+        "Food first; supplements fill specific gaps, like B12 in a vegan diet."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "multi",
+      "prompt": "Which vitamins are water-soluble?",
+      "options": [
+        "Vitamin C",
+        "Vitamin E",
+        "Folate",
+        "Vitamin K",
+        "Vitamin B12"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "C and the B vitamins (including folate and B12) are water-soluble. E and K are fat-soluble.",
+      "hint": "ADEK stays in the deck."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Someone follows a strict vegan diet. Which vitamin are they most likely to need from fortified foods or a supplement?",
+      "options": [
+        "Vitamin C",
+        "Vitamin K",
+        "Vitamin B12",
+        "Folate"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Vitamin C is abundant in fruit and vegetables.",
+        "Vitamin K is plentiful in leafy greens.",
+        "Right: B12 occurs naturally almost only in animal foods.",
+        "Folate is plentiful in legumes and greens."
+      ],
+      "explain": "B12 is found naturally almost only in animal foods."
+    },
+    {
+      "type": "fill",
+      "prompt": "Vitamin ___ helps the body absorb calcium and can be made in the skin with sunlight.",
+      "blanks": [
+        [
+          "D",
+          "vitamin D"
+        ]
+      ],
+      "explain": "Skin makes vitamin D when exposed to UVB light; it helps absorb calcium."
+    }
+  ]
+}

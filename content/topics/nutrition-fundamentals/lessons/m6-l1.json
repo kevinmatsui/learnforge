@@ -1,0 +1,125 @@
+{
+  "id": "m6-l1",
+  "title": "How nutrition science knows things",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Nutrition advice seems to flip constantly. Much of that confusion comes from mixing up **types of study**, which answer different questions:\n\n- **Lab and animal studies**: cells in a dish or mice. Good for finding mechanisms, but results often don't carry over to people.\n- **Observational studies**: researchers *watch* what large groups of people eat and track their health for years. They find **associations**.\n- **Randomized controlled trials (RCTs)**: researchers *assign* people at random to different diets and compare outcomes. They can show **cause and effect**.\n- **Systematic reviews and meta-analyses**: combine many studies on the same question."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each study to its type.",
+      "pairs": [
+        [
+          "Researchers track 80,000 nurses' diets and health for 20 years",
+          "Observational study"
+        ],
+        [
+          "400 volunteers are randomly assigned to a low-salt or usual diet for 8 weeks",
+          "Randomized controlled trial"
+        ],
+        [
+          "Scientists add a plant compound to cancer cells in a dish",
+          "Lab study"
+        ],
+        [
+          "Analysts pool the results of 25 trials on fiber and cholesterol",
+          "Meta-analysis"
+        ]
+      ],
+      "explain": "The key question for any study: did researchers just observe, or did they randomly assign the diet?"
+    },
+    {
+      "type": "text",
+      "md": "Observational studies have a big weakness: **confounding**. A confounder is a third factor linked to both the food and the outcome.\n\nSuppose people who eat salads have fewer heart attacks. But salad eaters may also exercise more, smoke less and see doctors more often. Was it the salad, or the lifestyle around it? Researchers adjust for known confounders, but can never rule out every one.\n\n**Randomization** solves this: with large enough random groups, exercisers and smokers end up spread evenly, so the diet is the main difference."
+    },
+    {
+      "type": "mcq",
+      "prompt": "An observational study finds people who drink diet soda gain more weight over time. Which is the most plausible confounder?",
+      "options": [
+        "Diet soda contains hidden calories",
+        "People who are already heavier or prone to gaining weight are more likely to choose diet soda, and that same tendency predicts future weight gain",
+        "The artificial sweeteners must be directly causing the weight gain",
+        "The study followed too many people to be reliable"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Diet sodas have essentially no calories, and this wouldn't be a third factor anyway.",
+        "Right: an existing tendency to gain weight is a third factor linked to both the choice of diet soda and the outcome. That's exactly what a confounder is.",
+        "That's the cause-and-effect claim itself. An observational study can't show it on its own, and the question asks for a third factor.",
+        "Large samples make chance findings less likely. Size isn't the problem here; confounding is."
+      ],
+      "explain": "A confounder is linked to both the exposure and the outcome. Here, people's existing weight or weight-gain tendency may shape both who drinks diet soda and who gains weight. Only an RCT could separate the two.",
+      "hint": "What third factor might affect both who chooses diet soda and who gains weight?"
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  A[Exercises regularly] --> B[Eats more salad]\n  A --> C[Fewer heart attacks]\n  B -. looks linked to .-> C",
+      "caption": "Confounding: exercise drives both salad eating and heart health, so salad looks more protective than it may be."
+    },
+    {
+      "type": "text",
+      "md": "If RCTs are better, why not always run them? Because diet trials are **hard**: you can't easily hide what people are eating, people drift from assigned diets, and diseases like heart disease take decades to develop. Nobody can keep 10,000 people on a strict diet for 30 years.\n\nSo strong nutrition conclusions come from **many studies of different types pointing the same way**: observational studies that find a link, trials that confirm effects on risk factors like blood pressure or LDL cholesterol, and a plausible mechanism."
+    },
+    {
+      "type": "order",
+      "prompt": "Order these from weakest to strongest evidence that a diet change causes a health effect in people.",
+      "items": [
+        "A personal testimonial",
+        "One observational study",
+        "One well-run randomized controlled trial",
+        "A systematic review of many randomized trials"
+      ],
+      "explain": "Testimonials can't separate cause from coincidence. Observational studies find associations. RCTs test cause, and combining many RCTs reduces the chance that one study's result was a fluke."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Lab and animal studies find mechanisms; they don't prove effects in people.",
+        "Observational studies find associations but are vulnerable to confounding.",
+        "Randomized controlled trials can show cause and effect.",
+        "Trust conclusions supported by many studies of different types, not one headline."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What does randomization do in a trial?",
+      "options": [
+        "Makes the study bigger",
+        "Spreads other factors evenly across groups so the diet is the main difference",
+        "Guarantees the result is positive",
+        "Lets participants choose their diet"
+      ],
+      "answer": 1,
+      "explain": "Random assignment balances both known and unknown factors between groups, on average.",
+      "hint": "Think about what confounding does, and how to prevent it."
+    },
+    {
+      "type": "fill",
+      "prompt": "A third factor linked to both a food and a health outcome, creating a misleading association, is called a ___.",
+      "blanks": [
+        [
+          "confounder",
+          "confounding factor",
+          "confounding variable",
+          "confound"
+        ]
+      ],
+      "explain": "Confounders make a food look like the cause when something else is responsible."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A mouse study finds a compound in broccoli slows tumor growth. What's the most accurate conclusion?",
+      "options": [
+        "Eating broccoli cures cancer",
+        "It's an interesting lead that needs testing in humans",
+        "The result is worthless",
+        "People should take broccoli supplements"
+      ],
+      "answer": 1,
+      "explain": "Animal studies can reveal mechanisms, but doses and biology differ in people. It's a lead, not a recommendation."
+    }
+  ]
+}
