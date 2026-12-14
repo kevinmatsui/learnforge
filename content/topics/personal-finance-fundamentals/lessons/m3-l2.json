@@ -79,7 +79,13 @@
       ],
       "answer": 2,
       "explain": "6 × 3,000 = $18,000.",
-      "hint": "Multiply essentials by the number of months."
+      "hint": "Multiply essentials by the number of months.",
+      "feedback": [
+        "That's one month of essentials, not six.",
+        "$9,000 is three months: the low end of the usual range.",
+        "Right: 6 × $3,000 = $18,000.",
+        "$36,000 is a full year of essentials."
+      ]
     },
     {
       "type": "mcq",

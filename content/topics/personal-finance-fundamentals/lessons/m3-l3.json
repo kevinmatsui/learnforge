@@ -53,17 +53,17 @@
       "type": "mcq",
       "prompt": "Bank A offers 3.9% APY. Bank B offers a 3.9% interest rate compounded yearly. Which earns more over a year?",
       "options": [
-        "Bank A",
+        "Bank A, because an APY is always higher than a plain rate",
         "Bank B",
         "They earn the same",
-        "Bank B, because compounding is yearly"
+        "You can't tell without knowing the balance"
       ],
       "answer": 2,
       "feedback": [
-        "APY already includes compounding, and so does Bank B's figure here.",
-        "Yearly compounding adds no extra boost within the year.",
+        "APY is only higher than the stated rate when interest compounds more than once a year. Here it compounds once.",
+        "Yearly compounding adds no extra boost within the year, so Bank B doesn't come out ahead.",
         "Right: with yearly compounding, the interest rate and the APY are the same number.",
-        "Yearly compounding means interest is added just once, so there's no interest-on-interest within the year."
+        "Both are percentages of the balance, so the balance doesn't change which earns more."
       ],
       "explain": "When interest compounds once a year, rate and APY match. Both banks pay 3.9% for the year.",
       "hint": "What does APY already include?"

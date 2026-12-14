@@ -39,16 +39,23 @@
       "unit": "$"
     },
     {
-      "type": "order",
-      "prompt": "Put the steps for setting up pay-yourself-first in order.",
-      "items": [
-        "Decide how much to save per paycheck",
-        "Open or choose a separate savings account",
-        "Schedule an automatic transfer for payday",
-        "Build the rest of your budget around what remains",
-        "Raise the transfer when your income increases"
+      "type": "mcq",
+      "prompt": "Dana is paid on the 1st and 15th of each month. Which setup is pay-yourself-first?",
+      "options": [
+        "Move whatever is left in checking to savings the day before each payday",
+        "Keep an extra $100 in checking each payday and try not to spend it",
+        "Schedule a $100 transfer to savings on the 1st and 15th, then live on the rest",
+        "Put any money left over at the end of the year into savings in one lump"
       ],
-      "explain": "Decide, choose the destination, automate, then budget the remainder. Increasing the amount with each raise grows savings without feeling a cut."
+      "answer": 2,
+      "feedback": [
+        "That's saving what's left. Spending tends to grow until little remains.",
+        "Money sitting in checking is easy to spend, and \"trying not to\" relies on willpower.",
+        "Right: savings leaves automatically on payday, before any spending, into a separate account.",
+        "Waiting until year-end is the most extreme version of saving what's left."
+      ],
+      "explain": "Pay yourself first means a set amount moves to a separate savings account automatically on payday, and you budget around what remains. Raise the amount when your income grows.",
+      "hint": "Which option moves money out before you have a chance to spend it?"
     },
     {
       "type": "callout",

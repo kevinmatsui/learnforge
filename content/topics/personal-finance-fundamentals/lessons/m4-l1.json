@@ -87,7 +87,13 @@
       ],
       "answer": 1,
       "explain": "30 ÷ 12 = 2.5% a month.",
-      "hint": "Divide the APR by 12."
+      "hint": "Divide the APR by 12.",
+      "feedback": [
+        "That divides by 100, not 12.",
+        "Right: 30% ÷ 12 = 2.5% a month.",
+        "3% comes from dividing by 10; a year has 12 months.",
+        "30% is the yearly rate, not the monthly one."
+      ]
     },
     {
       "type": "fill",
@@ -108,10 +114,16 @@
         "Card companies add a penalty each month",
         "Unpaid interest is added to the balance and then charged interest itself",
         "APR increases every month",
-        "It doesn't"
+        "Interest is charged on your credit limit, not your balance"
       ],
       "answer": 1,
-      "explain": "That's compounding: interest on interest."
+      "explain": "That's compounding: interest on interest.",
+      "feedback": [
+        "Late fees exist, but they aren't why an untouched balance grows faster than simple interest.",
+        "Right: unpaid interest joins the balance and starts earning interest itself.",
+        "The APR usually stays the same; the balance it applies to keeps growing.",
+        "Interest is charged on what you owe, not on your limit."
+      ]
     }
   ]
 }

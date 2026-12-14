@@ -106,7 +106,13 @@
       ],
       "answer": 2,
       "explain": "$2,000 deductible + 10% × $3,000 = $300. Total $2,300.",
-      "hint": "Deductible first, then coinsurance on the rest."
+      "hint": "Deductible first, then coinsurance on the rest.",
+      "feedback": [
+        "$500 is 10% of the whole bill; the deductible comes first.",
+        "That's only the deductible. You still owe 10% of the remaining $3,000.",
+        "Right: $2,000 + 10% × $3,000 = $2,300.",
+        "That applies 10% to the whole $5,000 on top of the deductible; coinsurance applies only to what's above it."
+      ]
     },
     {
       "type": "mcq",
@@ -115,11 +121,17 @@
         "Lowering your deductible",
         "Raising your deductible",
         "Adding more coverage",
-        "Filing more claims"
+        "Choosing a lower out-of-pocket maximum"
       ],
       "answer": 1,
       "explain": "Taking on more of each claim yourself means the insurer charges you less.",
-      "hint": "Who carries more of each claim when you change the deductible?"
+      "hint": "Who carries more of each claim when you change the deductible?",
+      "feedback": [
+        "A lower deductible means the insurer pays more of each claim, so premiums usually rise.",
+        "Right: you take on more of each claim, so the insurer charges you less.",
+        "More coverage means more risk for the insurer and a higher premium.",
+        "A lower cap on your costs shifts more risk to the insurer, which usually raises the premium."
+      ]
     },
     {
       "type": "mcq",

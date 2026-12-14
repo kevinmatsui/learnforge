@@ -97,7 +97,13 @@
       ],
       "answer": 2,
       "explain": "50% × 5,000 = $2,500.",
-      "hint": "Needs are the biggest slice."
+      "hint": "Needs are the biggest slice.",
+      "feedback": [
+        "$1,000 is 20%, the savings slice.",
+        "$1,500 is 30%, the wants slice.",
+        "Right: 50% × 5,000 = $2,500.",
+        "$3,000 would be 60%, more than the needs guideline."
+      ]
     },
     {
       "type": "mcq",
@@ -116,13 +122,19 @@
       "type": "mcq",
       "prompt": "Your rent alone is 45% of take-home pay. What's the most practical response under 50/30/20?",
       "options": [
-        "Give up budgeting",
-        "Accept needs above 50% for now and trim wants so savings doesn't disappear",
-        "Stop paying rent",
-        "Put savings to 0% until you move"
+        "Count part of the rent as a want so needs stay at 50%",
+        "Drop savings to 0% until you can move somewhere cheaper",
+        "Let needs run above 50% and trim wants to protect some savings",
+        "Pay less than the minimum on debts to keep needs at 50%"
       ],
-      "answer": 1,
-      "explain": "The percentages are guidelines. Adjust them, but protect some savings by cutting wants first."
+      "answer": 2,
+      "explain": "The percentages are guidelines. Adjust them, but protect some savings by cutting wants first.",
+      "feedback": [
+        "Relabeling rent doesn't change how much money is left; it just hides the problem.",
+        "Stopping savings entirely leaves you with no buffer. Trim wants first.",
+        "Right: the percentages are guidelines, so adjust them and cut wants before savings.",
+        "Missing minimum payments brings fees, a damaged credit score and possibly a penalty interest rate."
+      ]
     }
   ]
 }

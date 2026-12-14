@@ -31,7 +31,7 @@
     },
     {
       "type": "text",
-      "md": "Money spent on one thing can't be spent on another. The value of the **best alternative you give up** is called the **opportunity cost**.\n\nThat sounds abstract until you put numbers on it. A $5 coffee on each of about 250 workdays a year costs $1,250. The coffee might be worth it to you, and that's fine. Opportunity cost isn't about guilt; it's about making the trade-off visible so you choose on purpose."
+      "md": "Money spent on one thing can't be spent on another. The value of the **best alternative you give up** is called the **opportunity cost**. It isn't the price tag; it's what that money (or time) could have done for you instead.\n\nThat sounds abstract until you put numbers on it. A $5 coffee on each of about 250 workdays a year adds up to $1,250. The opportunity cost is the best other use of that $1,250: a weekend trip, a chunk of debt paid off, or a start on an emergency fund. The coffee might still be worth it to you, and that's fine. Opportunity cost isn't about guilt; it's about making the trade-off visible so you choose on purpose."
     },
     {
       "type": "example",
@@ -42,7 +42,7 @@
         "Saving earns about 4% × 1,200 = $48.",
         "The best alternative given up is paying off the card, worth about $300 a year."
       ],
-      "answer": "The phone's opportunity cost is roughly $300 a year of avoided interest, on top of the $1,200 price itself."
+      "answer": "The opportunity cost is the best alternative Sam gives up: paying off the card, which would save about $300 of interest a year. The $1,200 is the phone's price; the $300 a year of avoided interest is what that money could have done instead."
     },
     {
       "type": "mcq",

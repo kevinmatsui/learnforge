@@ -30,16 +30,22 @@
       "md": "The universal defense: **stop and verify independently.** Hang up or close the message, then contact the organization using a number or app you find yourself, such as the number on the back of your card. A real bank, agency or company can wait ten minutes."
     },
     {
-      "type": "order",
-      "prompt": "You realize you just sent money to a scammer. Put these steps in a sensible order.",
-      "items": [
-        "Stop all contact and send no more money",
-        "Call your bank or payment provider immediately to try to stop or reverse the payment",
-        "Change passwords on any accounts you shared and turn on two-factor authentication",
-        "Report the scam to your country's fraud or consumer protection agency",
-        "Watch your accounts and credit report for unusual activity"
+      "type": "multi",
+      "prompt": "You realize you just sent money to a scammer. Which of these should you do right away?",
+      "options": [
+        "Stop all contact and call your bank or payment provider to try to stop or reverse the payment",
+        "Pay the 'recovery fee' someone contacts you about to get your money back",
+        "Change any passwords you shared and turn on two-factor authentication",
+        "Wait a few days to see whether the scammer returns the money",
+        "Report the scam to your country's fraud or consumer protection agency"
       ],
-      "explain": "Speed matters most with the payment provider; some transfers can only be stopped in the first hours. Then secure accounts, report, and monitor."
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Speed matters most with your bank or payment provider, since some transfers can only be stopped in the first hours. Then secure your accounts, report the scam and watch your statements. Two-factor authentication (2FA) means logging in needs a second proof, such as a one-time code sent to your phone, so a stolen password alone isn't enough. 'Recovery' offers are a common follow-up scam, and waiting only helps the scammer.",
+      "hint": "Which options act quickly, and which hand the scammer more time or money?"
     },
     {
       "type": "text",
@@ -64,7 +70,7 @@
       "points": [
         "Red flags: urgency, odd payment methods, guaranteed returns, secrecy, unexpected contact.",
         "Stop and verify through a channel you look up yourself.",
-        "If you've been scammed, call your bank first, then secure accounts and report.",
+        "If you've been scammed, stop contact and call your bank right away, then secure accounts and report.",
         "Payday loan fees that look small can equal APRs in the hundreds of percent."
       ]
     }
@@ -81,7 +87,13 @@
       ],
       "answer": 3,
       "explain": "20% per two weeks × 26 periods = 520% APR.",
-      "hint": "How many two-week periods are in a year?"
+      "hint": "How many two-week periods are in a year?",
+      "feedback": [
+        "20% is the fee for just two weeks, not a year.",
+        "52% multiplies by 2.6 instead of the 26 two-week periods in a year.",
+        "260% would mean only 13 periods; a year has 26 two-week periods.",
+        "Right: 20% × 26 = 520% APR."
+      ]
     },
     {
       "type": "mcq",

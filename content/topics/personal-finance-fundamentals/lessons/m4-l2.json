@@ -51,7 +51,7 @@
     {
       "type": "callout",
       "variant": "warning",
-      "md": "Paying late can trigger a late fee and, on some cards, a higher **penalty APR**. A payment that's 30 or more days late can also be reported to credit bureaus and hurt your credit score. Set up an automatic payment for at least the minimum as a safety net, then pay more manually."
+      "md": "Paying late can trigger a late fee and, on some cards, a **penalty APR**: a higher interest rate the card company can switch your account to after a late payment, sometimes for months. A payment that's 30 or more days late can also be reported to credit bureaus and hurt your credit score. Set up an automatic payment for at least the minimum as a safety net, then pay more manually."
     },
     {
       "type": "mcq",

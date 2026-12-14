@@ -81,7 +81,7 @@
             "Your cash flow is −$200 a month, so you're funding the gap with savings or debt",
             "Your net worth must be negative",
             "Your cash flow is +$200 a month",
-            "Nothing to worry about as long as your net worth is positive"
+            "Nothing to worry about, as long as your net worth is still positive and you have savings to draw on"
           ],
           "answer": 0,
           "explain": "Cash flow = money in − money out = 3,000 − 3,200 = −$200. That gap has to come from somewhere: savings shrink or debt grows. Net worth is a separate snapshot.",
@@ -115,7 +115,13 @@
           ],
           "answer": 1,
           "explain": "Real return ≈ nominal return − inflation = 1% − 4% = −3%. The balance rises, but it buys less.",
-          "hint": "Subtract inflation from the rate you earn."
+          "hint": "Subtract inflation from the rate you earn.",
+          "feedback": [
+            "The balance grows 1%, but prices grow 4%, so it buys less.",
+            "Right: 1% − 4% ≈ −3% a year in purchasing power.",
+            "That ignores the 1% the account does pay.",
+            "Inflation is subtracted from your return, not added."
+          ]
         }
       ]
     },
@@ -167,7 +173,13 @@
           ],
           "answer": 1,
           "explain": "20% of $4,200 = $840. ($1,260 is the 30% for wants; $2,100 is the 50% for needs.)",
-          "hint": "The '20' is the savings slice."
+          "hint": "The '20' is the savings slice.",
+          "feedback": [
+            "$420 is 10%; the savings slice is 20%.",
+            "Right: 20% × $4,200 = $840.",
+            "$1,260 is the 30% wants slice.",
+            "$2,100 is the 50% needs slice."
+          ]
         },
         {
           "type": "fill",
@@ -188,7 +200,7 @@
           "options": [
             "You spend nothing on wants",
             "Income minus every dollar you assign (spending, saving, debt) equals zero",
-            "Your bank balance hits zero at the end of the month",
+            "Your bank balance hits zero at the end of every month because everything gets spent",
             "You carry zero debt"
           ],
           "answer": 1,
@@ -271,7 +283,7 @@
           "options": [
             "A single company's stock",
             "An insured savings account you can withdraw from within a day or two",
-            "A long-term retirement account with withdrawal penalties",
+            "A long-term retirement account, which may charge penalties for early withdrawals",
             "Cash hidden at home"
           ],
           "answer": 1,
@@ -289,7 +301,13 @@
           ],
           "answer": 2,
           "explain": "Biweekly pay means 26 paychecks a year: 26 × $100 = $2,600.",
-          "hint": "How many two-week periods are in 52 weeks?"
+          "hint": "How many two-week periods are in 52 weeks?",
+          "feedback": [
+            "That assumes 12 paychecks, one a month.",
+            "That assumes 24 paychecks, twice a month. Every two weeks gives 26.",
+            "Right: 26 paychecks × $100 = $2,600.",
+            "That assumes 52 paychecks, one a week."
+          ]
         },
         {
           "type": "mcq",
@@ -363,7 +381,13 @@
           ],
           "answer": 1,
           "explain": "24% ÷ 12 = 2% a month. 2% of $1,500 = $30.",
-          "hint": "Divide the APR by 12 first."
+          "hint": "Divide the APR by 12 first.",
+          "feedback": [
+            "$15 is 1% a month; 24% ÷ 12 is 2%.",
+            "Right: 24% ÷ 12 = 2%, and 2% of $1,500 = $30.",
+            "$360 is a full year of interest, not one month.",
+            "$24 confuses the rate with a dollar amount."
+          ]
         },
         {
           "type": "mcq",
@@ -457,7 +481,13 @@
           ],
           "answer": 2,
           "explain": "72 ÷ 6 = 12 years.",
-          "hint": "Divide 72 by the rate."
+          "hint": "Divide 72 by the rate.",
+          "feedback": [
+            "That's the rate, not the doubling time.",
+            "8 years would need a 9% rate (72 ÷ 9).",
+            "Right: 72 ÷ 6 = 12 years.",
+            "72 is the number you divide, not the answer."
+          ]
         },
         {
           "type": "mcq",
@@ -465,7 +495,7 @@
           "options": [
             "It guarantees you won't lose money",
             "It reduces the damage any single investment can do to your portfolio",
-            "It means owning several funds that all hold the same stocks",
+            "It means owning several different funds, even if they all hold the same stocks",
             "It only matters for people with millions to invest"
           ],
           "answer": 1,
@@ -539,7 +569,13 @@
           ],
           "answer": 2,
           "explain": "You pay the first $1,000, then 20% of the remaining $3,000 = $600. Total $1,600.",
-          "hint": "Deductible first, then coinsurance on what's left."
+          "hint": "Deductible first, then coinsurance on what's left.",
+          "feedback": [
+            "$800 is 20% of the whole bill; the deductible comes first.",
+            "That's only the deductible. You also owe 20% of the remaining $3,000.",
+            "Right: $1,000 + 20% × $3,000 = $1,600.",
+            "Coinsurance means the insurer pays most of the bill above the deductible."
+          ]
         },
         {
           "type": "multi",
@@ -563,13 +599,19 @@
           "type": "mcq",
           "prompt": "You have no savings, a 25% APR credit card balance and an employer offering a retirement match. In the common order of operations, what usually comes first?",
           "options": [
-            "Invest everything to capture market returns",
+            "Put every spare dollar toward the 25% card right away",
             "Build a small starter emergency fund",
-            "Pay off the car loan early",
-            "Buy whole life insurance"
+            "Contribute the maximum allowed to the retirement plan",
+            "Invest everything to capture market returns"
           ],
           "answer": 1,
-          "explain": "A small cash buffer keeps the next surprise from landing on the credit card. Then capture the match and attack the high-interest debt."
+          "explain": "A small cash buffer keeps the next surprise from landing on the credit card. Then capture the match and attack the high-interest debt.",
+          "feedback": [
+            "Without any buffer, the next surprise goes straight back onto the card. A small cushion usually comes first.",
+            "Right: a small buffer stops new card debt, then you capture the match and attack the card.",
+            "Taking the full match matters, but maxing out the plan comes well after clearing 25% debt.",
+            "Expected market returns are well below 25%, and investing first leaves no buffer."
+          ]
         }
       ]
     }
@@ -589,7 +631,13 @@
       ],
       "answer": 1,
       "explain": "Net worth = assets − liabilities = 20,000 − 8,000 = $12,000.",
-      "hint": "What you own minus what you owe."
+      "hint": "What you own minus what you owe.",
+      "feedback": [
+        "$8,000 is what you owe, not your net worth.",
+        "Right: $20,000 − $8,000 = $12,000.",
+        "$20,000 is your assets alone; subtract what you owe.",
+        "Liabilities are subtracted, not added."
+      ]
     },
     {
       "id": "p2",
@@ -598,14 +646,20 @@
       "type": "mcq",
       "prompt": "Your savings earn 1% a year while inflation runs at 3%. What's happening to your money's purchasing power?",
       "options": [
-        "Growing about 1% a year",
         "Shrinking about 2% a year",
+        "Growing about 1% a year",
         "Shrinking about 3% a year",
         "Unchanged, because the balance is going up"
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "Real return ≈ 1% − 3% = −2%. The number in the account rises, but prices rise faster.",
-      "hint": "Compare the rate you earn with the rate prices rise."
+      "hint": "Compare the rate you earn with the rate prices rise.",
+      "feedback": [
+        "Right: 1% − 3% ≈ −2% a year.",
+        "The balance grows 1%, but prices grow faster.",
+        "That ignores the 1% the account pays.",
+        "The number goes up, but each dollar buys less."
+      ]
     },
     {
       "id": "p3",
@@ -614,13 +668,19 @@
       "type": "mcq",
       "prompt": "You can spend $1,200 on a new phone, put it toward a $1,200 card balance at 25% APR, or put it in savings at 4%. What is the opportunity cost of buying the phone?",
       "options": [
-        "Nothing, if you can afford it",
-        "The $1,200 price only",
-        "The best alternative you give up: here, about $300 a year of card interest avoided",
-        "The 4% you'd have earned in savings"
+        "Nothing, since you have the cash to afford the phone",
+        "The $1,200 price tag itself",
+        "The 4% savings interest you'd miss, about $48 a year",
+        "The 25% card interest you'd avoid, about $300 a year"
       ],
-      "answer": 2,
-      "explain": "Opportunity cost is the value of the best alternative you give up. Paying down 25% debt saves about $300 a year, beating 4% (about $48) in savings."
+      "answer": 3,
+      "explain": "Opportunity cost is the value of the best alternative you give up. Paying down 25% debt saves about $300 a year, beating 4% (about $48) in savings.",
+      "feedback": [
+        "Every choice has an opportunity cost, even an affordable one.",
+        "The price is what you pay; opportunity cost is what that money could have done instead.",
+        "Saving is an alternative, but not the best one you give up.",
+        "Right: paying off the card is the best alternative, worth about $300 a year."
+      ]
     },
     {
       "id": "p4",
@@ -630,11 +690,11 @@
       "prompt": "What is net pay?",
       "options": [
         "Your salary before anything is taken out",
-        "What lands in your account after taxes and deductions",
-        "Your income minus your rent",
-        "Your annual bonus"
+        "Your monthly income minus your rent and other bills",
+        "What reaches your account after deductions",
+        "Your yearly salary divided by 12"
       ],
-      "answer": 1,
+      "answer": 2,
       "explain": "Net (take-home) pay is gross pay minus taxes, benefit premiums and other deductions. Budgets start from it."
     },
     {
@@ -651,7 +711,13 @@
       ],
       "answer": 1,
       "explain": "Wants are the 30% slice: 0.30 × 4,000 = $1,200.",
-      "hint": "50% needs, 30% wants, 20% savings."
+      "hint": "50% needs, 30% wants, 20% savings.",
+      "feedback": [
+        "$800 is the 20% savings slice.",
+        "Right: 30% × $4,000 = $1,200.",
+        "$2,000 is the 50% needs slice.",
+        "$3,000 would be 75% of take-home pay; wants are 30%."
+      ]
     },
     {
       "id": "p6",
@@ -660,14 +726,20 @@
       "type": "mcq",
       "prompt": "A $900 insurance bill is due in 6 months and you have $300 set aside for it already. How much should you add each month?",
       "options": [
-        "$50",
         "$100",
         "$150",
-        "$200"
+        "$200",
+        "$600"
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "You still need 900 − 300 = $600 over 6 months: $600 ÷ 6 = $100 a month.",
-      "hint": "Only fund what you haven't already saved."
+      "hint": "Only fund what you haven't already saved.",
+      "feedback": [
+        "Right: ($900 − $300) ÷ 6 = $100 a month.",
+        "$150 is $900 ÷ 6, which ignores the $300 you already have.",
+        "$200 is $600 ÷ 3; there are 6 months left, not 3.",
+        "$600 is the total still needed, not the monthly amount."
+      ]
     },
     {
       "id": "p7",
@@ -676,12 +748,12 @@
       "type": "mcq",
       "prompt": "What is an emergency fund for?",
       "options": [
-        "Vacations and holiday gifts",
-        "Unexpected essential costs like a job loss, urgent repair or medical bill",
-        "Investing in stocks when prices drop",
-        "Paying your regular monthly rent"
+        "Vacations, holiday gifts and other fun costs you plan for",
+        "Buying stocks whenever prices drop",
+        "Your regular monthly rent and bills",
+        "Genuine surprises like job loss or urgent repairs"
       ],
-      "answer": 1,
+      "answer": 3,
       "explain": "It's a cash buffer for genuine surprises, so they don't end up on high-interest debt. Predictable costs belong in the budget or a sinking fund."
     },
     {
@@ -698,7 +770,13 @@
       ],
       "answer": 1,
       "explain": "3 × 2,500 = $7,500 and 6 × 2,500 = $15,000.",
-      "hint": "Multiply monthly essentials by 3 and by 6."
+      "hint": "Multiply monthly essentials by 3 and by 6.",
+      "feedback": [
+        "That's 1 to 2 months of essentials.",
+        "Right: 3 × $2,500 to 6 × $2,500.",
+        "That's 4 to 8 months, wider than the usual guideline.",
+        "That's 12 to 24 months of essentials."
+      ]
     },
     {
       "id": "p9",
@@ -709,15 +787,42 @@
       "options": [
         "Slightly less than 4%",
         "Exactly 4%",
-        "Slightly more than 4%",
-        "48%"
+        "About 0.33%, because interest is paid monthly",
+        "Slightly more than 4%"
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "Monthly compounding lets interest earn interest during the year, so the APY is a bit above 4% (about 4.07%).",
-      "hint": "Does interest earned in January earn anything in February?"
+      "hint": "Does interest earned in January earn anything in February?",
+      "feedback": [
+        "Compounding adds to your earnings; it never reduces them.",
+        "It would be exactly 4% only with yearly compounding.",
+        "0.33% is the monthly rate; APY is a yearly figure.",
+        "Right: monthly compounding pushes the APY to about 4.07%."
+      ]
     },
     {
       "id": "p10",
+      "module": "m4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "You pay your credit card's full statement balance by the due date every month. How much interest do you usually pay on purchases?",
+      "options": [
+        "Interest on your average daily balance",
+        "The APR divided by 12 on each purchase",
+        "None, thanks to the grace period",
+        "Half the card's usual APR"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Interest on your balance applies when you carry a balance past the due date.",
+        "That's what a carried balance costs each month; paying in full avoids it.",
+        "Right: paying the full statement balance on time means no interest on purchases with most cards.",
+        "There's no half-rate for paying in full; you pay no purchase interest at all."
+      ],
+      "explain": "With most cards, paying the full statement balance by the due date every month means you pay no interest on purchases. Interest starts when you carry a balance."
+    },
+    {
+      "id": "p11",
       "module": "m4",
       "difficulty": 2,
       "type": "mcq",
@@ -730,115 +835,151 @@
       ],
       "answer": 1,
       "explain": "18% ÷ 12 = 1.5% a month. 1.5% × $2,000 = $30.",
-      "hint": "Turn the yearly rate into a monthly one first."
+      "hint": "Turn the yearly rate into a monthly one first.",
+      "feedback": [
+        "$18 confuses the rate with a dollar amount.",
+        "Right: 18% ÷ 12 = 1.5%, and 1.5% of $2,000 = $30.",
+        "$36 uses 1.8%, dividing by 10 instead of 12.",
+        "$360 is a full year of interest."
+      ]
     },
     {
-      "id": "p11",
+      "id": "p12",
       "module": "m4",
       "difficulty": 2,
       "type": "mcq",
       "prompt": "Which debt does the avalanche method pay off first?",
       "options": [
-        "The one with the smallest balance",
         "The one with the highest interest rate",
-        "The oldest one",
-        "The one with the largest balance"
+        "The one with the smallest balance",
+        "The one with the largest balance, since it costs the most",
+        "The one you've had the longest"
       ],
-      "answer": 1,
-      "explain": "Avalanche targets the highest rate first, which minimizes total interest. Smallest balance first is the snowball method."
+      "answer": 0,
+      "explain": "Avalanche targets the highest rate first, which minimizes total interest. Smallest balance first is the snowball method.",
+      "feedback": [
+        "Right: avalanche targets the highest rate, saving the most interest.",
+        "Smallest balance first is the snowball method.",
+        "A large balance isn't necessarily the most expensive; avalanche looks only at the rate.",
+        "Age doesn't matter in either method."
+      ]
     },
     {
-      "id": "p12",
+      "id": "p13",
       "module": "m4",
       "difficulty": 3,
       "type": "mcq",
       "prompt": "You owe $3,000 on a card at 24% APR and pay exactly $60 a month. What happens to the balance?",
       "options": [
-        "It's paid off in 50 months",
-        "It barely moves, because about $60 a month is interest",
-        "It's paid off in about 2 years",
-        "It falls by $60 a month"
+        "It's paid off in 50 months (3,000 ÷ 60)",
+        "It falls by exactly $60 each month",
+        "It barely moves, since about $60 a month is interest",
+        "It's paid off in about 2 years"
       ],
-      "answer": 1,
-      "explain": "24% ÷ 12 = 2% a month, and 2% of $3,000 = $60. Your whole payment is eaten by interest, so the balance stays around $3,000."
+      "answer": 2,
+      "explain": "24% ÷ 12 = 2% a month, and 2% of $3,000 = $60. Your whole payment is eaten by interest, so the balance stays around $3,000.",
+      "feedback": [
+        "That ignores interest. Each month about $60 of interest is added.",
+        "Only the part of a payment above the interest reduces the balance.",
+        "Right: 2% of $3,000 is $60, so the whole payment covers interest.",
+        "Paying off $3,000 in 2 years would take about $160 a month at this rate."
+      ]
     },
     {
-      "id": "p13",
+      "id": "p14",
       "module": "m5",
       "difficulty": 1,
       "type": "mcq",
       "prompt": "Using the rule of 72, about how long does money take to double at 8% a year?",
       "options": [
+        "7.2 years",
         "8 years",
         "9 years",
-        "12 years",
-        "64 years"
+        "12.5 years"
       ],
-      "answer": 1,
-      "explain": "72 ÷ 8 = 9 years."
+      "answer": 2,
+      "explain": "72 ÷ 8 = 9 years.",
+      "feedback": [
+        "7.2 years is 72 ÷ 10; the rate here is 8.",
+        "8 is the rate, not the doubling time.",
+        "Right: 72 ÷ 8 = 9 years.",
+        "12.5 years is 100 ÷ 8, which ignores compounding."
+      ]
     },
     {
-      "id": "p14",
+      "id": "p15",
       "module": "m5",
       "difficulty": 2,
       "type": "mcq",
       "prompt": "Which usually has the highest expected long-run return and the biggest short-term swings?",
       "options": [
         "A savings account",
-        "Government bonds",
-        "A broad stock index fund",
-        "A certificate of deposit"
+        "Government bonds from a stable country",
+        "A certificate of deposit",
+        "A broad stock index fund"
       ],
-      "answer": 2,
+      "answer": 3,
       "explain": "Stocks have historically delivered the highest long-run returns of the three main asset types, with much larger ups and downs along the way."
     },
     {
-      "id": "p15",
+      "id": "p16",
       "module": "m5",
       "difficulty": 3,
       "type": "mcq",
       "prompt": "Two funds track the same index. One charges 0.05% a year, the other 1%. Over 30 years, the main effect of the higher fee is…",
       "options": [
-        "Negligible, since 1% is tiny",
-        "A noticeably smaller final balance, because fees compound against you every year",
-        "A higher return, since you pay for better management",
-        "Lower risk"
+        "A smaller final balance, since fees compound against you",
+        "Negligible, since 1% a year is tiny",
+        "A higher return, since you're paying for better management",
+        "Lower risk, since the fund is watched more closely"
       ],
-      "answer": 1,
-      "explain": "Fees come out every year and the money lost would have compounded. On $10,000 growing 7% vs 6% for 30 years, the gap is about $18,700."
+      "answer": 0,
+      "explain": "Fees come out every year and the money lost would have compounded. On $10,000 growing 7% vs 6% for 30 years, the gap is about $18,700.",
+      "feedback": [
+        "Right: the fee comes out every year, and the money lost would have compounded.",
+        "1% a year sounds small, but over 30 years it adds up to a large gap.",
+        "Both funds track the same index, so the extra fee buys nothing extra.",
+        "Both hold the same index, so the risk is the same."
+      ]
     },
     {
-      "id": "p16",
+      "id": "p17",
       "module": "m6",
       "difficulty": 1,
       "type": "mcq",
       "prompt": "What is an insurance deductible?",
       "options": [
+        "The amount you pay on a claim before insurance pays",
         "The monthly price of the policy",
-        "The amount you pay on a claim before insurance starts paying",
         "The most the insurer will ever pay",
-        "A tax deduction for insurance"
+        "A tax deduction you get each year for having insurance"
       ],
-      "answer": 1,
+      "answer": 0,
       "explain": "The premium is the regular price; the deductible is your share of a claim before coverage kicks in."
     },
     {
-      "id": "p17",
+      "id": "p18",
       "module": "m6",
       "difficulty": 2,
       "type": "mcq",
       "prompt": "Someone claiming to be from a government agency says you owe a fine and must pay today with gift cards. What's the best response?",
       "options": [
-        "Pay a small amount to buy time",
-        "Hang up and contact the agency using a number you look up yourself",
-        "Ask them to accept a bank transfer instead",
-        "Give your ID number so they can verify you"
+        "Pay a small amount now to buy time",
+        "Ask whether they'll take a bank transfer instead of gift cards",
+        "Give your ID number so they can verify you",
+        "Hang up and call the agency's official number"
       ],
-      "answer": 1,
-      "explain": "Real agencies don't demand gift cards or same-day payment. Disconnect and verify through an independent, official channel."
+      "answer": 3,
+      "explain": "Real agencies don't demand gift cards or same-day payment. Disconnect and verify through an independent, official channel.",
+      "feedback": [
+        "Any payment tells a scammer you're a target.",
+        "The payment method isn't the problem; the caller isn't who they claim to be.",
+        "Never give personal details to an unverified caller.",
+        "Right: verify through a number you look up yourself."
+      ]
     },
     {
-      "id": "p18",
+      "id": "p19",
       "module": "m6",
       "difficulty": 3,
       "type": "mcq",
@@ -851,7 +992,13 @@
       ],
       "answer": 2,
       "explain": "$500 deductible + 20% of the remaining $2,500 ($500) = $1,000.",
-      "hint": "Apply the coinsurance only to the amount above the deductible."
+      "hint": "Apply the coinsurance only to the amount above the deductible.",
+      "feedback": [
+        "That's only the deductible. You also owe 20% of the rest.",
+        "$600 is 20% of the whole $3,000; the deductible comes first.",
+        "Right: $500 + 20% × $2,500 = $1,000.",
+        "$1,100 adds the deductible to 20% of the full $3,000."
+      ]
     }
   ],
   "glossary": [
@@ -936,6 +1083,10 @@
       "definition": "The smallest payment a lender accepts each month; paying only this keeps debt around for years."
     },
     {
+      "term": "Penalty APR",
+      "definition": "A higher interest rate a card company can apply after a late payment, sometimes for months."
+    },
+    {
       "term": "Debt avalanche",
       "definition": "Paying extra on the highest-interest debt first; saves the most interest."
     },
@@ -957,7 +1108,7 @@
     },
     {
       "term": "Index fund",
-      "definition": "A fund that buys every holding in a market index, such as a broad set of large companies, at low cost."
+      "definition": "A fund that aims to match the performance of a market index, such as a broad set of large companies, by holding its investments, usually at low cost."
     },
     {
       "term": "Expense ratio",
@@ -974,6 +1125,10 @@
     {
       "term": "Coinsurance",
       "definition": "Your percentage share of a covered bill after the deductible, until you reach the out-of-pocket maximum."
+    },
+    {
+      "term": "Two-factor authentication (2FA)",
+      "definition": "A login that needs a second proof, such as a one-time code sent to your phone, in addition to your password."
     }
   ]
 }

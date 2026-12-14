@@ -18,14 +18,14 @@
     },
     {
       "type": "order",
-      "prompt": "Using the snowball method, put Riley's debts in payoff order.",
+      "prompt": "Jamie has four debts. Using the snowball method, put them in payoff order.",
       "items": [
-        "Store card: $600 at 15%",
-        "Personal loan: $2,500 at 11%",
-        "Credit card: $4,000 at 24%",
-        "Car loan: $8,000 at 6%"
+        "Furniture loan: $750 at 12%",
+        "Credit card: $1,900 at 26%",
+        "Student loan: $5,200 at 5%",
+        "Car loan: $9,800 at 7%"
       ],
-      "explain": "Snowball ignores rates and goes from smallest balance to largest."
+      "explain": "Snowball ignores rates and goes from smallest balance to largest. For comparison, the avalanche order would be credit card (26%), furniture loan (12%), car loan (7%), student loan (5%)."
     },
     {
       "type": "text",

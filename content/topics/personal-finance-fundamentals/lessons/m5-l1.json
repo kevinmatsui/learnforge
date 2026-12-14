@@ -92,7 +92,13 @@
       ],
       "answer": 2,
       "explain": "72 ÷ 4 = 18 years.",
-      "hint": "Use the rule of 72."
+      "hint": "Use the rule of 72.",
+      "feedback": [
+        "That's the rate, not the doubling time.",
+        "12 years would need a 6% rate (72 ÷ 6).",
+        "Right: 72 ÷ 4 = 18 years.",
+        "28 years would match a rate of about 2.6%; at 4%, 72 ÷ 4 = 18."
+      ]
     },
     {
       "type": "mcq",
@@ -105,7 +111,13 @@
       ],
       "answer": 2,
       "explain": "2,000 × 1.1 = 2,200 after year 1; 2,200 × 1.1 = $2,420 after year 2. The extra $20 is growth on growth.",
-      "hint": "Apply the 10% twice, the second time to the new balance."
+      "hint": "Apply the 10% twice, the second time to the new balance.",
+      "feedback": [
+        "That's only one year of growth.",
+        "$2,400 is simple growth: 10% of $2,000 twice, with no growth on growth.",
+        "Right: 2,000 × 1.1 × 1.1 = $2,420.",
+        "Doubling would take about 7 years at 10%, not 2."
+      ]
     },
     {
       "type": "mcq",
@@ -114,10 +126,16 @@
         "They get a higher interest rate",
         "Compound growth has more years to build on itself",
         "Older investors pay higher fees",
-        "It's luck"
+        "Markets always paid higher returns in the past"
       ],
       "answer": 1,
-      "explain": "Growth is exponential in time, so the extra years at the start multiply everything that follows."
+      "explain": "Growth is exponential in time, so the extra years at the start multiply everything that follows.",
+      "feedback": [
+        "The rate can be identical; the difference is time.",
+        "Right: more years means more rounds of growth on growth.",
+        "Fees don't depend on your age.",
+        "Past returns varied a lot. Even with the same returns, the earlier starter wins because of extra years."
+      ]
     }
   ]
 }

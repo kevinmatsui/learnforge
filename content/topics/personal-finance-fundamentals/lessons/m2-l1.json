@@ -25,18 +25,18 @@
     {
       "type": "callout",
       "variant": "tip",
-      "md": "Tax rates here are made up for illustration. Real rates depend on your country, income and situation, and they change. Your actual pay stub is the best source for your own numbers."
+      "md": "Tax rates here are made up for illustration, and the example keeps the math simple by taking tax on the full $5,000. In reality, many countries take some deductions, such as workplace retirement contributions, out **before** income tax is calculated, which lowers the tax. Real rates and rules depend on your country, income and situation, and they change. Your actual pay stub is the best source for your own numbers."
     },
     {
       "type": "order",
-      "prompt": "Put the steps for working out take-home pay from an annual salary in order.",
+      "prompt": "Put the steps for turning a job offer into a budget's income line in order.",
       "items": [
-        "Divide the annual salary by the number of pay periods",
-        "Subtract tax withholding",
-        "Subtract benefit premiums and retirement contributions",
-        "Use the result as the income line in your budget"
+        "Start from the annual salary on the offer",
+        "Divide it by the number of pay periods to get gross pay per paycheck",
+        "Subtract all deductions: taxes, benefit premiums and retirement contributions",
+        "Use the result, your net pay, as the income line in your budget"
       ],
-      "explain": "Start with gross pay per period, remove every deduction, and only then budget."
+      "explain": "Each step needs the one before it: you can't get per-paycheck pay without the salary, can't find net pay without gross pay per paycheck, and can't budget until you know net pay. The order you subtract the individual deductions in doesn't matter."
     },
     {
       "type": "mcq",

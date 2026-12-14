@@ -36,7 +36,7 @@
     },
     {
       "type": "text",
-      "md": "Many countries offer **tax-advantaged retirement accounts** (in the US, workplace 401(k) plans and IRAs; in the UK, workplace pensions and ISAs). Two common flavors:\n\n- **Tax-deferred** — contributions reduce your taxable income now; you pay tax when you withdraw in retirement.\n- **Roth-style** — you contribute after-tax money; qualified withdrawals later are tax-free.\n\nThey usually have yearly contribution limits and penalties or restrictions on early withdrawals, and the rules change. Check current official rules before acting."
+      "md": "Many countries offer **tax-advantaged retirement accounts** (in the US, workplace 401(k) plans and IRAs; in the UK, workplace and personal pensions). Two common flavors:\n\n- **Tax-deferred** — contributions reduce your taxable income now; you pay tax when you withdraw in retirement.\n- **Roth-style** — you contribute after-tax money; qualified withdrawals later are tax-free.\n\nThey usually have yearly contribution limits and penalties or restrictions on early withdrawals, and the rules change. Check current official rules before acting."
     },
     {
       "type": "example",
@@ -84,7 +84,13 @@
       ],
       "answer": 2,
       "explain": "4% × 40,000 = $1,600 from you, matched dollar-for-dollar: $1,600 from the employer.",
-      "hint": "100% match means the employer adds the same amount you do, up to the cap."
+      "hint": "100% match means the employer adds the same amount you do, up to the cap.",
+      "feedback": [
+        "That's 1% of salary; the match goes up to 4%.",
+        "That's a 50% match. A 100% match equals your full contribution.",
+        "Right: you put in 4% × $40,000 = $1,600 and the employer matches it dollar for dollar.",
+        "$3,200 is your contribution and the match combined."
+      ]
     },
     {
       "type": "mcq",
@@ -93,10 +99,16 @@
         "On contributions, before the money goes in",
         "On withdrawals in retirement",
         "Both",
-        "Never on anything"
+        "On the gains each year, as the investments grow"
       ],
       "answer": 0,
-      "explain": "Roth-style: pay tax now, qualified withdrawals later are tax-free. Tax-deferred is the reverse."
+      "explain": "Roth-style: pay tax now, qualified withdrawals later are tax-free. Tax-deferred is the reverse.",
+      "feedback": [
+        "Right: Roth-style contributions are made with money that's already been taxed.",
+        "That's the tax-deferred style: tax is due when you withdraw.",
+        "Roth-style accounts tax money once, on the way in, not twice.",
+        "Yearly tax on gains is how ordinary taxable investment accounts can work; sheltering gains is the point of these accounts."
+      ]
     },
     {
       "type": "fill",

@@ -4,21 +4,21 @@
   "blocks": [
     {
       "type": "text",
-      "md": "You now have every piece: budgeting, saving, debt and investing. The hard part is deciding what to do **first** when each extra dollar could go to any of them.\n\nMany educators use a similar \"order of operations\". Its logic is simple: protect yourself from disasters, grab free money, kill expensive debt, then build long-term wealth. Each step makes the next one safer."
+      "md": "You now have every piece: budgeting, saving, debt and investing. The hard part is deciding what to do **first** when each extra dollar could go to any of them.\n\nMany educators use a similar \"order of operations\". Its logic: keep the essentials covered, set up a small cushion so surprises don't become new debt, grab free money, clear expensive debt, then finish your safety net and build long-term wealth. Notice that the emergency fund appears twice: a small starter fund early, the full fund later."
+    },
+    {
+      "type": "text",
+      "md": "A common version, with the reason for each step:\n\n1. **Budget, and pay essentials and every minimum payment on time** — missed payments bring fees and credit damage.\n2. **Build a small starter emergency fund** (often around one month of essentials or $1,000) — so the next surprise doesn't land on a card.\n3. **Contribute enough to get any full employer match** — an instant 50–100% return on that money.\n4. **Pay off high-interest debt** such as credit cards — clearing a 25% card is like earning a guaranteed 25%.\n5. **Grow the emergency fund to 3–6 months of essential expenses** — real protection against job loss.\n6. **Invest more for retirement** — time and compounding do the heavy lifting.\n7. **Save for other goals and pay down low-interest debt** — a home deposit, a car, an earlier mortgage payoff."
     },
     {
       "type": "order",
-      "prompt": "Put this common financial order of operations in order.",
+      "prompt": "Using the reasons above, put these three steps in order.",
       "items": [
-        "Budget, and pay essentials and every minimum payment on time",
         "Build a small starter emergency fund",
-        "Contribute enough to get any full employer match",
-        "Pay off high-interest debt such as credit cards",
-        "Grow the emergency fund to 3–6 months of essential expenses",
-        "Invest more for retirement",
-        "Save and invest for other goals, and pay down low-interest debt"
+        "Pay off the 25% credit card",
+        "Grow the emergency fund to 3–6 months of essential expenses"
       ],
-      "explain": "Essentials first; a starter buffer stops new card debt; the match is an instant return; high-interest debt costs more than investing is likely to earn; then build full safety and long-term wealth."
+      "explain": "The starter fund comes first so a surprise doesn't go straight back onto the card. The full fund waits until the card is gone, because cash earning a few percent is worth less than wiping out a 25% debt."
     },
     {
       "type": "callout",
@@ -36,6 +36,25 @@
         "Then step 5: build the fund toward 3–6 months of essentials."
       ],
       "answer": "Starter fund first, then capture the match, then attack the 26% card, then build the full emergency fund."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does the full 3–6 month emergency fund usually wait until high-interest debt is paid off?",
+      "options": [
+        "Once your debt is gone, you won't need an emergency fund at all",
+        "Savings accounts pay more interest after your debts are paid off",
+        "Holding cash at about 4% while owing 25% costs you; the starter fund covers small surprises",
+        "Lenders require you to clear all your card debt before they'll let you open a savings account"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Job loss and big repairs can happen with or without debt; the full fund still matters, it just comes a little later.",
+        "Your savings rate doesn't depend on whether you have other debts.",
+        "Right: every extra dollar on the card saves about 25 cents a year, far more than it earns in savings, and the starter fund handles smaller emergencies.",
+        "No such rule exists; you can open a savings account whatever debts you have."
+      ],
+      "explain": "The emergency fund is split on purpose. A small starter fund stops new card debt; the rest waits until the expensive debt is gone, because paying off 25% interest beats earning about 4% in savings.",
+      "hint": "Compare what a dollar earns in savings with what it saves on the card."
     },
     {
       "type": "text",
@@ -76,12 +95,18 @@
       "options": [
         "Savings accounts pay more than cards charge",
         "Without a buffer, the next surprise goes straight back onto the card",
-        "Credit card debt doesn't matter",
+        "Paying a card off early hurts your credit score",
         "Lenders require it"
       ],
       "answer": 1,
       "explain": "A small cash cushion breaks the cycle of paying debt down only to run it up again with the next emergency.",
-      "hint": "What happens when your car breaks down and you have $0 in savings?"
+      "hint": "What happens when your car breaks down and you have $0 in savings?",
+      "feedback": [
+        "Savings rates are usually far below card rates, so this isn't the reason.",
+        "Right: a buffer stops the next emergency from going straight back onto the card.",
+        "Paying a card down usually helps your score by lowering utilization.",
+        "Lenders don't require savings; the buffer is for your own protection."
+      ]
     },
     {
       "type": "fill",
