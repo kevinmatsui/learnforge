@@ -7,7 +7,7 @@ import { useTheme } from '@/lib/theme/store'
 
 /**
  * App-wide toasts (sonner), restyled to the design tokens. Mount once in the root layout; call `toast()` anywhere.
- * Bottom-centre on mobile (above the thumb zone), bottom-right on desktop.
+ * Bottom on mobile, stacked above the tab bar; bottom-right on desktop.
  */
 function Toaster() {
   const { resolved } = useTheme()
@@ -15,7 +15,8 @@ function Toaster() {
     <Sonner
       theme={resolved}
       position="bottom-right"
-      mobileOffset={{ bottom: 88 }}
+      // Clears the mobile tab bar (4rem) plus the iOS home-indicator inset, with breathing room.
+      mobileOffset={{ bottom: 'calc(5rem + env(safe-area-inset-bottom))' }}
       gap={10}
       icons={{
         success: <CircleCheck className="size-4 text-success" aria-hidden />,
