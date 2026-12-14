@@ -1,0 +1,124 @@
+{
+  "id": "m6-l1",
+  "title": "The Scientific Revolution and the Enlightenment",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "For centuries, educated Europeans accepted the ancient view — inherited from Aristotle and Ptolemy — that the Earth sat motionless at the center of the universe. In **1543**, **Nicolaus Copernicus** argued that the Earth orbits the Sun.\n\nIn 1609–10 **Galileo** turned a telescope skyward and saw moons orbiting Jupiter — proof that not everything circles the Earth. The Church put him on trial in 1633. Then in **1687**, **Isaac Newton** published the *Principia*, showing that the same laws of motion and gravity govern a falling apple and the orbiting Moon."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "The real revolution wasn't any single discovery. It was a **method**: trust observation and experiment over ancient authority, and accept a claim only if others can test it and get the same result."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps of the scientific method in order.",
+      "items": [
+        "Observe something puzzling",
+        "Propose a hypothesis that could explain it",
+        "Design an experiment or observation to test it",
+        "Compare the results with the prediction",
+        "Revise or reject the hypothesis, and share results for others to check"
+      ],
+      "explain": "The loop never truly ends: every conclusion stays open to new evidence."
+    },
+    {
+      "type": "text",
+      "md": "In the 1700s, thinkers asked: if reason can uncover the laws of nature, can it improve **society** too? This movement is the **Enlightenment**.\n\n- **John Locke**: people have **natural rights** to life, liberty and property; governments exist to protect them and rule by **consent**.\n- **Montesquieu**: split power among separate branches so no one can become a tyrant — the **separation of powers**.\n- **Voltaire**: championed freedom of religion and speech.\n- **Rousseau**: legitimate government rests on a **social contract** expressing the will of the people.\n- **Mary Wollstonecraft**: argued in 1792 that women deserve the same education and rights as men."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each thinker to the idea most associated with them.",
+      "pairs": [
+        [
+          "John Locke",
+          "Natural rights to life, liberty and property"
+        ],
+        [
+          "Montesquieu",
+          "Separation of powers"
+        ],
+        [
+          "Voltaire",
+          "Freedom of religion and expression"
+        ],
+        [
+          "Mary Wollstonecraft",
+          "Equal education and rights for women"
+        ],
+        [
+          "Isaac Newton",
+          "Universal laws of motion and gravity"
+        ]
+      ],
+      "explain": "Newton's success at finding universal natural laws inspired the search for universal principles of government."
+    },
+    {
+      "type": "mcq",
+      "prompt": "The US Constitution splits power among Congress, the President and the courts. Which Enlightenment idea does this reflect most directly?",
+      "options": [
+        "Divine right of kings",
+        "Montesquieu's separation of powers",
+        "Newton's law of gravity",
+        "Feudal obligation"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Divine right is exactly what the Enlightenment challenged.",
+        "Right — three branches that check one another.",
+        "Newton inspired the method, not this specific design.",
+        "Feudalism was about land and loyalty, not branches of government."
+      ],
+      "explain": "Montesquieu argued liberty survives only when power is divided.",
+      "hint": "Count the branches."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Copernicus, Galileo and Newton replaced an Earth-centered universe with one governed by universal laws.",
+        "The scientific method trusts testable evidence over authority.",
+        "The Enlightenment applied reason to government: natural rights, consent, separation of powers, free expression.",
+        "These ideas became the toolkit of the revolutions that followed."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What did Galileo's observation of moons orbiting Jupiter show?",
+      "options": [
+        "Not everything in the heavens orbits the Earth",
+        "The Sun orbits Jupiter",
+        "The Earth is flat",
+        "Telescopes don't work"
+      ],
+      "answer": 0,
+      "explain": "If moons circle Jupiter, the Earth can't be the center of every orbit — strong support for Copernicus.",
+      "hint": "If something orbits Jupiter, what does that say about Earth's position?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "According to John Locke, why do governments exist?",
+      "options": [
+        "To serve the king's family",
+        "To protect people's natural rights, with the consent of the governed",
+        "To own all property",
+        "To spread one religion"
+      ],
+      "answer": 1,
+      "explain": "Locke's idea — that a government breaking this deal can be replaced — echoes in the American Declaration of Independence.",
+      "hint": "Think 'life, liberty and…'."
+    },
+    {
+      "type": "fill",
+      "prompt": "Newton published his laws of motion and gravity in the *Principia* in the year ___.",
+      "blanks": [
+        [
+          "1687"
+        ]
+      ],
+      "explain": "1687 — often used to mark the climax of the Scientific Revolution."
+    }
+  ]
+}

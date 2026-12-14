@@ -1,0 +1,118 @@
+{
+  "id": "m3-l2",
+  "title": "Greece and Rome",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Ancient Greece was never one country. It was hundreds of independent **city-states** (*poleis*) sharing a language, gods and the Olympic Games — and often fighting each other.\n\nAround **508 BCE**, Athens adopted reforms that created **democracy** (\"rule by the people\"). Citizens met in an assembly, debated, and voted directly on laws and war. Many officials were chosen by lottery so the rich couldn't monopolize office."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Athenian democracy had hard limits. Only **adult male citizens** could vote. Women, enslaved people (a large share of the population) and foreign residents were excluded — so voters were a minority of the people living in Athens."
+    },
+    {
+      "type": "mcq",
+      "prompt": "How did Athenian democracy differ most from a modern democracy like Canada's?",
+      "options": [
+        "A king had final say on every law",
+        "There were no elections or votes of any kind",
+        "Women had more rights than men",
+        "Citizens voted directly on laws instead of electing representatives, and most residents were excluded"
+      ],
+      "answer": 3,
+      "feedback": [
+        "Athens had no king in this period.",
+        "Voting was the heart of the system.",
+        "Women couldn't vote at all.",
+        "Right: direct democracy for a narrow citizen body."
+      ],
+      "explain": "Athens was a direct democracy with a narrow electorate; modern democracies are representative with near-universal adult suffrage."
+    },
+    {
+      "type": "text",
+      "md": "In 334 BCE **Alexander the Great** of Macedon set out east. By his death in 323 BCE at age 32, he had conquered the Persian Empire, Egypt and lands to northwest India. His empire split immediately, but Greek language and culture spread across the region — the **Hellenistic** age, centered on new cities like Alexandria in Egypt.\n\nMeanwhile in Italy, **Rome** expelled its king (traditionally in 509 BCE) and became a **republic**: elected magistrates, led by two consuls serving one-year terms, advised by a Senate of aristocrats."
+    },
+    {
+      "type": "text",
+      "md": "The republic conquered the Mediterranean, defeating Carthage in three Punic Wars. But conquest brought vast wealth, slaves and ambitious generals with private armies. Civil wars followed. **Julius Caesar** seized power and was assassinated in 44 BCE; his adopted heir **Augustus** became the first emperor in **27 BCE**.\n\nAbout two centuries of relative peace followed — the **Pax Romana**. Later, the empire was split for easier rule, and Constantine founded a new eastern capital, Constantinople, in 330 CE. The **western** empire, battered by civil wars, economic strain and migrating Germanic peoples, ended in **476 CE**. The **eastern** half lasted until 1453."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these events in chronological order.",
+      "items": [
+        "Rome becomes a republic",
+        "Athens adopts democratic reforms",
+        "Alexander the Great dies",
+        "Julius Caesar is assassinated",
+        "Augustus becomes emperor",
+        "The western Roman Empire ends"
+      ],
+      "explain": "509 BCE, c. 508 BCE, 323 BCE, 44 BCE, 27 BCE, 476 CE. Rome's republic and Athens' democracy began within a year or two of each other."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which were factors in the fall of the western Roman Empire?",
+      "options": [
+        "A single catastrophic earthquake that destroyed Rome",
+        "A huge, costly frontier to defend",
+        "Economic strain and heavy taxes",
+        "Repeated civil wars among generals",
+        "Pressure from migrating and invading peoples"
+      ],
+      "answers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explain": "Historians stress many interacting causes over centuries, not one dramatic event."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Greece was a world of city-states; Athens created direct democracy for male citizens around 508 BCE.",
+        "Alexander's conquests spread Greek culture from Egypt to India (the Hellenistic age).",
+        "Rome went from republic (509 BCE) to empire (27 BCE) after civil wars.",
+        "The western empire fell in 476 CE from many causes; the eastern (Byzantine) half survived to 1453."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Who could vote in classical Athens?",
+      "options": [
+        "Only the wealthy",
+        "Adult male citizens only",
+        "Only the king's council",
+        "All adults living in Athens"
+      ],
+      "answer": 1,
+      "explain": "Women, enslaved people and foreigners were excluded."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is the key difference between the Roman Republic and the Roman Empire?",
+      "options": [
+        "The republic was larger",
+        "The republic was run by elected officials and the Senate; the empire was ruled by an emperor",
+        "The republic was Christian",
+        "The empire had no army"
+      ],
+      "answer": 1,
+      "explain": "Augustus kept republican offices in name, but real power passed to one man.",
+      "hint": "Think about where power sat."
+    },
+    {
+      "type": "fill",
+      "prompt": "The western Roman Empire is traditionally said to have ended in the year ___ CE.",
+      "blanks": [
+        [
+          "476"
+        ]
+      ],
+      "explain": "In 476 a Germanic commander, Odoacer, deposed the last western emperor, Romulus Augustulus."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "m6-l3",
+  "title": "The Industrial Revolution",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "For all of history until about 1750, almost all work was powered by human muscle, animals, wind and water. Then, starting in **Britain** around **1760**, people began harnessing **machines and fossil fuels** — first coal, later oil. This **Industrial Revolution** is arguably the biggest change in human life since farming.\n\nIt started with cloth. Inventions like the **spinning jenny** and the water frame let one worker spin many threads at once. Cotton mills sprang up beside rivers, then anywhere at all once steam power arrived."
+    },
+    {
+      "type": "text",
+      "md": "Why Britain first? Historians point to a combination:\n\n- **Coal and iron** deposits, often close together\n- **Capital** from trade and empire, plus banks to lend it\n- **Markets and raw materials** from colonies — including cotton grown by enslaved people in the Americas\n- **High wages and cheap coal**, which made labor-saving machines worth building\n- Canals, coastal shipping, patent laws and relative political stability\n\nNo single factor explains it — the mix did."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which factors helped Britain industrialize first?",
+      "options": [
+        "Abundant coal",
+        "Expensive labor that made machines worth buying",
+        "Capital from overseas trade",
+        "A ban on all new inventions",
+        "Colonial markets and raw cotton"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explain": "Britain protected inventions with patents rather than banning them. High wages pushed employers to replace workers with machines.",
+      "hint": "One option would have stopped the revolution, not started it."
+    },
+    {
+      "type": "text",
+      "md": "**James Watt**'s improved steam engine (patented 1769) turned coal into reliable motion for mills, mines and eventually transport. The **Liverpool and Manchester Railway** (1830) launched the railway age; steamships and the telegraph followed.\n\nLife changed fast. Workers moved from farms to factory towns; by **1851** Britain became the first country where most people lived in towns and cities. Factory work meant 12- to 14-hour days, dangerous machines, child labor and crowded, polluted slums. Workers formed **unions**; reformers passed factory laws; and thinkers like **Karl Marx** argued workers would overthrow capitalism itself."
+    },
+    {
+      "type": "slider",
+      "prompt": "Before industrialization, economies grew very slowly. Set an annual growth rate and see how many times larger an economy becomes after 100 years.",
+      "var": {
+        "name": "r",
+        "min": 0,
+        "max": 4,
+        "step": 0.1,
+        "initial": 0.2
+      },
+      "expr": "(1 + r / 100) ^ 100",
+      "outputLabel": "Size after 100 years (× starting size)",
+      "unit": "×"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Growth of 0.2% a year barely changes life in a century (about 1.2×). Growth of 2% a year doubles an economy about every 35 years (rule of thumb: 70 ÷ growth rate), making it about **7 times bigger** in a century — the difference between your great-grandparents' world and yours. Industrialization is what made sustained growth like that possible."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these industrial milestones in order.",
+      "items": [
+        "Spinning machines transform British cotton production",
+        "Watt patents his improved steam engine",
+        "The Liverpool–Manchester railway opens",
+        "Britain becomes a majority-urban country",
+        "Industrialization spreads to Germany, the US and Japan in the late 1800s"
+      ],
+      "explain": "1760s, 1769, 1830, 1851, late 1800s. Textiles first, then steam, then rail, then cities."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "The Industrial Revolution replaced muscle, wind and water with machines and fossil fuels, starting in Britain around 1760.",
+        "Coal, capital, colonies, high wages and stability combined to make Britain first.",
+        "Steam engines and railways transformed industry and transport.",
+        "Factories brought growth and cities — and harsh conditions that sparked unions, reforms and new ideologies."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which industry led the early Industrial Revolution in Britain?",
+      "options": [
+        "Automobiles",
+        "Oil refining",
+        "Electronics",
+        "Cotton textiles"
+      ],
+      "answer": 3,
+      "explain": "Spinning and weaving machines in cotton mills came first; cars, electronics and oil came much later.",
+      "hint": "Think spinning jenny."
+    },
+    {
+      "type": "mcq",
+      "prompt": "How did industrialization change where people lived?",
+      "options": [
+        "It had no effect on where people lived",
+        "Everyone moved to the colonies",
+        "People moved from cities back to farms",
+        "Millions moved from farms to fast-growing factory towns and cities"
+      ],
+      "answer": 3,
+      "explain": "Britain was majority urban by 1851 — the first country in history to reach that point.",
+      "hint": "Factories need workers nearby."
+    },
+    {
+      "type": "mcq",
+      "prompt": "An economy growing 2% a year doubles roughly every…",
+      "options": [
+        "2 years",
+        "200 years",
+        "100 years",
+        "35 years"
+      ],
+      "answer": 3,
+      "explain": "A handy rule: doubling time ≈ 70 ÷ growth rate. 70 ÷ 2 = 35 years."
+    }
+  ]
+}

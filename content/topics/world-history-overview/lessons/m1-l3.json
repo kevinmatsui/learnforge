@@ -1,0 +1,100 @@
+{
+  "id": "m1-l3",
+  "title": "Carving up time: the big eras",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "To keep 300,000 years of human history in your head, you need shelves to put things on. Historians call this **periodization** — dividing time into named eras.\n\nThis course uses a common global scheme. The dates are approximate and vary by region, but each era is defined by a big change in how people lived."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  A[\"Paleolithic<br/>foragers<br/>to c. 10,000 BCE\"] --> B[\"Neolithic<br/>first farmers<br/>c. 10,000–3500 BCE\"]\n  B --> C[\"Ancient civilizations<br/>first cities & writing<br/>c. 3500–600 BCE\"]\n  C --> D[\"Classical<br/>great empires & ideas<br/>c. 600 BCE–600 CE\"]\n  D --> E[\"Post-classical<br/>faiths & trade webs<br/>c. 600–1450\"]\n  E --> F[\"Early modern<br/>oceans connect<br/>c. 1450–1750\"]\n  F --> G[\"Modern<br/>revolutions & industry<br/>1750–today\"]",
+      "caption": "The seven eras used in this course. Each arrow marks a turning point in how most people lived, worked or connected."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these turning points in the order they happened.",
+      "items": [
+        "People begin farming in the Fertile Crescent",
+        "The first cities and writing appear in Mesopotamia",
+        "Rome and Han China rule huge empires at the same time",
+        "Islam spreads from Arabia across three continents",
+        "Ocean voyages link the Americas with Europe and Africa",
+        "Steam-powered factories spread from Britain"
+      ],
+      "explain": "Each one opens a new era: Neolithic, ancient, classical, post-classical, early modern, modern."
+    },
+    {
+      "type": "text",
+      "md": "Era names are **tools, not facts**. Nobody in 1450 woke up thinking \"the early modern period starts today.\"\n\nLabels can also carry bias. Europeans called 500–1500 the **\"Middle Ages\"** — the dull middle between glorious Rome and their own Renaissance. Some even said \"Dark Ages.\" Yet those same centuries were a golden age in Baghdad, Tang and Song China, and West Africa's Mali. A label that fits one region can badly mislead about another.\n\nThat's why this course prefers neutral names like *post-classical*."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements about periodization are true?",
+      "options": [
+        "Everyone living in 600 CE knew a new era was beginning",
+        "The same years can be a decline in one region and a boom in another",
+        "Era boundaries are choices historians make to organize the past",
+        "Era names can reflect the viewpoint of whoever coined them"
+      ],
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explain": "Eras are applied afterward, by historians, and they can carry the biases of the people who named them."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Memory hook: three numbers anchor the last 2,000+ years — **600 BCE, 600 CE, 1450**. Add 1750 and you can sort almost any event in this course into its era."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Periodization means dividing the past into eras to make it manageable.",
+        "This course's eras: Paleolithic, Neolithic, ancient, classical, post-classical, early modern, modern.",
+        "Each era begins with a big shift in how people lived or connected.",
+        "Era labels are tools that can carry bias — 'Dark Ages' ignores what was flourishing outside Europe."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "An event in 1300 CE belongs to which era in this course's scheme?",
+      "options": [
+        "Post-classical",
+        "Early modern",
+        "Classical",
+        "Modern"
+      ],
+      "answer": 0,
+      "explain": "Post-classical runs from about 600 to 1450.",
+      "hint": "Use the anchor dates 600 CE and 1450."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why do many historians avoid the term 'Dark Ages'?",
+      "options": [
+        "Because it's too short",
+        "Because those centuries had no surviving sources at all",
+        "Because the period never happened",
+        "Because it implies the whole world declined, ignoring flourishing societies elsewhere and real achievements in Europe"
+      ],
+      "answer": 3,
+      "explain": "The label reflects a particular European view; Baghdad, China and West Africa thrived in those centuries."
+    },
+    {
+      "type": "fill",
+      "prompt": "Dividing history into named eras is called ___.",
+      "blanks": [
+        [
+          "periodization",
+          "periodisation"
+        ]
+      ],
+      "explain": "Periodization gives us shelves to organize the past — useful, but never neutral."
+    }
+  ]
+}

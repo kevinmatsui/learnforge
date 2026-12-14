@@ -1,0 +1,112 @@
+{
+  "id": "m5-l2",
+  "title": "Ocean voyages and the Columbian Exchange",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "In the 1400s, Asian spices like pepper and cloves reached Europe only after passing through many middlemen — and Venetian and Muslim merchants controlled the final legs. Each handoff raised the price.\n\nPortugal and Spain, on Europe's Atlantic edge, looked for a **sea route** to Asia that cut out the middlemen. Better ships (the nimble **caravel**), the **magnetic compass** and the astrolabe made long ocean voyages possible. Motives are often summed up as **\"God, gold and glory\"**: spreading Christianity, getting rich, and winning prestige."
+    },
+    {
+      "type": "text",
+      "md": "Portugal went south and east. Bartolomeu Dias rounded Africa's southern tip in 1488, and **Vasco da Gama** reached India in **1498**.\n\nSpain backed **Christopher Columbus**, who sailed west in **1492** believing Asia was close. He landed in the Caribbean instead — lands unknown to Europeans. The expedition led by Ferdinand **Magellan** (1519–1522) became the first to sail around the world, though Magellan himself was killed in the Philippines.\n\nThese voyages weren't the first great fleets: China's Admiral **Zheng He** led far larger ships to East Africa decades earlier (1405–1433). But Ming China then stopped the voyages; Europeans kept going."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these voyages in chronological order.",
+      "items": [
+        "Zheng He's Ming fleets reach East Africa",
+        "Dias rounds the southern tip of Africa",
+        "Columbus reaches the Caribbean",
+        "Da Gama reaches India by sea",
+        "Magellan's expedition completes the first circumnavigation"
+      ],
+      "explain": "1405–1433, 1488, 1492, 1498, 1522."
+    },
+    {
+      "type": "text",
+      "md": "Contact set off the **Columbian Exchange** — a two-way flow of plants, animals, people and germs between hemispheres separated for over 10,000 years.\n\n- **To the Americas**: wheat, sugarcane, coffee, horses, cattle, pigs — and **smallpox, measles and influenza**.\n- **From the Americas**: maize, potatoes, tomatoes, cacao, chili peppers, tobacco, cassava.\n\nThe diseases were catastrophic. With no prior exposure, Indigenous populations collapsed — in many regions by far more than half within a century. Epidemics helped small Spanish forces topple the Aztec (1521) and Inca (1530s) empires, alongside steel, horses and thousands of Indigenous allies."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these traveled FROM the Americas to the rest of the world?",
+      "options": [
+        "Horses",
+        "Tomatoes",
+        "Smallpox",
+        "Cacao (chocolate)",
+        "Maize",
+        "Potatoes"
+      ],
+      "answers": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "explain": "Horses and smallpox went the other way — into the Americas. Potatoes and maize later fueled population growth from Ireland to China.",
+      "hint": "Imagine Italian food before tomatoes — which way did they travel?"
+    },
+    {
+      "type": "text",
+      "md": "European colonists built **plantations** to grow sugar, then tobacco, cotton and coffee — crops that demanded brutal labor. As Indigenous workers died, planters turned to enslaved Africans.\n\nFrom the 1500s to the 1860s, about **12.5 million** Africans were forced onto ships; roughly **10.7 million** survived the **Middle Passage** across the Atlantic. Most were taken to Brazil and the Caribbean; under 5% went to what became the United States. The trade enriched European ports and plantation owners, devastated African societies, and shaped the population and culture of the Americas permanently."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Of the roughly 12.5 million Africans forced onto slave ships, about 10.7 million survived the voyage. Roughly how many died during the Middle Passage alone?",
+      "options": [
+        "About 23 million",
+        "About 500,000",
+        "About 1.8 million",
+        "About 10.7 million"
+      ],
+      "answer": 2,
+      "explain": "12.5 − 10.7 = 1.8 million people — before counting deaths during capture, on the march to the coast, or in the brutal first years of enslavement."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Europeans sought sea routes to Asian spices to bypass middlemen, helped by caravels and compasses.",
+        "Key voyages: da Gama to India (1498), Columbus to the Caribbean (1492), Magellan's circumnavigation (1519–22).",
+        "The Columbian Exchange swapped crops and animals between hemispheres — and brought devastating epidemics to the Americas.",
+        "About 12.5 million Africans were forced into the Atlantic slave trade to work plantations."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why did Portugal and Spain search for new sea routes to Asia?",
+      "options": [
+        "Because the Silk Road had been destroyed by earthquakes",
+        "To find a route to Antarctica",
+        "Because Asia had invited them",
+        "To buy spices and other goods without paying the markups of Venetian and Muslim middlemen"
+      ],
+      "answer": 3,
+      "explain": "Cutting out intermediaries promised huge profits on spices, silk and other Asian goods."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which factor killed the largest number of Indigenous people in the Americas after 1492?",
+      "options": [
+        "Starvation caused by potatoes",
+        "Wars between Spain and Portugal",
+        "Natural disasters",
+        "Epidemic diseases from Eurasia such as smallpox"
+      ],
+      "answer": 3,
+      "explain": "Violence and forced labor were terrible, but disease spread fastest and killed the most, often ahead of Europeans themselves.",
+      "hint": "Consider what Indigenous Americans had never been exposed to."
+    },
+    {
+      "type": "fill",
+      "prompt": "The two-way transfer of crops, animals, people and diseases after 1492 is called the ___ Exchange.",
+      "blanks": [
+        [
+          "Columbian"
+        ]
+      ],
+      "explain": "Named after Columbus, whose voyages began sustained contact."
+    }
+  ]
+}

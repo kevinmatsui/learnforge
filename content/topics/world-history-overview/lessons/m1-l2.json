@@ -1,0 +1,142 @@
+{
+  "id": "m1-l2",
+  "title": "Reading dates: BCE, CE and centuries",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Most of the world now uses one shared numbering of years. Years after the starting point are **CE** (Common Era); years before it are **BCE** (Before the Common Era). You'll also see the older labels **AD** and **BC** — the numbers are identical: 1492 CE = AD 1492, 44 BCE = 44 BC.\n\nThe twist: **BCE years count down**. Julius Caesar was assassinated in 44 BCE, so a man born in 100 BCE (as Caesar was) was *older* in 50 BCE than in 60 BCE. Think of BCE dates like a countdown to year 1."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "**There is no year 0.** The calendar goes straight from 1 BCE to 1 CE. So when you count years across the boundary, add the two numbers and **subtract 1**."
+    },
+    {
+      "type": "example",
+      "problem": "Augustus, Rome's first emperor, was born in 63 BCE and died in 14 CE. How many years separate those two dates?",
+      "steps": [
+        "The dates are on opposite sides of the boundary, so add: 63 + 14 = 77.",
+        "Subtract 1 because there was no year 0: 77 − 1 = 76.",
+        "Sanity check with a tiny case: from 1 BCE to 1 CE is 1 year, and 1 + 1 − 1 = 1. ✓",
+        "To get his exact age you'd also need the months: born in September, he died in August, a month short of his birthday — so he died aged 75."
+      ],
+      "answer": "76 years apart; Augustus died aged 75."
+    },
+    {
+      "type": "slider",
+      "prompt": "A temple was built in year x BCE. How many years before 2000 CE was that? (Formula: x + 2000 − 1)",
+      "var": {
+        "name": "x",
+        "min": 1,
+        "max": 3000,
+        "step": 1,
+        "initial": 500
+      },
+      "expr": "x + 2000 - 1",
+      "outputLabel": "Years before 2000 CE",
+      "unit": "years"
+    },
+    {
+      "type": "text",
+      "md": "Centuries trip up almost everyone. The **1st century CE** is years 1–100, so the century number always runs **one ahead** of the year's leading digits:\n\n- 1776 → the 1700s → the **18th century**\n- 1914 → the 1900s → the **20th century**\n- 2025 → the 2000s → the **21st century**\n\nBCE centuries work the same way, counting backward: the 5th century BCE is 500–401 BCE, when Athens built the Parthenon."
+    },
+    {
+      "type": "slider",
+      "prompt": "Pick a year (CE) and see its century. Try the edge cases 1900, 1901 and 2000.",
+      "var": {
+        "name": "y",
+        "min": 1,
+        "max": 2100,
+        "step": 1,
+        "initial": 1776
+      },
+      "expr": "round((y + 49.5) / 100)",
+      "outputLabel": "Century",
+      "unit": ""
+    },
+    {
+      "type": "match",
+      "prompt": "Match each event to its century.",
+      "pairs": [
+        [
+          "Columbus reaches the Caribbean (1492)",
+          "15th century"
+        ],
+        [
+          "Martin Luther posts his 95 Theses (1517)",
+          "16th century"
+        ],
+        [
+          "American Declaration of Independence (1776)",
+          "18th century"
+        ],
+        [
+          "The Berlin Wall falls (1989)",
+          "20th century"
+        ]
+      ],
+      "explain": "Add one to the leading digits: 14xx → 15th, 15xx → 16th, 17xx → 18th, 19xx → 20th."
+    },
+    {
+      "type": "fill",
+      "prompt": "Years 1601–1700 make up the ___ century.",
+      "blanks": [
+        [
+          "17th",
+          "seventeenth",
+          "17"
+        ]
+      ],
+      "explain": "The 1600s are the 17th century.",
+      "hint": "The 1900s are the 20th century. Apply the same shift."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "BCE = before the Common Era (same as BC); CE = Common Era (same as AD).",
+        "BCE years count down: 300 BCE is earlier than 200 BCE.",
+        "There's no year 0, so across the boundary: add the years, subtract 1.",
+        "A century's number is one more than its leading digits: the 1800s are the 19th century."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which date is the earliest?",
+      "options": [
+        "200 BCE",
+        "100 CE",
+        "50 BCE",
+        "350 BCE"
+      ],
+      "answer": 3,
+      "explain": "BCE counts down toward year 1, so the bigger BCE number is further back in time.",
+      "hint": "BCE dates work like a countdown."
+    },
+    {
+      "type": "mcq",
+      "prompt": "How many years passed between 30 BCE and 70 CE?",
+      "options": [
+        "101",
+        "40",
+        "100",
+        "99"
+      ],
+      "answer": 3,
+      "explain": "30 + 70 = 100, minus 1 for the missing year 0 = 99."
+    },
+    {
+      "type": "fill",
+      "prompt": "The year 1215, when Magna Carta was sealed, is in the ___ century.",
+      "blanks": [
+        [
+          "13th",
+          "thirteenth",
+          "13"
+        ]
+      ],
+      "explain": "The 1200s are the 13th century."
+    }
+  ]
+}

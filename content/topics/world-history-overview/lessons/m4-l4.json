@@ -1,0 +1,110 @@
+{
+  "id": "m4-l4",
+  "title": "The Americas before 1492",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "For more than 10,000 years, the peoples of the Americas developed **completely independently** of Afro-Eurasia. No shared crops, animals, technologies or diseases. That makes the Americas a remarkable natural experiment: humans here invented farming, cities, states, calendars and writing **on their own**.\n\nThey did it without some things Eurasians took for granted — no horses, cattle or large draft animals (only llamas and alpacas in the Andes), and wheels appeared only on small figurines, never on carts."
+    },
+    {
+      "type": "text",
+      "md": "Three famous civilizations, each very different:\n\n- **Maya** (southern Mexico and Central America): a world of rival city-states with stone pyramids, peaking roughly 250–900 CE. They had the most fully developed writing system in the Americas, a precise calendar, and used a symbol for **zero**.\n- **Aztec (Mexica)**: founded **Tenochtitlan** on an island in Lake Texcoco around 1325. By 1500 it held perhaps 200,000 people, fed partly by *chinampas* — farm plots built up from the lake bed. The Aztecs ruled by collecting **tribute** from conquered cities.\n- **Inca**: from the 1400s, ruled a 4,000-km-long empire along the Andes from **Cusco**, linked by a mountain road network with rope bridges."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each civilization to its signature.",
+      "pairs": [
+        [
+          "Maya",
+          "Full writing system, precise calendar, a symbol for zero"
+        ],
+        [
+          "Aztec",
+          "Island capital with floating-garden farms and a tribute empire"
+        ],
+        [
+          "Inca",
+          "Andean roads and quipu record-keeping"
+        ],
+        [
+          "All three",
+          "Built without contact with Afro-Eurasia"
+        ]
+      ],
+      "explain": "Each society solved the problems of large-scale life in its own way."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "The Inca ran a huge state **without writing** in the usual sense. They recorded censuses, tribute and possibly stories on **quipu** — bundles of knotted cords, where the type, position and color of each knot carried meaning. Trained specialists 'read' them."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these did American civilizations develop before 1492?",
+      "options": [
+        "Large planned cities",
+        "Horse cavalry",
+        "Iron weapons",
+        "Accurate calendars",
+        "Intensive farming systems like chinampas"
+      ],
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explain": "Horses had died out in the Americas thousands of years earlier and returned with Europeans; American metalworkers used gold, silver, copper and (in the Andes) bronze, but not iron."
+    },
+    {
+      "type": "text",
+      "md": "Beyond these three were many other societies: the mound-building city of **Cahokia** near modern St. Louis, the cliff dwellings of the Ancestral Puebloans in the US Southwest, and many farming and fishing peoples across both continents. Estimates of the Americas' population in 1492 vary enormously — from about 8 million to over 100 million — and the debate is still open.\n\nAll of this was about to collide with the outside world."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "The Americas developed farming, cities and states completely independently of Afro-Eurasia.",
+        "The Maya had writing, a calendar and zero; the Aztecs built Tenochtitlan and a tribute empire; the Inca ruled the Andes with roads and quipu.",
+        "American societies had no horses, cattle or iron — which mattered greatly after 1492.",
+        "Population estimates for 1492 vary widely; scholars still debate them."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What were quipu?",
+      "options": [
+        "Knotted cords the Inca used to keep records",
+        "Maya pyramids",
+        "Spanish ships",
+        "Aztec floating gardens"
+      ],
+      "answer": 0,
+      "explain": "Quipu stored numbers and other data in knot types, positions and colors."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why are the civilizations of the Americas especially important to historians studying how civilization develops?",
+      "options": [
+        "They developed farming, cities and writing independently, with no outside contact",
+        "They had no agriculture",
+        "They were ruled from Europe",
+        "They copied Egypt's pyramids"
+      ],
+      "answer": 0,
+      "explain": "Independent development shows these breakthroughs weren't one-off accidents — humans reached them separately on different continents.",
+      "hint": "Think about the phrase 'natural experiment'."
+    },
+    {
+      "type": "fill",
+      "prompt": "The Aztec capital, built on an island in a lake, was called ___.",
+      "blanks": [
+        [
+          "Tenochtitlan",
+          "Tenochtitlán"
+        ]
+      ],
+      "explain": "Mexico City stands on its site today."
+    }
+  ]
+}

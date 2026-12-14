@@ -1,0 +1,114 @@
+{
+  "id": "m5-l1",
+  "title": "Printing, Renaissance and Reformation",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "In the wealthy trading cities of 14th- and 15th-century **Italy** — Florence, Venice, Milan — scholars and artists set out to revive the learning of ancient Greece and Rome. Later writers called it the **Renaissance** (\"rebirth\").\n\nIts core idea, **humanism**, centered on studying classical texts and celebrating human potential. Rich patrons like the **Medici** bankers of Florence paid for art that used realistic perspective and anatomy: Leonardo da Vinci's *Mona Lisa*, Michelangelo's Sistine Chapel ceiling. Greek manuscripts brought by scholars fleeing the declining Byzantine Empire fed the revival."
+    },
+    {
+      "type": "text",
+      "md": "Around **1450** in Mainz, Germany, **Johannes Gutenberg** combined reusable metal type, oil-based ink and a press adapted from wine-making into a machine that could print pages fast and cheaply.\n\nMovable type wasn't new — China and Korea had it centuries earlier — but an alphabet of a few dozen letters suited it perfectly. By 1500, presses ran in more than 200 European cities. Books became affordable, literacy spread, and an idea could now reach thousands of readers before anyone could suppress it."
+    },
+    {
+      "type": "slider",
+      "prompt": "A scribe copies a 40-page pamphlet in about 4 days. A print shop can turn out a stack of copies far faster. Set how many copies the shop prints per day and compare: how many scribes would it take to match it?",
+      "var": {
+        "name": "c",
+        "min": 10,
+        "max": 500,
+        "step": 10,
+        "initial": 100
+      },
+      "expr": "c * 4",
+      "outputLabel": "Scribes needed to keep up",
+      "unit": "scribes"
+    },
+    {
+      "type": "text",
+      "md": "In **1517**, a German monk named **Martin Luther** published his **95 Theses**, attacking the Church's sale of *indulgences* — payments said to reduce punishment for sins after death. Luther argued that salvation comes through **faith alone**, and that the **Bible**, not the Pope, is the final authority.\n\nThanks to printing, his pamphlets, many written in German rather than Latin, spread across Europe within weeks. Western Christianity split. **Protestant** churches formed (Lutheran, Calvinist, Anglican), and the Catholic Church launched its own reform, the **Counter-Reformation**. Generations of religious wars followed, culminating in the Thirty Years' War, which ended with the Peace of Westphalia in 1648."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these events in chronological order.",
+      "items": [
+        "Renaissance artists and scholars flourish in Florence",
+        "Gutenberg's press begins printing in Mainz",
+        "Luther publishes the 95 Theses",
+        "Protestant churches spread and Catholics respond with the Counter-Reformation",
+        "The Peace of Westphalia ends the Thirty Years' War"
+      ],
+      "explain": "1400s Florence → c. 1450 → 1517 → mid-1500s → 1648. Printing came before the Reformation and made it possible."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Humanism",
+          "Renaissance focus on classical learning and human potential"
+        ],
+        [
+          "Indulgence",
+          "Payment said to reduce punishment for sins"
+        ],
+        [
+          "95 Theses",
+          "Luther's list of arguments against Church practices"
+        ],
+        [
+          "Counter-Reformation",
+          "The Catholic Church's response and internal reform"
+        ]
+      ],
+      "explain": "These four terms carry you from the Renaissance through the Reformation."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "The Renaissance revived classical learning and art in 14th–15th-century Italy, funded by rich patrons.",
+        "Gutenberg's press (c. 1450) made books cheap and ideas fast.",
+        "Luther's 95 Theses (1517) launched the Reformation, splitting Western Christianity.",
+        "Printing turned a local protest into a continental movement."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What did Luther object to in 1517?",
+      "options": [
+        "The Byzantine Empire",
+        "The printing press",
+        "The Renaissance's art",
+        "The sale of indulgences and the Pope's claim to final authority"
+      ],
+      "answer": 3,
+      "explain": "He argued faith, not payment, brought salvation, and that scripture outranked the Pope."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why did the printing press matter so much to the Reformation?",
+      "options": [
+        "It was used only to print Catholic texts",
+        "It made Latin the only written language",
+        "It let Protestant pamphlets and Bibles in everyday languages spread faster than authorities could suppress them",
+        "It was invented by Luther"
+      ],
+      "answer": 2,
+      "explain": "Speed and volume made the difference. Earlier reformers had been silenced; Luther's ideas were everywhere at once.",
+      "hint": "Earlier critics of the Church existed. What was different this time?"
+    },
+    {
+      "type": "fill",
+      "prompt": "The Renaissance began in the city-states of ___.",
+      "blanks": [
+        [
+          "Italy",
+          "northern Italy"
+        ]
+      ],
+      "explain": "Florence, Venice and other Italian trading cities had the wealth and the Roman ruins to inspire it."
+    }
+  ]
+}

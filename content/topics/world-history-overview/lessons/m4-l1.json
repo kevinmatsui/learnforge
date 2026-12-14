@@ -1,0 +1,122 @@
+{
+  "id": "m4-l1",
+  "title": "The rise of the Islamic world",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Around 610 CE, **Muhammad**, a merchant in the Arabian trading city of **Mecca**, began preaching messages he said came from God (Allah) — later collected as the **Quran**. His message of one God and social justice threatened Mecca's elite, and in **622** he and his followers moved to Medina. This journey, the **hijra**, is year 1 of the Islamic calendar.\n\nBy Muhammad's death in 632, much of Arabia was united under Islam. A disagreement over who should lead next eventually split Muslims into **Sunni** and **Shia** branches — a division that still matters today."
+    },
+    {
+      "type": "text",
+      "md": "Muhammad's successors, the **caliphs**, led Arab armies out of Arabia while the neighboring Byzantine and Persian empires were exhausted by decades of war with each other. Within about a century, a **caliphate** stretched from Spain to Central Asia.\n\nConquest was quick; conversion was slow. Non-Muslim \"people of the book\" — Christians and Jews — were generally allowed to keep their faith if they paid a special tax. Many regions only became majority Muslim centuries later. Further east and south, Islam spread mostly through **merchants**, reaching West Africa, the Swahili coast and eventually Indonesia — today the country with the most Muslims."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these events in chronological order.",
+      "items": [
+        "Muhammad begins preaching in Mecca",
+        "The hijra to Medina",
+        "Muhammad dies; the caliphs take over leadership",
+        "Arab armies reach Spain",
+        "The Abbasids found Baghdad as their capital"
+      ],
+      "explain": "c. 610, 622, 632, 711, 762. The core expansion took about a century."
+    },
+    {
+      "type": "text",
+      "md": "In 750 a new dynasty, the **Abbasids**, took power and built a round capital city, **Baghdad**, in 762. Sitting on trade routes between the Mediterranean, Persia, India and China, it grew into one of the largest cities on earth.\n\nCaliphs funded scholars to translate Greek, Persian and Indian works into Arabic — a hub often called the **House of Wisdom**. Scholars didn't just preserve old learning; they extended it. **Al-Khwarizmi** wrote the book whose title gave us *algebra*, and his name gave us *algorithm*. Paper-making, learned from China, made books far cheaper than parchment."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Hijra",
+          "Muhammad's move from Mecca to Medina in 622"
+        ],
+        [
+          "Caliph",
+          "Successor to Muhammad as leader of the Muslim community"
+        ],
+        [
+          "Quran",
+          "Islam's holy book"
+        ],
+        [
+          "House of Wisdom",
+          "Abbasid center of translation and scholarship in Baghdad"
+        ]
+      ],
+      "explain": "These four terms frame the early Islamic world."
+    },
+    {
+      "type": "mcq",
+      "prompt": "We call 0–9 'Arabic numerals'. Where did this number system actually originate?",
+      "options": [
+        "Greece",
+        "India — scholars in the Islamic world adopted it and passed it to Europe",
+        "Arabia, before Islam",
+        "Ancient Rome"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Greek mathematicians used letters as numbers.",
+        "Correct. Europeans learned it from Arabic texts, so they named it after the people they got it from.",
+        "Arabs adopted it from India; they didn't invent it.",
+        "Roman numerals are a completely different system: I, V, X."
+      ],
+      "explain": "A perfect example of the Islamic world as a bridge: Indian ideas, refined in Baghdad, reached Europe through Arabic translations.",
+      "hint": "Think about who Baghdad's scholars were translating."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Muhammad founded Islam in Arabia; the hijra of 622 begins the Islamic calendar.",
+        "Within a century of his death in 632, a caliphate ran from Spain to Central Asia.",
+        "Conversion was gradual; trade carried Islam to Africa and Southeast Asia.",
+        "Abbasid Baghdad translated and advanced Greek, Persian and Indian learning — algebra, algorithms, Arabic numerals."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What helped early Arab armies conquer so much territory so quickly?",
+      "options": [
+        "Everyone in the region had already converted",
+        "The Roman Empire invited them in",
+        "They had gunpowder weapons",
+        "The Byzantine and Persian empires were exhausted from fighting each other"
+      ],
+      "answer": 3,
+      "explain": "Decades of Byzantine–Persian war left both empires weak just as the Arab armies emerged.",
+      "hint": "Consider the condition of their neighbors."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why was Abbasid Baghdad such an important center of learning?",
+      "options": [
+        "It was the only city with a library",
+        "It was founded by Greek philosophers",
+        "It banned all foreign books",
+        "Rulers paid scholars to translate and build on Greek, Persian and Indian knowledge"
+      ],
+      "answer": 3,
+      "explain": "Translation plus original research made Baghdad a crossroads of ideas."
+    },
+    {
+      "type": "fill",
+      "prompt": "The split over who should lead after Muhammad divided Muslims into Sunni and ___.",
+      "blanks": [
+        [
+          "Shia",
+          "Shi'a",
+          "Shiite",
+          "Shi'ite",
+          "Shiites"
+        ]
+      ],
+      "explain": "Shia Muslims believed leadership should pass through Muhammad's family, starting with his cousin and son-in-law Ali."
+    }
+  ]
+}
