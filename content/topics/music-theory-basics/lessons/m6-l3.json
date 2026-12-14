@@ -1,0 +1,135 @@
+{
+  "id": "m6-l3",
+  "title": "Cadences: how phrases end",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Music is built in **phrases**, like sentences. The chord pair at the end of a phrase is a **cadence**, and it works like punctuation:\n\n- **Authentic cadence (V → I):** a full stop. The strongest sense of \"done\".\n- **Plagal cadence (IV → I):** a gentler ending, nicknamed the **\"Amen\" cadence** because hymns often close with it.\n- **Half cadence (ends on V):** a comma or a question mark. The phrase pauses on tension.\n- **Deceptive cadence (V → vi):** a plot twist. You expect home (I) and get its minor neighbor instead."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Authentic cadence",
+          "back": "V (or V7) → I. Full stop: the phrase is finished."
+        },
+        {
+          "front": "Plagal cadence",
+          "back": "IV → I. A softer close, the \"Amen\" at the end of a hymn."
+        },
+        {
+          "front": "Half cadence",
+          "back": "Any chord → V. A pause on tension, like a comma or question."
+        },
+        {
+          "front": "Deceptive cadence",
+          "back": "V → vi. The expected home chord is swapped for a surprise."
+        }
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these phrase endings sound closed and finished?",
+      "options": [
+        "V → I",
+        "IV → I",
+        "ii → V",
+        "V → vi"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explain": "Authentic (V–I) and plagal (IV–I) both land on the tonic. A half cadence (ii–V) stops on tension; a deceptive cadence (V–vi) dodges the tonic.",
+      "hint": "Which ones end on the home chord?"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Songwriters use the deceptive cadence to buy time: the listener expects the song to end, it lands on vi instead, and the chorus gets one more lap before the real V → I."
+    },
+    {
+      "type": "example",
+      "problem": "Analyze this 8-bar progression in G major: | G | Em | C | D | G | C | D | Em |. Give the Roman numerals and name each phrase's cadence.",
+      "steps": [
+        "Write the G major scale: G A B C D E F♯. Chords: G = I, Am = ii, Bm = iii, C = IV, D = V, Em = vi.",
+        "Phrase 1 (bars 1–4): G–Em–C–D = I–vi–IV–V.",
+        "It ends on D, the V chord: a half cadence, a pause on tension.",
+        "Phrase 2 (bars 5–8): G–C–D–Em = I–IV–V–vi.",
+        "It ends V → vi: a deceptive cadence. The ear expected G and got Em, so the music wants to continue."
+      ],
+      "answer": "I–vi–IV–V (half cadence), then I–IV–V–vi (deceptive cadence)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "In C major, a phrase ends F → C. Which cadence is it?",
+      "options": [
+        "Authentic",
+        "Plagal",
+        "Half",
+        "Deceptive"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Authentic needs V → I: G → C.",
+        "Right: F is IV in C, so F → C is IV → I.",
+        "A half cadence ends on V, not on I.",
+        "Deceptive is V → vi: G → Am."
+      ],
+      "explain": "F → C is IV → I, the plagal or \"Amen\" cadence."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "You now have the full toolkit to describe a song: its **key** and **meter**, the **chords** as Roman numerals, what each chord is doing (**function**), and how each phrase ends (**cadence**). Try it on the next song stuck in your head."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A cadence is the chord pair that ends a phrase, like punctuation.",
+        "Authentic V → I and plagal IV → I sound finished.",
+        "A half cadence stops on V; a deceptive cadence goes V → vi.",
+        "Analysis: find the key, label numerals, then name the cadences."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "In D major, a phrase ends A7 → D. What cadence is that?",
+      "options": [
+        "Authentic",
+        "Plagal",
+        "Half",
+        "Deceptive"
+      ],
+      "answer": 0,
+      "explain": "A is the 5th degree of D major, so A7 → D is V7 → I: authentic.",
+      "hint": "Find which degree of D major A is."
+    },
+    {
+      "type": "fill",
+      "prompt": "A phrase that ends on the V chord ends with a ___ cadence.",
+      "blanks": [
+        [
+          "half",
+          "imperfect"
+        ]
+      ],
+      "explain": "Stopping on V leaves the tension unresolved: a half cadence (called an imperfect cadence in British usage)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "In C major, a phrase ends G7 → Am. What cadence is that?",
+      "options": [
+        "Authentic",
+        "Plagal",
+        "Half",
+        "Deceptive"
+      ],
+      "answer": 3,
+      "explain": "G7 is V7 and Am is vi. V → vi is the deceptive cadence.",
+      "hint": "Which degree of C major is A?"
+    }
+  ]
+}

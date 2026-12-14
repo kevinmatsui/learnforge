@@ -1,0 +1,148 @@
+{
+  "id": "m1-l2",
+  "title": "Half steps, whole steps, sharps and flats",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Look at a piano keyboard. The black keys come in alternating **groups of two and three**. That pattern repeats every octave, and it's your map.\n\n- **C** is the white key just to the left of each group of **two** black keys.\n- **F** is the white key just to the left of each group of **three** black keys.\n\nFrom C, the white keys run C D E F G A B, then C again. Counting black keys too, there are **12 keys per octave**."
+    },
+    {
+      "type": "text",
+      "md": "The **half step** (or semitone) is the smallest distance in Western music: from one key to the very next key, black or white, with nothing in between.\n\nA **whole step** is two half steps.\n\nMost neighboring white keys have a black key between them, so they're a whole step apart: C–D, D–E, F–G, G–A, A–B. Two pairs have **no** black key between them, so they're only a half step apart: **E–F** and **B–C**."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Memorize **E–F and B–C** as the natural half steps. Almost every scale, interval and chord you build later in this course depends on them."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these pairs are a half step apart?",
+      "options": [
+        "E–F",
+        "C–D",
+        "B–C",
+        "F♯–G",
+        "A–B"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explain": "E–F and B–C are the natural half steps. F♯ is the black key right below G, so F♯–G is a half step too. C–D and A–B each have a black key between them: whole steps.",
+      "hint": "Is there any key between the two notes?"
+    },
+    {
+      "type": "text",
+      "md": "Black keys borrow their names from their neighbors:\n\n- A **sharp (♯)** raises a note by a half step. The black key just above C is **C♯**.\n- A **flat (♭)** lowers a note by a half step. That same key, just below D, is **D♭**.\n- A **natural (♮)** cancels a sharp or flat.\n\nOne key, two names: C♯ and D♭ are **enharmonic**. White keys can have extra names too: a half step above E is F, so **E♯ = F**, and **C♭ = B**."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each note to its enharmonic twin (the other name for the same key).",
+      "pairs": [
+        [
+          "C♯",
+          "D♭"
+        ],
+        [
+          "F♯",
+          "G♭"
+        ],
+        [
+          "A♯",
+          "B♭"
+        ],
+        [
+          "E♯",
+          "F"
+        ],
+        [
+          "C♭",
+          "B"
+        ]
+      ],
+      "explain": "Each pair is the same piano key. E♯ and C♭ look odd, but they follow the rule: a sharp is one half step up, a flat one half step down."
+    },
+    {
+      "type": "example",
+      "problem": "How many half steps is it from C up to E? Is that the same as two whole steps?",
+      "steps": [
+        "Start on C and step to each next key: C → C♯ is 1 half step.",
+        "C♯ → D is 2.",
+        "D → D♯ is 3.",
+        "D♯ → E is 4.",
+        "Two whole steps = 2 × 2 = 4 half steps, so yes: C–D is one whole step, D–E is another."
+      ],
+      "answer": "C to E is 4 half steps, which equals 2 whole steps."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is the distance from A up to B?",
+      "options": [
+        "A half step",
+        "A whole step",
+        "Three half steps",
+        "No distance; they're enharmonic"
+      ],
+      "answer": 1,
+      "feedback": [
+        "There's a black key (A♯/B♭) in between, so it's more than a half step.",
+        "Right: A → A♯ → B is two half steps.",
+        "That would land on C.",
+        "Enharmonic notes share a key; A and B are different keys."
+      ],
+      "explain": "A♯/B♭ sits between A and B, so the gap is two half steps: a whole step.",
+      "hint": "Is there a black key between them?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Black keys come in groups of 2 and 3; C sits left of the 2-group, F left of the 3-group.",
+        "A half step is the very next key; a whole step is two half steps.",
+        "E–F and B–C are half steps with no black key between them.",
+        "Sharps raise by a half step, flats lower by a half step; one key can have two enharmonic names."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "The black key between F and G can be called F♯ or ___.",
+      "blanks": [
+        [
+          "G♭",
+          "Gb",
+          "G flat",
+          "G-flat"
+        ]
+      ],
+      "explain": "It's a half step above F (F♯) and a half step below G (G♭)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "D up to E is a…",
+      "options": [
+        "Half step",
+        "Whole step",
+        "Octave"
+      ],
+      "answer": 1,
+      "explain": "D♯/E♭ lies between them, so it's two half steps: a whole step.",
+      "hint": "Look for a black key between D and E."
+    },
+    {
+      "type": "mcq",
+      "prompt": "How many half steps make up one octave?",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 3,
+      "explain": "An octave contains 12 keys: 7 white and 5 black. Stepping through all of them takes 12 half steps.",
+      "hint": "Count every key, white and black, from C to the next C."
+    }
+  ]
+}

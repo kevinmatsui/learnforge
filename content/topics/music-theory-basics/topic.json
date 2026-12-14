@@ -1,0 +1,974 @@
+{
+  "slug": "music-theory-basics",
+  "title": "Music Theory Basics",
+  "category": "music",
+  "emoji": "🎼",
+  "tier": "A",
+  "tagline": "Read notes and rhythms, build scales and chords, and hear why songs work.",
+  "description": "A from-scratch tour of how Western music is put together. You'll learn to read pitch and rhythm, build major and minor scales, name intervals, stack chords, and label progressions with Roman numerals. By the end you can look at a pop song or a hymn and explain what the chords are doing and why the ending feels like home.",
+  "estHours": 4,
+  "levels": [
+    "beginner",
+    "intermediate"
+  ],
+  "prerequisites": [
+    "None: no instrument or note-reading experience needed",
+    "A piano or free keyboard app helps for trying things out, but is optional"
+  ],
+  "outcomes": [
+    "Name notes on the treble and bass staffs and find them on a keyboard",
+    "Count rhythms in common time signatures, including dotted and tied notes",
+    "Build any major or minor scale and identify its key signature",
+    "Name intervals by number and quality, and invert them",
+    "Build triads and seventh chords and label the chords of a key with Roman numerals",
+    "Recognize common progressions and cadences in real songs"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Pitch and the keyboard",
+      "summary": "The musical alphabet, octaves, half and whole steps, sharps and flats, and reading notes on the staff.",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "Notes, pitch and the musical alphabet",
+          "minutes": 5,
+          "objectives": [
+            "Name the seven letter names and how they repeat",
+            "Explain what an octave is"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Half steps, whole steps, sharps and flats",
+          "minutes": 7,
+          "objectives": [
+            "Find half steps and whole steps on a keyboard",
+            "Name black keys with sharps and flats, including enharmonic spellings"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "Reading notes on the staff",
+          "minutes": 8,
+          "objectives": [
+            "Name notes on the treble and bass clef staffs",
+            "Locate middle C and read ledger lines"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Which pair of white keys is a half step apart, with no black key between them?",
+          "options": [
+            "A–B",
+            "B–C",
+            "C–D",
+            "G–A"
+          ],
+          "answer": 1,
+          "explain": "B–C and E–F are the two natural half steps. Every other neighboring pair of white keys has a black key between them, making a whole step."
+        },
+        {
+          "type": "fill",
+          "prompt": "An A vibrates at 440 Hz. The A one octave lower vibrates at ___ Hz.",
+          "blanks": [
+            [
+              "220"
+            ]
+          ],
+          "explain": "Going down an octave halves the frequency: 440 ÷ 2 = 220.",
+          "hint": "An octave is a 2:1 frequency ratio."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which note sits on the middle line of the treble staff?",
+          "options": [
+            "G",
+            "B",
+            "D",
+            "C"
+          ],
+          "answer": 1,
+          "explain": "Treble lines from the bottom are E, G, B, D, F. The third (middle) one is B.",
+          "hint": "Every Good Boy Does Fine."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are enharmonic pairs (two names for the same key)?",
+          "options": [
+            "C♯ and D♭",
+            "E and F♭",
+            "B♯ and C",
+            "D♯ and E",
+            "G and A♭"
+          ],
+          "answers": [
+            0,
+            1,
+            2
+          ],
+          "explain": "F♭ is a half step below F, which is E; B♯ is a half step above B, which is C. D♯ equals E♭ (not E), and A♭ equals G♯ (not G)."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Rhythm and meter",
+      "summary": "Beat, tempo and note lengths, how time signatures group beats into measures, and how rests, dots and ties stretch time.",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "Beat, tempo and note values",
+          "minutes": 7,
+          "objectives": [
+            "Explain beat and tempo in beats per minute",
+            "Compare note values from whole notes to sixteenth notes"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l2",
+          "title": "Measures and time signatures",
+          "minutes": 7,
+          "objectives": [
+            "Read the top and bottom numbers of a time signature",
+            "Tell simple meters like 4/4 and 3/4 from compound 6/8"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l3",
+          "title": "Rests, dots and ties",
+          "minutes": 7,
+          "objectives": [
+            "Read rests as measured silence",
+            "Calculate the length of dotted and tied notes"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "In 3/4 time, how many quarter notes fill one measure?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "answer": 1,
+          "explain": "The top number says 3 beats per measure; the bottom 4 says each beat is a quarter note."
+        },
+        {
+          "type": "fill",
+          "prompt": "At 90 BPM, ___ beats go by in 20 seconds.",
+          "blanks": [
+            [
+              "30",
+              "thirty"
+            ]
+          ],
+          "explain": "90 beats per minute is 1.5 beats per second. 1.5 × 20 = 30.",
+          "hint": "First work out how many beats happen in one second."
+        },
+        {
+          "type": "multi",
+          "prompt": "In 4/4, which of these last exactly 2 beats?",
+          "options": [
+            "A half note",
+            "A dotted quarter note followed by an eighth note",
+            "Four eighth notes",
+            "A quarter note tied to a quarter note",
+            "A dotted half note",
+            "Three eighth notes"
+          ],
+          "answers": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "explain": "Half = 2; 1½ + ½ = 2; 4 × ½ = 2; 1 + 1 = 2. A dotted half is 3 beats, and three eighths are only 1½."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In 6/8 time, what does the bottom number 8 tell you?",
+          "options": [
+            "There are 8 beats per measure",
+            "The eighth note is the counting unit",
+            "The piece is played at 8 beats per second",
+            "Each measure lasts 8 seconds"
+          ],
+          "answer": 1,
+          "explain": "The bottom number names the note value being counted. 6/8 has six eighth notes per measure, usually felt as two groups of three."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Scales and keys",
+      "summary": "The major scale formula, key signatures and the circle of fifths, and the natural and harmonic minor scales.",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "The major scale",
+          "minutes": 7,
+          "objectives": [
+            "Build a major scale with the W-W-H-W-W-W-H pattern",
+            "Name scale degrees with numbers and solfège"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l2",
+          "title": "Key signatures and the circle of fifths",
+          "minutes": 8,
+          "objectives": [
+            "Name a major key from its key signature",
+            "Use the circle of fifths to find neighboring keys"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l3",
+          "title": "Minor scales and relative keys",
+          "minutes": 8,
+          "objectives": [
+            "Build a natural minor scale",
+            "Find the relative minor of a major key",
+            "Explain the raised 7th of the harmonic minor"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "What is the 4th degree of the D major scale?",
+          "options": [
+            "F♯",
+            "G",
+            "G♯",
+            "A"
+          ],
+          "answer": 1,
+          "explain": "D major is D, E, F♯, G, A, B, C♯. The 4th note is G, a half step above F♯.",
+          "hint": "The half steps in a major scale fall between degrees 3–4 and 7–8."
+        },
+        {
+          "type": "mcq",
+          "prompt": "A key signature has two flats. Which major key is it?",
+          "options": [
+            "F major",
+            "B♭ major",
+            "E♭ major",
+            "D major"
+          ],
+          "answer": 1,
+          "explain": "The flats are B♭ and E♭. The second-to-last flat, B♭, names the key."
+        },
+        {
+          "type": "fill",
+          "prompt": "The relative minor of F major is ___ minor.",
+          "blanks": [
+            [
+              "D"
+            ]
+          ],
+          "explain": "F major's 6th degree is D (F G A B♭ C D). D minor shares F major's one-flat key signature.",
+          "hint": "Count up to the 6th note of the major scale."
+        },
+        {
+          "type": "mcq",
+          "prompt": "How many sharps are in the key of E major?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2,
+          "explain": "E major is E, F♯, G♯, A, B, C♯, D♯: four sharps. On the circle of fifths: C(0), G(1), D(2), A(3), E(4)."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which keys have exactly one sharp or one flat in their key signature?",
+          "options": [
+            "G major",
+            "F major",
+            "E minor",
+            "D minor",
+            "D major",
+            "C major"
+          ],
+          "answers": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "explain": "G major and its relative E minor have one sharp (F♯). F major and its relative D minor have one flat (B♭). D major has two sharps; C major has none."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Intervals",
+      "summary": "Measuring the distance between two notes: interval numbers, major/minor/perfect qualities, consonance and inversion.",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "Interval numbers: counting the distance",
+          "minutes": 6,
+          "objectives": [
+            "Name an interval's number by counting letter names",
+            "Tell melodic from harmonic intervals"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l2",
+          "title": "Interval quality: major, minor and perfect",
+          "minutes": 8,
+          "objectives": [
+            "Count half steps to find an interval's quality",
+            "Recognize common intervals from familiar melodies"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l3",
+          "title": "Consonance, dissonance and inversions",
+          "minutes": 6,
+          "objectives": [
+            "Describe consonant and dissonant intervals",
+            "Invert an interval and predict its new name"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "What is the interval from B up to F?",
+          "options": [
+            "Perfect 5th",
+            "Diminished 5th (a tritone)",
+            "Perfect 4th",
+            "Minor 6th"
+          ],
+          "answer": 1,
+          "explain": "B C D E F is five letters, so it's a 5th. But it spans only 6 half steps, one fewer than a perfect 5th (7), so it's diminished: the tritone.",
+          "hint": "B–C and E–F are both half steps. Count carefully."
+        },
+        {
+          "type": "fill",
+          "prompt": "C up to G is a perfect ___.",
+          "blanks": [
+            [
+              "fifth",
+              "5th",
+              "5"
+            ]
+          ],
+          "explain": "C D E F G is five letter names and 7 half steps: a perfect 5th."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which interval spans 9 half steps?",
+          "options": [
+            "Minor 6th",
+            "Major 6th",
+            "Minor 7th",
+            "Perfect 5th"
+          ],
+          "answer": 1,
+          "explain": "Perfect 5th = 7, minor 6th = 8, major 6th = 9, minor 7th = 10.",
+          "hint": "A perfect 5th is 7 half steps. Count up from there."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the inversion of a minor 2nd?",
+          "options": [
+            "Major 2nd",
+            "Minor 7th",
+            "Major 7th",
+            "Perfect 8th"
+          ],
+          "answer": 2,
+          "explain": "Numbers add to 9 (2 → 7) and minor flips to major: a major 7th. Check: 1 + 11 half steps = 12."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Chords",
+      "summary": "Stacking thirds into triads, the seven chords of a major key with Roman numerals, seventh chords and inversions.",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "Building triads",
+          "minutes": 8,
+          "objectives": [
+            "Stack thirds to build a triad on any root",
+            "Identify major, minor, diminished and augmented triads"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l2",
+          "title": "Chords in a key and Roman numerals",
+          "minutes": 8,
+          "objectives": [
+            "Build the seven triads of a major key",
+            "Label chords with Roman numerals"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l3",
+          "title": "Seventh chords and inversions",
+          "minutes": 8,
+          "objectives": [
+            "Build major 7th, dominant 7th and minor 7th chords",
+            "Recognize inverted chords and slash chords"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A triad built from two stacked minor thirds is…",
+          "options": [
+            "Major",
+            "Minor",
+            "Diminished",
+            "Augmented"
+          ],
+          "answer": 2,
+          "explain": "m3 + m3 (3 + 3 half steps) makes a diminished triad, like B–D–F. Its outer interval is a diminished 5th."
+        },
+        {
+          "type": "fill",
+          "prompt": "In G major, the V chord is ___ major.",
+          "blanks": [
+            [
+              "D"
+            ]
+          ],
+          "explain": "G major is G A B C D E F♯; the 5th note is D, and V is always major: D–F♯–A.",
+          "hint": "Count up five notes from G."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which notes spell Am7?",
+          "options": [
+            "A C E G",
+            "A C♯ E G",
+            "A C E G♯",
+            "A C♯ E G♯"
+          ],
+          "answer": 0,
+          "explain": "A minor 7th is a minor triad (A C E) plus a minor 7th above the root (G)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does the chord symbol C/G mean?",
+          "options": [
+            "A C chord followed by a G chord",
+            "A C major chord in second inversion (G in the bass)",
+            "A C major chord in first inversion",
+            "C and G played alone, with no third"
+          ],
+          "answer": 1,
+          "explain": "The letter after the slash is the bass note. G is the fifth of C major, and the fifth in the bass is second inversion.",
+          "hint": "Which chord tone of C major is G?"
+        },
+        {
+          "type": "multi",
+          "prompt": "Which Roman numerals are minor chords in every major key?",
+          "options": [
+            "I",
+            "ii",
+            "iii",
+            "IV",
+            "V",
+            "vi"
+          ],
+          "answers": [
+            1,
+            2,
+            5
+          ],
+          "explain": "The pattern is I major, ii minor, iii minor, IV major, V major, vi minor, vii° diminished. Lowercase numerals mark the minor chords."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Harmony in action",
+      "summary": "What chords do in a phrase: tonic, predominant and dominant, the progressions behind countless songs, and cadences.",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "Tension and release: chord function",
+          "minutes": 6,
+          "objectives": [
+            "Group chords into tonic, predominant and dominant functions",
+            "Explain why V pulls toward I"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l2",
+          "title": "Common chord progressions",
+          "minutes": 8,
+          "objectives": [
+            "Play common progressions from Roman numerals in any major key",
+            "Recognize the 12-bar blues structure"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l3",
+          "title": "Cadences: how phrases end",
+          "minutes": 7,
+          "objectives": [
+            "Identify authentic, plagal, half and deceptive cadences",
+            "Analyze a short progression with Roman numerals"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "In C major, which chord has dominant function?",
+          "options": [
+            "C",
+            "F",
+            "G7",
+            "Am"
+          ],
+          "answer": 2,
+          "explain": "G7 is V7 in C. It contains the leading tone B and the tritone B–F, which pull toward C."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is I–V–vi–IV in G major?",
+          "options": [
+            "G–D–Em–C",
+            "G–D–E–C",
+            "G–C–Em–D",
+            "G–D–Bm–C"
+          ],
+          "answer": 0,
+          "explain": "G major is G A B C D E F♯. I = G, V = D, vi = E minor, IV = C.",
+          "hint": "vi is always minor in a major key."
+        },
+        {
+          "type": "fill",
+          "prompt": "A V chord that resolves to vi instead of I makes a ___ cadence.",
+          "blanks": [
+            [
+              "deceptive",
+              "interrupted"
+            ]
+          ],
+          "explain": "The ear expects V–I; landing on vi is the surprise ending called a deceptive (or interrupted) cadence."
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the leading tone in F major?",
+          "options": [
+            "E",
+            "E♭",
+            "B♭",
+            "C"
+          ],
+          "answer": 0,
+          "explain": "F major is F G A B♭ C D E. The 7th degree, E, sits a half step below F and leads up to it.",
+          "hint": "It's the 7th degree, a half step below the tonic."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Pitch",
+      "definition": "How high or low a note sounds; physically, how fast the sound vibrates (its frequency)."
+    },
+    {
+      "term": "Octave",
+      "definition": "The distance from one note to the next note with the same letter name; the higher note vibrates twice as fast."
+    },
+    {
+      "term": "Half step",
+      "definition": "The smallest distance in Western music: one key to the very next key on a piano. Also called a semitone."
+    },
+    {
+      "term": "Whole step",
+      "definition": "Two half steps, such as C to D. Also called a whole tone."
+    },
+    {
+      "term": "Sharp and flat",
+      "definition": "A sharp (♯) raises a note by a half step; a flat (♭) lowers it by a half step. A natural (♮) cancels either."
+    },
+    {
+      "term": "Enharmonic",
+      "definition": "Two names for the same pitch, such as C♯ and D♭."
+    },
+    {
+      "term": "Staff",
+      "definition": "The five lines and four spaces on which notes are written; higher on the staff means higher in pitch."
+    },
+    {
+      "term": "Clef",
+      "definition": "The symbol at the start of a staff that fixes which note each line names. Treble (G) clef for higher notes, bass (F) clef for lower."
+    },
+    {
+      "term": "Chord function",
+      "definition": "The job a chord does in a key: tonic (home, I and vi), predominant (moving away, IV and ii) or dominant (tension that resolves home, V and vii°)."
+    },
+    {
+      "term": "Beat",
+      "definition": "The steady pulse of music, the thing you tap your foot to."
+    },
+    {
+      "term": "Tempo",
+      "definition": "How fast the beat goes, usually measured in beats per minute (BPM)."
+    },
+    {
+      "term": "Measure",
+      "definition": "A group of beats between two bar lines. Also called a bar."
+    },
+    {
+      "term": "Time signature",
+      "definition": "Two stacked numbers: the top gives beats per measure, the bottom gives which note value gets one beat."
+    },
+    {
+      "term": "Dotted note",
+      "definition": "A note followed by a dot, which adds half the note's value: a dotted half note lasts 2 + 1 = 3 beats."
+    },
+    {
+      "term": "Tie",
+      "definition": "A curved line joining two notes of the same pitch so they are played once and held for their combined length."
+    },
+    {
+      "term": "Scale",
+      "definition": "A set of notes in order of pitch, from a starting note up to its octave."
+    },
+    {
+      "term": "Tonic",
+      "definition": "The home note of a scale or key; scale degree 1."
+    },
+    {
+      "term": "Key signature",
+      "definition": "The sharps or flats at the start of each staff that apply throughout the piece and identify its key."
+    },
+    {
+      "term": "Circle of fifths",
+      "definition": "All 12 keys arranged so each step clockwise moves up a perfect 5th and adds one sharp (or removes one flat)."
+    },
+    {
+      "term": "Relative minor",
+      "definition": "The minor key that shares a major key's signature; it starts on the major scale's 6th degree, such as A minor for C major."
+    },
+    {
+      "term": "Interval",
+      "definition": "The distance between two notes, named by a number (letter count) and a quality (major, minor, perfect…)."
+    },
+    {
+      "term": "Tritone",
+      "definition": "An interval of 6 half steps (an augmented 4th or diminished 5th), heard as tense and unstable."
+    },
+    {
+      "term": "Consonance and dissonance",
+      "definition": "Consonant intervals sound stable and blended; dissonant ones sound tense and want to move."
+    },
+    {
+      "term": "Triad",
+      "definition": "A three-note chord built by stacking two thirds: root, third and fifth."
+    },
+    {
+      "term": "Inversion",
+      "definition": "A rearrangement of an interval or chord so a note other than the root is lowest."
+    },
+    {
+      "term": "Seventh chord",
+      "definition": "A triad with another third stacked on top, adding a 7th above the root, such as G7 (G B D F)."
+    },
+    {
+      "term": "Roman numeral analysis",
+      "definition": "Labeling chords by the scale degree of their root (I, ii, V…), with uppercase for major and lowercase for minor."
+    },
+    {
+      "term": "Leading tone",
+      "definition": "The 7th degree of the major scale, a half step below the tonic, which pulls strongly up to it."
+    },
+    {
+      "term": "Chord progression",
+      "definition": "A sequence of chords, often written in Roman numerals so it can be played in any key, such as I–V–vi–IV."
+    },
+    {
+      "term": "Cadence",
+      "definition": "A chord pair that ends a phrase, like musical punctuation: authentic (V–I), plagal (IV–I), half (ends on V), deceptive (V–vi)."
+    }
+  ],
+  "placement": [
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "How many different letter names does the musical alphabet use?",
+      "options": [
+        "5",
+        "7",
+        "8",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "A, B, C, D, E, F, G. After G it starts again at A.",
+      "hint": "Think about where the letters stop before repeating."
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "On a piano, which pair of white keys has no black key between them?",
+      "options": [
+        "C and D",
+        "E and F",
+        "F and G",
+        "A and B"
+      ],
+      "answer": 1,
+      "explain": "E–F (and B–C) are natural half steps. The other pairs have a black key between, so they're whole steps."
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "In bass clef, which note sits on the top line of the staff?",
+      "options": [
+        "F",
+        "A",
+        "G",
+        "E"
+      ],
+      "answer": 1,
+      "explain": "Bass clef lines from the bottom are G, B, D, F, A, so the top line is A.",
+      "hint": "Good Boys Do Fine Always."
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "In 4/4 time, how many beats does a half note last?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "A whole note fills 4 beats; a half note is half of that: 2 beats."
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "What does the time signature 3/4 mean?",
+      "options": [
+        "Three measures of four beats",
+        "Three quarter-note beats per measure",
+        "Four beats, three of them accented",
+        "Play three notes in the time of four"
+      ],
+      "answer": 1,
+      "explain": "Top number = beats per measure (3); bottom number = the note value that gets a beat (4 = quarter note). It's the waltz meter."
+    },
+    {
+      "id": "p6",
+      "module": "m2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A 4/4 measure starts with a dotted quarter note and an eighth note. How many beats are left to fill?",
+      "options": [
+        "1",
+        "1½",
+        "2",
+        "2½"
+      ],
+      "answer": 2,
+      "explain": "Dotted quarter = 1½ beats, eighth = ½ beat, total 2. That leaves 4 − 2 = 2 beats.",
+      "hint": "A dot adds half the note's own value."
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which pattern of whole (W) and half (H) steps builds a major scale?",
+      "options": [
+        "W W H W W W H",
+        "W H W W H W W",
+        "W W W H W W H",
+        "H W W W H W W"
+      ],
+      "answer": 0,
+      "explain": "Major: W W H W W W H, as in C D E F G A B C. W H W W H W W is the natural minor."
+    },
+    {
+      "id": "p8",
+      "module": "m3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "How many sharps are in the key signature of D major?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "D major is D E F♯ G A B C♯: two sharps, F♯ and C♯."
+    },
+    {
+      "id": "p9",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "What is the relative minor of E♭ major?",
+      "options": [
+        "G minor",
+        "C minor",
+        "F minor",
+        "B♭ minor"
+      ],
+      "answer": 1,
+      "explain": "The relative minor starts on the 6th degree (3 half steps below the tonic). E♭ major's 6th degree is C, so C minor shares its three flats.",
+      "hint": "Go down three half steps from the tonic."
+    },
+    {
+      "id": "p10",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "What is the interval from C up to G?",
+      "options": [
+        "Perfect 4th",
+        "Perfect 5th",
+        "Major 5th",
+        "Major 6th"
+      ],
+      "answer": 1,
+      "explain": "C D E F G is five letter names and 7 half steps: a perfect 5th. Fifths are never called major.",
+      "hint": "Count the letter names, including both C and G."
+    },
+    {
+      "id": "p11",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "What do you get when you invert a major 3rd?",
+      "options": [
+        "Minor 3rd",
+        "Major 6th",
+        "Minor 6th",
+        "Perfect 5th"
+      ],
+      "answer": 2,
+      "explain": "Inverted numbers add to 9 (3 → 6) and major flips to minor. Half steps: 4 + 8 = 12."
+    },
+    {
+      "id": "p12",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which notes make up a C major triad?",
+      "options": [
+        "C–D–E",
+        "C–E–G",
+        "C–E♭–G",
+        "C–F–A"
+      ],
+      "answer": 1,
+      "explain": "Root C, a major 3rd up to E, and a minor 3rd more to G. C–E♭–G is C minor; C–F–A is an F major chord.",
+      "hint": "Skip every other letter."
+    },
+    {
+      "id": "p13",
+      "module": "m5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "In the key of G major, which chord is V?",
+      "options": [
+        "D major",
+        "D minor",
+        "C major",
+        "E minor"
+      ],
+      "answer": 0,
+      "explain": "The 5th note of G major is D, and V is major in every major key: D–F♯–A."
+    },
+    {
+      "id": "p14",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "In any major key, what quality is the triad built on the 7th degree?",
+      "options": [
+        "Major",
+        "Minor",
+        "Diminished",
+        "Augmented"
+      ],
+      "answer": 2,
+      "explain": "In C it's B–D–F: two minor thirds, a diminished triad, written vii°."
+    },
+    {
+      "id": "p15",
+      "module": "m6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "What is the progression I–V–vi–IV in C major?",
+      "options": [
+        "C–G–Am–F",
+        "C–G–A–F",
+        "C–F–Am–G",
+        "C–G–Em–F"
+      ],
+      "answer": 0,
+      "explain": "In C: I = C, V = G, vi = A minor, IV = F. It's the backbone of a huge number of pop songs.",
+      "hint": "Lowercase numerals are minor chords."
+    },
+    {
+      "id": "p16",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A phrase builds to a V chord, then lands on vi instead of I. What is this ending called?",
+      "options": [
+        "Authentic cadence",
+        "Plagal cadence",
+        "Half cadence",
+        "Deceptive cadence"
+      ],
+      "answer": 3,
+      "explain": "V–vi swaps the expected home chord for its minor neighbor: a deceptive cadence."
+    }
+  ]
+}

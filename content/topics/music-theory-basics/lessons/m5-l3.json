@@ -1,0 +1,139 @@
+{
+  "id": "m5-l3",
+  "title": "Seventh chords and inversions",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Stack one more 3rd on a triad and you get a four-note **seventh chord**, named for the new note's interval above the root. Three types cover most of what you'll see:\n\n- **Major 7th (Cmaj7):** major triad + major 7th → C E G B. Soft, dreamy.\n- **Dominant 7th (C7):** major triad + minor 7th → C E G B♭. Bluesy, restless.\n- **Minor 7th (Cm7):** minor triad + minor 7th → C E♭ G B♭. Mellow, smooth."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "A bare **7** means the *dominant* 7th, with a **minor** 7th on top. **C7** contains B♭. To get B natural you must write **Cmaj7** (sometimes CΔ7). Mixing these up is one of the most common chart-reading mistakes."
+    },
+    {
+      "type": "example",
+      "problem": "Build G7 and find where it lives in C major.",
+      "steps": [
+        "Start with the G major triad: G–B–D.",
+        "Add a minor 7th above G. G up to F is a 7th (G A B C D E F), and it spans 10 half steps, so it's minor.",
+        "G7 = G–B–D–F.",
+        "Every note is in the C major scale, and G is the 5th degree, so this is the V7 chord of C major."
+      ],
+      "answer": "G7 = G B D F, the V7 chord in C major."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each chord symbol to its notes.",
+      "pairs": [
+        [
+          "Cmaj7",
+          "C E G B"
+        ],
+        [
+          "C7",
+          "C E G B♭"
+        ],
+        [
+          "Cm7",
+          "C E♭ G B♭"
+        ],
+        [
+          "G7",
+          "G B D F"
+        ],
+        [
+          "Am7",
+          "A C E G"
+        ],
+        [
+          "Fmaj7",
+          "F A C E"
+        ]
+      ],
+      "explain": "maj7 adds a major 7th (11 half steps); 7 and m7 add a minor 7th (10 half steps). The m in m7 refers to the triad underneath."
+    },
+    {
+      "type": "text",
+      "md": "A chord doesn't have to be played with its root at the bottom. What matters for the name is **which chord tone is lowest** (in the bass):\n\n- **Root position:** root in the bass. C–E–G.\n- **First inversion:** the third in the bass. E–G–C.\n- **Second inversion:** the fifth in the bass. G–C–E.\n\nInversions keep the same harmony but change the color, and they let bass lines move smoothly by step instead of leaping. Pop charts show them as **slash chords**: **C/E** means a C chord with E in the bass."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You see the notes G–B–E, with G lowest. What chord is it?",
+      "options": [
+        "G major, root position",
+        "E minor, first inversion",
+        "E minor, second inversion",
+        "C major, first inversion"
+      ],
+      "answer": 1,
+      "feedback": [
+        "G major would need D, not E.",
+        "Right: rearranged in 3rds it's E–G–B (E minor), and G, the third, is in the bass.",
+        "Second inversion would have B, the fifth, in the bass.",
+        "C major needs C and G; there's no C here."
+      ],
+      "explain": "Restack the notes as 3rds to find the root: E–G–B. G is the chord's third, so it's first inversion (Em/G).",
+      "hint": "Rearrange the notes so they stack in 3rds."
+    },
+    {
+      "type": "fill",
+      "prompt": "F major in first inversion has ___ as its lowest note.",
+      "blanks": [
+        [
+          "A"
+        ]
+      ],
+      "explain": "F major is F–A–C. First inversion puts the third, A, in the bass: A–C–F (written F/A)."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A seventh chord adds another 3rd on top of a triad.",
+        "maj7 = major triad + major 7th; 7 = major triad + minor 7th; m7 = minor triad + minor 7th.",
+        "The V7 chord of a major key is a dominant 7th, such as G7 in C.",
+        "Inversions put the third (1st inversion) or fifth (2nd inversion) in the bass; slash chords like C/E show the bass note."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which notes spell D7?",
+      "options": [
+        "D F♯ A C♯",
+        "D F♯ A C",
+        "D F A C",
+        "D F♯ A"
+      ],
+      "answer": 1,
+      "explain": "D major triad (D F♯ A) plus a minor 7th above D (C). D F♯ A C♯ would be Dmaj7; D F A C is Dm7.",
+      "hint": "A plain 7 adds a minor 7th."
+    },
+    {
+      "type": "mcq",
+      "prompt": "In a second-inversion triad, which chord tone is in the bass?",
+      "options": [
+        "The root",
+        "The third",
+        "The fifth",
+        "The seventh"
+      ],
+      "answer": 2,
+      "explain": "Root position = root lowest; first inversion = third lowest; second inversion = fifth lowest.",
+      "hint": "First inversion puts the third in the bass. What comes next?"
+    },
+    {
+      "type": "fill",
+      "prompt": "Cmaj7 contains C, E, G and ___.",
+      "blanks": [
+        [
+          "B",
+          "B natural",
+          "B♮"
+        ]
+      ],
+      "explain": "maj7 adds a major 7th above the root: C up to B is 11 half steps."
+    }
+  ]
+}

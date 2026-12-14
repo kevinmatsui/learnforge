@@ -1,0 +1,19 @@
+{
+  "id": "m1-l1",
+  "title": "Notes, pitch and the musical alphabet",
+  "blocks": [
+    { "type": "text", "md": "Every note you hear has a **pitch**: how high or low it sounds. Physically, pitch is how fast something vibrates. The thickest string on a guitar vibrates about 82 times per second (82 hertz, or Hz) and sounds low; a whistle vibrates thousands of times per second and sounds high.\n\nMusicians name pitches with just **seven letters**:\n\n**A B C D E F G**\n\nThat's the whole musical alphabet. After G, it starts again at A." },
+    { "type": "mcq", "prompt": "You're naming notes going up: E, F, G… What comes next?", "options": ["H", "A", "Back to C", "Nothing: G is the highest note"], "answer": 1, "feedback": ["There's no H in the musical alphabet used in English-speaking countries; it stops at G.", "Right: after G the alphabet loops back to A.", "C is a popular starting point, but the cycle runs G → A, not G → C.", "Notes keep going much higher; only the letter names repeat."], "explain": "The seven letters cycle forever: … F G A B C D E F G A B …" },
+    { "type": "text", "md": "Why can seven letters cover the whole range of a piano (88 keys)? Because of the **octave**.\n\nPlay any note, then the next note up with the same letter name. The second one vibrates exactly **twice as fast**. Your ear hears the two as \"the same note, only higher\", which is why they share a name.\n\nThe tuning standard used by most orchestras and tuning apps is the A at **440 Hz**. The A an octave above is 880 Hz; the A an octave below is 220 Hz." },
+    { "type": "slider", "prompt": "Start on the A at 440 Hz and move up or down by whole octaves. Each step doubles or halves the frequency.", "var": { "name": "octaves", "min": -3, "max": 3, "step": 1, "initial": 0 }, "expr": "440 * 2^octaves", "outputLabel": "Frequency of that A", "unit": "Hz" },
+    { "type": "callout", "variant": "key", "md": "Same letter name = same note in a different **register** (higher or lower). When a man and a woman sing \"the same\" melody together, they're often an octave apart, and it still sounds like one tune." },
+    { "type": "order", "prompt": "Put the notes in order going up, starting on C.", "items": ["C", "D", "E", "F", "G", "A", "B"], "explain": "Starting on C you run to G, loop back to A, then B. The next note would be C again, an octave higher." },
+    { "type": "fill", "prompt": "Counting down from E: E, D, C, ___.", "blanks": [["B"]], "explain": "Going down, the alphabet runs backwards and wraps the other way: C is followed by B, then A, then G.", "hint": "What letter comes just before C in the cycle?" },
+    { "type": "recap", "points": ["Pitch is how high or low a note sounds, set by how fast it vibrates.", "Music uses seven letter names, A to G, which repeat.", "An octave is the next note up with the same name, vibrating twice as fast.", "The standard tuning A is 440 Hz; its octaves are 220 Hz, 880 Hz and so on."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "An A vibrates at 220 Hz. What is the A one octave higher?", "options": ["230 Hz", "330 Hz", "440 Hz", "880 Hz"], "answer": 2, "explain": "Up one octave doubles the frequency: 220 × 2 = 440 Hz.", "hint": "One octave = twice as fast." },
+    { "type": "fill", "prompt": "The musical alphabet has ___ different letter names.", "blanks": [["7", "seven"]], "explain": "A, B, C, D, E, F, G: seven letters that repeat in every octave." },
+    { "type": "mcq", "prompt": "Two notes an octave apart…", "options": ["have the same letter name, and one vibrates twice as fast", "have neighboring letter names", "vibrate at the same speed", "are always played on different instruments"], "answer": 0, "explain": "The 2:1 frequency ratio makes them sound like the same note in different registers, so they share a name." }
+  ]
+}

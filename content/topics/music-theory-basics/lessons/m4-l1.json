@@ -1,0 +1,20 @@
+{
+  "id": "m4-l1",
+  "title": "Interval numbers: counting the distance",
+  "blocks": [
+    { "type": "text", "md": "An **interval** is the distance between two notes. It's the building block of both melody and harmony:\n\n- Two notes played **one after the other** form a **melodic** interval (a tune moving).\n- Two notes played **at the same time** form a **harmonic** interval (the start of a chord).\n\nEvery interval has a two-part name, like *major 3rd* or *perfect 5th*. This lesson covers the **number**; the next covers the **quality** (major, minor, perfect)." },
+    { "type": "text", "md": "To find the number, **count the letter names** from the bottom note to the top note, **including both**.\n\nC up to E: C (1), D (2), E (3) → a **3rd**.\n\nA few special names:\n\n- Same note twice = a **unison** (1st).\n- Eight letters, same name = an **octave** (8th).\n- Everything in between: 2nd, 3rd, 4th, 5th, 6th, 7th." },
+    { "type": "callout", "variant": "warning", "md": "The classic mistake is forgetting to count the starting note. C up to D is a **2nd**, not a 1st, because you count C as 1. Also count **letters**, not piano keys: black keys don't add to the number." },
+    { "type": "example", "problem": "Name the interval numbers for G up to D, and B up to F.", "steps": ["G up to D: G (1), A (2), B (3), C (4), D (5). A 5th.", "B up to F: B (1), C (2), D (3), E (4), F (5). Also a 5th.", "The two 5ths actually differ in size by a half step. The number only counts letters; the quality (next lesson) measures exact size."], "answer": "Both are 5ths." },
+    { "type": "match", "prompt": "Match each pair (lower note first) to its interval number.", "pairs": [["D up to F", "3rd"], ["E up to A", "4th"], ["A up to E", "5th"], ["F up to D", "6th"], ["G up to F", "7th"], ["A up to A", "Octave"]], "explain": "Count every letter from the bottom note to the top, including both. F G A B C D = 6; G A B C D E F = 7." },
+    { "type": "text", "md": "Sharps and flats **don't change the number**. C–E♭, C–E and C–E♯ are all 3rds, because they all use the letters C and E. They sound different sizes, and that's what quality will describe.\n\nOn the staff you can read numbers at a glance:\n\n- Line to the next space (or space to the next line) = a **2nd**.\n- Line to the next line (or space to the next space) = a **3rd**.\n- Line to the second line up, skipping one line = a **5th**." },
+    { "type": "mcq", "prompt": "On the staff, one note is on a line and the other is on the very next line up. What interval number is that?", "options": ["2nd", "3rd", "4th", "5th"], "answer": 1, "feedback": ["A 2nd moves from a line to the neighboring space.", "Right: line → space → line covers three letter names.", "A 4th goes from a line to the space after next.", "A 5th skips a line: line to the line after next."], "explain": "Line, space, line = three letters = a 3rd." },
+    { "type": "fill", "prompt": "E up to C is a ___.", "blanks": [["6th", "sixth", "6"]], "explain": "E (1), F (2), G (3), A (4), B (5), C (6): a 6th.", "hint": "Count E itself as 1." },
+    { "type": "recap", "points": ["An interval is the distance between two notes: melodic if one after another, harmonic if together.", "Find the number by counting letter names, including both ends.", "Unison = same note; octave = 8 letters, same name.", "Sharps and flats don't change the number, only the quality."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "What is the interval number from F up to B?", "options": ["3rd", "4th", "5th", "6th"], "answer": 1, "explain": "F (1), G (2), A (3), B (4): a 4th.", "hint": "Count F as 1." },
+    { "type": "mcq", "prompt": "Two notes played at the same time form a…", "options": ["Melodic interval", "Harmonic interval", "Unison", "Scale"], "answer": 1, "explain": "Together = harmonic; one after another = melodic. A unison is a specific interval (the same note twice)." },
+    { "type": "fill", "prompt": "A up to G is a ___.", "blanks": [["7th", "seventh", "7"]], "explain": "A B C D E F G: seven letters, a 7th." }
+  ]
+}

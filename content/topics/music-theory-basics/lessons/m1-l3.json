@@ -1,0 +1,20 @@
+{
+  "id": "m1-l3",
+  "title": "Reading notes on the staff",
+  "blocks": [
+    { "type": "text", "md": "Written music lives on a **staff**: five horizontal lines with four spaces between them. Notes sit either *on* a line or *in* a space.\n\nTwo rules do most of the work:\n\n- **Higher on the staff = higher pitch.**\n- Each step from a line to the next space (or space to the next line) moves **one letter** up the alphabet.\n\nBut which letter is which? That's the job of the **clef**, the symbol at the start of every staff." },
+    { "type": "text", "md": "The **treble clef** (also called the G clef) is used for higher sounds: right hand on piano, violin, flute, most singers. Its curl wraps around the second line from the bottom and marks that line as **G**.\n\nFrom the bottom up:\n\n- **Lines:** E G B D F — *Every Good Boy Does Fine*\n- **Spaces:** F A C E — they spell *FACE*" },
+    { "type": "text", "md": "The **bass clef** (the F clef) is used for lower sounds: left hand on piano, cello, bass guitar. Its two dots sit either side of the fourth line from the bottom and mark it as **F**.\n\nFrom the bottom up:\n\n- **Lines:** G B D F A — *Good Boys Do Fine Always*\n- **Spaces:** A C E G — *All Cows Eat Grass*" },
+    { "type": "callout", "variant": "key", "md": "**Middle C** sits on a short extra line, a **ledger line**, just below the treble staff. The same note is one ledger line above the bass staff. Ledger lines extend the staff whenever a note is too high or low to fit on the five lines." },
+    { "type": "diagram", "mermaid": "flowchart TD\n  T[\"Treble staff (higher notes)<br/>lines E G B D F · spaces F A C E\"] -->|\"one ledger line below\"| M[\"Middle C\"]\n  M -->|\"one ledger line above\"| B[\"Bass staff (lower notes)<br/>lines G B D F A · spaces A C E G\"]", "caption": "Piano music stacks the two staffs (the grand staff). Middle C is the shared note in the gap between them." },
+    { "type": "match", "prompt": "Name the note at each staff position (counting from the bottom).", "pairs": [["Treble clef, bottom line", "E"], ["Treble clef, middle line", "B"], ["Treble clef, top line", "F"], ["Bass clef, bottom line", "G"], ["Bass clef, second space", "C"]], "explain": "Treble lines: E G B D F. Bass lines: G B D F A, bass spaces: A C E G, so the second space is C." },
+    { "type": "fill", "prompt": "Read from bottom to top, the spaces of the treble staff spell the word ___.", "blanks": [["FACE"]], "explain": "F, A, C, E: the easiest mnemonic in music." },
+    { "type": "mcq", "prompt": "A note sits on the fourth line (from the bottom) of the bass staff. What is it?", "options": ["D", "F", "A", "E"], "answer": 1, "feedback": ["D is the third line.", "Right: the bass clef's two dots surround this line, which is why it's called the F clef.", "A is the top (fifth) line.", "E is a space in the bass staff, not a line."], "explain": "Bass lines from the bottom: G, B, D, F, A. The fourth is F.", "hint": "Where do the bass clef's two dots sit?" },
+    { "type": "recap", "points": ["The staff has 5 lines and 4 spaces; higher on the staff means higher pitch.", "Treble clef: lines E G B D F, spaces F A C E.", "Bass clef: lines G B D F A, spaces A C E G.", "Middle C sits on a ledger line between the two staffs."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "What note is in the top space of the treble staff?", "options": ["F", "E", "G", "C"], "answer": 1, "explain": "Treble spaces from the bottom spell F A C E, so the top space is E.", "hint": "Spell the word the spaces make." },
+    { "type": "mcq", "prompt": "Where is middle C written in treble clef?", "options": ["On the bottom line", "On one ledger line below the staff", "In the bottom space", "On the middle line"], "answer": 1, "explain": "The bottom line is E; one step below is D (just under the staff); one more step lands on the first ledger line: C." },
+    { "type": "fill", "prompt": "The bottom line of the treble staff is the note ___.", "blanks": [["E"]], "explain": "Every Good Boy Does Fine: E is the first (bottom) line." }
+  ]
+}

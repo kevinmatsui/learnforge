@@ -1,0 +1,20 @@
+{
+  "id": "m2-l3",
+  "title": "Rests, dots and ties",
+  "blocks": [
+    { "type": "text", "md": "Silence in music is measured just as precisely as sound. A **rest** tells you to stay silent for an exact length, and every note value has a matching rest.\n\n- **Whole rest:** a small block that *hangs* below the fourth line.\n- **Half rest:** the same block *sitting* on the middle line. Memory trick: the half rest looks like a hat; the whole rest looks like a hole.\n- **Quarter rest:** a vertical squiggle.\n- **Eighth rest:** looks like a slanted 7 with a dot.\n\nA whole rest is also used to mean \"silent for this entire measure\" in any time signature." },
+    { "type": "text", "md": "A **dot** after a note adds **half of that note's value**:\n\n- Dotted half = 2 + 1 = **3 beats**\n- Dotted quarter = 1 + ½ = **1½ beats**\n- Dotted eighth = ½ + ¼ = **¾ beat**\n\nA quick way to say it: a dotted note lasts **1.5 times** its normal length. The dotted half is a natural fit for 3/4: one dotted half fills a whole waltz bar." },
+    { "type": "slider", "prompt": "Pick a note's normal length in beats and see how long it lasts with a dot (× 1.5).", "var": { "name": "beats", "min": 0.25, "max": 4, "step": 0.25, "initial": 2 }, "expr": "beats * 1.5", "outputLabel": "Dotted length", "unit": "beats" },
+    { "type": "text", "md": "A **tie** is a curved line joining two notes of the **same pitch**. You play the first note and hold it through the second, without re-striking: the lengths simply add.\n\nTies can do what dots can't: carry a note **across a bar line**. A note that starts on beat 4 and rings into the next bar must be written as two tied notes, one in each measure." },
+    { "type": "callout", "variant": "warning", "md": "A **slur** looks like a tie but connects notes of *different* pitches. It means \"play these smoothly, connected\", not \"add these together\". Check the pitches: same pitch = tie, different pitches = slur." },
+    { "type": "match", "prompt": "Match each dotted note to its length (quarter note = 1 beat).", "pairs": [["Dotted whole note", "6 beats"], ["Dotted half note", "3 beats"], ["Dotted quarter note", "1½ beats"], ["Dotted eighth note", "¾ beat"]], "explain": "Each one is the original value plus half of it: 4 + 2, 2 + 1, 1 + ½, ½ + ¼." },
+    { "type": "example", "problem": "In 4/4, a dotted quarter note is tied to a half note. How long is the sound held?", "steps": ["Dotted quarter = 1 + ½ = 1½ beats.", "Half note = 2 beats.", "A tie adds the two lengths: 1½ + 2 = 3½ beats."], "answer": "The note is played once and held for 3½ beats." },
+    { "type": "fill", "prompt": "In 4/4, a half note tied to a quarter note lasts ___ beats.", "blanks": [["3", "three"]], "explain": "2 + 1 = 3 beats, the same length as a dotted half note.", "hint": "A tie simply adds the two lengths." },
+    { "type": "recap", "points": ["Rests are measured silence; each note value has a matching rest.", "A dot adds half the note's value (× 1.5).", "A tie joins two notes of the same pitch into one longer sound, even across a bar line.", "A slur connects different pitches and means play smoothly; it doesn't add lengths."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "In 4/4, a dotted quarter note followed by an eighth note lasts…", "options": ["1½ beats", "2 beats", "2½ beats", "3 beats"], "answer": 1, "explain": "1½ + ½ = 2 beats, a very common rhythm.", "hint": "Work out the dotted quarter first." },
+    { "type": "fill", "prompt": "A dotted half note lasts ___ beats when the quarter note gets the beat.", "blanks": [["3", "three"]], "explain": "2 beats + half of 2 (1 beat) = 3 beats." },
+    { "type": "mcq", "prompt": "A note needs to start on beat 4 and keep sounding into the next measure. How is that written?", "options": ["With a dot", "With a tie across the bar line", "With a slur", "With a rest"], "answer": 1, "explain": "A dot can't cross a bar line; a tie joins a note at the end of one measure to the same pitch at the start of the next." }
+  ]
+}

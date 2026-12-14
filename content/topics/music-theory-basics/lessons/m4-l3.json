@@ -1,0 +1,137 @@
+{
+  "id": "m4-l3",
+  "title": "Consonance, dissonance and inversions",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Play two notes together and they either **blend** or **rub**.\n\n- **Consonant** intervals sound stable and restful. They could end a song.\n- **Dissonant** intervals sound tense and seem to want to move somewhere.\n\nDissonance isn't \"wrong\". It's the engine of musical motion: tension that the next chord releases. A song with no dissonance at all tends to sound bland."
+    },
+    {
+      "type": "text",
+      "md": "In traditional Western harmony, intervals are roughly grouped like this:\n\n- **Most stable:** unison, octave, perfect 5th.\n- **Sweet and stable:** major and minor 3rds and 6ths.\n- **Dissonant:** 2nds, 7ths and the tritone.\n\nThe perfect 4th is a special case: it sounds open and calm on its own, but classical harmony treats it as unstable when it sits right above the bass. How harsh a dissonance feels also depends on style; jazz uses 7ths so often they sound almost restful."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these intervals are usually heard as consonant?",
+      "options": [
+        "Perfect 5th",
+        "Major 3rd",
+        "Minor 2nd",
+        "Major 6th",
+        "Tritone",
+        "Major 7th"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Perfect 5ths, 3rds and 6ths blend. Minor 2nds, tritones and major 7ths clash and want to resolve.",
+      "hint": "Think of the groups: perfect, 3rds and 6ths, versus 2nds, 7ths and the tritone."
+    },
+    {
+      "type": "text",
+      "md": "To **invert** an interval, move the bottom note up an octave so it becomes the top note. C up to E becomes E up to C.\n\nThree rules predict the result:\n\n1. **Numbers add to 9.** A 3rd becomes a 6th; a 2nd becomes a 7th; a 4th becomes a 5th.\n2. **Quality flips.** Major ↔ minor, augmented ↔ diminished. Perfect stays perfect.\n3. **Half steps add to 12**, because the two intervals together make an octave."
+    },
+    {
+      "type": "example",
+      "problem": "Invert the major 3rd C–E. What is the new interval?",
+      "steps": [
+        "Move C up an octave: the interval is now E up to C.",
+        "Number: 9 − 3 = 6, so it's a 6th.",
+        "Quality: major flips to minor, so it's a minor 6th.",
+        "Check with half steps: a major 3rd is 4; 12 − 4 = 8, and a minor 6th is 8 half steps."
+      ],
+      "answer": "E up to C is a minor 6th."
+    },
+    {
+      "type": "slider",
+      "prompt": "Pick an interval size in half steps and see the size of its inversion. Together they always make an octave (12).",
+      "var": {
+        "name": "n",
+        "min": 1,
+        "max": 11,
+        "step": 1,
+        "initial": 4
+      },
+      "expr": "12 - n",
+      "outputLabel": "Inversion size",
+      "unit": "half steps"
+    },
+    {
+      "type": "match",
+      "prompt": "Match each interval to its inversion.",
+      "pairs": [
+        [
+          "Major 2nd",
+          "Minor 7th"
+        ],
+        [
+          "Minor 3rd",
+          "Major 6th"
+        ],
+        [
+          "Perfect 4th",
+          "Perfect 5th"
+        ],
+        [
+          "Major 7th",
+          "Minor 2nd"
+        ],
+        [
+          "Tritone",
+          "Tritone"
+        ]
+      ],
+      "explain": "Numbers add to 9 and quality flips. The tritone (6 half steps) inverts to another tritone, since 12 − 6 = 6."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Consonant intervals sound stable; dissonant ones create tension that wants to resolve.",
+        "Stable: unison, octave, 5th, 3rds and 6ths. Tense: 2nds, 7ths, tritone.",
+        "Inverting: numbers add to 9, major ↔ minor, perfect stays perfect.",
+        "An interval and its inversion always add up to 12 half steps."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What is the inversion of a perfect 5th?",
+      "options": [
+        "Perfect 4th",
+        "Major 4th",
+        "Perfect 5th",
+        "Minor 4th"
+      ],
+      "answer": 0,
+      "explain": "9 − 5 = 4, and perfect stays perfect. Check: 7 + 5 = 12 half steps.",
+      "hint": "Interval numbers add to 9 when inverted."
+    },
+    {
+      "type": "fill",
+      "prompt": "The inversion of a minor 6th is a ___ 3rd.",
+      "blanks": [
+        [
+          "major",
+          "M"
+        ]
+      ],
+      "explain": "9 − 6 = 3, and minor flips to major. 8 + 4 = 12 half steps.",
+      "hint": "Minor flips to…?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which interval sounds most dissonant when played together?",
+      "options": [
+        "Octave",
+        "Perfect 5th",
+        "Major 3rd",
+        "Minor 2nd"
+      ],
+      "answer": 3,
+      "explain": "Two notes a half step apart rub hard against each other. The others are consonant."
+    }
+  ]
+}

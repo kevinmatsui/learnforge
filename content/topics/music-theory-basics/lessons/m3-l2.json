@@ -1,0 +1,135 @@
+{
+  "id": "m3-l2",
+  "title": "Key signatures and the circle of fifths",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A song \"in G major\" uses the notes of the G major scale most of the time, including F♯. Writing a ♯ in front of every F would be tedious, so composers put the sharps or flats once, at the start of every staff. That's the **key signature**.\n\nA key signature applies to **every octave**: a single F♯ in the signature means every F in the piece is played as F♯, unless a natural sign (♮) cancels it."
+    },
+    {
+      "type": "text",
+      "md": "Sharps and flats always appear in a fixed order, so you never have to guess which ones a key uses.\n\n- **Order of sharps:** F C G D A E B. Mnemonic: *Father Charles Goes Down And Ends Battle.*\n- **Order of flats:** B E A D G C F, the same list backwards. Mnemonic: *Battle Ends And Down Goes Charles' Father.*\n\nA key with 2 sharps has the first two: F♯ and C♯. A key with 3 flats has B♭, E♭ and A♭."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Shortcuts to name a major key from its signature:\n\n- **Sharps:** the last sharp is a half step *below* the key. Last sharp C♯ → key of **D** major.\n- **Flats:** the second-to-last flat *is* the key. B♭ E♭ A♭ → key of **E♭** major.\n- **One flat** has no second-to-last, so memorize it: **F major**."
+    },
+    {
+      "type": "example",
+      "problem": "A key signature shows four sharps: F♯ C♯ G♯ D♯. Which major key is it?",
+      "steps": [
+        "Find the last sharp in the signature: D♯.",
+        "Go up a half step from D♯: E.",
+        "Check by building E major with W W H W W W H: E F♯ G♯ A B C♯ D♯ E. That's exactly four sharps: F♯, G♯, C♯, D♯."
+      ],
+      "answer": "E major."
+    },
+    {
+      "type": "text",
+      "md": "Line up the keys by how many sharps they have and a pattern appears: C (0), G (1), D (2), A (3), E (4), B (5)… Each new key starts on the **5th note** of the previous scale: count five letters up from C (C D E F G) and you reach G. Seven half steps.\n\nKeep going and the sharp keys meet the flat keys, wrapping all 12 keys into the **circle of fifths**. Clockwise adds a sharp; counter-clockwise adds a flat."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  C[\"C (none)\"] --> G[\"G (1♯)\"] --> D[\"D (2♯)\"] --> A[\"A (3♯)\"] --> E[\"E (4♯)\"] --> B[\"B (5♯)\"] --> FS[\"F♯ / G♭ (6♯ or 6♭)\"] --> DB[\"D♭ (5♭)\"] --> AB[\"A♭ (4♭)\"] --> EB[\"E♭ (3♭)\"] --> BB[\"B♭ (2♭)\"] --> F[\"F (1♭)\"] --> C",
+      "caption": "The circle of fifths unrolled. Each arrow moves up five letter names; following it all the way returns to C."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each key signature to its major key.",
+      "pairs": [
+        [
+          "1 sharp",
+          "G major"
+        ],
+        [
+          "2 sharps",
+          "D major"
+        ],
+        [
+          "3 sharps",
+          "A major"
+        ],
+        [
+          "1 flat",
+          "F major"
+        ],
+        [
+          "2 flats",
+          "B♭ major"
+        ],
+        [
+          "3 flats",
+          "E♭ major"
+        ]
+      ],
+      "explain": "Sharp keys step clockwise from C (G, D, A…); flat keys step counter-clockwise (F, B♭, E♭…)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A key signature has three flats: B♭, E♭, A♭. Which major key is it?",
+      "options": [
+        "A♭ major",
+        "E♭ major",
+        "B♭ major",
+        "F major"
+      ],
+      "answer": 1,
+      "feedback": [
+        "A♭ is the last flat, not the key. A♭ major has four flats.",
+        "Right: the second-to-last flat, E♭, names the key.",
+        "B♭ major has two flats.",
+        "F major has one flat."
+      ],
+      "explain": "Second-to-last flat = key. E♭ major: E♭ F G A♭ B♭ C D.",
+      "hint": "Use the second-to-last flat."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A key signature lists a key's sharps or flats once, at the start of each staff.",
+        "Sharps come in the order F C G D A E B; flats in the reverse, B E A D G C F.",
+        "Sharp keys: the last sharp is a half step below the key. Flat keys: the second-to-last flat is the key.",
+        "The circle of fifths orders the keys; each step clockwise adds a sharp."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What are the first three sharps in any sharp key signature?",
+      "options": [
+        "C, G, D",
+        "F, C, G",
+        "B, E, A",
+        "F, G, A"
+      ],
+      "answer": 1,
+      "explain": "The order of sharps always starts F, C, G (D, A, E, B)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Moving one step clockwise from D on the circle of fifths takes you to ___ major.",
+      "blanks": [
+        [
+          "A"
+        ]
+      ],
+      "explain": "Count five letters up from D: D E F G A. A major has three sharps, one more than D's two.",
+      "hint": "Count five letter names up, including D."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which major key has no sharps or flats?",
+      "options": [
+        "A major",
+        "G major",
+        "C major",
+        "F major"
+      ],
+      "answer": 2,
+      "explain": "C major uses only the white keys. G has one sharp, F one flat, A three sharps.",
+      "hint": "Think of the scale you can play on white keys alone."
+    }
+  ]
+}

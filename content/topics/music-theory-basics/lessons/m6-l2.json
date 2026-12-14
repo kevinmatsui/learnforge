@@ -1,0 +1,20 @@
+{
+  "id": "m6-l2",
+  "title": "Common chord progressions",
+  "blocks": [
+    { "type": "text", "md": "A **chord progression** is a sequence of chords, usually repeated. Because Roman numerals describe chords by their role in the key, a progression written as numerals works in **any key**. Moving it to a new key is called **transposing**.\n\nTo transpose: write out the new key's major scale, find the root for each numeral, and apply the usual quality pattern (I ii iii IV V vi vii°)." },
+    { "type": "text", "md": "**I–V–vi–IV** is probably the most-used progression in modern pop. In C it's **C–G–Am–F**; in G it's **G–D–Em–C**. Loop those four chords and you can sing along to a remarkable number of hit songs.\n\nStart the same loop on a different chord and the mood shifts. **vi–IV–I–V** (Am–F–C–G) uses identical chords but opens on the minor one, so it feels more wistful." },
+    { "type": "example", "problem": "Transpose I–V–vi–IV into D major.", "steps": ["Write the D major scale: D E F♯ G A B C♯.", "I = degree 1 = D, major → D.", "V = degree 5 = A, major → A.", "vi = degree 6 = B, minor → Bm.", "IV = degree 4 = G, major → G."], "answer": "D–A–Bm–G." },
+    { "type": "mcq", "prompt": "What is I–V–vi–IV in E major?", "options": ["E–B–C♯m–A", "E–B–Cm–A", "E–A–C♯m–B", "E–B–G♯m–A"], "answer": 0, "feedback": ["Right: E major is E F♯ G♯ A B C♯ D♯.", "E major's 6th degree is C♯, not C.", "That's I–IV–vi–V: the V and IV are swapped.", "G♯m is iii, not vi."], "explain": "I = E, V = B, vi = C♯ minor, IV = A.", "hint": "Write out the E major scale first; it has four sharps." },
+    { "type": "text", "md": "Two more progressions to know by heart:\n\n- **ii–V–I** is the backbone of jazz. In C: **Dm7–G7–Cmaj7**. Predominant → dominant → tonic in three chords.\n- The **12-bar blues** is a 12-measure form built from I, IV and V (often all played as dominant 7th chords):\n\n- Bars 1–4: **I I I I**\n- Bars 5–8: **IV IV I I**\n- Bars 9–12: **V IV I I**\n\nMany versions exist: a common one puts IV in bar 2, and many end on V in bar 12 to loop back to the top." },
+    { "type": "order", "prompt": "Put the three lines of a 12-bar blues in A in order.", "items": ["Bars 1–4: A A A A", "Bars 5–8: D D A A", "Bars 9–12: E D A A"], "explain": "In A, I = A, IV = D, V = E. The form moves from home (I) to IV and back, then up to the dominant before returning home." },
+    { "type": "match", "prompt": "Match each progression to its chords in C major.", "pairs": [["I–V–vi–IV", "C–G–Am–F"], ["vi–IV–I–V", "Am–F–C–G"], ["ii–V–I", "Dm–G–C"], ["I–IV–V", "C–F–G"]], "explain": "In C: I = C, ii = Dm, IV = F, V = G, vi = Am." },
+    { "type": "fill", "prompt": "I–IV–V in A major is A, ___, E.", "blanks": [["D", "D major"]], "explain": "A major: A B C♯ D E. The 4th degree is D, and IV is major." },
+    { "type": "recap", "points": ["A progression in Roman numerals can be transposed to any key.", "I–V–vi–IV (C–G–Am–F in C) powers a huge share of pop songs.", "ii–V–I (Dm7–G7–Cmaj7) is the core jazz progression.", "The 12-bar blues uses I, IV and V across three four-bar lines."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "What is ii–V–I in F major?", "options": ["Gm–C–F", "G–C–F", "Dm–G–C", "Gm–C–B♭"], "answer": 0, "explain": "F major: F G A B♭ C. ii = G minor, V = C major, I = F major.", "hint": "ii is lowercase, so it's minor." },
+    { "type": "fill", "prompt": "A 12-bar blues is built mainly from the I, IV and ___ chords.", "blanks": [["V", "five", "5"]], "explain": "I, IV and V: home, predominant and dominant." },
+    { "type": "mcq", "prompt": "Why do musicians write progressions in Roman numerals instead of chord names?", "options": ["Roman numerals are easier to read than letters", "The same numerals work in any key, so the progression is easy to transpose", "Chord names can't show minor chords", "Roman numerals tell you the tempo"], "answer": 1, "explain": "Numerals describe each chord's role in the key, so I–V–vi–IV means the same thing in C, G or E♭." }
+  ]
+}
