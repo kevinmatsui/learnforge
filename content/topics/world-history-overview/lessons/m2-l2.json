@@ -1,0 +1,125 @@
+{
+  "id": "m2-l2",
+  "title": "The farming revolution",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "About **12,000 years ago**, as the last Ice Age ended, people in the **Fertile Crescent** — an arc of land from the eastern Mediterranean through modern Iraq — began planting wheat and barley and herding sheep and goats.\n\nThis is the **Neolithic Revolution**. \"Revolution\" is a bit misleading: it unfolded over thousands of years as people **domesticated** plants and animals — choosing seeds from the best plants, breeding the calmest animals, generation after generation, until wild species became crops and livestock."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Farming wasn't invented once and copied everywhere. It arose **independently in several places**, each with its own crops: the Fertile Crescent (wheat, barley), China (rice, millet), New Guinea (taro, bananas), Mesoamerica (maize, beans, squash) and the Andes (potatoes, quinoa, llamas)."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each farming heartland to a crop first domesticated there.",
+      "pairs": [
+        [
+          "Fertile Crescent",
+          "Wheat"
+        ],
+        [
+          "Yangtze valley, China",
+          "Rice"
+        ],
+        [
+          "Mesoamerica (Mexico)",
+          "Maize (corn)"
+        ],
+        [
+          "The Andes",
+          "Potato"
+        ]
+      ],
+      "explain": "Different regions tamed the plants that grew wild around them."
+    },
+    {
+      "type": "text",
+      "md": "Why did farming change everything? **Numbers.** The same patch of land that feeds a handful of foragers can feed many times more farmers. Farmers stayed put, stored grain, and had more children.\n\nThat created a **surplus** — food beyond what producers needed. A surplus could feed people who didn't farm at all: potters, priests, soldiers, rulers. Villages like **Çatalhöyük** in Turkey grew to several thousand people by around 7000 BCE."
+    },
+    {
+      "type": "slider",
+      "prompt": "A village of 100 farming families each grows grain to feed 6 people, but each family has 5 members. Change how many people a family's harvest can feed and see how many non-farmers the village can support.",
+      "var": {
+        "name": "f",
+        "min": 5,
+        "max": 10,
+        "step": 0.5,
+        "initial": 6
+      },
+      "expr": "100 * (f - 5)",
+      "outputLabel": "Non-farmers supported",
+      "unit": "people"
+    },
+    {
+      "type": "text",
+      "md": "Farming had a dark side. Early farmers were often **shorter and less healthy** than foragers: they ate a narrower diet, worked long hours, and lived crowded beside animals that passed on diseases. Stored grain could be stolen, so conflict and defense grew. And surpluses let some people become far richer than others.\n\nSo why farm? Once populations grew, there was no going back — too many mouths to feed by foraging."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which were consequences of the shift to farming?",
+      "options": [
+        "New diseases passed from domesticated animals",
+        "Greater inequality",
+        "Larger, permanent settlements",
+        "Better health for everyone immediately",
+        "Job specialization"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explain": "Farming brought growth and specialization, but also inequality and disease. Skeletons show early farmers were often less healthy than foragers."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Farming began about 12,000 years ago in the Fertile Crescent and arose independently in several other regions.",
+        "Domestication was a slow process of selective breeding over many generations.",
+        "Surpluses fed non-farmers, enabling villages, specialists and eventually rulers.",
+        "Farming also brought harder work, poorer health, disease and inequality."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What is a food surplus, and why did it matter?",
+      "options": [
+        "A shortage of food that forced migration",
+        "A tax paid to foragers",
+        "A kind of wild grain",
+        "Extra food beyond producers' needs, which could support specialists like artisans and priests"
+      ],
+      "answer": 3,
+      "explain": "Surpluses let some people stop producing food, which made specialization — and later cities — possible."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which statement about where farming began is correct?",
+      "options": [
+        "It started in several regions independently",
+        "It began in Egypt and spread to everyone else",
+        "It began in Europe",
+        "It started everywhere at the same moment"
+      ],
+      "answer": 0,
+      "explain": "The Fertile Crescent was first, but China, Mesoamerica, the Andes and New Guinea each developed farming on their own.",
+      "hint": "Think about maize and potatoes — where are they from?"
+    },
+    {
+      "type": "fill",
+      "prompt": "The shift from foraging to farming is called the ___ Revolution.",
+      "blanks": [
+        [
+          "Neolithic",
+          "Agricultural"
+        ]
+      ],
+      "explain": "Neolithic means 'New Stone Age', the era of the first farmers."
+    }
+  ]
+}

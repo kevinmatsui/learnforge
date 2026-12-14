@@ -1,0 +1,107 @@
+{
+  "id": "m3-l3",
+  "title": "Empires of Persia, India and China",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Rome gets the headlines, but it wasn't the only giant. Every big empire faced the same problem: **how do you rule millions of people across thousands of kilometers, when news travels at the speed of a horse?**\n\nThe **Persian (Achaemenid) Empire**, founded by **Cyrus the Great** around 550 BCE, answered with flexibility. It split its lands into provinces run by governors called *satraps*, let conquered peoples keep their religions and customs, and built the **Royal Road** with relay stations so royal messengers could cover in about nine days a distance that took three months on foot."
+    },
+    {
+      "type": "text",
+      "md": "In India, the **Maurya Empire** united most of the subcontinent from about 321 BCE. Its most famous ruler, **Ashoka**, conquered the kingdom of Kalinga in a war that killed huge numbers. Shaken by the slaughter, he embraced Buddhism and had edicts carved on rocks and pillars urging tolerance, honesty and kindness to animals.\n\nIn China, **Qin Shi Huang** unified rival states in **221 BCE**. He ruled harshly but standardized writing, coins, weights and even cart axle widths. The **Han dynasty** (206 BCE–220 CE) that followed kept unity but softened rule, increasingly choosing officials for their Confucian learning. Han China invented paper."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each ruler or dynasty to how it held its empire together.",
+      "pairs": [
+        [
+          "Cyrus and the Persians",
+          "Provinces under satraps, tolerance of local customs, the Royal Road"
+        ],
+        [
+          "Ashoka",
+          "Buddhist-inspired edicts promoting moral rule"
+        ],
+        [
+          "Qin Shi Huang",
+          "Forced standardization of writing, money and measures"
+        ],
+        [
+          "The Han dynasty",
+          "Officials chosen for Confucian learning"
+        ]
+      ],
+      "explain": "Tolerance, ideology, standardization and trained bureaucrats were all tools for ruling huge, diverse populations."
+    },
+    {
+      "type": "text",
+      "md": "By the 1st century BCE, Han China and Rome sat at opposite ends of a chain of trade routes later nicknamed the **Silk Road**. Chinese silk ended up in Roman markets; horses, glass, wine and silver moved east.\n\nFew people traveled the whole way. Goods passed through many hands — Chinese, Central Asian, Persian, Indian — with prices rising at each step. The routes also carried **ideas** (Buddhism reached China this way), **technologies** and, later, **diseases**."
+    },
+    {
+      "type": "slider",
+      "prompt": "A caravan route from western China to the Mediterranean ran roughly 6,400 km. Set the caravan's average daily distance to see how many days the full journey would take.",
+      "var": {
+        "name": "d",
+        "min": 10,
+        "max": 60,
+        "step": 5,
+        "initial": 30
+      },
+      "expr": "6400 / d",
+      "outputLabel": "Days of travel",
+      "unit": "days"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "At camel pace (around 30 km a day), crossing the whole route took more than seven months — before rests, sandstorms or bandits. That's why trade moved in **relays**, and why only light, valuable goods like silk were worth the trip."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Persia ruled through satraps, tolerance and fast roads.",
+        "Ashoka turned from conquest to Buddhist-inspired moral rule in Mauryan India.",
+        "Qin unified China in 221 BCE by force and standardization; the Han added Confucian officials and paper.",
+        "The Silk Road linked Han China and Rome through relays of traders, carrying goods, ideas and germs."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why were mostly light, valuable goods like silk traded along the Silk Road?",
+      "options": [
+        "The journey was so long and costly that only high-value goods were worth carrying",
+        "Camels could carry only cloth",
+        "Silk was the only thing China produced",
+        "Heavy goods were banned by the Han"
+      ],
+      "answer": 0,
+      "explain": "Months of transport and many middlemen meant only expensive, compact goods made a profit.",
+      "hint": "Think about the cost of each extra kilogram over 6,400 km."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which emperor unified China in 221 BCE and standardized its writing and money?",
+      "options": [
+        "Cyrus the Great",
+        "Qin Shi Huang",
+        "Augustus",
+        "Ashoka"
+      ],
+      "answer": 1,
+      "explain": "The name China likely derives from Qin (pronounced 'chin')."
+    },
+    {
+      "type": "fill",
+      "prompt": "Persian provincial governors were called ___.",
+      "blanks": [
+        [
+          "satraps",
+          "satrap"
+        ]
+      ],
+      "explain": "Satraps governed provinces and collected tribute for the king."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "m5-l3",
+  "title": "The great Asian empires",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "While Europeans crossed oceans, the most powerful states on earth were still land empires in Asia. Three Muslim-ruled empires used cannons and muskets to conquer and hold vast territories; historians call them the **gunpowder empires**.\n\n- **Ottoman Empire** (Turkey, the Balkans, the Middle East, North Africa): captured **Constantinople in 1453**, renamed Istanbul. Under Suleiman the Magnificent it reached the gates of Vienna in 1529.\n- **Safavid Empire** (Iran, from 1501): made **Shia Islam** the state religion — a key reason Iran is mostly Shia today.\n- **Mughal Empire** (India, from 1526): founded by Babur, a descendant of both Genghis Khan and the conqueror Timur."
+    },
+    {
+      "type": "text",
+      "md": "Ruling millions of people of many faiths took skill. The Ottomans let religious communities — Orthodox Christians, Jews, Armenians — run their own courts and schools. They trained an elite infantry, the **janissaries**, from boys taken from Christian families and raised as loyal Muslim soldiers.\n\nThe Mughal emperor **Akbar** (ruled 1556–1605), a Muslim ruling a Hindu majority, abolished the special tax on non-Muslims, appointed Hindu nobles, and hosted debates among religious scholars. His grandson **Shah Jahan** built the **Taj Mahal** as a tomb for his wife."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each empire to a defining feature.",
+      "pairs": [
+        [
+          "Ottoman",
+          "Captured Constantinople and ruled from Istanbul"
+        ],
+        [
+          "Safavid",
+          "Made Shia Islam the religion of Iran"
+        ],
+        [
+          "Mughal",
+          "Akbar's religious tolerance; the Taj Mahal"
+        ],
+        [
+          "Tokugawa Japan",
+          "Strictly limited contact with Europeans"
+        ]
+      ],
+      "explain": "Each empire balanced military power with strategies for ruling diverse populations — or for keeping outsiders out."
+    },
+    {
+      "type": "text",
+      "md": "Further east, China's **Ming dynasty** (1368–1644) rebuilt the Great Wall in brick and turned inward after Zheng He's voyages. The **Qing** (1644–1912), a dynasty from Manchuria, expanded China to its largest size. China sold silk, porcelain and tea to the world and was paid mostly in **silver** — much of it mined in Spanish America. Later, the Qing confined European traders to the single port of Guangzhou (Canton).\n\nIn **Japan**, the **Tokugawa shogunate** (1603–1868) ended a century of civil war. From the 1630s it banned Christianity and restricted Europeans to a small Dutch trading post at Nagasaki, bringing over 200 years of peace and isolation."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What did Qing China and Tokugawa Japan have in common in their approach to European traders?",
+      "options": [
+        "Both sent fleets to colonize Europe",
+        "Both invited Europeans to rule them",
+        "Both tightly controlled contact, limiting Europeans to specific ports",
+        "Both converted to Christianity"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Neither tried to colonize Europe.",
+        "Neither was colonized in this era.",
+        "Right. Guangzhou for China, Nagasaki's Dutch post for Japan — trade on their own terms.",
+        "Japan actually banned Christianity."
+      ],
+      "explain": "Strong Asian states in this period could dictate the terms of trade. That would change in the 1800s.",
+      "hint": "Think about Guangzhou and Nagasaki."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements about the gunpowder empires are true?",
+      "options": [
+        "The Ottoman Empire captured Constantinople in 1453",
+        "They ruled populations of many different faiths",
+        "They were all located in western Europe",
+        "All three were ruled by Muslim dynasties",
+        "They used firearms and artillery to conquer and defend territory"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explain": "Ottomans, Safavids and Mughals were Muslim dynasties ruling diverse peoples across the Middle East, Iran and India."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "The Ottoman, Safavid and Mughal 'gunpowder empires' dominated from the Balkans to India.",
+        "They ruled diverse peoples through tolerance policies, loyal elite troops and strong bureaucracies.",
+        "Ming and Qing China were wealthy and absorbed much of the world's silver.",
+        "China and Japan controlled European contact tightly — trade on their own terms."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which Mughal emperor is known for religious tolerance toward his Hindu-majority subjects?",
+      "options": [
+        "Akbar",
+        "Babur",
+        "Mehmed II",
+        "Suleiman"
+      ],
+      "answer": 0,
+      "explain": "Akbar abolished the tax on non-Muslims and included Hindus in government. Suleiman and Mehmed were Ottoman sultans.",
+      "hint": "He was Babur's grandson, not an Ottoman sultan."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why did so much silver mined in the Americas end up in China?",
+      "options": [
+        "Ships could only sail to China",
+        "China had conquered the Americas",
+        "Silver was banned in Europe",
+        "Chinese goods like silk, porcelain and tea were in high demand, and China wanted payment in silver"
+      ],
+      "answer": 3,
+      "explain": "Global demand for Chinese goods, paid for in silver, made China a magnet for the world's bullion.",
+      "hint": "What did Europeans want to buy, and what did China want in return?"
+    },
+    {
+      "type": "fill",
+      "prompt": "Constantinople fell to the Ottomans in the year ___.",
+      "blanks": [
+        [
+          "1453"
+        ]
+      ],
+      "explain": "Mehmed II's cannons breached the city's ancient walls, ending the Byzantine Empire."
+    }
+  ]
+}

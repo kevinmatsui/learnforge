@@ -1,0 +1,123 @@
+{
+  "id": "m3-l1",
+  "title": "An age of big ideas",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Something remarkable happened between about **600 and 300 BCE**. In China, India, the eastern Mediterranean and the Middle East — regions with little contact — thinkers asked the same deep questions: *How should a good person live? What makes a ruler legitimate? What happens when we die?*\n\nThe answers they gave still shape the beliefs of billions of people. The philosopher Karl Jaspers called this the **Axial Age**, because so much of later history turns on it."
+    },
+    {
+      "type": "text",
+      "md": "Four traditions to know:\n\n- **Confucius** (China, c. 551–479 BCE): society works when people honor their roles — parent and child, ruler and subject — and rulers govern by moral example.\n- **Siddhartha Gautama, the Buddha** (northern India, c. 5th century BCE): life involves suffering caused by craving; an ethical, meditative path can end it.\n- **The Hebrew prophets** (Israel and Judah): one just God who demands righteousness from rulers and ordinary people alike.\n- **Greek philosophers** — Socrates, Plato, Aristotle (Athens, 5th–4th century BCE): use reason and questioning to test what we think we know."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each tradition to its core idea.",
+      "pairs": [
+        [
+          "Confucianism",
+          "Harmony through proper roles, family duty and virtuous rulers"
+        ],
+        [
+          "Buddhism",
+          "Ending suffering by overcoming craving"
+        ],
+        [
+          "Judaism",
+          "One God who demands justice and righteousness"
+        ],
+        [
+          "Greek philosophy",
+          "Reason and questioning to find truth"
+        ]
+      ],
+      "explain": "These are compressed summaries, but each captures what made the tradition distinctive."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Dates for the Buddha are genuinely debated — scholars place his life anywhere from the 6th to the 4th century BCE. When sources disagree, good historians say so rather than picking one number and pretending it's certain."
+    },
+    {
+      "type": "text",
+      "md": "Why the same few centuries? No single answer, but common ingredients: growing cities, wider trade, writing, and frequent wars between rival states. Old local gods and customs no longer seemed enough; people wanted ideas that applied to *everyone*.\n\nThese ideas then rode on empires and trade routes. **Buddhism** spread from India along the Silk Road to China, Korea and Japan. **Christianity**, which grew out of Judaism in the 1st century CE, spread along Roman roads and became the Roman Empire's official religion in 380 CE."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Axial Age",
+          "back": "c. 600–300 BCE: the period when many major philosophies and religions took shape in separate regions."
+        },
+        {
+          "front": "Confucius",
+          "back": "Chinese teacher (c. 551–479 BCE). Ethics of family duty, ritual and rule by moral example."
+        },
+        {
+          "front": "Siddhartha Gautama",
+          "back": "The Buddha. Taught in northern India that suffering comes from craving and can be overcome."
+        },
+        {
+          "front": "Socrates",
+          "back": "Athenian philosopher executed in 399 BCE. Taught by asking questions that exposed weak assumptions."
+        },
+        {
+          "front": "How did Buddhism reach East Asia?",
+          "back": "Along the Silk Road trade routes, carried by merchants and monks."
+        }
+      ]
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Between about 600 and 300 BCE, major traditions took shape in China, India, Israel and Greece.",
+        "Confucianism stressed roles and virtue; Buddhism, ending suffering; Judaism, one righteous God; Greek philosophy, reason.",
+        "Cities, trade, writing and war helped spark questions about how everyone should live.",
+        "Ideas spread along empires and trade routes — Buddhism to East Asia, Christianity across Rome."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which tradition is most closely associated with China?",
+      "options": [
+        "Confucianism",
+        "None — China had no philosophers",
+        "Greek philosophy",
+        "Judaism"
+      ],
+      "answer": 0,
+      "explain": "Confucius taught in the state of Lu in eastern China."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Buddhism began in India. How did it reach China?",
+      "options": [
+        "Carried by merchants and monks along the Silk Road",
+        "Through a Chinese invasion of India",
+        "It developed in China first",
+        "By sea from Greece"
+      ],
+      "answer": 0,
+      "explain": "Trade routes carried ideas as well as goods; Buddhism was established in China by the time of the later Han dynasty.",
+      "hint": "Ideas often travel the same routes as silk."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which factors help explain why so many big ideas emerged in the same centuries?",
+      "options": [
+        "Expanding trade and writing",
+        "Frequent wars between rival states",
+        "Constant contact between Confucius and Socrates",
+        "Growing cities"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "These regions developed similar conditions independently. Confucius and Socrates never met or knew of each other."
+    }
+  ]
+}

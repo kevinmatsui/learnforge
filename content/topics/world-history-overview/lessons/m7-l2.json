@@ -1,0 +1,119 @@
+{
+  "id": "m7-l2",
+  "title": "The Cold War and decolonization",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "World War II left two **superpowers**: the **United States** (capitalist, with elected governments) and the **Soviet Union** (communist, run by a single party). Their wartime alliance quickly turned to rivalry. Europe split along an \"**Iron Curtain**\": NATO in the west, the Soviet-led Warsaw Pact in the east. Germany itself was divided.\n\nThis **Cold War** (about 1947–1991) was \"cold\" because the superpowers never fought each other directly. Both built thousands of **nuclear weapons** — a direct war risked destroying both. So they competed through arms races, the space race, spying, aid and **proxy wars**."
+    },
+    {
+      "type": "text",
+      "md": "The Cold War was anything but cold in many places. In 1949 communists led by **Mao Zedong** won China's civil war. The **Korean War** (1950–53) and the **Vietnam War** killed millions. In **October 1962**, the **Cuban Missile Crisis** — Soviet nuclear missiles discovered in Cuba — brought the world closer to nuclear war than ever before or since.\n\nThe end came quickly. Soviet leader Mikhail **Gorbachev** loosened controls in the late 1980s; in **1989** crowds opened the **Berlin Wall** and communist governments fell across Eastern Europe. In December **1991** the Soviet Union dissolved into 15 countries."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these Cold War events in chronological order.",
+      "items": [
+        "Communists win the Chinese civil war",
+        "The Korean War",
+        "The Berlin Wall is built",
+        "The Cuban Missile Crisis",
+        "The Berlin Wall falls",
+        "The Soviet Union dissolves"
+      ],
+      "explain": "1949, 1950–53, 1961, 1962, 1989, 1991."
+    },
+    {
+      "type": "text",
+      "md": "At the same time, the colonial empires built in the 1800s fell apart. World War II had exhausted Britain and France, and colonized peoples — many of whom had fought for them — demanded freedom.\n\n- **India** won independence in **1947** after decades of mass nonviolent protest led by **Mahatma Gandhi** and others. It was partitioned into India and Pakistan, with mass violence and millions displaced.\n- **Ghana** became independent in 1957 under Kwame Nkrumah; in **1960** alone, 17 African countries gained independence.\n- Some independence came through long wars, as in **Algeria** (1954–62) and Vietnam."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which factors sped up decolonization after 1945?",
+      "options": [
+        "European powers wanted to expand their empires further",
+        "Both superpowers publicly opposed old-style colonial empires",
+        "Colonial soldiers had fought for freedom in the war and expected it at home",
+        "Britain and France were economically exhausted by World War II",
+        "Independence movements had grown stronger and better organized"
+      ],
+      "answers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explain": "Weakened empires, stronger movements and a new international climate all pushed the same way. Most European powers tried to hold on, not expand.",
+      "hint": "Think about the state Europe was in after 1945."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "A quick way to feel the scale: the **United Nations** started in 1945 with **51** member states. Today it has **193**. Most of the new members are former colonies. Many of these new states refused to join either Cold War bloc, a stance known as **non-alignment**."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Many newly independent nations, such as India under Nehru, chose not to join either Cold War bloc. This approach was called…",
+      "options": [
+        "Containment",
+        "Imperialism",
+        "Non-alignment",
+        "Feudalism"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Containment was the US strategy of stopping communism's spread.",
+        "Imperialism was what they had just escaped.",
+        "Correct. The Non-Aligned Movement tried to stay out of the superpower contest.",
+        "Feudalism is a medieval European system."
+      ],
+      "explain": "Non-aligned states sought aid from both sides while avoiding their alliances — not always successfully."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "The Cold War (c. 1947–91) pitted the US-led and Soviet-led blocs against each other without direct war.",
+        "It turned hot in proxy wars like Korea and Vietnam, and nearly nuclear in Cuba in 1962.",
+        "It ended with the fall of the Berlin Wall (1989) and the Soviet collapse (1991).",
+        "Decolonization turned dozens of colonies into nations; UN membership grew from 51 to 193."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why did the US and USSR avoid fighting each other directly?",
+      "options": [
+        "A treaty banned all conflict",
+        "Nuclear weapons meant a direct war could destroy both sides",
+        "They were formal allies throughout",
+        "Neither had an army"
+      ],
+      "answer": 1,
+      "explain": "This logic of mutual destruction pushed competition into proxy wars, arms races and propaganda.",
+      "hint": "What new weapon did both have by 1949?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Who led the largely nonviolent mass movement for India's independence?",
+      "options": [
+        "Kwame Nkrumah",
+        "Mao Zedong",
+        "Mikhail Gorbachev",
+        "Mahatma Gandhi"
+      ],
+      "answer": 3,
+      "explain": "Nkrumah led Ghana; Mao led communist China; Gorbachev was the last Soviet leader."
+    },
+    {
+      "type": "fill",
+      "prompt": "The Soviet Union dissolved in the year ___.",
+      "blanks": [
+        [
+          "1991"
+        ]
+      ],
+      "explain": "In December 1991 it split into 15 independent republics, including Russia, Ukraine and Kazakhstan."
+    }
+  ]
+}

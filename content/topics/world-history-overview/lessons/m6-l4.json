@@ -1,0 +1,125 @@
+{
+  "id": "m6-l4",
+  "title": "The age of imperialism",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Industrialization gave a handful of countries enormous power — and an appetite for more. In the 1800s, European states, followed by the US and Japan, raced to control territory and markets across Asia, Africa and the Pacific. This is **imperialism**: extending one country's rule over other lands and peoples, by direct conquest or by economic pressure.\n\nThe motives:\n\n- **Economic**: raw materials (rubber, cotton, minerals) and markets for factory goods\n- **Strategic**: ports, coaling stations, prestige among rival powers\n- **Ideological**: a racist belief in a \"civilizing mission,\" plus Christian missionary zeal"
+    },
+    {
+      "type": "text",
+      "md": "Industry also supplied the **tools**: steamships that could travel up rivers, railways and telegraphs to move troops and orders, **quinine** to protect Europeans from malaria, and rapid-firing guns that gave small armies crushing advantages.\n\nIn Africa the change was startlingly fast. Around 1870, Europeans held only about a tenth of the continent — mainly Algeria, southern Africa and coastal trading posts. At the **Berlin Conference (1884–85)** — with no Africans present — European powers agreed rules for claiming territory. By **1914**, only **Ethiopia** and **Liberia** remained independent. Ethiopia had kept its freedom by crushing an Italian invasion at the **Battle of Adwa** in 1896."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each tool of empire to how it helped.",
+      "pairs": [
+        [
+          "Steamships",
+          "Moved troops and goods upriver and across oceans on schedule"
+        ],
+        [
+          "Quinine",
+          "Protected Europeans from malaria in the tropics"
+        ],
+        [
+          "Telegraph",
+          "Sent orders between capitals and colonies in hours, not months"
+        ],
+        [
+          "Machine guns",
+          "Let small forces defeat much larger armies"
+        ]
+      ],
+      "explain": "Historians call these 'tools of empire': industrial technology made conquest cheaper and faster than ever."
+    },
+    {
+      "type": "text",
+      "md": "Asia saw three very different outcomes:\n\n- **India**: after a major rebellion in 1857, the British government took direct control, ruling the **British Raj** until 1947.\n- **China**: Britain fought the **Opium War** (1839–42) to force China to accept opium imports, taking Hong Kong. A string of defeats and **unequal treaties** carved China into foreign spheres of influence.\n- **Japan**: shocked by American warships arriving in 1853, reformers launched the **Meiji Restoration** (1868), rapidly adopting Western industry, schools and military methods. Japan soon defeated China (1895) and Russia (1905) — and built an empire of its own."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why did Japan avoid China's fate in the 1800s?",
+      "options": [
+        "It surrendered all its ports to Europeans",
+        "It had no contact with Western powers",
+        "It was protected by Britain from the start",
+        "It rapidly industrialized and modernized its military after 1868"
+      ],
+      "answer": 3,
+      "feedback": [
+        "That was closer to what happened in China's treaty ports.",
+        "American warships forced contact in 1853.",
+        "Japan relied on its own reforms, not a protector.",
+        "Right. Meiji Japan turned Western technology against Western pressure."
+      ],
+      "explain": "Fast, state-led modernization let Japan negotiate as an equal and then become an imperial power itself.",
+      "hint": "Think about the word 'Restoration' and the year 1868."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which were motives for 19th-century imperialism?",
+      "options": [
+        "Strategic ports and national prestige",
+        "A belief, rooted in racism, that colonizers were 'civilizing' others",
+        "A desire to give colonies full voting rights in Europe",
+        "New markets for factory goods",
+        "Access to raw materials like rubber and cotton"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explain": "Economic, strategic and ideological motives worked together. Colonized peoples were almost never given equal political rights."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Imperialism: extending control over other lands, driven by economic, strategic and ideological motives.",
+        "Industrial 'tools of empire' — steamships, quinine, telegraphs, machine guns — made conquest fast.",
+        "After the Berlin Conference (1884–85), Europe partitioned Africa; only Ethiopia and Liberia stayed independent.",
+        "India came under direct British rule, China was forced into unequal treaties, and Meiji Japan modernized and became an empire."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which African nation defeated an Italian invasion at Adwa in 1896?",
+      "options": [
+        "Ethiopia",
+        "Nigeria",
+        "South Africa",
+        "Egypt"
+      ],
+      "answer": 0,
+      "explain": "Adwa preserved Ethiopian independence and became a lasting symbol of African resistance.",
+      "hint": "It was one of only two African states still independent in 1914."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What was the Opium War (1839–42) about?",
+      "options": [
+        "A civil war over farming",
+        "Britain forcing China to keep importing opium, opening Chinese ports to British trade",
+        "Japan attacking Britain",
+        "China invading India"
+      ],
+      "answer": 1,
+      "explain": "China tried to stop the drug trade; Britain won, took Hong Kong and opened Chinese ports.",
+      "hint": "Who wanted to sell, and who wanted to stop the sales?"
+    },
+    {
+      "type": "fill",
+      "prompt": "The 1884–85 meeting where European powers set rules for claiming Africa was the ___ Conference.",
+      "blanks": [
+        [
+          "Berlin"
+        ]
+      ],
+      "explain": "Held in Berlin, without a single African representative."
+    }
+  ]
+}

@@ -1,0 +1,970 @@
+{
+  "slug": "world-history-overview",
+  "title": "World History Overview",
+  "category": "humanities",
+  "emoji": "🌍",
+  "tier": "A",
+  "tagline": "The human story from the first farms to the internet, in one connected arc.",
+  "description": "A fast, global tour of the past 12,000 years. You'll learn how historians know what they know, follow the big turning points (farming, cities, empires, faiths, trade, revolutions, industry, world wars), and see how different regions were linked long before the word 'globalization' existed. The goal is a mental timeline you can hang any new fact on.",
+  "estHours": 7,
+  "levels": [
+    "beginner"
+  ],
+  "prerequisites": [
+    "None — just curiosity",
+    "Comfort reading a simple map or timeline helps"
+  ],
+  "outcomes": [
+    "Place major events on a timeline using BCE/CE dates and centuries correctly",
+    "Explain why farming and cities changed human life so dramatically",
+    "Compare the great empires and belief systems of the classical and medieval worlds",
+    "Trace how trade, disease and ideas connected regions from the Silk Road to the Columbian Exchange",
+    "Describe the causes and consequences of the revolutions, industrialization and imperialism of 1750–1914",
+    "Outline the world wars, the Cold War and decolonization, and connect them to the world today"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Thinking like a historian",
+      "summary": "How we know about the past, how to read dates, and how historians divide time into eras.",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "How do we know what happened?",
+          "minutes": 6,
+          "objectives": [
+            "Tell primary sources from secondary sources",
+            "Explain how archaeology fills gaps where writing is missing"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Reading dates: BCE, CE and centuries",
+          "minutes": 7,
+          "objectives": [
+            "Count years across the BCE/CE boundary",
+            "Convert a year into its century"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "Carving up time: the big eras",
+          "minutes": 5,
+          "objectives": [
+            "Name the main eras of world history in order",
+            "Explain why era labels are tools, not facts"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A historian studying the French Revolution reads a letter written by a Parisian shopkeeper in 1789. That letter is a…",
+          "options": [
+            "Tertiary source",
+            "Secondary source",
+            "Artifact with no historical value",
+            "Primary source"
+          ],
+          "answer": 3,
+          "explain": "It was created at the time, by someone who lived through the events — the definition of a primary source.",
+          "hint": "Ask when the letter was written relative to the events."
+        },
+        {
+          "type": "fill",
+          "prompt": "The year 1066 falls in the ___ century.",
+          "blanks": [
+            [
+              "11th",
+              "eleventh",
+              "11"
+            ]
+          ],
+          "explain": "The 11th century runs from 1001 to 1100, so 1066 sits inside it.",
+          "hint": "The century number is one more than the first two digits (for most years)."
+        },
+        {
+          "type": "mcq",
+          "prompt": "How many years passed between 50 BCE and 50 CE?",
+          "options": [
+            "0",
+            "101",
+            "100",
+            "99"
+          ],
+          "answer": 3,
+          "explain": "There is no year 0: 1 BCE is followed directly by 1 CE. So it's 50 + 50 − 1 = 99 years."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which list puts these eras in the correct chronological order?",
+          "options": [
+            "Classical → Paleolithic → ancient civilizations → early modern → post-classical",
+            "Paleolithic → classical → ancient civilizations → early modern → post-classical",
+            "Ancient civilizations → Paleolithic → classical → post-classical → early modern",
+            "Paleolithic → ancient civilizations → classical → post-classical → early modern"
+          ],
+          "answer": 3,
+          "explain": "Foraging came first, then the first cities, then the classical empires, the post-classical (medieval) world, and finally the early modern age of ocean voyages.",
+          "hint": "Foraging came before farming, and farming before cities."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "From foragers to the first civilizations",
+      "summary": "Human origins, the invention of farming, and the first cities and states along great rivers.",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "Humans on the move: the foraging world",
+          "minutes": 5,
+          "objectives": [
+            "Describe where and roughly when modern humans emerged",
+            "Explain how foraging bands lived"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l2",
+          "title": "The farming revolution",
+          "minutes": 7,
+          "objectives": [
+            "Explain why farming produced surpluses and larger populations",
+            "Name several independent centers where farming began"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l3",
+          "title": "The first civilizations",
+          "minutes": 8,
+          "objectives": [
+            "List the features historians use to define a civilization",
+            "Match the four early river-valley civilizations to their rivers and achievements"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "What was the most important direct effect of farming on human societies?",
+          "options": [
+            "It immediately made everyone healthier than foragers",
+            "It ended all warfare",
+            "It produced food surpluses that could support larger, settled populations",
+            "It allowed people to stop working"
+          ],
+          "answer": 2,
+          "explain": "Surpluses let populations grow and let some people specialize. Early farmers were often less healthy than foragers, and conflict didn't stop.",
+          "hint": "Think about what extra food makes possible."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which pairing of early civilization and river is WRONG?",
+          "options": [
+            "Ancient Egypt — Nile",
+            "Harappan civilization — Yellow River",
+            "Shang China — Yellow River (Huang He)",
+            "Sumer — Tigris and Euphrates"
+          ],
+          "answer": 1,
+          "explain": "The Harappan civilization grew along the Indus in modern Pakistan and northwest India. The Yellow River was home to the Shang.",
+          "hint": "The civilization's other name comes from its river."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these regions developed farming independently, not by borrowing it from elsewhere?",
+          "options": [
+            "China",
+            "Antarctica",
+            "Mesoamerica",
+            "The Fertile Crescent",
+            "New Guinea"
+          ],
+          "answers": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "explain": "Farming was invented several times over. Antarctica never had a farming population.",
+          "hint": "One of these places has never had a permanent human population."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "The classical world (c. 600 BCE – 600 CE)",
+      "summary": "New philosophies and religions, and the great empires of the Mediterranean, Persia, India and China.",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "An age of big ideas",
+          "minutes": 6,
+          "objectives": [
+            "Connect key thinkers and traditions to their regions",
+            "Explain why so many lasting belief systems took shape in the same few centuries"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l2",
+          "title": "Greece and Rome",
+          "minutes": 7,
+          "objectives": [
+            "Describe Athenian democracy and its limits",
+            "Trace Rome from republic to empire to the fall of the West"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l3",
+          "title": "Empires of Persia, India and China",
+          "minutes": 7,
+          "objectives": [
+            "Compare how Persian, Mauryan and Han rulers held huge empires together",
+            "Explain what the Silk Road was and what moved along it"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Which thinker taught that good government rests on rulers setting a moral example and people respecting their roles in family and society?",
+          "options": [
+            "Siddhartha Gautama (the Buddha)",
+            "Socrates",
+            "Confucius",
+            "Cyrus the Great"
+          ],
+          "answer": 2,
+          "explain": "Confucius focused on ethics, ritual, family duty and virtuous rule. Socrates questioned assumptions; the Buddha taught a path out of suffering; Cyrus was a ruler, not a philosopher.",
+          "hint": "The idea centers on family roles and moral example."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which of these events happened FIRST?",
+          "options": [
+            "Athens adopts democratic reforms (c. 508 BCE)",
+            "Augustus becomes Rome's first emperor (27 BCE)",
+            "Alexander the Great dies (323 BCE)",
+            "Qin Shi Huang unifies China (221 BCE)"
+          ],
+          "answer": 0,
+          "explain": "BCE dates count down, so the largest BCE number is earliest: 508 BCE comes before 323, 221 and 27 BCE.",
+          "hint": "With BCE dates, bigger numbers are earlier."
+        },
+        {
+          "type": "mcq",
+          "prompt": "After 476 CE, what happened to the eastern half of the Roman Empire?",
+          "options": [
+            "It survived for nearly 1,000 more years as the Byzantine Empire",
+            "It became part of Han China",
+            "It fell on the same day as the West",
+            "It was immediately conquered by Alexander's successors"
+          ],
+          "answer": 0,
+          "explain": "Ruled from Constantinople, the eastern empire lasted until the Ottoman conquest in 1453.",
+          "hint": "Think about the city that Constantine made his capital."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "A connected medieval world (c. 600–1450)",
+      "summary": "The Islamic world, Christian Europe and Byzantium, the Mongols and Afro-Eurasian trade, and the civilizations of the Americas.",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "The rise of the Islamic world",
+          "minutes": 7,
+          "objectives": [
+            "Outline the origins and rapid spread of Islam",
+            "Explain why Abbasid Baghdad became a center of learning"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l2",
+          "title": "Byzantium and medieval Europe",
+          "minutes": 7,
+          "objectives": [
+            "Describe how feudalism and the Church organized medieval Europe",
+            "Explain the impact of the Crusades and the Black Death"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l3",
+          "title": "Mongols, merchants and the Afro-Eurasian web",
+          "minutes": 7,
+          "objectives": [
+            "Explain how the Mongol Empire connected Eurasia",
+            "Describe Indian Ocean and trans-Saharan trade networks"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l4",
+          "title": "The Americas before 1492",
+          "minutes": 6,
+          "objectives": [
+            "Compare the Maya, Aztec and Inca civilizations",
+            "Recognize major achievements of American societies built without contact with Afro-Eurasia"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "The English word 'algebra' comes from Arabic. What does that tell us?",
+          "options": [
+            "Arabic and English are closely related languages",
+            "Mathematics was unknown before the year 800",
+            "Scholars in the Islamic world made major contributions to mathematics that Europeans later learned from",
+            "Algebra was invented in medieval England"
+          ],
+          "answer": 2,
+          "explain": "It comes from 'al-jabr' in the title of al-Khwarizmi's 9th-century book, written in Abbasid Baghdad and later translated into Latin."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these were consequences of the Black Death in Europe?",
+          "options": [
+            "Some communities blamed and massacred Jews",
+            "Labor became scarce, so surviving workers could often demand better pay",
+            "Europe's population doubled within a decade",
+            "Roughly a third or more of the population died"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explain": "The plague killed perhaps a third to a half of Europeans between 1347 and 1351. Labor shortages strengthened workers' bargaining power, and scapegoating led to massacres. Population took well over a century to recover.",
+          "hint": "What happens to wages when workers become scarce?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which civilization kept records with quipu (knotted cords) and built a vast mountain road network?",
+          "options": [
+            "Olmec",
+            "Aztec (Mexica)",
+            "Maya",
+            "Inca"
+          ],
+          "answer": 3,
+          "explain": "The Inca, ruling from Cusco in the Andes, used quipu for censuses and tribute. The Maya had a full writing system; the Aztecs ruled from the island city of Tenochtitlan."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "The early modern world (1450–1750)",
+      "summary": "Printing, Renaissance and Reformation; ocean voyages and the Columbian Exchange; and the great land empires of Asia.",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "Printing, Renaissance and Reformation",
+          "minutes": 7,
+          "objectives": [
+            "Explain how the printing press spread new ideas",
+            "Describe the causes and effects of the Protestant Reformation"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l2",
+          "title": "Ocean voyages and the Columbian Exchange",
+          "minutes": 8,
+          "objectives": [
+            "Explain why Europeans sought sea routes to Asia",
+            "Describe what crossed the Atlantic in the Columbian Exchange, including the slave trade"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l3",
+          "title": "The great Asian empires",
+          "minutes": 6,
+          "objectives": [
+            "Describe the Ottoman, Safavid and Mughal empires",
+            "Compare how Ming/Qing China and Tokugawa Japan managed foreign contact"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Why did Martin Luther's ideas spread so much faster than earlier challenges to the Church?",
+          "options": [
+            "Everyone in Europe could already read Latin",
+            "He had a large army",
+            "The printing press let pamphlets be copied by the thousands",
+            "The Pope supported him"
+          ],
+          "answer": 2,
+          "explain": "Printed pamphlets, many in German rather than Latin, carried Luther's arguments across Europe within weeks.",
+          "hint": "What new technology had appeared about 70 years earlier?"
+        },
+        {
+          "type": "multi",
+          "prompt": "Which crops traveled FROM the Americas TO the rest of the world in the Columbian Exchange?",
+          "options": [
+            "Wheat",
+            "Tomatoes",
+            "Maize (corn)",
+            "Potatoes",
+            "Chili peppers"
+          ],
+          "answers": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "explain": "Potatoes, maize, tomatoes and chilies are American crops. Wheat went the other way, from Eurasia to the Americas.",
+          "hint": "Which of these was already grown in ancient Mesopotamia?"
+        },
+        {
+          "type": "mcq",
+          "prompt": "In 1453 the Ottoman sultan Mehmed II captured which city, ending the Byzantine Empire?",
+          "options": [
+            "Constantinople",
+            "Rome",
+            "Venice",
+            "Baghdad"
+          ],
+          "answer": 0,
+          "explain": "Constantinople became the Ottoman capital, later known as Istanbul."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Revolutions and industry (1600–1914)",
+      "summary": "New science and Enlightenment ideas, political revolutions, the Industrial Revolution, and the age of imperialism.",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "The Scientific Revolution and the Enlightenment",
+          "minutes": 6,
+          "objectives": [
+            "Explain how the scientific method changed how people tested claims",
+            "Connect Enlightenment thinkers to ideas about rights and government"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l2",
+          "title": "The age of political revolutions",
+          "minutes": 7,
+          "objectives": [
+            "Compare the American, French, Haitian and Latin American revolutions",
+            "Explain how revolutionary ideals were applied unequally"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l3",
+          "title": "The Industrial Revolution",
+          "minutes": 7,
+          "objectives": [
+            "Explain why industrialization began in Britain",
+            "Describe how factories, steam and railways changed work and cities"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l4",
+          "title": "The age of imperialism",
+          "minutes": 7,
+          "objectives": [
+            "Explain the motives and tools of 19th-century imperialism",
+            "Contrast how China, Japan and Ethiopia responded to Western pressure"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "The Haitian Revolution (1791–1804) is especially significant because…",
+          "options": [
+            "It was led by Napoleon",
+            "Enslaved people overthrew their enslavers and founded an independent state",
+            "It restored a king to power",
+            "It was the first revolution in Europe"
+          ],
+          "answer": 1,
+          "explain": "Haiti became the first state in the Americas founded by formerly enslaved people, after defeating French forces Napoleon sent to restore control.",
+          "hint": "Think about who led it and what system they ended."
+        },
+        {
+          "type": "fill",
+          "prompt": "The French Revolution began in the year ___, when crowds stormed the Bastille in Paris.",
+          "blanks": [
+            [
+              "1789"
+            ]
+          ],
+          "explain": "14 July 1789 — thirteen years after the American Declaration of Independence.",
+          "hint": "It was the same year George Washington became US president."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Japan avoided colonization in the late 1800s mainly by…",
+          "options": [
+            "Closing all its ports permanently",
+            "Having no resources outsiders wanted",
+            "Allying with China against the West",
+            "Rapidly industrializing and modernizing its army after the Meiji Restoration"
+          ],
+          "answer": 3,
+          "explain": "From 1868, Meiji leaders adopted Western technology, schools and military methods, and Japan soon became an imperial power itself."
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "title": "The twentieth century and today",
+      "summary": "Two world wars, the Cold War and decolonization, and the accelerating, connected world we live in.",
+      "lessons": [
+        {
+          "id": "m7-l1",
+          "title": "The world wars",
+          "minutes": 8,
+          "objectives": [
+            "Explain the main causes of World War I and World War II",
+            "Describe the scale of both wars and the Holocaust"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m7-l2",
+          "title": "The Cold War and decolonization",
+          "minutes": 7,
+          "objectives": [
+            "Explain what made the Cold War 'cold' and where it turned hot",
+            "Describe how dozens of colonies became independent nations"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m7-l3",
+          "title": "A globalized world",
+          "minutes": 6,
+          "objectives": [
+            "Describe the population, health and technology changes of the last century",
+            "Use historical thinking to put current events in context"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Which event directly triggered the chain of declarations of war in 1914?",
+          "options": [
+            "Germany's invasion of Poland",
+            "The Russian Revolution",
+            "The assassination of Archduke Franz Ferdinand in Sarajevo",
+            "The bombing of Pearl Harbor"
+          ],
+          "answer": 2,
+          "explain": "The June 1914 assassination set off an Austro-Hungarian ultimatum to Serbia, and the alliance system pulled in the other powers. Poland and Pearl Harbor belong to World War II.",
+          "hint": "Two options belong to World War II."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why is the Cold War called 'cold'?",
+          "options": [
+            "It took place mainly in winter",
+            "No one died in any Cold War conflict",
+            "Most of it took place in Siberia and the Arctic",
+            "The US and USSR never fought each other directly in a full-scale war"
+          ],
+          "answer": 3,
+          "explain": "The superpowers competed through arms races, alliances and proxy wars, but never fought each other head-on. Proxy wars such as Korea and Vietnam killed millions."
+        },
+        {
+          "type": "fill",
+          "prompt": "The Berlin Wall fell in the year ___.",
+          "blanks": [
+            [
+              "1989"
+            ]
+          ],
+          "explain": "The wall opened in November 1989; Germany reunified in 1990 and the Soviet Union dissolved in 1991."
+        }
+      ]
+    }
+  ],
+  "placement": [
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which of these is a primary source about World War II?",
+      "options": [
+        "A soldier's diary written in 1944",
+        "A 2015 textbook chapter on the war",
+        "A documentary made in 2020",
+        "An encyclopedia article"
+      ],
+      "answer": 0,
+      "explain": "Primary sources come from the time being studied. The others are later interpretations — secondary or tertiary sources.",
+      "hint": "Which item was made during the war itself?"
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The year 1450 is in which century?",
+      "options": [
+        "14th century",
+        "16th century",
+        "45th century",
+        "15th century"
+      ],
+      "answer": 3,
+      "explain": "The 15th century runs from 1401 to 1500. The 1400s are the 15th century.",
+      "hint": "The 1900s are the 20th century."
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A city was founded in 753 BCE. How old was it in the year 248 CE?",
+      "options": [
+        "505 years",
+        "995 years",
+        "1,001 years",
+        "1,000 years"
+      ],
+      "answer": 3,
+      "explain": "Crossing the BCE/CE boundary means adding, not subtracting: 753 + 248 = 1,001, minus 1 because there was no year 0, gives 1,000. (Rome, traditionally founded in 753 BCE, celebrated its 1,000th birthday in 248 CE.)",
+      "hint": "Add the two numbers, then remember there was no year 0."
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Roughly when did people first start farming?",
+      "options": [
+        "About 2,000 years ago",
+        "About 1 million years ago",
+        "About 500 years ago",
+        "About 12,000 years ago"
+      ],
+      "answer": 3,
+      "explain": "Farming began in the Fertile Crescent around 10,000 BCE — about 12,000 years ago — and arose independently in other regions later."
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Cuneiform, one of the earliest writing systems, was developed in which region?",
+      "options": [
+        "Scandinavia",
+        "Australia",
+        "Mesopotamia",
+        "The Andes"
+      ],
+      "answer": 2,
+      "explain": "Sumerians pressed wedge-shaped marks into clay around 3200 BCE, at first to keep economic records.",
+      "hint": "Think of the land between the Tigris and Euphrates."
+    },
+    {
+      "id": "p6",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Which ancient city-state is best known for developing an early form of democracy?",
+      "options": [
+        "Babylon",
+        "Athens",
+        "Sparta",
+        "Carthage"
+      ],
+      "answer": 1,
+      "explain": "Athens let adult male citizens vote directly on laws from around 508 BCE. Sparta was ruled by kings and an elite council.",
+      "hint": "Its name gives us the goddess Athena."
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "The Mauryan emperor Ashoka is famous for what change after a bloody conquest?",
+      "options": [
+        "Building the Great Wall",
+        "Converting to Islam",
+        "Embracing Buddhism and promoting non-violence and moral rule through inscribed edicts",
+        "Founding the city of Rome"
+      ],
+      "answer": 2,
+      "explain": "Horrified by the slaughter of the Kalinga war, Ashoka promoted Buddhist ethics and had his principles carved on rocks and pillars across India."
+    },
+    {
+      "id": "p8",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Mansa Musa, whose lavish pilgrimage to Mecca in 1324 became legendary, ruled which empire?",
+      "options": [
+        "The Inca Empire",
+        "The Byzantine Empire",
+        "The Mongol Empire",
+        "Mali"
+      ],
+      "answer": 3,
+      "explain": "Mali controlled West African gold fields and trans-Saharan trade routes; Musa spent so much gold in Cairo that local prices were disrupted.",
+      "hint": "Think West Africa and Timbuktu."
+    },
+    {
+      "id": "p9",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Why did the Black Death spread so quickly across Afro-Eurasia in the 1340s?",
+      "options": [
+        "It was spread on purpose by every government",
+        "It came from the Americas on Columbus's ships",
+        "Busy trade routes, strengthened under Mongol rule, carried infected fleas, rats and people",
+        "It only affected people who did not wash"
+      ],
+      "answer": 2,
+      "explain": "The same caravan and shipping routes that carried silk and spices carried plague from Central Asia to the Black Sea, the Mediterranean and beyond. Columbus sailed 150 years later."
+    },
+    {
+      "id": "p10",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "In what year did Columbus first reach the Caribbean?",
+      "options": [
+        "1215",
+        "1066",
+        "1492",
+        "1776"
+      ],
+      "answer": 2,
+      "explain": "1492. 1066 is the Norman conquest of England, 1776 the American Declaration of Independence, 1215 Magna Carta."
+    },
+    {
+      "id": "p11",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "What was the biggest single cause of the collapse of Indigenous populations in the Americas after 1492?",
+      "options": [
+        "Eurasian diseases such as smallpox, to which they had no prior exposure",
+        "Food shortages caused by the potato",
+        "Volcanic eruptions",
+        "Emigration to Europe"
+      ],
+      "answer": 0,
+      "explain": "Warfare, enslavement and forced labor were brutal, but epidemic disease killed the most people, often running ahead of the Europeans themselves.",
+      "hint": "Something invisible traveled with the Europeans."
+    },
+    {
+      "id": "p12",
+      "module": "m6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The Industrial Revolution began in which country in the late 1700s?",
+      "options": [
+        "The United States",
+        "Britain",
+        "Russia",
+        "China"
+      ],
+      "answer": 1,
+      "explain": "Britain combined cheap coal, capital from trade, colonial markets and high wages that rewarded labor-saving machines.",
+      "hint": "Think of coal, cotton mills and the first steam railway."
+    },
+    {
+      "id": "p13",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "What was the main purpose of the Berlin Conference of 1884–85?",
+      "options": [
+        "To set rules among European powers for claiming African territory",
+        "To abolish the slave trade worldwide",
+        "To unify Germany",
+        "To end the Napoleonic Wars"
+      ],
+      "answer": 0,
+      "explain": "No Africans were invited. The conference set ground rules for the 'Scramble for Africa'; by 1914 only Ethiopia and Liberia remained independent."
+    },
+    {
+      "id": "p14",
+      "module": "m7",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "World War II lasted from…",
+      "options": [
+        "1939 to 1945",
+        "1914 to 1918",
+        "1947 to 1991",
+        "1861 to 1865"
+      ],
+      "answer": 0,
+      "explain": "1914–18 is World War I, 1947–91 roughly the Cold War, and 1861–65 the US Civil War.",
+      "hint": "The war began with the invasion of Poland."
+    },
+    {
+      "id": "p15",
+      "module": "m7",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which statement about decolonization is accurate?",
+      "options": [
+        "Most African countries became independent before 1900",
+        "Decolonization happened only in the Americas",
+        "Most of Asia and Africa gained independence in the roughly 30 years after World War II",
+        "India gained independence in 1776"
+      ],
+      "answer": 2,
+      "explain": "India and Pakistan in 1947, Indonesia in 1945–49, Ghana in 1957, and 17 African states in 1960 alone: the colonial empires largely dissolved between 1945 and the mid-1970s.",
+      "hint": "Think about when Britain and France were exhausted by war."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Primary source",
+      "definition": "Evidence created at the time being studied, such as a letter, law, photograph or tool."
+    },
+    {
+      "term": "Secondary source",
+      "definition": "A later account that interprets primary sources, such as a history book."
+    },
+    {
+      "term": "Archaeology",
+      "definition": "The study of the past through material remains: buildings, tools, bones, pottery and trash."
+    },
+    {
+      "term": "BCE / CE",
+      "definition": "Before the Common Era / Common Era. Same numbering as BC / AD; there is no year 0."
+    },
+    {
+      "term": "Century",
+      "definition": "A span of 100 years. The 15th century is 1401–1500, often called 'the 1400s'."
+    },
+    {
+      "term": "Periodization",
+      "definition": "Dividing the past into named eras. Useful for organizing, but the boundaries are choices, not facts."
+    },
+    {
+      "term": "Foraging",
+      "definition": "Living by hunting, fishing and gathering wild food rather than farming."
+    },
+    {
+      "term": "Neolithic Revolution",
+      "definition": "The shift from foraging to farming and herding, beginning about 12,000 years ago."
+    },
+    {
+      "term": "Domestication",
+      "definition": "Selectively breeding plants or animals over generations until they depend on and suit human use."
+    },
+    {
+      "term": "Surplus",
+      "definition": "More food than producers need to survive, which can feed specialists like priests, soldiers and artisans."
+    },
+    {
+      "term": "Civilization",
+      "definition": "A complex society with cities, specialized jobs, social classes, organized government and usually writing."
+    },
+    {
+      "term": "Cuneiform",
+      "definition": "Wedge-shaped writing pressed into clay, developed in Mesopotamia around 3200 BCE."
+    },
+    {
+      "term": "Empire",
+      "definition": "A state that rules over many different peoples and territories, usually gained by conquest."
+    },
+    {
+      "term": "Republic",
+      "definition": "A state where power rests with citizens who elect representatives, rather than with a monarch."
+    },
+    {
+      "term": "Silk Road",
+      "definition": "Overland trade routes linking China, Central Asia, Persia and the Mediterranean world."
+    },
+    {
+      "term": "Caliphate",
+      "definition": "A Muslim state led by a caliph, a successor to the Prophet Muhammad's political leadership."
+    },
+    {
+      "term": "Feudalism",
+      "definition": "A medieval European system in which land was granted in exchange for military service and loyalty."
+    },
+    {
+      "term": "Black Death",
+      "definition": "The plague pandemic that killed perhaps a third to half of Europe's population in 1347–1351."
+    },
+    {
+      "term": "Renaissance",
+      "definition": "A revival of classical learning and art that began in 14th- and 15th-century Italy."
+    },
+    {
+      "term": "Reformation",
+      "definition": "The 16th-century movement, started by Martin Luther in 1517, that split Western Christianity into Catholic and Protestant churches."
+    },
+    {
+      "term": "Columbian Exchange",
+      "definition": "The transfer of plants, animals, people and diseases between the Americas and the rest of the world after 1492."
+    },
+    {
+      "term": "Middle Passage",
+      "definition": "The Atlantic crossing in which enslaved Africans were shipped to the Americas under deadly conditions."
+    },
+    {
+      "term": "Enlightenment",
+      "definition": "An 18th-century movement that applied reason to politics and society, promoting ideas like natural rights."
+    },
+    {
+      "term": "Industrial Revolution",
+      "definition": "The shift from hand production to machines, factories and fossil-fuel power, beginning in Britain around 1760."
+    },
+    {
+      "term": "Imperialism",
+      "definition": "One country extending control over other lands and peoples, politically or economically."
+    },
+    {
+      "term": "Total war",
+      "definition": "War in which whole societies and economies are mobilized and civilians become targets."
+    },
+    {
+      "term": "Holocaust",
+      "definition": "Nazi Germany's systematic murder of about six million Jews, along with millions of others, during World War II."
+    },
+    {
+      "term": "Cold War",
+      "definition": "The 1947–1991 rivalry between the US-led and Soviet-led blocs, fought through arms races and proxy wars rather than direct war."
+    },
+    {
+      "term": "Decolonization",
+      "definition": "The process by which colonies gained independence, mostly between 1945 and the 1970s."
+    },
+    {
+      "term": "Globalization",
+      "definition": "The growing interconnection of the world's economies, cultures and populations."
+    }
+  ]
+}

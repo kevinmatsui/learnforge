@@ -1,0 +1,111 @@
+{
+  "id": "m6-l2",
+  "title": "The age of political revolutions",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Between 1775 and 1825, Enlightenment ideas left the page and hit the streets. Across the Atlantic world, people overthrew rulers in the name of **rights, liberty and popular sovereignty** — the idea that power comes from the people.\n\nIt began in Britain's North American colonies. Angry at taxes imposed by a Parliament they had no say in, colonists declared independence in **1776**. The Declaration's claim that \"all men are created equal\" with rights to \"life, liberty and the pursuit of happiness\" echoed Locke. Independence was won by 1783, and the new US Constitution of 1787 built in Montesquieu's separation of powers."
+    },
+    {
+      "type": "text",
+      "md": "France came next. By the 1780s the monarchy was deep in debt — partly from helping the Americans — and bread prices were soaring. Society was split into three **estates**: clergy, nobles, and everyone else (the vast majority), who paid most of the taxes.\n\nWhen King Louis XVI called the Estates-General in 1789 to raise money, the Third Estate declared itself a National Assembly. On **14 July 1789**, Parisians stormed the **Bastille** prison. The Assembly issued the **Declaration of the Rights of Man and of the Citizen**. The revolution then radicalized: the king was executed in 1793, the **Reign of Terror** followed, and in 1799 General **Napoleon Bonaparte** seized power."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n  A[\"War debts &<br/>a near-bankrupt monarchy\"] --> C[\"King calls the<br/>Estates-General, 1789\"]\n  B[\"Bread prices soar;<br/>Third Estate pays most taxes\"] --> C\n  E[\"Enlightenment ideas:<br/>rights, consent\"] --> D\n  C --> D[\"Third Estate forms the<br/>National Assembly\"]\n  D --> F[\"Storming of the Bastille,<br/>14 July 1789\"]\n  F --> G[\"Rights of Man; monarchy abolished;<br/>Terror; Napoleon (1799)\"]",
+      "caption": "Money troubles, hunger and new ideas combined. No single cause would have been enough."
+    },
+    {
+      "type": "text",
+      "md": "The most radical revolution happened in France's Caribbean colony of **Saint-Domingue**, which produced much of the world's sugar using hundreds of thousands of enslaved Africans. In **1791** they rose up. Led by figures like **Toussaint Louverture**, they defeated French, Spanish and British forces — including an army Napoleon sent to restore slavery — and declared the independent nation of **Haiti** in **1804**.\n\nInspired partly by these events, and with Spain weakened by Napoleon's invasion in 1808, Spanish America rebelled. Leaders like **Simón Bolívar** and **José de San Martín** won independence for most of the region by the mid-1820s. Brazil broke from Portugal in 1822."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each revolution to what made it distinctive.",
+      "pairs": [
+        [
+          "American (1775–1783)",
+          "Colonists rejected taxation by a distant parliament"
+        ],
+        [
+          "French (1789–1799)",
+          "Overthrew a monarchy and the privileges of the nobility"
+        ],
+        [
+          "Haitian (1791–1804)",
+          "Enslaved people won freedom and independence"
+        ],
+        [
+          "Latin American (1810s–1820s)",
+          "Bolívar and San Martín ended Spanish rule"
+        ]
+      ],
+      "explain": "Same language of rights, very different targets: a parliament, a king and nobility, slavery itself, and a colonial empire."
+    },
+    {
+      "type": "multi",
+      "prompt": "Revolutionary ideals of equality were applied unequally. Which groups were largely excluded from the new rights at first?",
+      "options": [
+        "Property-owning white men in the US",
+        "Women in France and the US",
+        "Many poor men without property",
+        "Enslaved people in the United States"
+      ],
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explain": "Slavery lasted in the US until 1865. Women couldn't vote. Many states required property to vote. These contradictions fueled later struggles for rights.",
+      "hint": "Who actually got to vote in 1790?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Enlightenment ideas drove a wave of revolutions from 1775 to 1825.",
+        "American: independence and a constitution; French: monarchy and privilege overthrown, then the Terror and Napoleon.",
+        "Haiti (1804): the only successful revolt of enslaved people to found a nation.",
+        "Latin America won independence by the mid-1820s — but in most places, rights were limited at first to some men."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which was a major cause of the French Revolution?",
+      "options": [
+        "An invasion by the United States",
+        "The Black Death",
+        "The fall of Constantinople",
+        "Royal debt and an unfair tax system, combined with high bread prices"
+      ],
+      "answer": 3,
+      "explain": "A bankrupt state, hungry people and new ideas about rights made a combustible mix.",
+      "hint": "Think money, bread and the three estates."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why is the Haitian Revolution unique?",
+      "options": [
+        "It was peaceful from start to finish",
+        "It was the only revolt of enslaved people that founded an independent nation",
+        "It was the first revolution in Europe",
+        "It restored the French monarchy"
+      ],
+      "answer": 1,
+      "explain": "Haiti became independent in 1804 after defeating the armies of three European powers.",
+      "hint": "Who led it, and what did they win?"
+    },
+    {
+      "type": "fill",
+      "prompt": "The revolutionary leader known as 'the Liberator' of northern South America was Simón ___.",
+      "blanks": [
+        [
+          "Bolívar",
+          "Bolivar"
+        ]
+      ],
+      "explain": "The nation of Bolivia is named after him."
+    }
+  ]
+}

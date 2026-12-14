@@ -1,0 +1,120 @@
+{
+  "id": "m7-l3",
+  "title": "A globalized world",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "The last 200 years broke every pattern of the previous 10,000. Consider population: it took all of human history to reach **1 billion** people, around 1800. We hit 2 billion in the late 1920s and **8 billion in 2022**.\n\nWhat changed? Industrial agriculture, fertilizers, clean water, vaccines and antibiotics. Global life expectancy more than doubled, from roughly 32 years in 1900 to over 70 today. The share of people living in extreme poverty fell from a large majority in the early 1800s to under one in ten."
+    },
+    {
+      "type": "slider",
+      "prompt": "Population growth peaked at about 2.1% a year in the late 1960s and is under 1% today. Set a growth rate to see how quickly population doubles (doubling time ≈ 70 ÷ rate).",
+      "var": {
+        "name": "r",
+        "min": 0.1,
+        "max": 3,
+        "step": 0.1,
+        "initial": 2.1
+      },
+      "expr": "70 / r",
+      "outputLabel": "Years to double",
+      "unit": "years"
+    },
+    {
+      "type": "text",
+      "md": "**Globalization** — the deepening connection of economies and cultures — has old roots: the Silk Road, Indian Ocean trade, the Columbian Exchange. But since 1945 it has accelerated sharply:\n\n- **Shipping containers** (from the 1950s) made moving goods across oceans cheap.\n- **China's market reforms** from 1978 lifted hundreds of millions out of poverty and made it a manufacturing giant.\n- The **internet** and the World Wide Web (invented around 1990) connected billions of people.\n\nConnection still cuts both ways. Fossil fuels that powered growth since the Industrial Revolution are driving **climate change**, and the 2020 **COVID-19 pandemic** spread along flight routes the way plague once traveled caravan routes."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each modern trend to its historical echo from earlier in this course.",
+      "pairs": [
+        [
+          "COVID-19 spreading on global flights",
+          "The Black Death spreading along trade routes"
+        ],
+        [
+          "The internet spreading ideas worldwide",
+          "The printing press spreading Reformation pamphlets"
+        ],
+        [
+          "Container ships linking factories and markets",
+          "Monsoon-timed Indian Ocean trade"
+        ],
+        [
+          "Climate change from burning coal and oil",
+          "The Industrial Revolution's switch to fossil fuels"
+        ]
+      ],
+      "explain": "New technologies, old patterns. Seeing the echo is the core skill of historical thinking."
+    },
+    {
+      "type": "text",
+      "md": "You now have a mental timeline of human history. Use it with three historian's habits:\n\n1. **Continuity and change** — what's genuinely new, and what's an old pattern in new clothes?\n2. **Cause and consequence** — big events almost always have several causes, long-term and immediate (remember MAIN and 1914).\n3. **Perspective** — every source and every era label reflects someone's point of view. Ask whose story is being told, and whose is missing."
+    },
+    {
+      "type": "multi",
+      "prompt": "A news headline says a new technology will 'change everything overnight.' Which responses reflect good historical thinking?",
+      "options": [
+        "Consider who benefits and who might lose out",
+        "Ask what earlier technologies it resembles and how they actually spread",
+        "Look for both short-term triggers and long-term causes behind its rise",
+        "Assume history has no lessons because this technology is new"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "The printing press, railways and the internet all reshaped the world — but over years and decades, unevenly, with winners and losers.",
+      "hint": "Three of these use the habits from the text block above."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Population grew from 1 billion (c. 1800) to 8 billion (2022) as health and food supply improved.",
+        "Globalization has deep roots but accelerated after 1945 with containers, China's reforms and the internet.",
+        "Connection brings both benefits and shared risks, from pandemics to climate change.",
+        "Think historically: look for continuity and change, multiple causes, and missing perspectives."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Roughly what was the world's population around 1800?",
+      "options": [
+        "4 billion",
+        "8 billion",
+        "100 million",
+        "1 billion"
+      ],
+      "answer": 3,
+      "explain": "It took all of human history to reach 1 billion; the next 7 billion came in about 220 years.",
+      "hint": "It took all of human history to reach this first round number."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which statement best describes globalization?",
+      "options": [
+        "Globalization began with the internet in the 1990s",
+        "Globalization has only benefits and no costs",
+        "Regions of the world had no contact before 1900",
+        "Connections between regions are ancient, but they accelerated sharply after 1945"
+      ],
+      "answer": 3,
+      "explain": "The Silk Road, Indian Ocean trade and the Columbian Exchange were earlier stages of the same story.",
+      "hint": "Think back to the Silk Road."
+    },
+    {
+      "type": "fill",
+      "prompt": "At a growth rate of 1% a year, a population doubles in about ___ years.",
+      "blanks": [
+        [
+          "70",
+          "seventy"
+        ]
+      ],
+      "explain": "Doubling time ≈ 70 ÷ growth rate = 70 ÷ 1 = 70 years."
+    }
+  ]
+}

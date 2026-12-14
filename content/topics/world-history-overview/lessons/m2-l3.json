@@ -1,0 +1,118 @@
+{
+  "id": "m2-l3",
+  "title": "The first civilizations",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Historians use **civilization** for a specific kind of society — not a compliment, but a checklist. Most definitions include:\n\n- **Cities** with thousands of residents\n- **Specialized jobs** — scribes, metalworkers, priests, soldiers\n- **Social classes** — clear ranks of rich and poor, rulers and ruled\n- **Organized government** that collects taxes and keeps order\n- **Monumental building** — temples, palaces, walls\n- **Writing or record-keeping**\n\nThe first societies to tick these boxes appeared between about 3500 and 1500 BCE, almost all beside great rivers."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these are on the historian's checklist for a civilization?",
+      "options": [
+        "Specialized jobs",
+        "A democratic government",
+        "Cities",
+        "Writing or record-keeping",
+        "Social classes"
+      ],
+      "answers": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explain": "Early civilizations had governments, but they were usually ruled by kings and priests, not voters.",
+      "hint": "Early civilizations were usually ruled by kings and priests."
+    },
+    {
+      "type": "text",
+      "md": "Why rivers? They supplied water for **irrigation**, flooded fields with fertile silt, and served as highways for trade. Managing canals and floods also needed organization — one reason governments grew.\n\n- **Mesopotamia** (Tigris and Euphrates, modern Iraq): Sumerian city-states like Uruk; **cuneiform** writing around 3200 BCE; the wheel.\n- **Egypt** (Nile): unified around 3100 BCE under a pharaoh seen as divine; hieroglyphs; pyramids.\n- **Indus Valley** (Pakistan and northwest India): planned cities like Mohenjo-daro with drains and standard bricks, c. 2600–1900 BCE; their script is still undeciphered.\n- **China** (Yellow River): the **Shang** dynasty, whose oracle-bone inscriptions are the earliest known Chinese writing."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each civilization to an achievement.",
+      "pairs": [
+        [
+          "Sumer",
+          "Cuneiform writing on clay tablets"
+        ],
+        [
+          "Ancient Egypt",
+          "The pyramids of Giza"
+        ],
+        [
+          "Indus Valley",
+          "Grid-planned cities with covered drains"
+        ],
+        [
+          "Shang China",
+          "Questions to the gods carved on oracle bones"
+        ]
+      ],
+      "explain": "Each river civilization left a distinctive signature."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Rivers weren't the only path. On the dry coast of **Peru**, the city of **Caral** built large pyramids around the same time as Egypt's — with no writing at all, as far as we know. Civilization had several independent starts."
+    },
+    {
+      "type": "example",
+      "problem": "Around 1750 BCE, King Hammurabi of Babylon had about 280 laws carved on a stone pillar. Law 196 says that if a man destroys the eye of another man, his own eye shall be destroyed. Law 198 says that if he destroys the eye of a commoner, he pays one mina of silver. What does this primary source reveal?",
+      "steps": [
+        "Who made it and why: a king, displaying laws publicly to show he was a just ruler chosen by the gods.",
+        "What it says: punishments were spelled out in advance, not left to a judge's mood — a big step toward the rule of law.",
+        "What the difference between laws 196 and 198 shows: punishment depended on the victim's class. Hurting a nobleman cost an eye; hurting a commoner cost silver.",
+        "Conclusion: Babylon had written law, a powerful king, and a society formally divided into ranks."
+      ],
+      "answer": "The code shows early written law — and that justice in Babylon was unequal by design."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "A civilization has cities, specialists, classes, government, monuments and records.",
+        "The first ones grew along the Tigris–Euphrates, Nile, Indus and Yellow Rivers.",
+        "Rivers gave irrigation, fertile soil and transport — and demanded organization.",
+        "Writing began as record-keeping; law codes like Hammurabi's show how these societies were ranked."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Why did so many early civilizations arise along rivers?",
+      "options": [
+        "Rivers protected cities from all invasions",
+        "Rivers were the only place stone could be found",
+        "Rivers provided water for irrigation, fertile soil and easy transport",
+        "People preferred the sound of water"
+      ],
+      "answer": 2,
+      "explain": "Reliable water and silt made big surpluses possible; boats moved goods cheaply."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which early civilization's writing has never been deciphered?",
+      "options": [
+        "Shang China",
+        "Ancient Egypt",
+        "Sumer",
+        "The Indus Valley (Harappan) civilization"
+      ],
+      "answer": 3,
+      "explain": "Egyptian hieroglyphs were cracked in the 1820s with help from the Rosetta Stone; cuneiform and Shang writing have been read too. Indus signs remain a mystery.",
+      "hint": "Its cities were famous for their drains."
+    },
+    {
+      "type": "fill",
+      "prompt": "The wedge-shaped writing of Mesopotamia is called ___.",
+      "blanks": [
+        [
+          "cuneiform"
+        ]
+      ],
+      "explain": "From the Latin cuneus, 'wedge' — scribes pressed a reed stylus into wet clay."
+    }
+  ]
+}

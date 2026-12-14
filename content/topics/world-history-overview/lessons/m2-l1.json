@@ -1,0 +1,111 @@
+{
+  "id": "m2-l1",
+  "title": "Humans on the move: the foraging world",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Our species, *Homo sapiens*, emerged in **Africa roughly 300,000 years ago**. For almost all of the time since, every human lived as a **forager** — hunting, fishing and gathering wild plants rather than farming.\n\nStarting somewhere around 70,000–50,000 years ago, groups of modern humans spread out of Africa in large numbers. They reached Australia by about 50,000 years ago (which meant crossing open sea) and the Americas by at least 15,000 years ago, probably along the Pacific coast and across a land bridge where the Bering Strait is today."
+    },
+    {
+      "type": "slider",
+      "prompt": "Squeeze 300,000 years of human history into one 24-hour day. Enter how many years ago something happened to see how many minutes before midnight it falls. Try 12,000 (farming) and 5,000 (writing).",
+      "var": {
+        "name": "x",
+        "min": 0,
+        "max": 300000,
+        "step": 500,
+        "initial": 12000
+      },
+      "expr": "x / 300000 * 1440",
+      "outputLabel": "Minutes before midnight",
+      "unit": "min"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "On that 24-hour clock, farming starts less than an hour before midnight and writing about 24 minutes before. **Over 95% of human history happened before anyone farmed.**"
+    },
+    {
+      "type": "text",
+      "md": "Foragers weren't primitive. They had the same brains we do and deep knowledge of hundreds of plants and animal behaviors.\n\nMost lived in **bands** of a few dozen people, moving with the seasons. With little to carry and no stored harvests to guard, bands were fairly **equal**: no kings, no tax collectors. They made sewn clothing, spear-throwers, fishhooks, and art — the paintings in France's Chauvet Cave are over 30,000 years old. They also domesticated the first animal, the **dog**, from wolves, before anyone planted a crop."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which were typical of foraging societies?",
+      "options": [
+        "Large permanent palaces",
+        "Relatively little inequality in wealth",
+        "Written law codes",
+        "Moving seasonally to follow food",
+        "Small bands of a few dozen people"
+      ],
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explain": "Palaces and written laws need settled populations and surpluses — things that came only after farming.",
+      "hint": "What can you build or keep if you move every season?"
+    },
+    {
+      "type": "order",
+      "prompt": "Put these milestones of early human history in order.",
+      "items": [
+        "Homo sapiens emerges in Africa",
+        "Modern humans spread widely out of Africa",
+        "Humans reach Australia by sea",
+        "Humans reach the Americas",
+        "Farming begins in the Fertile Crescent"
+      ],
+      "explain": "Roughly: 300,000 years ago → 70,000–50,000 → by about 50,000 → by at least 15,000 → about 12,000 years ago."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Homo sapiens emerged in Africa about 300,000 years ago.",
+        "Humans spread across every continent except Antarctica as foragers.",
+        "Foraging bands were small, mobile and relatively equal.",
+        "Farming is recent: over 95% of human history came before it."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Where did Homo sapiens first emerge?",
+      "options": [
+        "East Asia",
+        "Africa",
+        "Europe",
+        "The Americas"
+      ],
+      "answer": 1,
+      "explain": "The oldest Homo sapiens fossils and the greatest human genetic diversity are both found in Africa."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why were foraging bands usually more equal than later farming societies?",
+      "options": [
+        "They had laws forbidding wealth",
+        "They were too intelligent for inequality",
+        "They had few possessions and no stored surplus for anyone to control",
+        "Everyone was related to a king"
+      ],
+      "answer": 2,
+      "explain": "Mobile life limits what you can own. Stored harvests later gave some people something to hoard, tax and defend.",
+      "hint": "What would a powerful person in a band actually be able to control?"
+    },
+    {
+      "type": "fill",
+      "prompt": "The first domesticated animal, tamed before farming began, was the ___.",
+      "blanks": [
+        [
+          "dog",
+          "dogs",
+          "the dog"
+        ]
+      ],
+      "explain": "Dogs were domesticated from wolves by foragers, probably more than 15,000 years ago."
+    }
+  ]
+}

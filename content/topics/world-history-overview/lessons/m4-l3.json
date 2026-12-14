@@ -1,0 +1,111 @@
+{
+  "id": "m4-l3",
+  "title": "Mongols, merchants and the Afro-Eurasian web",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Around the year 1000, the richest and most inventive society on earth was probably **Song China** (960–1279). Its cities held hundreds of thousands of people. It printed books, used **paper money**, made **gunpowder** weapons, and steered ships with the **magnetic compass**.\n\nThese inventions would eventually change the world — but first they had to travel. And they did, along a web of routes linking Asia, Africa and Europe that historians call the **Afro-Eurasian** network."
+    },
+    {
+      "type": "text",
+      "md": "In **1206** a Mongol leader named Temüjin united the steppe tribes and took the title **Genghis Khan**. Mongol horse archers — fast, disciplined, and brutal toward cities that resisted — built the **largest connected land empire in history**, from Korea to the edge of central Europe. They destroyed Baghdad in 1258, and Genghis's grandson **Kublai Khan** conquered Song China, ruling as emperor of the Yuan dynasty.\n\nOnce conquest ended, the Mongols protected trade. Merchants carrying a Mongol travel pass could cross Asia more safely than ever before. Historians call this the **Pax Mongolica** — the Mongol peace."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  CH[\"China<br/>silk, porcelain, paper money\"] <-->|\"Silk Road<br/>(Mongol-protected)\"| CA[\"Central Asia & Persia\"]\n  CA <--> ME[\"Middle East & Mediterranean\"]\n  CH <-->|\"Indian Ocean<br/>monsoon sea routes\"| IN[\"India<br/>cotton, pepper\"]\n  IN <-->|\"Indian Ocean\"| EA[\"East Africa<br/>Swahili coast: gold, ivory\"]\n  IN <--> ME\n  WA[\"West Africa<br/>Mali: gold\"] <-->|\"Trans-Saharan<br/>camel caravans\"| ME",
+      "caption": "Three linked systems — overland Silk Road, Indian Ocean sea lanes and trans-Saharan caravans — tied Afro-Eurasia together by the 1300s."
+    },
+    {
+      "type": "text",
+      "md": "The **Indian Ocean** was the busiest trade zone of all. Its secret was the **monsoon**: winds that blow from the southwest in summer and the northeast in winter. Sailors timed voyages to ride one wind out and the next one home. Swahili city-states like Kilwa grew rich exchanging African gold and ivory for Indian cloth and Chinese porcelain.\n\nAcross the **Sahara**, camel caravans traded West African **gold** for Saharan **salt**. The **Mali Empire** controlled the gold fields. When its ruler **Mansa Musa** made his pilgrimage to Mecca in 1324, he gave away so much gold in Cairo that its value there fell for years."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each trade network to how it worked.",
+      "pairs": [
+        [
+          "Silk Road",
+          "Overland caravans across Central Asia, safest under the Mongols"
+        ],
+        [
+          "Indian Ocean trade",
+          "Ships timed to seasonal monsoon winds"
+        ],
+        [
+          "Trans-Saharan trade",
+          "Camel caravans exchanging gold for salt"
+        ],
+        [
+          "Pax Mongolica",
+          "Period when one empire protected travel across most of Asia"
+        ]
+      ],
+      "explain": "Different geography, different technology — but the same result: goods, people and ideas moving across continents."
+    },
+    {
+      "type": "mcq",
+      "prompt": "The Mongol peace made Eurasian trade busier and faster than ever. What unintended effect did that have in the 1340s?",
+      "options": [
+        "It introduced potatoes to China",
+        "It ended all disease in Eurasia",
+        "It helped the Black Death spread rapidly from Central Asia to the Middle East and Europe",
+        "It caused the fall of the Roman Republic"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Potatoes came from the Americas, after 1492.",
+        "Connection spreads disease; it doesn't stop it.",
+        "Exactly. The same routes that carried silk carried plague-infected fleas and people.",
+        "The Roman Republic ended over 1,300 years earlier."
+      ],
+      "explain": "Connection has costs. The Black Death rode the trade routes that the Mongols had made so busy.",
+      "hint": "Think about what else travels with merchants."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Song China pioneered printing, paper money, gunpowder weapons and the compass.",
+        "The Mongols built the largest connected land empire (from 1206) and then protected trade across it.",
+        "Indian Ocean trade ran on monsoon winds; trans-Saharan caravans swapped gold for salt.",
+        "Connection spread goods and ideas — and also the Black Death."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What made long-distance sailing on the Indian Ocean predictable?",
+      "options": [
+        "A canal across Arabia",
+        "Seasonal monsoon winds that reverse direction",
+        "Steam engines",
+        "Constant calm seas"
+      ],
+      "answer": 1,
+      "explain": "Sailors rode the southwest monsoon one way and the northeast monsoon back.",
+      "hint": "The answer is about weather."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Mansa Musa's 1324 pilgrimage became famous because…",
+      "options": [
+        "He founded the city of Baghdad",
+        "He discovered the Americas",
+        "He converted the Mongols to Islam",
+        "He spent and gave away so much gold that its value in Cairo fell"
+      ],
+      "answer": 3,
+      "explain": "It advertised Mali's enormous wealth from West African gold across the Muslim world and into Europe."
+    },
+    {
+      "type": "fill",
+      "prompt": "Genghis Khan united the Mongols in the year ___.",
+      "blanks": [
+        [
+          "1206"
+        ]
+      ],
+      "explain": "In 1206 an assembly of Mongol leaders proclaimed Temüjin as Genghis Khan."
+    }
+  ]
+}

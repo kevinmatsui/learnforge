@@ -1,0 +1,111 @@
+{
+  "id": "m4-l2",
+  "title": "Byzantium and medieval Europe",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "After 476, the Roman Empire lived on in the east as the **Byzantine Empire**, ruled from **Constantinople**. Its people called themselves Romans, though they spoke Greek and were Orthodox Christians.\n\nUnder **Justinian** (ruled 527–565), Byzantium collected Roman law into a single code that still underlies legal systems across Europe, and built the vast domed church of **Hagia Sophia**. Byzantium guarded the crossing between Europe and Asia for nearly a thousand years. In 1054, disputes over authority and doctrine split Christianity into the **Eastern Orthodox** and **Roman Catholic** churches."
+    },
+    {
+      "type": "text",
+      "md": "Western Europe fragmented into small kingdoms. Without strong central governments, people organized around land and loyalty — a system later called **feudalism**.\n\nA king granted land (a *fief*) to powerful lords in return for military service. Lords granted land to **knights** — mounted warriors — on similar terms. At the bottom, most people were peasants, many of them **serfs**: not slaves, but bound to their lord's land, owing him labor and a share of their crops in exchange for protection.\n\nOne short-lived exception: **Charlemagne** united much of western Europe and was crowned emperor by the Pope in 800."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n  K[\"King<br/>grants land to lords\"] -->|\"land ↓ / loyalty & troops ↑\"| L[\"Lords and bishops\"]\n  L -->|\"land ↓ / military service ↑\"| N[\"Knights\"]\n  N -->|\"protection ↓ / labor & crops ↑\"| S[\"Peasants and serfs<br/>the vast majority\"]",
+      "caption": "Feudal obligations ran both ways: land and protection flowed down, service, loyalty and food flowed up."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each person to their role in feudal Europe.",
+      "pairs": [
+        [
+          "King",
+          "Granted large estates in return for loyalty and troops"
+        ],
+        [
+          "Lord",
+          "Held land and owed the king military service"
+        ],
+        [
+          "Knight",
+          "Mounted warrior who fought in return for land"
+        ],
+        [
+          "Serf",
+          "Peasant bound to the land, owing labor and crops"
+        ]
+      ],
+      "explain": "Feudalism tied everyone to someone above and below them through land and obligation."
+    },
+    {
+      "type": "text",
+      "md": "The **Catholic Church** was the one institution that spanned western Europe. It ran monasteries that copied ancient texts and, later, helped found the first **universities**.\n\nIn **1095** Pope Urban II called for the **First Crusade** to take Jerusalem from Muslim rule; crusaders captured it in 1099. Crusading continued for two centuries, with lasting bitterness — in 1204 crusaders even sacked Christian Constantinople. One side effect: more European trade with the eastern Mediterranean.\n\nThen catastrophe. In **1347** the **Black Death**, a plague, arrived by ship from the Black Sea. By 1351 it had killed perhaps **a third to half** of Europe's people."
+    },
+    {
+      "type": "multi",
+      "prompt": "The Black Death killed a huge share of Europe's workers. Which effects followed?",
+      "options": [
+        "Europe's population recovered within five years",
+        "Serfdom weakened in much of western Europe",
+        "Jewish communities were scapegoated and massacred in some cities",
+        "Landowners struggled to find enough workers",
+        "Surviving laborers could demand higher wages"
+      ],
+      "answers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explain": "Scarce labor shifted power toward workers and peasants. Fear produced scapegoating. Population took more than a century to recover."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "The Byzantine Empire continued Rome in the east until 1453, preserving Roman law and Orthodox Christianity.",
+        "Feudalism exchanged land for loyalty and service; most people were peasants, many bound as serfs.",
+        "The Catholic Church unified western Europe; the Crusades (from 1095) linked it, violently, to the eastern Mediterranean.",
+        "The Black Death (1347–1351) killed a third to half of Europe and reshaped its economy."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What did a serf owe their lord?",
+      "options": [
+        "Taxes paid directly to the Pope",
+        "Military service as a mounted knight",
+        "Labor and a share of crops, in exchange for protection and use of land",
+        "Nothing — serfs were fully free"
+      ],
+      "answer": 2,
+      "explain": "Serfs weren't slaves, but they couldn't leave the land freely and owed heavy labor duties.",
+      "hint": "What did peasants have to offer besides money?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "How did the Black Death change life for surviving peasants?",
+      "options": [
+        "Nothing changed",
+        "Serfdom became stricter everywhere forever",
+        "Labor shortages often gave them more bargaining power and better pay",
+        "They all became knights"
+      ],
+      "answer": 2,
+      "explain": "With so many workers dead, those who remained were in demand — though lords sometimes tried to cap wages by law, sparking revolts."
+    },
+    {
+      "type": "fill",
+      "prompt": "The capital of the Byzantine Empire was ___.",
+      "blanks": [
+        [
+          "Constantinople",
+          "Byzantium"
+        ]
+      ],
+      "explain": "Founded by Constantine in 330 on the site of the older Greek town of Byzantium; today it's Istanbul."
+    }
+  ]
+}

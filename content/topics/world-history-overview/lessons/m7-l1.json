@@ -1,0 +1,104 @@
+{
+  "id": "m7-l1",
+  "title": "The world wars",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "By 1914 Europe's great powers were armed, rival empires locked into two alliance blocs. Historians summarize the long-term causes as **MAIN**:\n\n- **Militarism** — huge armies and an arms race\n- **Alliances** — a quarrel between two powers could drag in all of them\n- **Imperialism** — competition for colonies\n- **Nationalism** — intense national pride, and ethnic groups demanding their own states\n\nThe spark came on **28 June 1914**, when a Bosnian Serb nationalist assassinated Archduke **Franz Ferdinand**, heir to Austria-Hungary's throne, in Sarajevo."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the summer 1914 chain reaction in order.",
+      "items": [
+        "Franz Ferdinand is assassinated in Sarajevo",
+        "Austria-Hungary issues an ultimatum to Serbia, then declares war",
+        "Russia mobilizes to support Serbia",
+        "Germany declares war on Russia and France",
+        "Germany invades Belgium, and Britain declares war"
+      ],
+      "explain": "In just over five weeks, alliances turned a regional crisis into a continental war."
+    },
+    {
+      "type": "text",
+      "md": "Everyone expected a short war. Instead, on the Western Front, machine guns and artillery forced armies into **trenches**, where attacks gained a few hundred meters at the cost of tens of thousands of lives. This was **total war**: whole economies mobilized, civilians rationed, and colonial troops from India, Africa and elsewhere fought and died.\n\nAbout **15–20 million** people died. Four empires collapsed — the Russian, German, Austro-Hungarian and Ottoman. In 1917, revolution brought **communists** to power in Russia. The 1919 **Treaty of Versailles** blamed Germany, cut its territory and demanded heavy reparations."
+    },
+    {
+      "type": "text",
+      "md": "The 1929 **Great Depression** wrecked economies worldwide and fueled extremism. In Germany, **Adolf Hitler** and the Nazi Party took power in 1933, promising revenge for Versailles. Fascist Italy and militarist Japan also expanded by force.\n\nWorld War II began when Germany invaded **Poland in September 1939**. Japan's attack on **Pearl Harbor** in December 1941 brought the US in. It was the deadliest war in history: roughly **70–85 million** people died, most of them civilians. Allied victory came in 1945 — in Europe in May, and in Asia in August, after the US dropped **atomic bombs** on Hiroshima and Nagasaki."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "During the war, Nazi Germany carried out the **Holocaust**: the systematic, industrialized murder of about **six million Jews** — two-thirds of Europe's Jewish population — along with Roma, disabled people, Polish and Soviet civilians, and others. It is a central reason the postwar world created international human rights law and the crime of **genocide**."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Total war",
+          "Whole societies and economies mobilized; civilians become targets"
+        ],
+        [
+          "Treaty of Versailles",
+          "1919 peace that punished Germany"
+        ],
+        [
+          "Great Depression",
+          "Worldwide economic collapse beginning in 1929"
+        ],
+        [
+          "Holocaust",
+          "Nazi genocide of about six million Jews"
+        ]
+      ],
+      "explain": "These links form a chain: WWI → Versailles → Depression → Nazi rise → WWII and the Holocaust."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "WWI (1914–18) grew from militarism, alliances, imperialism and nationalism; Sarajevo was the spark.",
+        "Trench warfare and total war killed about 15–20 million and toppled four empires.",
+        "Versailles and the Great Depression helped bring the Nazis to power.",
+        "WWII (1939–45) killed roughly 70–85 million, including six million Jews murdered in the Holocaust; it ended with atomic bombs on Japan."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which long-term cause best explains why a single assassination became a world war?",
+      "options": [
+        "The Great Depression",
+        "Japanese expansion in Asia",
+        "Alliance systems that pulled one power after another into the conflict",
+        "The invention of the atomic bomb"
+      ],
+      "answer": 2,
+      "explain": "Each country's commitments to its allies turned a Balkan crisis into a general war within weeks. The other options belong to later decades.",
+      "hint": "Which of the MAIN causes is about countries pulling each other in?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "How did the outcome of World War I help cause World War II?",
+      "options": [
+        "World War I ended with Germany controlling all of Europe",
+        "It created the United Nations, which started WWII",
+        "It had no connection",
+        "Versailles left Germany resentful and the Depression gave extremists like Hitler an opening"
+      ],
+      "answer": 3,
+      "explain": "Harsh terms, humiliation and economic collapse made Nazi promises of revenge popular."
+    },
+    {
+      "type": "fill",
+      "prompt": "World War II in Europe began when Germany invaded ___ in September 1939.",
+      "blanks": [
+        [
+          "Poland"
+        ]
+      ],
+      "explain": "Britain and France then declared war on Germany."
+    }
+  ]
+}

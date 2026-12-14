@@ -1,0 +1,121 @@
+{
+  "id": "m1-l1",
+  "title": "How do we know what happened?",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "History isn't a list of facts handed down from above. It's a set of **conclusions drawn from evidence** — and historians argue about the evidence all the time.\n\nThat evidence comes in two main kinds:\n\n- **Primary sources** — made at the time by people involved. A Roman tax receipt, a medieval charter, a WWI soldier's letter home, a 1969 news photo.\n- **Secondary sources** — later accounts that interpret primary sources. A biography of Napoleon, a documentary, this course."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Quick test: **was it made during the events, or about them afterward?** A 2010 book about the Black Death is secondary, even if it's excellent. A 1348 chronicle describing plague in Florence is primary, even if it exaggerates."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is a primary source about the building of the Great Pyramid of Giza?",
+      "options": [
+        "A textbook chapter on Egyptian engineering",
+        "Graffiti left inside the pyramid by the work gangs who built it",
+        "A modern TV documentary about the pyramid",
+        "A website summarizing pyramid theories"
+      ],
+      "answer": 1,
+      "feedback": [
+        "A textbook interprets other evidence; it's secondary.",
+        "Right. Work gangs left painted names (like 'Friends of Khufu') inside the structure — evidence made by the builders themselves.",
+        "Made thousands of years later — that's a secondary source.",
+        "Summaries made later are secondary or even tertiary."
+      ],
+      "explain": "Primary sources come from the time and place being studied. The workers' marks show the builders were organized crews, not a myth."
+    },
+    {
+      "type": "text",
+      "md": "Writing only appeared about 5,000 years ago, and even after that most people couldn't write. So for most of the human story, historians lean on **archaeology** — the study of material remains.\n\nArchaeologists read the past from bones, tools, pottery, seeds, building foundations and even ancient trash heaps. **Radiocarbon dating** measures the slow decay of carbon-14 in once-living material like wood, bone or charred grain, letting scientists date objects up to roughly 50,000 years old.\n\nA burned grain of barley can tell you more about a farmer's life than any king's proclamation."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each piece of evidence to what it could reveal.",
+      "pairs": [
+        [
+          "Teeth worn down by gritty bread",
+          "Diet and daily labor of early farmers"
+        ],
+        [
+          "A tax list on a clay tablet",
+          "How a government tracked wealth"
+        ],
+        [
+          "Coins from Rome found in southern India",
+          "Long-distance trade links"
+        ],
+        [
+          "A diary from a city under siege",
+          "What ordinary people felt and feared"
+        ]
+      ],
+      "explain": "Different evidence answers different questions. Good historians combine many types."
+    },
+    {
+      "type": "text",
+      "md": "Every source has a **point of view**. A king's victory inscription won't mention the battles he lost. A missionary describing a foreign culture sees it through his own beliefs.\n\nHistorians ask of every source: **Who made it? When? For whom? Why?** Then they look for other sources that confirm or contradict it. A claim supported by independent evidence — say, a chronicle, a tax record and an archaeological dig all pointing the same way — is much stronger than one resting on a single document."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these steps of evaluating a source in a sensible order.",
+      "items": [
+        "Identify who created it and when",
+        "Ask who the intended audience was and why it was made",
+        "Note what it says and what it leaves out",
+        "Compare it with other independent sources"
+      ],
+      "explain": "Context comes first; then content; then corroboration with other evidence."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "History is conclusions built from evidence, not a fixed list of facts.",
+        "Primary sources come from the time; secondary sources interpret them later.",
+        "Archaeology and dating methods like radiocarbon reveal the long stretch of the past before — and beyond — writing.",
+        "Every source has a perspective: ask who, when, for whom, and why, then cross-check."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A historian writes a book in 1995 using letters from the American Civil War. The book is a…",
+      "options": [
+        "Primary source",
+        "Secondary source"
+      ],
+      "answer": 1,
+      "explain": "It interprets earlier evidence. The letters themselves are the primary sources.",
+      "hint": "Was the book made during the events?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "A victorious king's monument claims he crushed all his enemies. What's the best response?",
+      "options": [
+        "Accept it — it was written at the time",
+        "Treat it as evidence of what he wanted people to believe, and check other sources",
+        "Reject it — kings always lie",
+        "Ignore it because it's carved in stone"
+      ],
+      "answer": 1,
+      "explain": "Being primary doesn't make a source neutral. It's valuable evidence of royal propaganda; other sources can test the claim.",
+      "hint": "Think about the purpose behind the source."
+    },
+    {
+      "type": "fill",
+      "prompt": "The study of the past through physical remains like tools, bones and buildings is called ___.",
+      "blanks": [
+        [
+          "archaeology",
+          "archeology"
+        ]
+      ],
+      "explain": "Archaeology is essential for the thousands of years before writing."
+    }
+  ]
+}
