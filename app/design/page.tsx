@@ -1,5 +1,6 @@
 import { ArrowRight, BookOpen, Inbox, Play, SearchX, WifiOff } from 'lucide-react'
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import type * as React from 'react'
 
 import { BlockShell } from '@/components/block-shell'
@@ -130,6 +131,13 @@ export default function DesignPage() {
           <ThemeSelect />
           <span className="text-sm text-muted-foreground">Page theme. Saved on this device; System by default.</span>
         </div>
+        <Link
+          href="/design/blocks"
+          className="mt-4 inline-flex items-center gap-1.5 rounded-md text-sm font-medium text-primary underline-offset-4 hover:underline focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-none"
+        >
+          Lesson blocks gallery
+          <ArrowRight className="size-4" aria-hidden />
+        </Link>
       </header>
 
       {/* On mobile the chips scroll sideways; the edge fade hints there is more. */}

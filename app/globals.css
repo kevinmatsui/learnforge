@@ -291,7 +291,9 @@
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    /* 0s, not 0.01ms: the default transition-property is `all`, so any non-zero duration on every element turns every
+       style change into an (async) transition and breaks code that measures layout right after a change (Mermaid). */
+    transition-duration: 0s !important;
     scroll-behavior: auto !important;
   }
 }
