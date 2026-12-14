@@ -25,8 +25,15 @@ test.describe('/design/blocks', () => {
     // Try options until one is right; every attempt gives immediate feedback.
     await options.first().check({ force: true })
     await s.getByRole('button', { name: 'Check' }).click()
-    await expect(s.getByRole('status')).toContainText(/Correct!|Not quite/)
-    await expect(s.getByRole('status')).not.toBeEmpty()
+    const status = s.getByRole('status')
+    await expect(status).toContainText(/Correct!|Not quite|Not this time/)
+    if ((await status.textContent())?.includes('Not quite')) {
+      // Second (last) attempt resolves either way.
+      await s.getByRole('button', { name: 'Try again' }).click()
+      await s.locator('input[type="radio"]:not([disabled])').first().check({ force: true })
+      await s.getByRole('button', { name: 'Check' }).click()
+    }
+    await expect(result(page, 'mcq')).toContainText(/onResult \{"correct":(true|false),"attempts":[12],"usedHint":false\}/)
   })
 
   test('order: keyboard reordering works', async ({ page }) => {
