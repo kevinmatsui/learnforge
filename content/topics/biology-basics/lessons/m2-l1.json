@@ -1,0 +1,126 @@
+{
+  "id": "m2-l1",
+  "title": "Cell theory: prokaryotes and eukaryotes",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "In 1665 Robert Hooke looked at a thin slice of cork through an early microscope and saw rows of tiny empty boxes. He called them **cells**, after the small rooms monks lived in. Over the next two centuries, as microscopes improved, biologists pieced together **cell theory**, which has three parts:\n\n1. **All living things are made of one or more cells.**\n2. **The cell is the basic unit of life**: the smallest thing that is alive.\n3. **All cells come from existing cells**, by division. Cells never spring from non-living matter."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Cells are small. A typical animal cell is about **10–30 micrometres (µm)** across, and 1 µm is a thousandth of a millimetre. Line up 50 cells that are each 20 µm wide and you'd cover just 1 millimetre. That's why nobody saw cells before microscopes."
+    },
+    {
+      "type": "slider",
+      "prompt": "A 20 µm cheek cell is viewed under a microscope. Move the magnification and see how big the cell appears to your eye.",
+      "var": {
+        "name": "m",
+        "min": 40,
+        "max": 1000,
+        "step": 20,
+        "initial": 100
+      },
+      "expr": "20 * m / 1000",
+      "outputLabel": "Apparent size",
+      "unit": "mm"
+    },
+    {
+      "type": "text",
+      "md": "Every cell has a **cell membrane** around it, jelly-like **cytoplasm** inside, **DNA** with its instructions, and **ribosomes** to build proteins. Beyond that, cells come in two basic designs:\n\n- **Prokaryotes** (*pro* = before, *karyon* = kernel): **no nucleus**. Their DNA floats in a region of the cytoplasm, often as one loop plus small extra rings called plasmids. They have no membrane-wrapped organelles and are tiny, often 1–5 µm. Bacteria and archaea are prokaryotes.\n- **Eukaryotes** (*eu* = true): DNA is enclosed in a **nucleus**, and the cell contains **membrane-bound organelles** such as mitochondria. They are usually about 10 times wider. Animals, plants, fungi and protists are eukaryotes."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart TD\n  A[\"Cell\"] --> B{\"DNA inside a nucleus?\"}\n  B -- \"No\" --> C[\"Prokaryote\"]\n  B -- \"Yes\" --> D[\"Eukaryote\"]\n  C --> C1[\"Bacteria\"]\n  C --> C2[\"Archaea\"]\n  D --> D1[\"Animals\"]\n  D --> D2[\"Plants\"]\n  D --> D3[\"Fungi\"]\n  D --> D4[\"Protists\"]",
+      "caption": "One question splits all cells into two designs: is the DNA wrapped in a nucleus?"
+    },
+    {
+      "type": "multi",
+      "prompt": "Which features do BOTH prokaryotic and eukaryotic cells have?",
+      "options": [
+        "Cell membrane",
+        "Nucleus",
+        "Ribosomes",
+        "DNA",
+        "Mitochondria",
+        "Cytoplasm"
+      ],
+      "answers": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "explain": "Membrane, cytoplasm, DNA and ribosomes are universal. The nucleus and mitochondria belong to eukaryotes only."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each organism to its cell type.",
+      "pairs": [
+        [
+          "E. coli, a gut bacterium",
+          "Prokaryote"
+        ],
+        [
+          "Baker's yeast, a single-celled fungus",
+          "Eukaryote"
+        ],
+        [
+          "An oak tree",
+          "Eukaryote"
+        ],
+        [
+          "An archaeon living in a hot spring",
+          "Prokaryote"
+        ]
+      ],
+      "explain": "Being single-celled doesn't make something a prokaryote: yeast is single-celled but has a nucleus."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Cell theory: all living things are made of cells, the cell is the basic unit of life, and cells come only from other cells.",
+        "All cells have a membrane, cytoplasm, DNA and ribosomes.",
+        "Prokaryotes (bacteria, archaea) have no nucleus and no membrane-bound organelles.",
+        "Eukaryotes (animals, plants, fungi, protists) keep DNA in a nucleus and are usually much larger."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which statement is part of cell theory?",
+      "options": [
+        "Cells can form spontaneously from non-living matter",
+        "All cells come from pre-existing cells",
+        "Only animals are made of cells",
+        "Viruses are the simplest cells"
+      ],
+      "answer": 1,
+      "explain": "New cells arise only when existing cells divide. Viruses aren't cells at all."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A single-celled organism has a nucleus and mitochondria. It is a…",
+      "options": [
+        "Bacterium",
+        "Prokaryote",
+        "Eukaryote",
+        "Virus"
+      ],
+      "answer": 2,
+      "explain": "A nucleus means eukaryote, no matter how many cells the organism has.",
+      "hint": "Being single-celled is a distractor here."
+    },
+    {
+      "type": "fill",
+      "prompt": "Prokaryotes lack a ___, so their DNA sits directly in the cytoplasm.",
+      "blanks": [
+        [
+          "nucleus"
+        ]
+      ],
+      "explain": "'Pro-karyote' literally means 'before the kernel': before the nucleus."
+    }
+  ]
+}

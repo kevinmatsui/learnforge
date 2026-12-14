@@ -1,0 +1,122 @@
+{
+  "id": "m4-l3",
+  "title": "Cell division: mitosis and meiosis",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "You began as a single fertilized egg. Today you're tens of trillions of cells, and you replace billions of cells every day, especially in your blood, skin and gut lining. All of that comes from cell division, and there are two kinds:\n\n- **Mitosis** makes **two identical cells**: for growth, repair and replacing worn-out cells.\n- **Meiosis** makes **sex cells** (sperm or eggs) with **half** the chromosomes, each genetically unique. In males one meiosis gives four sperm; in females it gives one large egg, and the other three small cells break down.\n\nBefore either kind begins, the cell spends most of its life in **interphase**, growing and **copying its DNA**. After copying, each chromosome is a pair of identical **sister chromatids** joined at a pinched middle point, the **centromere**: the familiar X shape."
+    },
+    {
+      "type": "text",
+      "md": "Mitosis runs in four phases. Remember **PMAT**:\n\n1. **Prophase**: chromosomes coil up and become visible; the nuclear envelope breaks down; spindle fibers start to form.\n2. **Metaphase**: chromosomes line up single-file across the **middle** of the cell.\n3. **Anaphase**: sister chromatids are pulled **apart** to opposite ends.\n4. **Telophase**: a new nucleus forms around each set of chromosomes.\n\nThen **cytokinesis** splits the cytoplasm, giving two daughter cells, each with the full 46 chromosomes in humans."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the events of one cell cycle in order.",
+      "items": [
+        "Interphase: the cell grows and copies its DNA",
+        "Prophase: chromosomes condense and the nuclear envelope breaks down",
+        "Metaphase: chromosomes line up across the middle",
+        "Anaphase: sister chromatids are pulled to opposite ends",
+        "Telophase: two new nuclei form",
+        "Cytokinesis: the cytoplasm divides into two cells"
+      ],
+      "explain": "Copy, then PMAT, then split. Metaphase = Middle; Anaphase = Apart."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "Cells normally divide only when they get the right signals. **Cancer** is, at its root, cells dividing when they shouldn't, after mutations damage the genes that control the cell cycle."
+    },
+    {
+      "type": "text",
+      "md": "Why do sex cells need **half** the chromosomes? If an egg and sperm each carried 46, the baby would have 92, then 184 the next generation. Meiosis halves the number: body cells are **diploid** (two sets, 46 in humans) while eggs and sperm are **haploid** (one set, 23). Fertilization restores 46.\n\nMeiosis has **two divisions**. Meiosis I separates each matching pair of chromosomes; meiosis II separates sister chromatids, much like mitosis.\n\nIt also **shuffles** genes in two ways:\n\n- **Crossing over**: matching chromosomes swap segments.\n- **Independent assortment**: each pair splits randomly, so which parent's copy goes where is a coin toss for each of the 23 pairs."
+    },
+    {
+      "type": "slider",
+      "prompt": "With independent assortment, each chromosome pair can line up two ways. How many different combinations can one parent's sex cells have with n chromosome pairs (ignoring crossing over)?",
+      "var": {
+        "name": "n",
+        "min": 1,
+        "max": 23,
+        "step": 1,
+        "initial": 3
+      },
+      "expr": "2 ^ n",
+      "outputLabel": "Possible combinations",
+      "unit": ""
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "At n = 23, that's about 8.4 million combinations from each parent, before crossing over adds even more. That's why siblings (other than identical twins) are never genetically the same."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements describe meiosis but NOT mitosis?",
+      "options": [
+        "Produces four cells",
+        "Daughter cells are genetically identical to the parent",
+        "Halves the chromosome number",
+        "Includes crossing over between matching chromosomes",
+        "Used to repair a cut on your skin"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explain": "Identical daughter cells and wound repair are mitosis. Four cells, halving and crossing over are meiosis."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Interphase copies DNA; each chromosome becomes two sister chromatids.",
+        "Mitosis (PMAT + cytokinesis) gives two identical diploid cells for growth and repair.",
+        "Meiosis has two divisions and gives genetically unique haploid sex cells: four sperm, or one egg.",
+        "Crossing over and independent assortment create genetic variety.",
+        "Fertilization joins two haploid cells, restoring the diploid number."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "During which phase of mitosis do chromosomes line up across the middle of the cell?",
+      "options": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "answer": 1,
+      "explain": "Metaphase = Middle.",
+      "hint": "Use the memory trick from the lesson."
+    },
+    {
+      "type": "fill",
+      "prompt": "A dog's body cells have 78 chromosomes. Its sperm or egg cells have ___.",
+      "blanks": [
+        [
+          "39",
+          "thirty-nine"
+        ]
+      ],
+      "explain": "Meiosis halves the number: 78 ÷ 2 = 39. Fertilization restores 78.",
+      "hint": "Sex cells are haploid."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does meiosis produce genetically different cells?",
+      "options": [
+        "DNA is not copied before meiosis",
+        "Crossing over and independent assortment shuffle the chromosomes",
+        "Mutations happen in every division",
+        "Only one parent's chromosomes are used"
+      ],
+      "answer": 1,
+      "explain": "Swapping segments and randomly sorting each pair produce unique combinations.",
+      "hint": "Two shuffling processes happen during meiosis I."
+    }
+  ]
+}

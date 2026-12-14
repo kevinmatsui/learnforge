@@ -1,0 +1,151 @@
+{
+  "id": "m4-l4",
+  "title": "Mendel and Punnett squares",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "In the 1860s a monk named **Gregor Mendel** bred thousands of pea plants in a monastery garden and counted their traits. He crossed purple-flowered plants with white-flowered ones. Every offspring was purple. The white seemed to vanish. But when he crossed those purple offspring with each other, white flowers came back in about **1 of every 4** plants.\n\nMendel concluded that traits are passed on as separate units (we now call them **genes**), that each plant carries **two copies**, and that one version can hide another."
+    },
+    {
+      "type": "text",
+      "md": "Modern vocabulary for Mendel's ideas:\n\n- **Allele**: a version of a gene. *P* = purple allele, *p* = white allele.\n- **Dominant**: shows its trait with just one copy (*P*). Written as a capital letter.\n- **Recessive**: shows only with two copies (*pp*). Written lowercase.\n- **Genotype**: the alleles an organism has: *PP*, *Pp* or *pp*.\n- **Phenotype**: the trait you can observe: purple or white.\n- **Homozygous**: two identical alleles (*PP* or *pp*). **Heterozygous**: two different (*Pp*).\n\nA *Pp* plant looks purple but secretly carries white. It's a **carrier**."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each term to its example.",
+      "pairs": [
+        [
+          "Heterozygous genotype",
+          "Pp"
+        ],
+        [
+          "Homozygous recessive genotype",
+          "pp"
+        ],
+        [
+          "Phenotype",
+          "Purple flowers"
+        ],
+        [
+          "Dominant allele",
+          "P"
+        ]
+      ],
+      "explain": "Genotype is the letters; phenotype is what you see."
+    },
+    {
+      "type": "example",
+      "problem": "Cross two heterozygous purple plants (Pp × Pp). What fraction of offspring will be white?",
+      "steps": [
+        "Each parent makes sex cells carrying either P or p, with equal chance.",
+        "Draw a 2×2 Punnett square: one parent's alleles across the top (P, p), the other's down the side (P, p).",
+        "Fill each box by combining its row and column: PP, Pp, Pp, pp.",
+        "Genotype ratio: 1 PP : 2 Pp : 1 pp.",
+        "Phenotypes: PP and Pp are purple (3 boxes); only pp is white (1 box)."
+      ],
+      "answer": "1/4 white, 3/4 purple: the 3 : 1 ratio Mendel saw."
+    },
+    {
+      "type": "fill",
+      "prompt": "A homozygous purple plant (PP) is crossed with a white plant (pp). Every offspring has genotype ___ and is ___.",
+      "blanks": [
+        [
+          "Pp"
+        ],
+        [
+          "purple"
+        ]
+      ],
+      "explain": "Every sex cell from PP carries P; every one from pp carries p. All offspring are Pp, and P is dominant.",
+      "hint": "Each parent can only pass on one kind of allele."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A purple plant of unknown genotype is crossed with a white plant (pp). Half the offspring are white. What was the purple parent's genotype?",
+      "options": [
+        "PP",
+        "Pp",
+        "pp",
+        "It can't be determined"
+      ],
+      "answer": 1,
+      "feedback": [
+        "A PP parent could only pass on P, so every offspring would be purple.",
+        "Right. Pp × pp gives Pp, Pp, pp, pp: half white.",
+        "A pp plant would be white, not purple.",
+        "It can: white offspring prove the purple parent carried a hidden p."
+      ],
+      "explain": "Crossing with a homozygous recessive is called a test cross. Any recessive offspring reveal a hidden recessive allele."
+    },
+    {
+      "type": "text",
+      "md": "The same logic works for many human traits controlled by a single gene. **Cystic fibrosis** is recessive: two carrier parents (*Ff* × *Ff*) have a **1 in 4** chance that each child inherits *ff*.\n\nThat chance applies **separately to every child**. Having one child with the trait doesn't make the next three safe, just as flipping heads doesn't make tails \"due\"."
+    },
+    {
+      "type": "slider",
+      "prompt": "Two carriers (Ff × Ff) have n children. Each child independently has a 1/4 chance of being ff. What's the chance that at least one child is ff?",
+      "var": {
+        "name": "n",
+        "min": 1,
+        "max": 8,
+        "step": 1,
+        "initial": 1
+      },
+      "expr": "round(100 * (1 - 0.75 ^ n))",
+      "outputLabel": "Chance at least one child is ff",
+      "unit": "%"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Many traits, like height, skin color and eye color, are shaped by **many genes plus the environment**, so they don't follow simple 3 : 1 ratios. Single-gene traits are the clearest place to start."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Genes come in versions called alleles; you carry two copies of most genes, one from each parent.",
+        "Dominant alleles show with one copy; recessive alleles need two.",
+        "Genotype = the alleles (Pp); phenotype = the trait you see (purple).",
+        "A Punnett square predicts offspring: Pp × Pp gives 1 PP : 2 Pp : 1 pp, a 3 : 1 phenotype ratio.",
+        "Each child's chances are independent of their siblings'."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Two brown-furred mice (Bb × Bb) have pups. Brown (B) is dominant to white (b). What fraction of pups do you expect to be Bb?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "All of them"
+      ],
+      "answer": 1,
+      "explain": "The Punnett square gives BB, Bb, Bb, bb. Two of four boxes are Bb: 1/2.",
+      "hint": "The question asks about genotype, not fur color."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which genotype describes a carrier of a recessive trait?",
+      "options": [
+        "Homozygous dominant",
+        "Heterozygous",
+        "Homozygous recessive",
+        "Haploid"
+      ],
+      "answer": 1,
+      "explain": "A heterozygous individual has one recessive allele hidden by a dominant one."
+    },
+    {
+      "type": "fill",
+      "prompt": "The observable trait, such as white flowers, is called the ___.",
+      "blanks": [
+        [
+          "phenotype"
+        ]
+      ],
+      "explain": "Phenotype is what you see; genotype is the underlying alleles."
+    }
+  ]
+}

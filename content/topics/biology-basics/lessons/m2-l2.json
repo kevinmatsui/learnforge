@@ -1,0 +1,134 @@
+{
+  "id": "m2-l2",
+  "title": "A tour of the eukaryotic cell",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Think of a eukaryotic cell as a busy factory. Each **organelle** (\"little organ\") is a department with one job:\n\n- **Nucleus**: the head office. Holds the DNA blueprints and sends out copies of instructions.\n- **Ribosomes**: the assembly machines. Build proteins from amino acids. Some float free; others stud the ER.\n- **Endoplasmic reticulum (ER)**: a maze of membranes. *Rough ER* is covered in ribosomes and makes proteins for export; *smooth ER* makes lipids and breaks down some toxins.\n- **Golgi apparatus**: the shipping department. Modifies, sorts and packages proteins into little membrane bubbles called **vesicles**."
+    },
+    {
+      "type": "text",
+      "md": "More departments:\n\n- **Mitochondria**: the power plant. Release energy from food as **ATP**, the cell's spendable energy currency.\n- **Lysosomes**: the recycling crew (mainly in animal cells). Bags of digestive enzymes that break down worn-out parts and invaders.\n- **Vacuoles**: storage tanks for water, food and waste.\n- **Cell membrane**: security at the gate. Controls what enters and leaves.\n- **Cytoplasm**: the factory floor, the jelly where organelles sit and many reactions happen."
+    },
+    {
+      "type": "flashcards",
+      "cards": [
+        {
+          "front": "Nucleus",
+          "back": "Stores DNA and controls the cell by deciding which genes are used."
+        },
+        {
+          "front": "Ribosome",
+          "back": "Builds proteins by linking amino acids. Found in every cell, even bacteria."
+        },
+        {
+          "front": "Rough ER",
+          "back": "Membrane network studded with ribosomes; makes proteins to be exported or put in membranes."
+        },
+        {
+          "front": "Golgi apparatus",
+          "back": "Modifies, sorts and packages proteins into vesicles for delivery."
+        },
+        {
+          "front": "Mitochondrion",
+          "back": "Carries out most of cellular respiration, producing ATP."
+        },
+        {
+          "front": "Lysosome",
+          "back": "Sac of digestive enzymes that breaks down old parts and invaders."
+        },
+        {
+          "front": "Chloroplast",
+          "back": "Captures light energy for photosynthesis (plants and algae only)."
+        }
+      ]
+    },
+    {
+      "type": "order",
+      "prompt": "Your pancreas cells make insulin, a protein released into the blood. Put its journey in order.",
+      "items": [
+        "The nucleus sends out a copy of the insulin gene",
+        "Ribosomes on the rough ER build the protein",
+        "The protein travels to the Golgi apparatus",
+        "The Golgi packages it into a vesicle",
+        "The vesicle fuses with the cell membrane and releases insulin"
+      ],
+      "explain": "Instructions → assembly → finishing and packaging → shipping out. This route is called the secretory pathway."
+    },
+    {
+      "type": "text",
+      "md": "Plant cells have everything above (yes, **including mitochondria**) plus three extras:\n\n- A rigid **cell wall** made of cellulose outside the membrane, giving shape and support.\n- **Chloroplasts**, green organelles that capture light for photosynthesis.\n- A **large central vacuole** that can fill much of the cell. When it's full of water it presses outward against the wall, which keeps plants firm. A wilting plant has vacuoles that are low on water."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Mitochondria and chloroplasts have their **own small loop of DNA** and their own ribosomes, much like bacteria. The leading explanation, **endosymbiosis**, is that they began as free-living bacteria that were engulfed by an ancestral cell and stayed on as partners."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which statement about plant cells is correct?",
+      "options": [
+        "They have chloroplasts instead of mitochondria",
+        "They have both chloroplasts and mitochondria",
+        "They have a cell wall instead of a cell membrane",
+        "They have no vacuoles"
+      ],
+      "answer": 1,
+      "feedback": [
+        "A common mix-up. Chloroplasts make sugar; plants still need mitochondria to release its energy, especially at night.",
+        "Right. Chloroplasts make sugar; mitochondria break it down for ATP.",
+        "The wall sits outside the membrane. Plant cells have both.",
+        "Plant cells usually have one large central vacuole."
+      ],
+      "explain": "Making food and using food are different jobs, so plants need both organelles."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Nucleus = DNA and control; ribosomes = protein builders; ER and Golgi = production and shipping.",
+        "Mitochondria release energy as ATP; lysosomes digest waste.",
+        "Plant cells add a cellulose cell wall, chloroplasts and a large central vacuole.",
+        "Plants have mitochondria too: chloroplasts make sugar, mitochondria use it."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Muscle cells use a lot of energy. Which organelle would you expect them to have in large numbers?",
+      "options": [
+        "Chloroplasts",
+        "Mitochondria",
+        "Cell walls",
+        "Central vacuoles"
+      ],
+      "answer": 1,
+      "explain": "More mitochondria means more ATP. Heart muscle cells are packed with them.",
+      "hint": "Where is ATP made?"
+    },
+    {
+      "type": "fill",
+      "prompt": "Proteins made on the rough ER are modified and packaged into vesicles by the ___ apparatus.",
+      "blanks": [
+        [
+          "Golgi",
+          "golgi"
+        ]
+      ],
+      "explain": "The Golgi apparatus is the cell's sorting and shipping department."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A houseplant droops when you forget to water it. Which structure has lost water?",
+      "options": [
+        "The nucleus",
+        "The central vacuole",
+        "The mitochondria",
+        "The ribosomes"
+      ],
+      "answer": 1,
+      "explain": "A full central vacuole pushes against the cell wall and keeps the plant firm. Low water means less pressure and drooping.",
+      "hint": "Which plant-only structure is mostly water?"
+    }
+  ]
+}

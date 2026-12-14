@@ -1,0 +1,142 @@
+{
+  "id": "m2-l3",
+  "title": "The membrane: diffusion, osmosis and active transport",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "The cell membrane is a thin double layer of **phospholipids**. Each phospholipid has a water-loving head and two water-avoiding tails, so they line up tails-in, heads-out, forming a flexible oily sheet. Proteins sit in it like boats, acting as channels and pumps.\n\nThe membrane is **selectively permeable**: it lets some things through and blocks others.\n\n- Small, uncharged molecules such as **oxygen** and **carbon dioxide** slip straight through.\n- Charged ions (Na⁺, K⁺) and larger molecules like **glucose** need a protein channel or carrier."
+    },
+    {
+      "type": "text",
+      "md": "Most traffic moves by **diffusion**: particles spread from where they're **more concentrated** to where they're **less concentrated**, until evenly mixed. Drop a tea bag in hot water and the color spreads on its own; open perfume in a corner and soon the whole room smells.\n\nDiffusion is **passive**: it costs the cell no energy. That's how oxygen enters your lung cells and carbon dioxide leaves. When a protein channel helps a molecule diffuse, it's still passive and is called **facilitated diffusion**."
+    },
+    {
+      "type": "text",
+      "md": "**Osmosis** is the diffusion of **water** across a selectively permeable membrane. Water moves toward the side with **more dissolved solute** (salt, sugar), because there the water is relatively less concentrated.\n\nShortcut: **water follows salt**.\n\n- Cell in **pure water** → water rushes in. An animal cell swells and can burst; a plant cell swells until the cell wall pushes back, making it firm.\n- Cell in **very salty water** → water leaves. The cell shrinks; a plant cell's membrane pulls away from its wall.\n- Cell in a solution that matches its insides → no net change. That's why hospital IV drips use 0.9% salt, not pure water."
+    },
+    {
+      "type": "example",
+      "problem": "A slug is sprinkled with table salt and quickly shrivels. Explain what is happening at the level of its cells.",
+      "steps": [
+        "The slug's skin cells are moist and contain water with a moderate amount of dissolved solute.",
+        "Salt dissolving on the skin creates a very concentrated solution outside the cells.",
+        "Water moves by osmosis toward the higher solute concentration: out of the cells.",
+        "The cells lose water and shrink, so the slug dehydrates and shrivels."
+      ],
+      "answer": "Osmosis draws water out of the slug's cells toward the salty surface, dehydrating it."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Fresh lettuce is limp. You soak it in plain cold water for 20 minutes and it becomes crisp. Why?",
+      "options": [
+        "The cold kills bacteria that made it limp",
+        "Water enters the cells by osmosis and they press firmly against their walls",
+        "Water dissolves the cell walls",
+        "Salt moves out of the lettuce into the water"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Temperature isn't the main effect here, and bacteria didn't cause the limpness.",
+        "Right. Plain water has fewer solutes than the cell's contents, so water flows in and the cells firm up.",
+        "Cellulose walls don't dissolve in water; that's why they hold the pressure.",
+        "Some solutes may leak, but crispness comes from water moving in."
+      ],
+      "explain": "Cells full of water push against their walls, which is what makes plant tissue crisp.",
+      "hint": "Which side has more dissolved stuff: the lettuce cells or plain water?"
+    },
+    {
+      "type": "text",
+      "md": "Sometimes a cell needs to move something **against** its gradient: from low concentration to high. That's like pushing a ball uphill, so it costs energy. This is **active transport**, and it's powered by **ATP**.\n\nThe classic example is the **sodium-potassium pump**. Each cycle it uses one ATP to push 3 sodium ions out of the cell and 2 potassium ions in. Nerve cells rely on it to send signals. Plant roots use active transport to pull in minerals that are scarcer in the soil than inside the root."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each situation to the transport process.",
+      "pairs": [
+        [
+          "Oxygen moving from your lungs into blood",
+          "Simple diffusion"
+        ],
+        [
+          "Glucose entering a cell through a carrier protein, from high to low concentration",
+          "Facilitated diffusion"
+        ],
+        [
+          "Water moving into a raisin soaked overnight",
+          "Osmosis"
+        ],
+        [
+          "Root cells absorbing minerals that are scarcer in the soil than inside",
+          "Active transport"
+        ]
+      ],
+      "explain": "Down the gradient with no help: simple diffusion. Down the gradient through a protein: facilitated diffusion. Water specifically: osmosis. Uphill using ATP: active transport."
+    },
+    {
+      "type": "slider",
+      "prompt": "Why are cells small? For a cube-shaped cell with side s µm, compare its surface area (where things get in) to its volume (what needs supplying).",
+      "var": {
+        "name": "s",
+        "min": 1,
+        "max": 100,
+        "step": 1,
+        "initial": 10
+      },
+      "expr": "6 / s",
+      "outputLabel": "Surface area ÷ volume",
+      "unit": "per µm"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Surface area ÷ volume for a cube is 6 ÷ side. Double the side and each bit of cell gets half as much membrane to feed it. Big cells can't import oxygen and food fast enough, which is one reason most cells stay microscopic."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "The membrane is a phospholipid bilayer with proteins; it is selectively permeable.",
+        "Diffusion moves particles from high to low concentration and costs no energy.",
+        "Osmosis is water diffusing toward the side with more dissolved solute: water follows salt.",
+        "Active transport moves substances against their gradient and uses ATP.",
+        "Small cells have more membrane per unit volume, so they exchange materials faster."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Red blood cells are placed in very salty water. What happens?",
+      "options": [
+        "They swell and burst",
+        "They shrink as water leaves them",
+        "Nothing happens",
+        "Salt is pumped out of them"
+      ],
+      "answer": 1,
+      "explain": "The outside has more solute, so water leaves the cells by osmosis and they shrivel.",
+      "hint": "Water follows salt."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What makes active transport different from diffusion?",
+      "options": [
+        "It only moves water",
+        "It moves substances against their concentration gradient using energy",
+        "It only happens in plants",
+        "It is faster than diffusion"
+      ],
+      "answer": 1,
+      "explain": "Diffusion runs downhill for free; active transport pushes uphill and spends ATP.",
+      "hint": "Think downhill versus uphill."
+    },
+    {
+      "type": "fill",
+      "prompt": "The diffusion of water across a selectively permeable membrane is called ___.",
+      "blanks": [
+        [
+          "osmosis"
+        ]
+      ],
+      "explain": "Osmosis is a special case of diffusion that applies to water."
+    }
+  ]
+}

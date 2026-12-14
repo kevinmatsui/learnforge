@@ -1,0 +1,107 @@
+{
+  "id": "m1-l2",
+  "title": "Levels of organization",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Biology covers a huge range of sizes, from a single molecule to the whole planet. To keep it manageable, biologists stack life into **levels**, each built from the one below:\n\n- **Atoms** (carbon, oxygen…) join into **molecules** (water, DNA).\n- Molecules build a **cell**, the smallest unit that is alive.\n- Similar cells form a **tissue**: heart muscle tissue.\n- Several tissues form an **organ**: the heart.\n- Organs that cooperate form an **organ system**: heart + blood vessels + blood = the circulatory system.\n- Organ systems make an **organism**: you."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  A[\"Atom\"] --> B[\"Molecule\"] --> C[\"Cell\"] --> D[\"Tissue\"] --> E[\"Organ\"] --> F[\"Organ system\"] --> G[\"Organism\"]\n  G --> H[\"Population\"] --> I[\"Community\"] --> J[\"Ecosystem\"] --> K[\"Biosphere\"]",
+      "caption": "Each level is built from the one before it. Life begins at the cell."
+    },
+    {
+      "type": "text",
+      "md": "Above the organism, the levels describe **groups**:\n\n- **Population**: all the members of one species in one area. Every red fox in a valley.\n- **Community**: all the populations of different species in that area. Foxes, rabbits, oaks, fungi, beetles.\n- **Ecosystem**: the community **plus** the non-living environment: soil, water, sunlight, climate.\n- **Biosphere**: every ecosystem on Earth together.\n\nThe jump from community to ecosystem is the one people mix up most. If rocks, rain or temperature are part of the picture, you're at the ecosystem level."
+    },
+    {
+      "type": "order",
+      "prompt": "Put these in order from smallest to largest.",
+      "items": [
+        "A water molecule",
+        "A single muscle cell",
+        "Muscle tissue",
+        "The heart",
+        "The circulatory system",
+        "A person"
+      ],
+      "explain": "Molecule → cell → tissue → organ → organ system → organism."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each example to its level.",
+      "pairs": [
+        [
+          "All the honeybees in one hive's area",
+          "Population"
+        ],
+        [
+          "Bees, flowers, birds and soil fungi in a meadow",
+          "Community"
+        ],
+        [
+          "The meadow's living things plus its soil, rain and sunlight",
+          "Ecosystem"
+        ],
+        [
+          "A leaf, made of several tissue types",
+          "Organ"
+        ]
+      ],
+      "explain": "Population = one species. Community = many species. Ecosystem = community plus the non-living environment. A leaf is a plant organ."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Each level has **emergent properties**: abilities none of its parts have alone. A single heart muscle cell can twitch, but only an organized heart can pump blood."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Atom → molecule → cell → tissue → organ → organ system → organism.",
+        "Organism → population → community → ecosystem → biosphere.",
+        "A population is one species; a community is many species.",
+        "An ecosystem adds the non-living environment to the community."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which level is the smallest that is considered alive?",
+      "options": [
+        "Atom",
+        "Molecule",
+        "Cell",
+        "Tissue"
+      ],
+      "answer": 2,
+      "explain": "DNA and proteins aren't alive by themselves. The cell is the smallest unit that shows all the characteristics of life.",
+      "hint": "Think back to the checklist of life."
+    },
+    {
+      "type": "mcq",
+      "prompt": "A scientist studies how water temperature affects the fish, algae and snails in a lake. Which level is she studying?",
+      "options": [
+        "Population",
+        "Community",
+        "Ecosystem",
+        "Organ system"
+      ],
+      "answer": 2,
+      "explain": "Several species plus a non-living factor (temperature) means the ecosystem level."
+    },
+    {
+      "type": "fill",
+      "prompt": "The stomach, intestines and liver working together form the digestive organ ___.",
+      "blanks": [
+        [
+          "system"
+        ]
+      ],
+      "explain": "Organs that cooperate on one big job form an organ system.",
+      "hint": "It's the level just above 'organ'."
+    }
+  ]
+}

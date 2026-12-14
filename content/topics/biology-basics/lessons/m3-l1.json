@@ -1,0 +1,131 @@
+{
+  "id": "m3-l1",
+  "title": "Enzymes: life's catalysts",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Your cells run thousands of chemical reactions every second. Left alone, most of them would be far too slow to keep you alive: breaking down a meal could take years.\n\n**Enzymes** fix this. An enzyme is a **catalyst**: it speeds up a reaction without being used up, so one enzyme molecule can work again and again. Almost all enzymes are **proteins**, and many have names ending in *-ase*: **lactase** breaks down lactose (milk sugar), **amylase** breaks down starch.\n\nEnzymes work by lowering the **activation energy**, the energy \"hill\" a reaction must climb before it can get going."
+    },
+    {
+      "type": "text",
+      "md": "Each enzyme has a pocket called the **active site**, shaped to fit one particular molecule, its **substrate**. The fit is so specific that lactase only acts on lactose and ignores other sugars.\n\nThe cycle goes like this: the substrate binds to the active site, the enzyme helps the reaction happen, the **products** are released, and the unchanged enzyme is ready for the next substrate.\n\nIt's like a key fitting a lock, except the lock is a little flexible: the active site shifts slightly to grip the substrate snugly. Biologists call this **induced fit**."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps of one enzyme cycle in order (lactase digesting lactose).",
+      "items": [
+        "Lactose drifts into lactase's active site",
+        "The active site grips lactose snugly",
+        "The bond in lactose is broken",
+        "Glucose and galactose are released",
+        "Lactase is free to bind another lactose"
+      ],
+      "explain": "Bind, react, release, repeat. The enzyme comes out unchanged, which is what makes it a catalyst."
+    },
+    {
+      "type": "text",
+      "md": "Because an enzyme's job depends on its **shape**, anything that bends the shape changes how well it works.\n\n- **Temperature**: warming speeds molecules up, so reactions go faster, up to an **optimum** (about 37 °C for most human enzymes). Beyond that, the protein starts to unravel and the active site loses its shape. This is **denaturation**, and it's usually permanent, like cooking an egg white.\n- **pH**: each enzyme has an optimum pH. **Pepsin**, which digests protein in your acidic stomach, works best near pH 2. **Salivary amylase** works best near pH 7."
+    },
+    {
+      "type": "slider",
+      "prompt": "Simplified model of a human enzyme. Change the temperature and watch its relative activity.",
+      "var": {
+        "name": "t",
+        "min": 0,
+        "max": 60,
+        "step": 1,
+        "initial": 25
+      },
+      "expr": "max(0, min(100 * t / 37, 100 - 8 * (t - 37)))",
+      "outputLabel": "Activity (% of maximum)",
+      "unit": "%"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Notice the shape: a **gradual rise** to the optimum, then a **steep crash**. Cold just slows an enzyme down (it recovers when warmed). Too much heat wrecks its shape for good."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Pepsin works in the stomach at pH 2. What happens to it when it passes into the small intestine, where the pH is around 8?",
+      "options": [
+        "It works even faster",
+        "It stops working well because its shape changes",
+        "It keeps working at the same rate, since enzymes aren't used up",
+        "It is unaffected; only temperature matters"
+      ],
+      "answer": 1,
+      "feedback": [
+        "Higher pH isn't better for every enzyme. Pepsin's optimum is acidic.",
+        "Right. Far from its optimum pH, pepsin's shape distorts and its active site no longer fits.",
+        "Enzymes aren't used up, but that doesn't protect them from pH. Their shape, and so their activity, still depends on it.",
+        "pH matters as much as temperature for an enzyme's shape."
+      ],
+      "explain": "Every enzyme has its own optimum pH, matched to where it works in the body."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements about enzymes are true?",
+      "options": [
+        "They are used up in the reaction",
+        "They lower the activation energy of a reaction",
+        "Each one usually acts on a specific substrate",
+        "High heat can denature them permanently",
+        "They only work outside cells"
+      ],
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explain": "Enzymes are reused, not consumed, and most work inside cells. They lower activation energy, are specific, and can be denatured by heat."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Enzymes are biological catalysts, usually proteins, that speed reactions without being used up.",
+        "They lower the activation energy by binding their substrate in a specific active site.",
+        "Activity rises with temperature to an optimum (~37 °C in humans), then drops sharply as the enzyme denatures.",
+        "Each enzyme has an optimum pH: pepsin about 2, salivary amylase about 7."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "The part of an enzyme where the substrate binds is called the ___ site.",
+      "blanks": [
+        [
+          "active"
+        ]
+      ],
+      "explain": "The active site's shape matches the substrate, which makes enzymes specific."
+    },
+    {
+      "type": "mcq",
+      "prompt": "People with lactose intolerance make too little lactase. Why does that cause trouble with milk but not with bread?",
+      "options": [
+        "Lactase is specific to lactose; starch in bread is digested by other enzymes",
+        "Bread contains lactase",
+        "Milk is too cold for enzymes",
+        "Lactase digests all sugars equally"
+      ],
+      "answer": 0,
+      "explain": "Enzymes are specific. Without enough lactase, lactose goes undigested, while amylase still handles starch.",
+      "hint": "Think about the active site's shape."
+    },
+    {
+      "type": "mcq",
+      "prompt": "An enzyme is heated to 80 °C, then cooled to 37 °C. What would you expect?",
+      "options": [
+        "It works at full speed again",
+        "It works faster than before",
+        "It stays inactive because it has denatured",
+        "It splits into two working enzymes"
+      ],
+      "answer": 2,
+      "explain": "High heat permanently unravels most enzymes. Cooling doesn't refold them.",
+      "hint": "Can you un-cook an egg?"
+    }
+  ]
+}

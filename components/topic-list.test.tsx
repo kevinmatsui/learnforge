@@ -14,6 +14,7 @@ describe('TopicList', () => {
           {
             slug: 'intro-statistics',
             title: 'Intro to Statistics',
+            category: 'math-data',
             emoji: '📊',
             tagline: 'Make sense of numbers.',
             categoryName: 'Math & Data',
