@@ -1,0 +1,27 @@
+{
+  "id": "m5-l2",
+  "title": "Tener: having, age and feelings",
+  "blocks": [
+    { "type": "text", "md": "**Tener** (to have) is one of the most-used verbs in Spanish, and it's **irregular** — it doesn't follow the -er pattern exactly:\n\n| | singular | plural |\n|---|---|---|\n| I / we | **tengo** | **tenemos** |\n| you (informal) | **tienes** | **tenéis** |\n| he, she, you (formal) / they, you all | **tiene** | **tienen** |\n\nTwo things change: *yo* gets a **g** (*tengo*), and the stem vowel e becomes **ie** in the forms where it's stressed (*tienes*, *tiene*, *tienen*). *Nosotros* and *vosotros* stay regular.\n\n*Tengo dos hermanos.* — I have two siblings. *¿Tienes coche?* — Do you have a car?" },
+    { "type": "flashcards", "cards": [
+      { "front": "tengo", "back": "I have" },
+      { "front": "tienes", "back": "you have (tú)" },
+      { "front": "tiene", "back": "he / she has; you have (usted)" },
+      { "front": "tenemos", "back": "we have" },
+      { "front": "tenéis", "back": "you all have (vosotros, Spain)" },
+      { "front": "tienen", "back": "they have; you all have (ustedes)" }
+    ] },
+    { "type": "text", "md": "Where English says 'I **am** hungry', Spanish says 'I **have** hunger'. These **tener expressions** are everywhere:\n\n- **tener … años** — to be … years old: *Tengo treinta años.*\n- **tener hambre / sed** — to be hungry / thirsty\n- **tener frío / calor** — to be (feel) cold / hot\n- **tener sueño** — to be sleepy\n- **tener miedo** — to be afraid\n- **tener prisa** — to be in a hurry\n- **tener razón** — to be right\n\nTo add 'very', use *mucho / mucha*: *Tengo mucho frío.* *Tengo mucha sed* (*sed* is feminine)." },
+    { "type": "callout", "variant": "warning", "md": "To say you feel hot, use ***tengo calor***. Don't say *estoy caliente* — in many places it means 'I'm sexually aroused'. Likewise, *soy treinta* is wrong for age: always *tengo treinta años*. (For the weather, Spanish uses a third verb: *hace calor* — it's hot.)" },
+    { "type": "match", "prompt": "Match each situation to the right tener expression.", "pairs": [["You skipped lunch.", "Tengo hambre."], ["It's 2 a.m. and you can't keep your eyes open.", "Tengo sueño."], ["Your bus leaves in two minutes.", "Tengo prisa."], ["You just ran 5 km in the sun.", "Tengo sed y calor."], ["There's a spider on your pillow.", "Tengo miedo."]], "explain": "Each physical or emotional state uses *tener* + a noun: hunger, sleepiness, hurry, thirst/heat, fear." },
+    { "type": "text", "md": "**Tener que + infinitive** means **'to have to'** — obligation:\n\n- *Tengo que trabajar mañana.* — I have to work tomorrow.\n- *¿Tienes que estudiar?* — Do you have to study?\n- *No tenemos que pagar.* — We don't have to pay.\n\nConjugate *tener*; leave the second verb as an infinitive. Don't forget the *que*." },
+    { "type": "example", "problem": "Say: 'My sister is 25 and she has to work today.'", "steps": ["'My sister' = *Mi hermana* — she's an ella, so use *tiene*.", "Age uses tener: *tiene veinticinco años*.", "'Has to work' = *tener que* + infinitive: *tiene que trabajar*.", "Add 'today' (*hoy*) and join with *y*."], "answer": "Mi hermana tiene veinticinco años y tiene que trabajar hoy." },
+    { "type": "fill", "prompt": "*¿Cuántos años ___ (tú)?* — *___ diecinueve.*", "blanks": [["tienes"], ["tengo"]], "explain": "Age question with tú: *¿Cuántos años tienes?* Answer with yo: *Tengo diecinueve.*", "hint": "Both blanks are forms of tener." },
+    { "type": "recap", "points": ["tener: tengo, tienes, tiene, tenemos, tenéis, tienen.", "Age is had, not been: Tengo treinta años.", "tener hambre / sed / frío / calor / sueño / miedo / prisa / razón.", "tener que + infinitive = have to.", "Feeling hot = tengo calor, never estoy caliente."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "How do you say 'We're very thirsty'?", "options": ["Estamos mucha sed.", "Tenemos mucha sed.", "Tenemos mucho sed.", "Somos sed."], "answer": 1, "explain": "Thirst uses tener, and *sed* is feminine, so 'very' is *mucha*.", "hint": "Which verb, and is sed masculine or feminine?" },
+    { "type": "mcq", "prompt": "What does *Tienes razón* mean?", "options": ["You have a reason.", "You're right.", "You're in a hurry.", "You have to go."], "answer": 1, "explain": "*Tener razón* = to be right." },
+    { "type": "fill", "prompt": "'They have to buy bread' = *Tienen ___ comprar pan.*", "blanks": [["que"]], "explain": "Obligation is *tener que* + infinitive." }
+  ]
+}

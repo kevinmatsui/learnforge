@@ -1,0 +1,19 @@
+{
+  "id": "m5-l3",
+  "title": "Ir and the near future",
+  "blocks": [
+    { "type": "text", "md": "**Ir** (to go) is completely irregular — the forms look nothing like the infinitive — but they're short, all start with **v**, and apart from *voy* they look like a stem *v-* plus the -ar endings you already know:\n\n| | singular | plural |\n|---|---|---|\n| I / we | **voy** | **vamos** |\n| you (informal) | **vas** | **vais** |\n| he, she, you (formal) / they, you all | **va** | **van** |\n\nTo say where you're going, use **a** ('to'): *Voy a la playa.* — I'm going to the beach. *¿Vas a Madrid?*\n\nBonus: on its own, ***¡Vamos!*** means 'Let's go!' or 'Come on!'" },
+    { "type": "callout", "variant": "key", "md": "Spanish has exactly two compulsory contractions:\n\n- **a + el = al** — *Voy **al** cine.* (to the cinema) — never *a el cine*.\n- **de + el = del** — *Es el coche **del** profesor.* (the teacher's car)\n\nOnly *el* contracts. *a la*, *a los*, *a las*, *de la* stay as they are: *Vamos a la playa.* — and *él* (he) never contracts: *Es de él.*" },
+    { "type": "fill", "prompt": "*Mañana vamos ___ supermercado y después ___ playa.*", "blanks": [["al"], ["a la"]], "explain": "*Supermercado* is masculine: *a + el = al*. *Playa* is feminine: *a la* doesn't contract.", "hint": "Which noun is masculine?" },
+    { "type": "text", "md": "Now the payoff. **ir a + infinitive** talks about plans and the near future — exactly like English 'going to':\n\n- *Voy a comer.* — I'm going to eat.\n- *¿Qué vas a hacer el sábado?* — What are you going to do on Saturday?\n- *Vamos a ver una película.* — We're going to see a film. (It can also mean 'Let's see a film'.)\n- *No van a venir.* — They're not going to come.\n\nConjugate *ir*, then **a**, then the second verb in the infinitive. With this you can talk about the future without learning a new tense." },
+    { "type": "order", "prompt": "Build 'Tomorrow I'm going to study Spanish.'", "items": ["Mañana", "voy", "a", "estudiar", "español."], "explain": "Time word, conjugated *ir* (*voy*), *a*, infinitive (*estudiar*), then the object." },
+    { "type": "match", "prompt": "Match these future time expressions.", "pairs": [["hoy", "today"], ["mañana", "tomorrow"], ["esta noche", "tonight"], ["el fin de semana", "the weekend"], ["la próxima semana", "next week"]], "explain": "*Mañana* means 'tomorrow'; *la mañana* (with the article) means 'the morning'. So *mañana por la mañana* = tomorrow morning." },
+    { "type": "mcq", "prompt": "Which sentence means 'Are you (tú) going to travel this summer?'", "options": ["¿Vas viajar este verano?", "¿Vas a viajar este verano?", "¿Va a viajas este verano?", "¿Vas a viajas este verano?"], "answer": 1, "feedback": ["You need *a* between *ir* and the infinitive.", "Right — *vas* (tú) + *a* + *viajar* (infinitive).", "*Va* is the usted/él form, and the second verb must be an infinitive.", "The second verb stays in the infinitive: *viajar*."], "explain": "Pattern: conjugated *ir* + *a* + infinitive." },
+    { "type": "recap", "points": ["ir: voy, vas, va, vamos, vais, van.", "ir a + place: Voy a la playa.", "a + el = al; de + el = del. Nothing else contracts.", "ir a + infinitive = going to (plans, near future).", "mañana = tomorrow; la mañana = the morning."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "*Mis amigos ___ a cocinar esta noche.*", "options": ["voy", "va", "vamos", "van"], "answer": 3, "explain": "*Mis amigos* = ellos → *van*.", "hint": "Who is the subject?" },
+    { "type": "mcq", "prompt": "Which is correct?", "options": ["Voy a el museo.", "Voy al museo.", "Voy del museo.", "Voy a museo."], "answer": 1, "explain": "*A + el* must contract to *al*." },
+    { "type": "fill", "prompt": "'I'm going to eat' = *Voy a ___.*", "blanks": [["comer"]], "explain": "After *ir a*, use the infinitive: *comer*.", "hint": "Use the dictionary form of the verb." }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "m1-l1",
+  "title": "The five vowels and the Spanish alphabet",
+  "blocks": [
+    { "type": "text", "md": "Here's the best news in this whole course: **Spanish is spelled the way it sounds.** Once you know the sounds, you can read almost any word aloud correctly — even one you've never seen.\n\nIt starts with the vowels. English has around a dozen vowel sounds squeezed into five letters. Spanish has exactly **five vowel sounds**, one per letter, and they never change:\n\n- **a** — *ah*, as in 'father'\n- **e** — *eh*, as in 'bet'\n- **i** — *ee*, as in 'machine'\n- **o** — *oh*, as in 'more' (but shorter)\n- **u** — *oo*, as in 'food'" },
+    { "type": "flashcards", "cards": [
+      { "front": "a — casa (house)", "back": "KAH-sah. Both a's are the same open *ah*." },
+      { "front": "e — mesa (table)", "back": "MEH-sah. A short *eh*, like 'bet' — not 'may-sah'." },
+      { "front": "i — sí (yes)", "back": "SEE. A clean *ee*, like 'machine'." },
+      { "front": "o — no (no)", "back": "NOH. Short and round — don't let it slide into 'noh-oo'." },
+      { "front": "u — uno (one)", "back": "OO-noh. Like 'food', never like 'cute'." },
+      { "front": "Pronunciation respellings", "back": "In this course CAPITALS mark the stressed syllable: KAH-sah = stress on the first syllable." }
+    ] },
+    { "type": "callout", "variant": "tip", "md": "Two habits make English speakers sound foreign:\n\n1. **Gliding.** English 'no' is really *noh-oo*, and 'day' is *deh-ee*. Spanish vowels are short and pure — keep your mouth still until the vowel ends.\n2. **Swallowing unstressed vowels.** English 'chocolate' has two lazy *uh* sounds. Spanish *chocolate* is four crisp syllables: cho-co-LA-te. Every vowel gets its full sound, stressed or not." },
+    { "type": "mcq", "prompt": "Which English word has the vowel sound closest to the Spanish **i** in *sí*?", "options": ["sit", "machine", "bike", "bird"], "answer": 1, "feedback": ["'Sit' has a short, relaxed vowel. Spanish i is tenser and longer: *ee*.", "Right — the *ee* in 'machine' is the Spanish i sound.", "'Bike' has an *eye* sound. Spanish i never sounds like that.", "The vowel in 'bird' doesn't exist in Spanish."], "explain": "Spanish i is always *ee*. English uses the letter i for several sounds; Spanish uses it for one.", "hint": "Spanish i always sounds like the English letter E's name." },
+    { "type": "fill", "prompt": "Spanish gives every vowel its full sound, so *chocolate* has ___ syllables.", "blanks": [["4", "four", "cuatro"]], "explain": "cho-co-LA-te: four syllables, each with a clear vowel. English speakers often say it with two or three.", "hint": "Count the vowels." },
+    { "type": "text", "md": "The **Spanish alphabet** has 27 letters: the 26 you know plus **ñ** (*eñe*), which sounds like the 'ny' in 'canyon'. It's a separate letter, not an n with decoration: *año* (AH-nyoh) means 'year', while *ano* means something you don't want to say by accident.\n\nThe letters **k** and **w** appear mostly in borrowed words: *kilo*, *wifi*.\n\nSpanish also has two punctuation marks English doesn't: questions and exclamations **open** with an upside-down mark, so you know the tone before you start reading.\n\n- *¿Cómo te llamas?* — What's your name?\n- *¡Qué bien!* — How great!" },
+    { "type": "match", "prompt": "Match each word to how it sounds.", "pairs": [["casa", "KAH-sah"], ["mesa", "MEH-sah"], ["libro", "LEE-broh"], ["uno", "OO-noh"], ["año", "AH-nyoh"]], "explain": "Every vowel has one sound, so the spelling tells you the pronunciation. The ñ adds a 'ny' sound." },
+    { "type": "multi", "prompt": "Which of these are punctuated correctly in Spanish?", "options": ["¿Cómo estás?", "Cómo estás?", "¡Qué bien!", "¿Hablas inglés?", "Hola¡"], "answers": [0, 2, 3], "explain": "Questions open with ¿ and close with ?; exclamations open with ¡ and close with !. Leaving out the opening mark is common in quick text messages, but it's not standard writing." },
+    { "type": "recap", "points": ["Spanish is spelled as it sounds: learn the sounds and you can read any word.", "Five vowels, five fixed sounds: a (ah), e (eh), i (ee), o (oh), u (oo).", "Keep vowels short and pure — no gliding, no swallowed 'uh' sounds.", "ñ is its own letter, sounding like 'ny' in 'canyon'.", "Questions and exclamations open with ¿ and ¡."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "How is *mesa* (table) pronounced?", "options": ["MEE-sah", "MAY-zuh", "MEH-sah", "meh-SAH"], "answer": 2, "explain": "Spanish e is a short *eh* with no glide, and the stress is on the first syllable: MEH-sah.", "hint": "Spanish e is like the vowel in 'bet'." },
+    { "type": "mcq", "prompt": "What does the ñ in *España* sound like?", "options": ["n", "ny, as in 'canyon'", "ng, as in 'sing'", "nh, with a breath"], "answer": 1, "explain": "ñ is pronounced like 'ny' in 'canyon': es-PAH-nyah." },
+    { "type": "mcq", "prompt": "Where does the ¿ go in a Spanish question?", "options": ["At the end, instead of ?", "At the start, with ? at the end", "Only in formal writing", "Before the verb"], "answer": 1, "explain": "Spanish questions are wrapped in a pair: ¿…?. The same goes for exclamations: ¡…!" }
+  ]
+}

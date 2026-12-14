@@ -1,0 +1,27 @@
+{
+  "id": "m2-l1",
+  "title": "Hola, adiós and everything in between",
+  "blocks": [
+    { "type": "text", "md": "**¡Hola!** (OH-lah) works anytime, with anyone. To sound a bit warmer or more polite, use the greeting for the time of day:\n\n- **Buenos días** (BWEH-nohs DEE-ahs) — good morning, until around lunchtime.\n- **Buenas tardes** (BWEH-nahs TAR-dehs) — good afternoon, from lunch until it gets dark.\n- **Buenas noches** (BWEH-nahs NOH-chehs) — good evening *and* good night. It's a hello at 9 p.m. and a goodbye at bedtime.\n\nNote *buen**os** días* but *buen**as** tardes / noches* — *día* is masculine, *tarde* and *noche* are feminine. You'll see why in Module 3." },
+    { "type": "order", "prompt": "Put these greetings in the order you'd use them through a day.", "items": ["Buenos días", "Buenas tardes", "Buenas noches"], "explain": "Morning → afternoon → evening/night. In Spain, lunch is often around 2 p.m., so *buenos días* can stretch past noon." },
+    { "type": "callout", "variant": "tip", "md": "Lots of people shorten the afternoon and evening greetings to just **¡Buenas!** It's friendly, casual and works when you're unsure whether it's 'afternoon' or 'evening' yet. You'll hear it walking into shops all over the Spanish-speaking world." },
+    { "type": "text", "md": "After hello comes 'how are you?':\n\n- **¿Qué tal?** — How's it going? (casual, works with anyone)\n- **¿Cómo estás?** — How are you? (to a friend)\n- **¿Cómo está usted?** — How are you? (polite; more in the next lesson)\n\nTypical answers, from great to not so great: **Muy bien** (very well), **Bien** (fine), **Más o menos** (so-so), **Regular** (not great). Then bounce it back: **¿Y tú?** — And you?\n\nAnd always: **gracias** (thanks), **por favor** (please)." },
+    { "type": "flashcards", "cards": [
+      { "front": "Adiós", "back": "Goodbye. Can sound a little final; many people prefer *hasta luego*." },
+      { "front": "Hasta luego", "back": "See you later. Used for everyday goodbyes, even if you won't see them again soon." },
+      { "front": "Hasta mañana", "back": "See you tomorrow." },
+      { "front": "Nos vemos", "back": "See you (literally 'we see each other'). Casual." },
+      { "front": "Chao / Chau", "back": "Bye (casual). Very common across Latin America; in Argentina and Uruguay, among other places, it's *chau*. You'll hear *chao* in Spain too, though *adiós* and *hasta luego* are more usual there." },
+      { "front": "¿Qué tal?", "back": "How's it going? Casual and safe with almost anyone." }
+    ] },
+    { "type": "order", "prompt": "Put this short conversation between Ana and Luis in order.", "items": ["Ana: ¡Hola, Luis! ¿Qué tal?", "Luis: Muy bien, gracias. ¿Y tú?", "Ana: Bien, bien. Bueno, ¡hasta luego!", "Luis: ¡Hasta luego, Ana!"], "explain": "Greeting → answer and bounce-back → wrap-up → goodbye. *Bueno* ('well…') is a handy way to signal you're about to leave." },
+    { "type": "mcq", "prompt": "It's 4 p.m. and you walk into a pharmacy. What's the most natural greeting?", "options": ["Buenos días", "Buenas tardes", "Buenas noches", "Hasta luego"], "answer": 1, "feedback": ["Morning is over by 4 p.m.", "Right — 4 p.m. is afternoon: *buenas tardes* (or just *¡buenas!*).", "That's for evening, once it's dark.", "That's a goodbye."], "explain": "Afternoon, from lunch until dark, is *buenas tardes*." },
+    { "type": "callout", "variant": "key", "md": "Greetings come with body language. In Spain, women — and men greeting women — usually exchange **two** light cheek kisses, even with new acquaintances; two men usually shake hands, or hug if they're close. In much of Latin America, **one** kiss is more usual. A handshake is the safe choice in business settings — follow the other person's lead." },
+    { "type": "recap", "points": ["¡Hola! works anytime; add buenos días, buenas tardes or buenas noches for politeness.", "Buenas noches is both hello (in the evening) and good night.", "¿Qué tal? / ¿Cómo estás? → Muy bien, gracias. ¿Y tú?", "Hasta luego is the everyday goodbye; hasta mañana = see you tomorrow."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Your friend asks *¿Qué tal?* Which answer fits?", "options": ["Me llamo Ana.", "Bien, gracias. ¿Y tú?", "Buenas noches.", "De nada."], "answer": 1, "explain": "*¿Qué tal?* asks how you are. *Bien, gracias. ¿Y tú?* answers and asks back.", "hint": "What is your friend asking about?" },
+    { "type": "fill", "prompt": "You're leaving work and will see your colleague tomorrow: *Hasta ___.*", "blanks": [["mañana"]], "explain": "*Hasta mañana* = see you tomorrow.", "hint": "The Spanish word for tomorrow has an ñ." },
+    { "type": "mcq", "prompt": "At 11 p.m., as you leave a dinner party, you say *Buenas noches*. Is that right?", "options": ["Yes — it works as good night", "No — it's only a greeting", "No — you should say buenas tardes", "Only in Spain"], "answer": 0, "explain": "*Buenas noches* is used both to greet and to say goodbye in the evening, everywhere." }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "m6-l3",
+  "title": "Prices and directions",
+  "blocks": [
+    { "type": "text", "md": "To ask a price, use the verb *costar* (to cost), which changes **o → ue** when stressed:\n\n- **¿Cuánto cuesta?** — How much does it cost? (one item)\n- **¿Cuánto cuestan?** — How much do they cost? (several)\n- **¿Cuánto es?** — How much is it (in total)? Handy at the till.\n\nThe answer reuses the same verb: *Cuesta doce euros.* *Cuestan cinco pesos.* *Son treinta y dos euros.*\n\nCurrencies vary: the **euro** in Spain, the **peso** in Mexico, Argentina, Colombia and Chile, the **sol** in Peru." },
+    { "type": "fill", "prompt": "Pointing at a pile of mangoes: *¿Cuánto ___ los mangos?*", "blanks": [["cuestan"]], "explain": "*Los mangos* is plural, so the verb is plural: *cuestan*.", "hint": "One mango or several?" },
+    { "type": "text", "md": "To find a place, start politely with **Perdone** or **Disculpe** ('Excuse me', usted form), then:\n\n- **¿Dónde está…?** — Where is (a specific place)? *¿Dónde está la estación?* (the station)\n- **¿Hay un/una … por aquí?** — Is there a … around here? *¿Hay una farmacia por aquí?* (*hay* = there is / there are)\n\nUseful places: *el baño* (the restroom — Spain also says *los servicios* or *el aseo*), *el banco*, *el museo*, *la parada de autobús* (bus stop), *el metro*." },
+    { "type": "flashcards", "cards": [
+      { "front": "a la derecha", "back": "on / to the right" },
+      { "front": "a la izquierda", "back": "on / to the left" },
+      { "front": "todo recto (Spain) / derecho (Lat. Am.)", "back": "straight ahead" },
+      { "front": "gire / doble", "back": "turn (usted). Gire is common in Spain; doble in much of Latin America." },
+      { "front": "siga", "back": "keep going / continue (usted)" },
+      { "front": "cerca (de) / lejos (de)", "back": "near (to) / far (from)" },
+      { "front": "al lado de", "back": "next to" },
+      { "front": "en la esquina", "back": "on the corner" },
+      { "front": "enfrente de", "back": "opposite / across from" }
+    ] },
+    { "type": "callout", "variant": "warning", "md": "Classic mix-up: **derecha** = right, but **derecho** (in much of Latin America) = straight on. *Siga derecho* means 'keep going straight', not 'keep right'. Listen for the ending: -a (right) vs -o (straight)." },
+    { "type": "example", "problem": "You ask *¿Dónde está la farmacia?* and hear: *Siga todo recto, gire a la derecha en la esquina, y la farmacia está a la izquierda, al lado del banco.* Where do you go?", "steps": ["*Siga todo recto* — keep going straight ahead.", "*gire a la derecha en la esquina* — turn right at the corner.", "*la farmacia está a la izquierda* — the pharmacy is on the left…", "*al lado del banco* — …next to the bank (*de + el = del*)."], "answer": "Straight on, right at the corner, and the pharmacy is on your left, next to the bank." },
+    { "type": "match", "prompt": "Match each direction to its meaning.", "pairs": [["Doble a la izquierda.", "Turn left."], ["Siga derecho.", "Keep going straight."], ["Está a la derecha.", "It's on the right."], ["Está cerca.", "It's close."], ["Está enfrente del hotel.", "It's opposite the hotel."]], "explain": "*Doble* = turn (Latin America), *derecho* = straight, *derecha* = right, *cerca* = near, *enfrente de* = opposite." },
+    { "type": "multi", "prompt": "Which are good ways to ask for the restroom?", "options": ["Perdone, ¿dónde está el baño?", "Disculpe, ¿hay un baño por aquí?", "¿Dónde es el baño?", "Perdone, ¿dónde están los servicios? (Spain)", "¿Cuánto cuesta el baño?"], "answers": [0, 1, 3], "explain": "Location takes *estar* (*está*, *están*), and *¿hay…?* asks if one exists nearby. *Es* is wrong for location, and asking the price is a different question." },
+    { "type": "recap", "points": ["¿Cuánto cuesta? (one) / ¿Cuánto cuestan? (several) / ¿Cuánto es? (total).", "Start with Perdone / Disculpe; ask ¿Dónde está…? or ¿Hay un/una… por aquí?", "derecha = right, izquierda = left, todo recto / derecho = straight on.", "gire (Spain) / doble (Latin America) = turn; siga = keep going.", "cerca, lejos, al lado de, enfrente de, en la esquina."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Someone in Bogotá tells you *Siga derecho dos calles.* What do you do?", "options": ["Turn right twice", "Go straight on for two streets", "Turn right after two streets", "Go back two streets"], "answer": 1, "explain": "In Latin America *derecho* means straight ahead. 'Right' would be *a la derecha*.", "hint": "-o or -a ending?" },
+    { "type": "mcq", "prompt": "You're at the till with three items. What's the most natural question?", "options": ["¿Cuánto cuesta?", "¿Cuánto es?", "¿Qué hora es?", "¿Dónde está?"], "answer": 1, "explain": "*¿Cuánto es?* asks for the total." },
+    { "type": "fill", "prompt": "'Is there a bank around here?' = *¿___ un banco por aquí?*", "blanks": [["hay"]], "explain": "*Hay* = there is / there are. It asks whether one exists nearby." }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "m4-l3",
+  "title": "Regular -ar verbs",
+  "blocks": [
+    { "type": "text", "md": "Every Spanish verb has a dictionary form, the **infinitive**, ending in **-ar**, **-er** or **-ir**: *hablar* (to speak), *comer* (to eat), *vivir* (to live).\n\nThe good news: most verbs are **regular**, so one pattern unlocks hundreds of them. The recipe:\n\n1. Remove the -ar to get the **stem**: *hablar → habl-*\n2. Add the ending for the person:\n\n| | singular | plural |\n|---|---|---|\n| I / we | habl**o** | habl**amos** |\n| you (informal) | habl**as** | habl**áis** |\n| he, she, you (formal) / they, you all | habl**a** | habl**an** |" },
+    { "type": "diagram", "mermaid": "flowchart LR\n  A[\"hablar\"] --> B[\"remove -ar\"]\n  B --> C[\"stem: habl-\"]\n  C --> D[\"+ o = hablo\"]\n  C --> E[\"+ as = hablas\"]\n  C --> F[\"+ a = habla\"]\n  C --> G[\"+ amos = hablamos\"]\n  C --> H[\"+ áis = habláis\"]\n  C --> I[\"+ an = hablan\"]", "caption": "Stem + ending. The stem carries the meaning; the ending says who is doing it." },
+    { "type": "flashcards", "cards": [
+      { "front": "trabajar", "back": "to work — Trabajo en un banco." },
+      { "front": "estudiar", "back": "to study — ¿Estudias inglés?" },
+      { "front": "escuchar", "back": "to listen (to) — Escuchamos música." },
+      { "front": "tomar", "back": "to take; to have a drink — Tomo un café." },
+      { "front": "comprar", "back": "to buy — Compran pan." },
+      { "front": "necesitar", "back": "to need — Necesito ayuda. (I need help.)" },
+      { "front": "cocinar", "back": "to cook — Mi padre cocina muy bien." },
+      { "front": "bailar", "back": "to dance — ¿Bailas salsa?" }
+    ] },
+    { "type": "example", "problem": "Say 'We study Spanish' and 'You (tú) work a lot.'", "steps": ["'We study': *estudiar* → stem *estudi-*. Nosotros ending: *-amos* → *estudiamos*.", "Add the object: *Estudiamos español.* (No need for *nosotros*: the ending says 'we'.)", "'You work': *trabajar* → stem *trabaj-*. Tú ending: *-as* → *trabajas*.", "Add 'a lot' (*mucho*): *Trabajas mucho.*"], "answer": "Estudiamos español. Trabajas mucho." },
+    { "type": "fill", "prompt": "*Yo ___ (escuchar) la radio y mis hijos ___ (bailar).*", "blanks": [["escucho"], ["bailan"]], "explain": "yo → *-o*: *escucho*. *Mis hijos* = ellos → *-an*: *bailan*.", "hint": "Who is each subject? 'mis hijos' is a they." },
+    { "type": "text", "md": "To make any sentence **negative**, put **no** right before the verb:\n\n- *Hablo francés.* → ***No** hablo francés.* (I don't speak French.)\n- *Ana trabaja hoy.* → *Ana **no** trabaja hoy.*\n\nNo 'do / does / don't' needed. To answer a question with 'no', you often say it twice — once as the answer, once in the sentence: *¿Hablas alemán? — **No**, **no** hablo alemán.*\n\nOne more bonus: the Spanish present covers several English tenses. *Hablo* = 'I speak', 'I'm speaking' and 'I do speak'." },
+    { "type": "mcq", "prompt": "Which sentence means 'We don't cook on Sundays'?", "options": ["Cocinamos no los domingos.", "No cocinamos los domingos.", "No cocinan los domingos.", "Nosotros no cocina los domingos."], "answer": 1, "feedback": ["*No* goes before the verb, not after.", "Right — *no* + *cocinamos* (we cook).", "*Cocinan* is 'they cook'.", "*Cocina* is the he/she form; nosotros needs *cocinamos*."], "explain": "*No* directly before the verb, and the nosotros form ends in *-amos*." },
+    { "type": "recap", "points": ["Infinitives end in -ar, -er or -ir; the stem is what's left.", "-ar endings: -o, -as, -a, -amos, -áis, -an.", "Drop the subject pronoun — the ending tells you who.", "Negate with no right before the verb: No hablo francés.", "Present tense = 'I speak' / 'I'm speaking' / 'I do speak'."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "*Ustedes ___ (comprar) mucha ropa.*", "options": ["compras", "compramos", "compran", "compra"], "answer": 2, "explain": "*Ustedes* takes the same form as *ellos*: *-an* → *compran*.", "hint": "Ustedes uses the 'they' form." },
+    { "type": "fill", "prompt": "'I need a taxi' = *___ un taxi.*", "blanks": [["necesito", "yo necesito"]], "explain": "*Necesitar* → stem *necesit-* + *-o* = *necesito*." },
+    { "type": "mcq", "prompt": "*¿Tomas café?* — 'No, I don't drink coffee.'", "options": ["No, no tomo café.", "No, tomo no café.", "No, no tomas café.", "No tomo, café."], "answer": 0, "explain": "Answer *no*, then negate the verb: *no tomo* (yo form)." }
+  ]
+}

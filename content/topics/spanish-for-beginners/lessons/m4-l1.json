@@ -1,0 +1,26 @@
+{
+  "id": "m4-l1",
+  "title": "Ser: who and what you are",
+  "blocks": [
+    { "type": "text", "md": "English has one verb 'to be'. Spanish has two: **ser** and **estar**. This lesson covers *ser*; the next one adds *estar* and shows how to choose.\n\nVerbs change their form for each person — this is called **conjugation**. Here is *ser* in the present tense, with the **subject pronouns**:\n\n| | singular | plural |\n|---|---|---|\n| I / we | yo **soy** | nosotros/as **somos** |\n| you (informal) | tú **eres** | vosotros/as **sois** |\n| he, she, you (formal) / they, you all | él, ella, usted **es** | ellos, ellas, ustedes **son** |\n\n*Nosotras*, *vosotras* and *ellas* are used for all-female groups." },
+    { "type": "flashcards", "cards": [
+      { "front": "yo ___ (ser)", "back": "soy — Soy Laura. (I'm Laura.)" },
+      { "front": "tú ___ (ser)", "back": "eres — Eres muy simpático. (You're very nice.)" },
+      { "front": "él / ella / usted ___ (ser)", "back": "es — Es de Perú. (He/She is / You are from Peru.)" },
+      { "front": "nosotros ___ (ser)", "back": "somos — Somos amigos. (We're friends.)" },
+      { "front": "vosotros ___ (ser)", "back": "sois — ¿Sois hermanos? (Are you brothers? — Spain)" },
+      { "front": "ellos / ellas / ustedes ___ (ser)", "back": "son — Son las tres. (It's three o'clock.)" }
+    ] },
+    { "type": "text", "md": "Because each verb form is different, Spanish speakers usually **drop the subject pronoun**. *Soy de México* already says 'I' — *yo soy de México* adds emphasis, so use the pronoun only when you need it, like contrasting: *Yo soy de México, pero ella es de Cuba.*\n\nYou keep *él / ella / usted* when *es* alone would be unclear, since *es* can mean 'he is', 'she is', 'you are' or 'it is'." },
+    { "type": "text", "md": "Use **ser** for what something **is** — its identity and lasting traits:\n\n- **Identity / name:** *Soy Laura.* *Es mi hermano.* (He's my brother.)\n- **Origin & nationality:** *Somos de Chile.* *Ella es argentina.*\n- **Profession:** *Soy profesora.* — no 'a' in Spanish, so not *Soy una profesora*.\n- **Description & character:** *La casa es grande.* *Eres muy simpático.*\n- **Time & date:** *Son las cinco.* (It's five.) *Hoy es lunes.* (Today is Monday.)" },
+    { "type": "match", "prompt": "Match each sentence to why it uses ser.", "pairs": [["Somos de Guatemala.", "Origin"], ["Mi padre es médico.", "Profession"], ["El libro es interesante.", "Description"], ["Hoy es viernes.", "Date"], ["Es mi amiga Paula.", "Identity"]], "explain": "Origin, profession, description, time/date and identity are all core uses of *ser*." },
+    { "type": "mcq", "prompt": "How do you say 'I'm a nurse' (*enfermero/a*)?", "options": ["Soy un enfermero.", "Soy enfermero.", "Es enfermero.", "Somos enfermero."], "answer": 1, "feedback": ["Spanish drops the article before a bare profession.", "Right — *Soy enfermero* (or *enfermera*).", "*Es* means he/she is.", "*Somos* means we are."], "explain": "With *ser* + an unmodified profession, Spanish uses no article: *Soy enfermera*.", "hint": "Spanish skips something English needs here." },
+    { "type": "fill", "prompt": "*Ellos ___ de Argentina, y yo ___ de Uruguay.*", "blanks": [["son"], ["soy"]], "explain": "*Ellos son* (they are), *yo soy* (I am)." },
+    { "type": "recap", "points": ["ser: soy, eres, es, somos, sois, son.", "Subject pronouns are usually dropped; the verb ending says who.", "Use ser for identity, origin, profession, description and time/date.", "No article before a bare profession: Soy profesora."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "*Tú ___ muy inteligente.*", "options": ["soy", "eres", "es", "son"], "answer": 1, "explain": "*Tú eres* — you (informal) are.", "hint": "Which form goes with tú?" },
+    { "type": "mcq", "prompt": "*Es de Colombia* can mean…", "options": ["Only 'He is from Colombia'", "He, she, or you (usted) is/are from Colombia", "I am from Colombia", "They are from Colombia"], "answer": 1, "explain": "*Es* is the form for él, ella and usted, so context — or adding the pronoun — tells you who." },
+    { "type": "fill", "prompt": "*Nosotros ___ estudiantes.*", "blanks": [["somos"]], "explain": "*Nosotros somos* — we are." }
+  ]
+}
