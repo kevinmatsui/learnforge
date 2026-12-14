@@ -1,0 +1,116 @@
+{
+  "id": "m3-l2",
+  "title": "Building an emergency fund",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Life sends bills you can't schedule: a job loss, a broken-down car, an urgent dental visit. Without cash set aside, those surprises go on a credit card at high interest, and one bad month can turn into years of debt.\n\nAn **emergency fund** is cash kept for genuine surprises. A common guideline is **3 to 6 months of essential expenses**: rent, food, utilities, transport, insurance and minimum debt payments. Not your full spending, and not your income: just what you'd need to keep the lights on."
+    },
+    {
+      "type": "example",
+      "problem": "Dani's essential monthly costs: rent $1,300, groceries $400, utilities $150, transport $250, insurance $100, minimum debt payments $200. Size a 3-month and 6-month emergency fund.",
+      "steps": [
+        "Add the essentials: 1,300 + 400 + 150 + 250 + 100 + 200 = $2,400 a month.",
+        "3 months: 3 × 2,400 = $7,200.",
+        "6 months: 6 × 2,400 = $14,400."
+      ],
+      "answer": "Dani's target is somewhere between $7,200 and $14,400."
+    },
+    {
+      "type": "text",
+      "md": "Where in the range should you aim? Lean toward **more months** if:\n\n- your income is irregular, commission-based or freelance,\n- you're the only earner in your household or have dependents,\n- your job would be hard to replace quickly.\n\nLean toward **fewer** if you have stable income and a second earner.\n\nIf the full target feels huge, start with a **starter fund**, such as $1,000 or one month of essentials. That alone covers many common surprises."
+    },
+    {
+      "type": "slider",
+      "prompt": "Dani's 3-month target is $7,200. Drag how much she saves per month to see how many months it takes.",
+      "var": {
+        "name": "monthly",
+        "min": 100,
+        "max": 1500,
+        "step": 50,
+        "initial": 300
+      },
+      "expr": "round(7200 / monthly)",
+      "outputLabel": "Months to reach $7,200",
+      "unit": ""
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these are reasonable uses of an emergency fund?",
+      "options": [
+        "Covering rent after an unexpected layoff",
+        "A last-minute concert ticket sale",
+        "An urgent car repair you need to get to work",
+        "Your annual insurance bill, due on the same date every year",
+        "An unexpected medical bill"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Emergencies are unexpected, necessary and urgent. A ticket sale isn't necessary; the annual bill isn't unexpected, so it belongs in a sinking fund.",
+      "hint": "Ask of each: was it unexpected, and is it necessary?"
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "After you use the fund, **refill it**. Point your automatic savings back at the emergency fund until it's whole again before restarting other goals."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "An emergency fund keeps surprises off high-interest debt.",
+        "Common guideline: 3–6 months of essential expenses, not income.",
+        "Aim higher with irregular income, dependents or a single income.",
+        "Start with a starter fund if the full target feels far away, and refill after use."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Essential expenses are $3,000 a month. What's a 6-month emergency fund?",
+      "options": [
+        "$3,000",
+        "$9,000",
+        "$18,000",
+        "$36,000"
+      ],
+      "answer": 2,
+      "explain": "6 × 3,000 = $18,000.",
+      "hint": "Multiply essentials by the number of months.",
+      "feedback": [
+        "That's one month of essentials, not six.",
+        "$9,000 is three months: the low end of the usual range.",
+        "Right: 6 × $3,000 = $18,000.",
+        "$36,000 is a full year of essentials."
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Who should probably aim for the higher end of the 3–6 month range?",
+      "options": [
+        "A salaried worker in a dual-income household with no dependents",
+        "A freelance designer whose income swings month to month and who supports a child",
+        "Someone who just started a sinking fund",
+        "Anyone with a credit card"
+      ],
+      "answer": 1,
+      "explain": "Irregular income and dependents both raise the risk and the cost of a gap in earnings."
+    },
+    {
+      "type": "fill",
+      "prompt": "An emergency fund is sized from essential ___, not from income.",
+      "blanks": [
+        [
+          "expenses",
+          "costs",
+          "spending",
+          "expense"
+        ]
+      ],
+      "explain": "It needs to cover what you must pay to get by, which is usually less than what you earn or spend overall."
+    }
+  ]
+}

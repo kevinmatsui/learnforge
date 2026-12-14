@@ -1,0 +1,125 @@
+{
+  "id": "m4-l4",
+  "title": "Credit reports and credit scores",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Lenders want to know how you've handled debt before. That history lives in your **credit report**: a record of your credit accounts, balances, limits, payment history and any accounts sent to collections. In the US, three main credit bureaus (Equifax, Experian and TransUnion) keep separate reports. Other countries have their own bureaus and systems.\n\nA **credit score** is a number calculated from your report that predicts how likely you are to repay on time. It can affect whether you're approved for loans, the interest rate you get, and sometimes renting an apartment."
+    },
+    {
+      "type": "text",
+      "md": "The most widely used US score, FICO, runs from 300 to 850. FICO describes its main factors with approximate weights:\n\n- **Payment history (~35%)** — do you pay on time?\n- **Amounts owed (~30%)** — including **credit utilization**: card balances ÷ card limits.\n- **Length of credit history (~15%)** — how long your accounts have been open.\n- **New credit (~10%)** — recent applications and new accounts.\n- **Credit mix (~10%)** — the variety of credit types you handle.\n\nNotice what's missing: your income and your savings aren't part of the score."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each behavior to the score factor it mainly affects.",
+      "pairs": [
+        [
+          "Paying a bill 45 days late",
+          "Payment history"
+        ],
+        [
+          "Running a card balance up to near its limit",
+          "Amounts owed (utilization)"
+        ],
+        [
+          "Keeping your oldest card open",
+          "Length of credit history"
+        ],
+        [
+          "Applying for four new cards in a month",
+          "New credit"
+        ]
+      ],
+      "explain": "Payment history and amounts owed together make up roughly two-thirds of a FICO score, so on-time payments and low balances matter most."
+    },
+    {
+      "type": "slider",
+      "prompt": "Your total card limits are $5,000. Drag your total card balance to see your credit utilization.",
+      "var": {
+        "name": "balance",
+        "min": 0,
+        "max": 5000,
+        "step": 100,
+        "initial": 1500
+      },
+      "expr": "round(balance / 5000 * 100)",
+      "outputLabel": "Credit utilization",
+      "unit": "%"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "A common rule of thumb is to keep utilization **below 30%**, and lower is generally better. Paying your card down before the statement closes lowers the balance that gets reported."
+    },
+    {
+      "type": "text",
+      "md": "Check your own reports regularly for errors, such as accounts you didn't open (a sign of identity theft) or payments wrongly marked late. If you find one, you can dispute it with the bureau.\n\nChecking your own report or score is a **soft inquiry** and doesn't hurt your score. A **hard inquiry** happens when you apply for credit and a lender pulls your report; a few can lower your score slightly for a while."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these are likely to help a credit score over time?",
+      "options": [
+        "Paying every bill on time",
+        "Keeping card balances low relative to limits",
+        "Applying for several new cards at once",
+        "Checking your own credit report",
+        "Disputing an error that shows a late payment you never made"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explain": "On-time payments, low utilization and fixing genuine errors help. Many applications add hard inquiries. Checking your own report is neutral: it doesn't hurt, but it doesn't raise the score either."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Your credit report records your debt history; your score summarizes it.",
+        "Payment history and amounts owed are the two biggest FICO factors.",
+        "Utilization = card balances ÷ limits; lower is better, under 30% is a common rule of thumb.",
+        "Checking your own report doesn't hurt; dispute any errors you find."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "Balances of $800 on cards with a combined limit of $4,000 is a utilization of ___%.",
+      "blanks": [
+        [
+          "20",
+          "20%"
+        ]
+      ],
+      "explain": "800 ÷ 4,000 = 0.20 = 20%.",
+      "hint": "Divide the balance by the limit."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is NOT part of a FICO credit score?",
+      "options": [
+        "Payment history",
+        "Credit utilization",
+        "Your annual income",
+        "Length of credit history"
+      ],
+      "answer": 2,
+      "explain": "Income may matter to a lender's decision, but it isn't an input to the score itself."
+    },
+    {
+      "type": "mcq",
+      "prompt": "You close an unused card with a $3,000 limit. Your other card has a $1,000 balance and a $2,000 limit. What happens to your utilization?",
+      "options": [
+        "It stays at 20%",
+        "It rises from 20% to 50%",
+        "It falls to 0%",
+        "Closing cards never affects utilization"
+      ],
+      "answer": 1,
+      "explain": "Before: 1,000 ÷ 5,000 = 20%. After: 1,000 ÷ 2,000 = 50%. Less total credit means higher utilization.",
+      "hint": "Total limits drop from $5,000 to $2,000; the balance stays the same."
+    }
+  ]
+}

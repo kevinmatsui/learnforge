@@ -1,0 +1,124 @@
+{
+  "id": "m4-l3",
+  "title": "Paying off debt: avalanche vs snowball",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "If you have several debts, both popular payoff methods share the same base:\n\n1. Pay the **minimum on every debt**, every month, so nothing goes late.\n2. Send **all extra money** to **one** target debt.\n3. When the target is paid off, roll its payment onto the next target.\n\nThey differ only in which debt is the target:\n\n- **Debt avalanche** — highest interest rate first. Mathematically saves the most interest.\n- **Debt snowball** — smallest balance first. Pays off whole debts sooner, giving quick wins that keep people motivated."
+    },
+    {
+      "type": "example",
+      "problem": "Riley's debts: store card $600 at 15%, credit card $4,000 at 24%, personal loan $2,500 at 11%, car loan $8,000 at 6%. List the payoff order for each method.",
+      "steps": [
+        "Avalanche sorts by rate, highest first: credit card (24%), store card (15%), personal loan (11%), car loan (6%).",
+        "Snowball sorts by balance, smallest first: store card ($600), personal loan ($2,500), credit card ($4,000), car loan ($8,000).",
+        "Why avalanche saves money: each extra $100 sent to the 24% card avoids about $24 of interest a year, versus about $15 on the store card."
+      ],
+      "answer": "Avalanche: credit card → store card → personal loan → car. Snowball: store card → personal loan → credit card → car."
+    },
+    {
+      "type": "order",
+      "prompt": "Jamie has four debts. Using the snowball method, put them in payoff order.",
+      "items": [
+        "Furniture loan: $750 at 12%",
+        "Credit card: $1,900 at 26%",
+        "Student loan: $5,200 at 5%",
+        "Car loan: $9,800 at 7%"
+      ],
+      "explain": "Snowball ignores rates and goes from smallest balance to largest. For comparison, the avalanche order would be credit card (26%), furniture loan (12%), car loan (7%), student loan (5%)."
+    },
+    {
+      "type": "text",
+      "md": "Which should you choose? If you'll stick with it either way, the **avalanche** costs less. But a plan only works if you follow it. If you've abandoned debt plans before, the snowball's early wins may be worth the extra interest.\n\nThe gap between the two is often modest when interest rates are similar, and large when one debt has a much higher rate. Either method beats paying minimums with no plan.\n\nOne rule applies to both: **stop adding new debt** while you pay off the old."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Debts: A $500 at 9%, B $3,000 at 22%, C $1,200 at 17%. Which is the avalanche's first target?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "Whichever is oldest"
+      ],
+      "answer": 1,
+      "feedback": [
+        "A is the snowball's pick: smallest balance.",
+        "Right: B has the highest rate, 22%.",
+        "C is in the middle on both rate and balance.",
+        "Age doesn't matter in either method."
+      ],
+      "explain": "Avalanche targets the highest interest rate, regardless of balance size.",
+      "hint": "Avalanche looks at rates, not balances."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        [
+          "Debt avalanche",
+          "Highest interest rate first"
+        ],
+        [
+          "Debt snowball",
+          "Smallest balance first"
+        ],
+        [
+          "Rolling the payment",
+          "Adding a paid-off debt's payment to the next target"
+        ],
+        [
+          "Minimum payments",
+          "Paid on every debt, every month, in both methods"
+        ]
+      ],
+      "explain": "Both methods are the same machine with a different targeting rule."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Pay minimums on everything; send all extra money to one target.",
+        "Avalanche = highest rate first; saves the most interest.",
+        "Snowball = smallest balance first; quick wins for motivation.",
+        "Roll each freed-up payment onto the next debt, and stop adding new debt."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Debts: A $500 at 9%, B $3,000 at 22%, C $1,200 at 17%. Which is the snowball's first target?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": 0,
+      "explain": "Snowball targets the smallest balance: A at $500.",
+      "hint": "Snowball looks at balances, not rates."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does the avalanche method usually cost less in total?",
+      "options": [
+        "It pays off the most debts quickly",
+        "Extra money goes where interest is most expensive",
+        "It lowers your interest rates",
+        "It skips minimum payments"
+      ],
+      "answer": 1,
+      "explain": "Each extra dollar on the highest-rate debt avoids the most interest."
+    },
+    {
+      "type": "fill",
+      "prompt": "Each extra $100 paid toward a 20% APR debt avoids about $___ of interest a year.",
+      "blanks": [
+        [
+          "20",
+          "$20"
+        ]
+      ],
+      "explain": "20% × $100 = $20 a year.",
+      "hint": "Apply the yearly rate to the $100."
+    }
+  ]
+}

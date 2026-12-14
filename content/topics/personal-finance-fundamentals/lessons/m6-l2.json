@@ -1,0 +1,123 @@
+{
+  "id": "m6-l2",
+  "title": "Scams and expensive traps",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Scams change their costumes constantly: a fake bank fraud alert, a \"government\" fine, a tech-support pop-up, an online romance, a can't-lose crypto opportunity. The **red flags** barely change:\n\n- **Urgency** — \"act now or your account will be closed.\"\n- **Unusual payment** — gift cards, wire transfers, cryptocurrency, or payment apps to a stranger.\n- **Guaranteed high returns** — real investments carry risk, as you saw in Module 5.\n- **Secrecy** — \"don't tell your bank or your family.\"\n- **Unexpected contact** — they reached out to you, not the other way round."
+    },
+    {
+      "type": "multi",
+      "prompt": "A text says: 'Your bank account is locked. Tap this link within 30 minutes and confirm your password to avoid closure.' Which red flags are present?",
+      "options": [
+        "Urgency",
+        "Unexpected contact",
+        "A request for sensitive login details",
+        "A guaranteed investment return",
+        "Payment by gift card"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "The 30-minute deadline, the unsolicited message and the password request are all present. Legitimate banks don't ask you to confirm passwords through a text link.",
+      "hint": "Check the message against each red flag in the list above."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "The universal defense: **stop and verify independently.** Hang up or close the message, then contact the organization using a number or app you find yourself, such as the number on the back of your card. A real bank, agency or company can wait ten minutes."
+    },
+    {
+      "type": "multi",
+      "prompt": "You realize you just sent money to a scammer. Which of these should you do right away?",
+      "options": [
+        "Stop all contact and call your bank or payment provider to try to stop or reverse the payment",
+        "Pay the 'recovery fee' someone contacts you about to get your money back",
+        "Change any passwords you shared and turn on two-factor authentication",
+        "Wait a few days to see whether the scammer returns the money",
+        "Report the scam to your country's fraud or consumer protection agency"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explain": "Speed matters most with your bank or payment provider, since some transfers can only be stopped in the first hours. Then secure your accounts, report the scam and watch your statements. Two-factor authentication (2FA) means logging in needs a second proof, such as a one-time code sent to your phone, so a stolen password alone isn't enough. 'Recovery' offers are a common follow-up scam, and waiting only helps the scammer.",
+      "hint": "Which options act quickly, and which hand the scammer more time or money?"
+    },
+    {
+      "type": "text",
+      "md": "Some traps are legal but still expensive. A **payday loan** lends a small amount until your next paycheck for a flat fee. Say the fee is $15 for every $100 borrowed for two weeks. That sounds like 15%, but there are 26 two-week periods in a year:\n\n**15% × 26 = 390% APR.**\n\nCompare that with even an expensive credit card at around 25–30%. Other traps to watch: rent-to-own deals, and stacking several buy-now-pay-later plans until the payments overwhelm your budget."
+    },
+    {
+      "type": "slider",
+      "prompt": "A payday lender charges a fee per $100 borrowed for two weeks. Drag the fee to see the equivalent APR.",
+      "var": {
+        "name": "fee",
+        "min": 5,
+        "max": 30,
+        "step": 1,
+        "initial": 15
+      },
+      "expr": "fee * 26",
+      "outputLabel": "Equivalent APR",
+      "unit": "%"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Red flags: urgency, odd payment methods, guaranteed returns, secrecy, unexpected contact.",
+        "Stop and verify through a channel you look up yourself.",
+        "If you've been scammed, stop contact and call your bank right away, then secure accounts and report.",
+        "Payday loan fees that look small can equal APRs in the hundreds of percent."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "A payday loan charges $20 per $100 for two weeks. What's the approximate APR?",
+      "options": [
+        "20%",
+        "52%",
+        "260%",
+        "520%"
+      ],
+      "answer": 3,
+      "explain": "20% per two weeks × 26 periods = 520% APR.",
+      "hint": "How many two-week periods are in a year?",
+      "feedback": [
+        "20% is the fee for just two weeks, not a year.",
+        "52% multiplies by 2.6 instead of the 26 two-week periods in a year.",
+        "260% would mean only 13 periods; a year has 26 two-week periods.",
+        "Right: 20% × 26 = 520% APR."
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Someone you met online, but never in person, asks you to wire money for an emergency and keep it between you two. What's the best response?",
+      "options": [
+        "Send a smaller amount to be safe",
+        "Decline, and talk it over with someone you trust",
+        "Ask them to pay you back with interest",
+        "Send gift cards instead of a wire"
+      ],
+      "answer": 1,
+      "explain": "A request for money from someone you've never met, plus secrecy, matches a common romance-scam pattern. Talking to someone you trust breaks the isolation scammers rely on."
+    },
+    {
+      "type": "fill",
+      "prompt": "Real investments carry risk, so a promised '___ high return' is a classic scam red flag.",
+      "blanks": [
+        [
+          "guaranteed",
+          "risk-free",
+          "riskless"
+        ]
+      ],
+      "explain": "Higher returns always come with risk. Anyone promising high returns with no risk is selling something else."
+    }
+  ]
+}

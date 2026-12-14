@@ -1,0 +1,126 @@
+{
+  "id": "m5-l2",
+  "title": "Risk, return and diversification",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Three building blocks make up most portfolios:\n\n- **Stocks (shares)** — small pieces of ownership in companies. Highest long-run growth historically, but prices can swing wildly; broad stock markets have fallen more than 30% in severe downturns.\n- **Bonds** — loans you make to governments or companies, which pay interest. Usually steadier than stocks, with lower expected returns.\n- **Cash** — savings accounts and similar. Very stable, but returns often barely keep up with inflation.\n\nThe pattern: **higher expected return comes with higher risk**, meaning bigger and less predictable ups and downs. There's no reliable way to get high returns without accepting some risk."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each asset to its description.",
+      "pairs": [
+        [
+          "Stock",
+          "A share of ownership in a company"
+        ],
+        [
+          "Bond",
+          "A loan to a government or company that pays interest"
+        ],
+        [
+          "Cash savings",
+          "Stable value, low return"
+        ],
+        [
+          "Fund",
+          "A pooled basket of many investments bought in one go"
+        ]
+      ],
+      "explain": "A fund lets you own hundreds or thousands of stocks or bonds with a single purchase, which leads straight to diversification."
+    },
+    {
+      "type": "text",
+      "md": "**Diversification** means spreading your money across many investments so no single failure can sink you.\n\nPut all your money in one company and it goes bankrupt: you lose 100%. Spread it evenly across 500 companies and one bankruptcy costs you 0.2% of your portfolio.\n\nDiversification reduces the risk that comes from individual companies. It can't remove **market risk**, when almost everything falls together in a recession. That's why your **time horizon** matters too."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "md": "A common rule of thumb: money you'll need **within about five years** generally shouldn't depend on the stock market. Stocks have usually recovered from crashes, but recovery can take years, and you don't want to be forced to sell at the bottom to pay for a house or tuition."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which portfolio is most diversified?",
+      "options": [
+        "All savings in your employer's stock",
+        "Three tech company stocks",
+        "A fund holding thousands of companies across many industries and countries",
+        "Two funds that both track the same 50 tech stocks"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Doubly risky: if your employer struggles, your job and your savings suffer together.",
+        "Three companies in one industry can all fall at once.",
+        "Right: thousands of holdings across industries and countries means no single failure dominates.",
+        "Two funds holding the same stocks is overlap, not diversification."
+      ],
+      "explain": "Diversification is about the number and variety of underlying holdings, not the number of accounts or funds.",
+      "hint": "Count the different companies and industries underneath, not the number of funds."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which statements about risk are true?",
+      "options": [
+        "Higher expected returns generally come with bigger swings",
+        "Diversification eliminates all investment risk",
+        "Money needed next year is usually better kept out of stocks",
+        "Bonds generally swing less than stocks",
+        "A guaranteed high return with no risk is a normal investment"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explain": "Diversification reduces but can't eliminate risk. And a 'guaranteed high return' is a classic scam red flag, which you'll meet in Module 6."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Stocks: ownership, higher expected growth, bigger swings. Bonds: loans, steadier. Cash: stable, low return.",
+        "Higher expected return means accepting higher risk.",
+        "Diversification limits the damage from any single investment, but not market-wide drops.",
+        "Match investments to your time horizon; short-term money stays safe."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "What is a bond?",
+      "options": [
+        "Ownership in a company",
+        "A loan to a government or company that pays interest",
+        "A type of savings account",
+        "A guaranteed investment"
+      ],
+      "answer": 1,
+      "explain": "Bondholders are lenders; stockholders are owners."
+    },
+    {
+      "type": "fill",
+      "prompt": "If your money is spread evenly across 200 companies and one goes bankrupt, you lose about ___% of your portfolio.",
+      "blanks": [
+        [
+          "0.5",
+          ".5",
+          "0.5%"
+        ]
+      ],
+      "explain": "1 ÷ 200 = 0.005 = 0.5%.",
+      "hint": "Each company is 1/200 of the total."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What can diversification NOT protect you from?",
+      "options": [
+        "One company going bankrupt",
+        "One industry having a bad year",
+        "A broad market downturn that hits almost everything",
+        "A single CEO scandal"
+      ],
+      "answer": 2,
+      "explain": "When nearly everything falls together, spreading across many holdings doesn't help much. Time horizon and asset mix handle that risk."
+    }
+  ]
+}

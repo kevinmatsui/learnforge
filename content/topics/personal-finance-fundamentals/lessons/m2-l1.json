@@ -1,0 +1,110 @@
+{
+  "id": "m2-l1",
+  "title": "Gross pay vs take-home pay",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "A job offer says \"$60,000 a year\". That's **gross pay**: your earnings before anything is taken out.\n\nWhat actually lands in your bank account is **net pay**, also called take-home pay. The difference can be large, and budgeting from the gross number is one of the most common beginner mistakes. Your rent gets paid from net pay, so your budget starts there."
+    },
+    {
+      "type": "text",
+      "md": "Common **paycheck deductions** include:\n\n- **Income tax withholding** — tax collected from each paycheck in advance.\n- **Social insurance / payroll taxes** — contributions to public pension and health programs (names vary by country).\n- **Benefit premiums** — your share of workplace health, dental or other insurance.\n- **Retirement contributions** — money you've chosen to send to a workplace retirement plan.\n\nSome deductions are mandatory; others, like retirement contributions, are choices that move money to your future self rather than losing it."
+    },
+    {
+      "type": "example",
+      "problem": "Alex earns $60,000 a year, paid monthly. Illustrative deductions: 18% for all taxes combined, 5% to a retirement plan, and $150 a month for health insurance. What's Alex's monthly take-home pay?",
+      "steps": [
+        "Monthly gross pay: 60,000 ÷ 12 = $5,000.",
+        "Taxes: 18% × 5,000 = $900.",
+        "Retirement: 5% × 5,000 = $250.",
+        "Health insurance: $150.",
+        "Net pay: 5,000 − 900 − 250 − 150 = $3,700."
+      ],
+      "answer": "About $3,700 a month, or 74% of gross. Alex's budget should be built on $3,700, not $5,000."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Tax rates here are made up for illustration, and the example keeps the math simple by taking tax on the full $5,000. In reality, many countries take some deductions, such as workplace retirement contributions, out **before** income tax is calculated, which lowers the tax. Real rates and rules depend on your country, income and situation, and they change. Your actual pay stub is the best source for your own numbers."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the steps for turning a job offer into a budget's income line in order.",
+      "items": [
+        "Start from the annual salary on the offer",
+        "Divide it by the number of pay periods to get gross pay per paycheck",
+        "Subtract all deductions: taxes, benefit premiums and retirement contributions",
+        "Use the result, your net pay, as the income line in your budget"
+      ],
+      "explain": "Each step needs the one before it: you can't get per-paycheck pay without the salary, can't find net pay without gross pay per paycheck, and can't budget until you know net pay. The order you subtract the individual deductions in doesn't matter."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sara's offer letter says $48,000 a year. She plans her rent assuming $4,000 a month. What's the flaw?",
+      "options": [
+        "Nothing: 48,000 ÷ 12 = 4,000",
+        "She's budgeting from gross pay; her take-home will be noticeably less",
+        "She should divide by 52 instead",
+        "Rent should be budgeted yearly"
+      ],
+      "answer": 1,
+      "feedback": [
+        "The arithmetic is right, but $4,000 is gross pay. Deductions come out before she sees it.",
+        "Right: taxes and deductions mean her real monthly income is lower.",
+        "Dividing by 52 gives weekly pay, which doesn't fix the problem.",
+        "Rent is usually paid monthly; the issue is which income figure she uses."
+      ],
+      "explain": "Budgets must be built on net pay. Using gross pay makes every category look more affordable than it is.",
+      "hint": "Is $48,000 the amount she'll actually receive?"
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Gross pay is before deductions; net (take-home) pay is what you receive.",
+        "Deductions include taxes, benefit premiums and retirement contributions.",
+        "Retirement contributions are money moved to your future, not lost.",
+        "Always build your budget on net pay."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "fill",
+      "prompt": "Monthly gross pay is $4,000 and total deductions are $1,000. Net pay is $___ a month.",
+      "blanks": [
+        [
+          "3000",
+          "3,000",
+          "$3,000",
+          "$3000"
+        ]
+      ],
+      "explain": "4,000 − 1,000 = $3,000."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which deduction is usually a choice rather than a requirement?",
+      "options": [
+        "Income tax withholding",
+        "Mandatory payroll taxes",
+        "Contributions to a workplace retirement plan",
+        "Court-ordered wage garnishment"
+      ],
+      "answer": 2,
+      "explain": "You usually choose whether and how much to contribute to a workplace retirement plan; taxes and court orders aren't optional.",
+      "hint": "Which one moves money to your own future account?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why should a budget start from net pay?",
+      "options": [
+        "Net pay is always bigger",
+        "It's the money you actually have available to spend and save",
+        "Gross pay changes every month",
+        "Lenders require it"
+      ],
+      "answer": 1,
+      "explain": "Deductions are already gone before you can spend anything, so net pay is your real starting amount."
+    }
+  ]
+}

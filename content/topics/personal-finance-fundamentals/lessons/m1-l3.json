@@ -1,0 +1,133 @@
+{
+  "id": "m1-l3",
+  "title": "Inflation and purchasing power",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "**Inflation** is the general rise in prices over time. When inflation is 3% a year, a basket of groceries that costs $100 today costs about $103 next year.\n\nYour $100 bill doesn't change, but what it can buy does. That buying ability is called **purchasing power**. Inflation quietly shrinks it.\n\nThe rates in this lesson are illustrative. Real inflation varies by country and year, sometimes near zero, sometimes far higher."
+    },
+    {
+      "type": "slider",
+      "prompt": "A basket of goods costs $100 today. With 3% yearly inflation, what does it cost after n years?",
+      "var": {
+        "name": "n",
+        "min": 0,
+        "max": 30,
+        "step": 1,
+        "initial": 10
+      },
+      "expr": "round(100 * 1.03 ^ n)",
+      "outputLabel": "Price of the same basket",
+      "unit": "$"
+    },
+    {
+      "type": "text",
+      "md": "Notice the slider grows faster over time. Inflation compounds: each year's increase applies to the already-higher price. At 3%, prices roughly double in about 24 years.\n\nThat's why cash sitting in a zero-interest account isn't truly \"safe\" over long periods. The number stays the same while its purchasing power falls."
+    },
+    {
+      "type": "text",
+      "md": "To judge whether your money is really growing, compare what it earns to inflation.\n\n- The **nominal return** is the rate you're quoted, like 4% on savings.\n- The **real return** is what's left after inflation.\n\nA handy approximation: **real return ≈ nominal return − inflation.** Earning 4% with 3% inflation is about a 1% real gain. Earning 1% with 3% inflation is about a 2% real *loss*, even though your balance goes up."
+    },
+    {
+      "type": "example",
+      "problem": "Priya's savings account pays 2% a year. Inflation is 5%. She has $10,000. Roughly what happens to her purchasing power over one year?",
+      "steps": [
+        "Real return ≈ 2% − 5% = −3%.",
+        "Her balance grows to $10,200.",
+        "But things that cost $10,000 now cost about $10,500.",
+        "Her money buys roughly 3% less than it did a year ago."
+      ],
+      "answer": "Her account shows more dollars, but she can buy about 3% less with them."
+    },
+    {
+      "type": "fill",
+      "prompt": "An investment earns 7% a year while inflation is 2%. Its approximate real return is ___%.",
+      "blanks": [
+        [
+          "5",
+          "5%"
+        ]
+      ],
+      "explain": "7% − 2% = 5% real return.",
+      "hint": "Subtract inflation from the nominal rate."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is the best description of what inflation does to $1,000 kept in a drawer for 10 years?",
+      "options": [
+        "Nothing: it's still $1,000",
+        "It becomes less than $1,000 in dollars",
+        "It's still $1,000 in dollars, but buys less",
+        "It grows with prices"
+      ],
+      "answer": 2,
+      "feedback": [
+        "The number is unchanged, but that's only half the story.",
+        "Inflation doesn't remove dollars; it changes what they buy.",
+        "Right: same face value, lower purchasing power.",
+        "Cash in a drawer earns nothing, so it can't keep up with rising prices."
+      ],
+      "explain": "Inflation leaves the face value alone and lowers the purchasing power."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Inflation is the general rise in prices; it reduces purchasing power.",
+        "It compounds, so its effect grows over long periods.",
+        "Real return ≈ nominal return − inflation.",
+        "A rising balance can still mean falling purchasing power."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Savings earn 3% while inflation is 3%. Roughly what's your real return?",
+      "options": [
+        "6%",
+        "3%",
+        "0%",
+        "−3%"
+      ],
+      "answer": 2,
+      "explain": "3% − 3% = 0%: your purchasing power just holds steady.",
+      "hint": "Real return ≈ nominal return − inflation.",
+      "feedback": [
+        "Inflation is subtracted, not added: it eats into what you earn.",
+        "3% is the nominal rate; you still need to subtract inflation.",
+        "Right: 3% − 3% = 0%, so purchasing power holds steady.",
+        "That would be the case if the account paid 0% while prices rose 3%."
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does inflation matter more for money you won't use for 20 years than for next month's rent?",
+      "options": [
+        "Inflation only happens in the long run",
+        "Its effect compounds, so small yearly rises add up to large changes over decades",
+        "It matters equally, because prices rise the same amount either way",
+        "Rent prices are fixed by law, so inflation can't touch them"
+      ],
+      "answer": 1,
+      "explain": "A few percent a year barely shows in a month but compounds into a large loss of purchasing power over decades.",
+      "hint": "Think about what the slider did as n got larger.",
+      "feedback": [
+        "Prices rise a little every month too; the effect is just small over a short time.",
+        "Right: a few percent a year compounds into a big change over decades.",
+        "Over one month prices barely move; over 20 years the same yearly rate adds up to a large change.",
+        "Rents usually rise with inflation too, and the question is about time, not the type of cost."
+      ]
+    },
+    {
+      "type": "fill",
+      "prompt": "The amount of goods and services your money can buy is called its ___ power.",
+      "blanks": [
+        [
+          "purchasing",
+          "buying"
+        ]
+      ],
+      "explain": "Purchasing power falls when prices rise faster than your money grows."
+    }
+  ]
+}

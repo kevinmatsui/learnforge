@@ -1,0 +1,1134 @@
+{
+  "slug": "personal-finance-fundamentals",
+  "title": "Personal Finance Fundamentals",
+  "category": "finance",
+  "emoji": "💰",
+  "tier": "A",
+  "tagline": "Budget, save, borrow wisely and start investing, with real numbers.",
+  "description": "A practical first course in managing your own money. You'll measure where you stand, build a budget you can actually keep, set up an emergency fund, understand how interest works for and against you, and learn the basics of investing, insurance and avoiding costly mistakes. Everything is taught with worked numbers, not jargon.",
+  "estHours": 5,
+  "levels": [
+    "beginner"
+  ],
+  "prerequisites": [
+    "Basic arithmetic (add, multiply, divide)",
+    "Comfort with percentages"
+  ],
+  "outcomes": [
+    "Calculate your net worth and monthly cash flow and explain what each tells you",
+    "Build a working budget from take-home pay, including sinking funds for irregular bills",
+    "Size an emergency fund and choose a sensible place to keep it",
+    "Compute interest costs on debt and pick a payoff strategy",
+    "Explain compound growth, diversification and why investment fees matter",
+    "Read an insurance policy's premium, deductible and coinsurance, and spot common scams"
+  ],
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Your financial picture",
+      "summary": "Net worth, cash flow, trade-offs and how inflation quietly changes what money is worth.",
+      "lessons": [
+        {
+          "id": "m1-l1",
+          "title": "Net worth and cash flow",
+          "minutes": 6,
+          "objectives": [
+            "Calculate net worth from assets and liabilities",
+            "Calculate monthly cash flow and explain why it matters"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l2",
+          "title": "Needs, wants and opportunity cost",
+          "minutes": 5,
+          "objectives": [
+            "Sort spending into needs and wants",
+            "Identify the opportunity cost of a spending choice"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m1-l3",
+          "title": "Inflation and purchasing power",
+          "minutes": 6,
+          "objectives": [
+            "Explain how inflation erodes purchasing power",
+            "Estimate a real return from a nominal return and inflation"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "fill",
+          "prompt": "Assets of $30,000 and liabilities of $22,000 give a net worth of $___.",
+          "blanks": [
+            [
+              "8000",
+              "8,000",
+              "$8,000",
+              "$8000"
+            ]
+          ],
+          "explain": "Net worth = assets − liabilities = 30,000 − 22,000 = $8,000.",
+          "hint": "Subtract what you owe from what you own."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Your take-home pay is $3,000 a month and you spend $3,200. Which statement is true?",
+          "options": [
+            "Your cash flow is −$200 a month, so you're funding the gap with savings or debt",
+            "Your net worth must be negative",
+            "Your cash flow is +$200 a month",
+            "Nothing to worry about, as long as your net worth is still positive and you have savings to draw on"
+          ],
+          "answer": 0,
+          "explain": "Cash flow = money in − money out = 3,000 − 3,200 = −$200. That gap has to come from somewhere: savings shrink or debt grows. Net worth is a separate snapshot.",
+          "hint": "Cash flow is money in minus money out."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are liabilities?",
+          "options": [
+            "A student loan balance",
+            "A car you own outright",
+            "An unpaid credit card balance",
+            "Money in a savings account",
+            "The remaining balance on a mortgage"
+          ],
+          "answers": [
+            0,
+            2,
+            4
+          ],
+          "explain": "Liabilities are what you owe: loans, card balances, mortgages. The car and the savings are assets."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Inflation is 4% a year and your savings account pays 1%. Roughly what happens to the purchasing power of your savings each year?",
+          "options": [
+            "It grows about 1%",
+            "It falls about 3%",
+            "It falls about 4%",
+            "It grows about 5%"
+          ],
+          "answer": 1,
+          "explain": "Real return ≈ nominal return − inflation = 1% − 4% = −3%. The balance rises, but it buys less.",
+          "hint": "Subtract inflation from the rate you earn.",
+          "feedback": [
+            "The balance grows 1%, but prices grow 4%, so it buys less.",
+            "Right: 1% − 4% ≈ −3% a year in purchasing power.",
+            "That ignores the 1% the account does pay.",
+            "Inflation is subtracted from your return, not added."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Budgeting that works",
+      "summary": "From gross pay to take-home pay, then a budget that gives every dollar a job, including the bills that don't arrive monthly.",
+      "lessons": [
+        {
+          "id": "m2-l1",
+          "title": "Gross pay vs take-home pay",
+          "minutes": 5,
+          "objectives": [
+            "Distinguish gross pay from net (take-home) pay",
+            "Name common paycheck deductions"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l2",
+          "title": "Two budgeting methods: 50/30/20 and zero-based",
+          "minutes": 7,
+          "objectives": [
+            "Apply the 50/30/20 guideline to a take-home income",
+            "Build a zero-based budget where income minus assignments equals zero"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m2-l3",
+          "title": "Tracking spending and sinking funds",
+          "minutes": 6,
+          "objectives": [
+            "Classify expenses as fixed, variable or irregular",
+            "Calculate a monthly sinking-fund contribution for an irregular bill"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Using the 50/30/20 guideline, how much of a $4,200 monthly take-home pay goes to savings and extra debt payments?",
+          "options": [
+            "$420",
+            "$840",
+            "$1,260",
+            "$2,100"
+          ],
+          "answer": 1,
+          "explain": "20% of $4,200 = $840. ($1,260 is the 30% for wants; $2,100 is the 50% for needs.)",
+          "hint": "The '20' is the savings slice.",
+          "feedback": [
+            "$420 is 10%; the savings slice is 20%.",
+            "Right: 20% × $4,200 = $840.",
+            "$1,260 is the 30% wants slice.",
+            "$2,100 is the 50% needs slice."
+          ]
+        },
+        {
+          "type": "fill",
+          "prompt": "A $720 car registration is due in 9 months. To cover it with a sinking fund, set aside $___ a month.",
+          "blanks": [
+            [
+              "80",
+              "$80",
+              "80.00",
+              "$80.00"
+            ]
+          ],
+          "explain": "$720 ÷ 9 months = $80 a month."
+        },
+        {
+          "type": "mcq",
+          "prompt": "In a zero-based budget, what does 'zero' refer to?",
+          "options": [
+            "You spend nothing on wants",
+            "Income minus every dollar you assign (spending, saving, debt) equals zero",
+            "Your bank balance hits zero at the end of every month because everything gets spent",
+            "You carry zero debt"
+          ],
+          "answer": 1,
+          "explain": "Every dollar gets a job, including savings. Zero is left unassigned, not unspent.",
+          "hint": "Savings counts as one of the jobs a dollar can have."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these are usually deducted before a paycheck reaches you?",
+          "options": [
+            "Income tax withholding",
+            "Your grocery bill",
+            "Employee share of health insurance premiums",
+            "Retirement plan contributions you signed up for",
+            "Your rent"
+          ],
+          "answers": [
+            0,
+            2,
+            3
+          ],
+          "explain": "Taxes, benefit premiums and workplace retirement contributions come out of gross pay. Rent and groceries are paid from take-home pay."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Saving and emergency funds",
+      "summary": "Make saving automatic, build a cash cushion for surprises, and keep it somewhere safe that still earns something.",
+      "lessons": [
+        {
+          "id": "m3-l1",
+          "title": "Pay yourself first",
+          "minutes": 5,
+          "objectives": [
+            "Explain why saving first beats saving what's left",
+            "Set up an automatic savings plan and calculate its yearly total"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l2",
+          "title": "Building an emergency fund",
+          "minutes": 6,
+          "objectives": [
+            "Size an emergency fund from essential monthly expenses",
+            "Decide what does and doesn't count as an emergency"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m3-l3",
+          "title": "Where to keep your savings",
+          "minutes": 6,
+          "objectives": [
+            "Compare savings options on safety, access and interest",
+            "Explain the difference between an interest rate and APY"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "fill",
+          "prompt": "Essential expenses are $2,200 a month. A 3-month emergency fund is $___.",
+          "blanks": [
+            [
+              "6600",
+              "6,600",
+              "$6,600",
+              "$6600"
+            ]
+          ],
+          "explain": "$2,200 × 3 = $6,600.",
+          "hint": "Use essential expenses, not total income."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is the best fit for an emergency fund?",
+          "options": [
+            "A single company's stock",
+            "An insured savings account you can withdraw from within a day or two",
+            "A long-term retirement account, which may charge penalties for early withdrawals",
+            "Cash hidden at home"
+          ],
+          "answer": 1,
+          "explain": "Emergency money needs to be safe and reachable quickly. Stocks can drop exactly when you need them; retirement accounts may charge penalties; cash at home can be lost or stolen and earns nothing.",
+          "hint": "Think safety and speed of access."
+        },
+        {
+          "type": "mcq",
+          "prompt": "You save $100 from every paycheck and are paid every two weeks. How much do you save in a year?",
+          "options": [
+            "$1,200",
+            "$2,400",
+            "$2,600",
+            "$5,200"
+          ],
+          "answer": 2,
+          "explain": "Biweekly pay means 26 paychecks a year: 26 × $100 = $2,600.",
+          "hint": "How many two-week periods are in 52 weeks?",
+          "feedback": [
+            "That assumes 12 paychecks, one a month.",
+            "That assumes 24 paychecks, twice a month. Every two weeks gives 26.",
+            "Right: 26 paychecks × $100 = $2,600.",
+            "That assumes 52 paychecks, one a week."
+          ]
+        },
+        {
+          "type": "mcq",
+          "prompt": "Two accounts both quote a 3% interest rate. One compounds monthly, one yearly. Which has the higher APY?",
+          "options": [
+            "The monthly one",
+            "The yearly one",
+            "They're identical",
+            "You can't tell without the balance"
+          ],
+          "answer": 0,
+          "explain": "More frequent compounding means interest starts earning interest sooner, so the monthly account's APY is slightly above 3%."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Debt and credit",
+      "summary": "How interest on debt is calculated, why minimum payments are a trap, strategies for paying debt off, and how credit scores work.",
+      "lessons": [
+        {
+          "id": "m4-l1",
+          "title": "How interest on debt works",
+          "minutes": 6,
+          "objectives": [
+            "Convert an APR to an approximate monthly rate",
+            "Calculate simple interest on a loan"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l2",
+          "title": "Credit cards and the minimum-payment trap",
+          "minutes": 7,
+          "objectives": [
+            "Split a card payment into interest and principal",
+            "Explain how paying the statement balance in full avoids interest"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l3",
+          "title": "Paying off debt: avalanche vs snowball",
+          "minutes": 6,
+          "objectives": [
+            "Order debts using the avalanche and snowball methods",
+            "Weigh the trade-off between saving interest and quick wins"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m4-l4",
+          "title": "Credit reports and credit scores",
+          "minutes": 7,
+          "objectives": [
+            "Name the main factors that drive a credit score",
+            "Calculate credit utilization"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "A card has a 24% APR. Roughly how much interest does a $1,500 balance add in one month?",
+          "options": [
+            "$15",
+            "$30",
+            "$360",
+            "$24"
+          ],
+          "answer": 1,
+          "explain": "24% ÷ 12 = 2% a month. 2% of $1,500 = $30.",
+          "hint": "Divide the APR by 12 first.",
+          "feedback": [
+            "$15 is 1% a month; 24% ÷ 12 is 2%.",
+            "Right: 24% ÷ 12 = 2%, and 2% of $1,500 = $30.",
+            "$360 is a full year of interest, not one month.",
+            "$24 confuses the rate with a dollar amount."
+          ]
+        },
+        {
+          "type": "mcq",
+          "prompt": "Debts: store card $900 at 19%, credit card $3,000 at 27%, car loan $7,500 at 5%. Which gets your extra payments first under the snowball method?",
+          "options": [
+            "Store card ($900 at 19%)",
+            "Credit card ($3,000 at 27%)",
+            "Car loan ($7,500 at 5%)",
+            "Split extra evenly across all three"
+          ],
+          "answer": 0,
+          "feedback": [
+            "Right: snowball goes for the smallest balance first.",
+            "That's the avalanche pick, because 27% is the highest rate.",
+            "The car loan is the largest balance and the cheapest rate; it comes last under both methods.",
+            "Both methods pay minimums on everything and focus all extra money on one debt."
+          ],
+          "explain": "Snowball targets the smallest balance ($900) for a quick win. Avalanche would target the 27% card first."
+        },
+        {
+          "type": "fill",
+          "prompt": "A $1,200 balance on a card with a $4,000 limit is a credit utilization of ___%.",
+          "blanks": [
+            [
+              "30",
+              "30%"
+            ]
+          ],
+          "explain": "1,200 ÷ 4,000 = 0.30 = 30%.",
+          "hint": "Divide the balance by the limit."
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which single factor typically carries the most weight in a FICO credit score?",
+          "options": [
+            "Length of credit history",
+            "Payment history",
+            "Number of credit cards",
+            "Your income"
+          ],
+          "answer": 1,
+          "explain": "Paying on time is the biggest factor. Income isn't part of a credit score at all."
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Growing your money",
+      "summary": "Compound growth, the risk-return trade-off, diversification, index funds, fees and tax-advantaged retirement accounts.",
+      "lessons": [
+        {
+          "id": "m5-l1",
+          "title": "Compound growth and the rule of 72",
+          "minutes": 6,
+          "objectives": [
+            "Calculate compound growth over several years",
+            "Estimate doubling time with the rule of 72"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l2",
+          "title": "Risk, return and diversification",
+          "minutes": 7,
+          "objectives": [
+            "Compare stocks, bonds and cash on risk and expected return",
+            "Explain how diversification reduces risk"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m5-l3",
+          "title": "Index funds, fees and retirement accounts",
+          "minutes": 8,
+          "objectives": [
+            "Explain what an index fund is and why fees matter",
+            "Describe how tax-advantaged accounts and employer matches work"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "By the rule of 72, roughly how long does money take to double at 6% a year?",
+          "options": [
+            "6 years",
+            "8 years",
+            "12 years",
+            "72 years"
+          ],
+          "answer": 2,
+          "explain": "72 ÷ 6 = 12 years.",
+          "hint": "Divide 72 by the rate.",
+          "feedback": [
+            "That's the rate, not the doubling time.",
+            "8 years would need a 9% rate (72 ÷ 9).",
+            "Right: 72 ÷ 6 = 12 years.",
+            "72 is the number you divide, not the answer."
+          ]
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which statement about diversification is true?",
+          "options": [
+            "It guarantees you won't lose money",
+            "It reduces the damage any single investment can do to your portfolio",
+            "It means owning several different funds, even if they all hold the same stocks",
+            "It only matters for people with millions to invest"
+          ],
+          "answer": 1,
+          "explain": "Spreading money across many holdings limits the harm from one failure. It doesn't eliminate market-wide drops, and holding overlapping funds isn't real diversification."
+        },
+        {
+          "type": "multi",
+          "prompt": "Which of these generally help a long-term investor?",
+          "options": [
+            "Low fees",
+            "Starting early",
+            "Frequently moving in and out of the market based on news",
+            "Collecting a full employer match",
+            "Keeping money for next month's rent in stocks"
+          ],
+          "answers": [
+            0,
+            1,
+            3
+          ],
+          "explain": "Low costs, more time compounding and free matching money all help. Trading on news tends to hurt, and money needed soon shouldn't be exposed to stock swings.",
+          "hint": "Think about fees, time and free money."
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Protecting yourself and putting it together",
+      "summary": "Insurance basics, scams and costly traps, and an order of operations that ties the whole course together.",
+      "lessons": [
+        {
+          "id": "m6-l1",
+          "title": "Insurance basics: premiums and deductibles",
+          "minutes": 7,
+          "objectives": [
+            "Define premium, deductible, coinsurance and out-of-pocket maximum",
+            "Calculate what you pay on a claim"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l2",
+          "title": "Scams and expensive traps",
+          "minutes": 6,
+          "objectives": [
+            "Recognize the red flags of common scams",
+            "Calculate the true annual cost of a payday loan"
+          ],
+          "authored": true
+        },
+        {
+          "id": "m6-l3",
+          "title": "Your money order of operations",
+          "minutes": 6,
+          "objectives": [
+            "Sequence common financial priorities",
+            "Turn a vague wish into a specific, dated money goal"
+          ],
+          "authored": true
+        }
+      ],
+      "quiz": [
+        {
+          "type": "mcq",
+          "prompt": "Your plan has a $1,000 deductible and 20% coinsurance after that. A covered bill is $4,000. What do you pay (assuming you haven't hit your out-of-pocket maximum)?",
+          "options": [
+            "$800",
+            "$1,000",
+            "$1,600",
+            "$4,000"
+          ],
+          "answer": 2,
+          "explain": "You pay the first $1,000, then 20% of the remaining $3,000 = $600. Total $1,600.",
+          "hint": "Deductible first, then coinsurance on what's left.",
+          "feedback": [
+            "$800 is 20% of the whole bill; the deductible comes first.",
+            "That's only the deductible. You also owe 20% of the remaining $3,000.",
+            "Right: $1,000 + 20% × $3,000 = $1,600.",
+            "Coinsurance means the insurer pays most of the bill above the deductible."
+          ]
+        },
+        {
+          "type": "multi",
+          "prompt": "Which are red flags for a scam?",
+          "options": [
+            "You must act within the hour",
+            "Payment requested in gift cards",
+            "A guaranteed 20% monthly return",
+            "A bill from a company you use, matching your account history, viewed by logging in to the official app",
+            "Being told not to tell your bank or family"
+          ],
+          "answers": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "explain": "Pressure, untraceable payment methods, guaranteed high returns and secrecy are classic signs. Checking a bill through the official app you already use is the safe way to verify."
+        },
+        {
+          "type": "mcq",
+          "prompt": "You have no savings, a 25% APR credit card balance and an employer offering a retirement match. In the common order of operations, what usually comes first?",
+          "options": [
+            "Put every spare dollar toward the 25% card right away",
+            "Build a small starter emergency fund",
+            "Contribute the maximum allowed to the retirement plan",
+            "Invest everything to capture market returns"
+          ],
+          "answer": 1,
+          "explain": "A small cash buffer keeps the next surprise from landing on the credit card. Then capture the match and attack the high-interest debt.",
+          "feedback": [
+            "Without any buffer, the next surprise goes straight back onto the card. A small cushion usually comes first.",
+            "Right: a small buffer stops new card debt, then you capture the match and attack the card.",
+            "Taking the full match matters, but maxing out the plan comes well after clearing 25% debt.",
+            "Expected market returns are well below 25%, and investing first leaves no buffer."
+          ]
+        }
+      ]
+    }
+  ],
+  "placement": [
+    {
+      "id": "p1",
+      "module": "m1",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "You own $20,000 in assets and owe $8,000. What is your net worth?",
+      "options": [
+        "$8,000",
+        "$12,000",
+        "$20,000",
+        "$28,000"
+      ],
+      "answer": 1,
+      "explain": "Net worth = assets − liabilities = 20,000 − 8,000 = $12,000.",
+      "hint": "What you own minus what you owe.",
+      "feedback": [
+        "$8,000 is what you owe, not your net worth.",
+        "Right: $20,000 − $8,000 = $12,000.",
+        "$20,000 is your assets alone; subtract what you owe.",
+        "Liabilities are subtracted, not added."
+      ]
+    },
+    {
+      "id": "p2",
+      "module": "m1",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Your savings earn 1% a year while inflation runs at 3%. What's happening to your money's purchasing power?",
+      "options": [
+        "Shrinking about 2% a year",
+        "Growing about 1% a year",
+        "Shrinking about 3% a year",
+        "Unchanged, because the balance is going up"
+      ],
+      "answer": 0,
+      "explain": "Real return ≈ 1% − 3% = −2%. The number in the account rises, but prices rise faster.",
+      "hint": "Compare the rate you earn with the rate prices rise.",
+      "feedback": [
+        "Right: 1% − 3% ≈ −2% a year.",
+        "The balance grows 1%, but prices grow faster.",
+        "That ignores the 1% the account pays.",
+        "The number goes up, but each dollar buys less."
+      ]
+    },
+    {
+      "id": "p3",
+      "module": "m1",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "You can spend $1,200 on a new phone, put it toward a $1,200 card balance at 25% APR, or put it in savings at 4%. What is the opportunity cost of buying the phone?",
+      "options": [
+        "Nothing, since you have the cash to afford the phone",
+        "The $1,200 price tag itself",
+        "The 4% savings interest you'd miss, about $48 a year",
+        "The 25% card interest you'd avoid, about $300 a year"
+      ],
+      "answer": 3,
+      "explain": "Opportunity cost is the value of the best alternative you give up. Paying down 25% debt saves about $300 a year, beating 4% (about $48) in savings.",
+      "feedback": [
+        "Every choice has an opportunity cost, even an affordable one.",
+        "The price is what you pay; opportunity cost is what that money could have done instead.",
+        "Saving is an alternative, but not the best one you give up.",
+        "Right: paying off the card is the best alternative, worth about $300 a year."
+      ]
+    },
+    {
+      "id": "p4",
+      "module": "m2",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "What is net pay?",
+      "options": [
+        "Your salary before anything is taken out",
+        "Your monthly income minus your rent and other bills",
+        "What reaches your account after deductions",
+        "Your yearly salary divided by 12"
+      ],
+      "answer": 2,
+      "explain": "Net (take-home) pay is gross pay minus taxes, benefit premiums and other deductions. Budgets start from it."
+    },
+    {
+      "id": "p5",
+      "module": "m2",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Under the 50/30/20 guideline, a $4,000 monthly take-home pay allows how much for wants?",
+      "options": [
+        "$800",
+        "$1,200",
+        "$2,000",
+        "$3,000"
+      ],
+      "answer": 1,
+      "explain": "Wants are the 30% slice: 0.30 × 4,000 = $1,200.",
+      "hint": "50% needs, 30% wants, 20% savings.",
+      "feedback": [
+        "$800 is the 20% savings slice.",
+        "Right: 30% × $4,000 = $1,200.",
+        "$2,000 is the 50% needs slice.",
+        "$3,000 would be 75% of take-home pay; wants are 30%."
+      ]
+    },
+    {
+      "id": "p6",
+      "module": "m2",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A $900 insurance bill is due in 6 months and you have $300 set aside for it already. How much should you add each month?",
+      "options": [
+        "$100",
+        "$150",
+        "$200",
+        "$600"
+      ],
+      "answer": 0,
+      "explain": "You still need 900 − 300 = $600 over 6 months: $600 ÷ 6 = $100 a month.",
+      "hint": "Only fund what you haven't already saved.",
+      "feedback": [
+        "Right: ($900 − $300) ÷ 6 = $100 a month.",
+        "$150 is $900 ÷ 6, which ignores the $300 you already have.",
+        "$200 is $600 ÷ 3; there are 6 months left, not 3.",
+        "$600 is the total still needed, not the monthly amount."
+      ]
+    },
+    {
+      "id": "p7",
+      "module": "m3",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "What is an emergency fund for?",
+      "options": [
+        "Vacations, holiday gifts and other fun costs you plan for",
+        "Buying stocks whenever prices drop",
+        "Your regular monthly rent and bills",
+        "Genuine surprises like job loss or urgent repairs"
+      ],
+      "answer": 3,
+      "explain": "It's a cash buffer for genuine surprises, so they don't end up on high-interest debt. Predictable costs belong in the budget or a sinking fund."
+    },
+    {
+      "id": "p8",
+      "module": "m3",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Your essential expenses are $2,500 a month. Using the common 3-to-6-month guideline, what range should your emergency fund be?",
+      "options": [
+        "$2,500 – $5,000",
+        "$7,500 – $15,000",
+        "$10,000 – $20,000",
+        "$30,000 – $60,000"
+      ],
+      "answer": 1,
+      "explain": "3 × 2,500 = $7,500 and 6 × 2,500 = $15,000.",
+      "hint": "Multiply monthly essentials by 3 and by 6.",
+      "feedback": [
+        "That's 1 to 2 months of essentials.",
+        "Right: 3 × $2,500 to 6 × $2,500.",
+        "That's 4 to 8 months, wider than the usual guideline.",
+        "That's 12 to 24 months of essentials."
+      ]
+    },
+    {
+      "id": "p9",
+      "module": "m3",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "An account advertises a 4% interest rate compounded monthly. Its APY is…",
+      "options": [
+        "Slightly less than 4%",
+        "Exactly 4%",
+        "About 0.33%, because interest is paid monthly",
+        "Slightly more than 4%"
+      ],
+      "answer": 3,
+      "explain": "Monthly compounding lets interest earn interest during the year, so the APY is a bit above 4% (about 4.07%).",
+      "hint": "Does interest earned in January earn anything in February?",
+      "feedback": [
+        "Compounding adds to your earnings; it never reduces them.",
+        "It would be exactly 4% only with yearly compounding.",
+        "0.33% is the monthly rate; APY is a yearly figure.",
+        "Right: monthly compounding pushes the APY to about 4.07%."
+      ]
+    },
+    {
+      "id": "p10",
+      "module": "m4",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "You pay your credit card's full statement balance by the due date every month. How much interest do you usually pay on purchases?",
+      "options": [
+        "Interest on your average daily balance",
+        "The APR divided by 12 on each purchase",
+        "None, thanks to the grace period",
+        "Half the card's usual APR"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Interest on your balance applies when you carry a balance past the due date.",
+        "That's what a carried balance costs each month; paying in full avoids it.",
+        "Right: paying the full statement balance on time means no interest on purchases with most cards.",
+        "There's no half-rate for paying in full; you pay no purchase interest at all."
+      ],
+      "explain": "With most cards, paying the full statement balance by the due date every month means you pay no interest on purchases. Interest starts when you carry a balance."
+    },
+    {
+      "id": "p11",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A credit card has an 18% APR. About how much interest does a $2,000 balance cost in one month?",
+      "options": [
+        "$18",
+        "$30",
+        "$36",
+        "$360"
+      ],
+      "answer": 1,
+      "explain": "18% ÷ 12 = 1.5% a month. 1.5% × $2,000 = $30.",
+      "hint": "Turn the yearly rate into a monthly one first.",
+      "feedback": [
+        "$18 confuses the rate with a dollar amount.",
+        "Right: 18% ÷ 12 = 1.5%, and 1.5% of $2,000 = $30.",
+        "$36 uses 1.8%, dividing by 10 instead of 12.",
+        "$360 is a full year of interest."
+      ]
+    },
+    {
+      "id": "p12",
+      "module": "m4",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which debt does the avalanche method pay off first?",
+      "options": [
+        "The one with the highest interest rate",
+        "The one with the smallest balance",
+        "The one with the largest balance, since it costs the most",
+        "The one you've had the longest"
+      ],
+      "answer": 0,
+      "explain": "Avalanche targets the highest rate first, which minimizes total interest. Smallest balance first is the snowball method.",
+      "feedback": [
+        "Right: avalanche targets the highest rate, saving the most interest.",
+        "Smallest balance first is the snowball method.",
+        "A large balance isn't necessarily the most expensive; avalanche looks only at the rate.",
+        "Age doesn't matter in either method."
+      ]
+    },
+    {
+      "id": "p13",
+      "module": "m4",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "You owe $3,000 on a card at 24% APR and pay exactly $60 a month. What happens to the balance?",
+      "options": [
+        "It's paid off in 50 months (3,000 ÷ 60)",
+        "It falls by exactly $60 each month",
+        "It barely moves, since about $60 a month is interest",
+        "It's paid off in about 2 years"
+      ],
+      "answer": 2,
+      "explain": "24% ÷ 12 = 2% a month, and 2% of $3,000 = $60. Your whole payment is eaten by interest, so the balance stays around $3,000.",
+      "feedback": [
+        "That ignores interest. Each month about $60 of interest is added.",
+        "Only the part of a payment above the interest reduces the balance.",
+        "Right: 2% of $3,000 is $60, so the whole payment covers interest.",
+        "Paying off $3,000 in 2 years would take about $160 a month at this rate."
+      ]
+    },
+    {
+      "id": "p14",
+      "module": "m5",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "Using the rule of 72, about how long does money take to double at 8% a year?",
+      "options": [
+        "7.2 years",
+        "8 years",
+        "9 years",
+        "12.5 years"
+      ],
+      "answer": 2,
+      "explain": "72 ÷ 8 = 9 years.",
+      "feedback": [
+        "7.2 years is 72 ÷ 10; the rate here is 8.",
+        "8 is the rate, not the doubling time.",
+        "Right: 72 ÷ 8 = 9 years.",
+        "12.5 years is 100 ÷ 8, which ignores compounding."
+      ]
+    },
+    {
+      "id": "p15",
+      "module": "m5",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which usually has the highest expected long-run return and the biggest short-term swings?",
+      "options": [
+        "A savings account",
+        "Government bonds from a stable country",
+        "A certificate of deposit",
+        "A broad stock index fund"
+      ],
+      "answer": 3,
+      "explain": "Stocks have historically delivered the highest long-run returns of the three main asset types, with much larger ups and downs along the way."
+    },
+    {
+      "id": "p16",
+      "module": "m5",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "Two funds track the same index. One charges 0.05% a year, the other 1%. Over 30 years, the main effect of the higher fee is…",
+      "options": [
+        "A smaller final balance, since fees compound against you",
+        "Negligible, since 1% a year is tiny",
+        "A higher return, since you're paying for better management",
+        "Lower risk, since the fund is watched more closely"
+      ],
+      "answer": 0,
+      "explain": "Fees come out every year and the money lost would have compounded. On $10,000 growing 7% vs 6% for 30 years, the gap is about $18,700.",
+      "feedback": [
+        "Right: the fee comes out every year, and the money lost would have compounded.",
+        "1% a year sounds small, but over 30 years it adds up to a large gap.",
+        "Both funds track the same index, so the extra fee buys nothing extra.",
+        "Both hold the same index, so the risk is the same."
+      ]
+    },
+    {
+      "id": "p17",
+      "module": "m6",
+      "difficulty": 1,
+      "type": "mcq",
+      "prompt": "What is an insurance deductible?",
+      "options": [
+        "The amount you pay on a claim before insurance pays",
+        "The monthly price of the policy",
+        "The most the insurer will ever pay",
+        "A tax deduction you get each year for having insurance"
+      ],
+      "answer": 0,
+      "explain": "The premium is the regular price; the deductible is your share of a claim before coverage kicks in."
+    },
+    {
+      "id": "p18",
+      "module": "m6",
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Someone claiming to be from a government agency says you owe a fine and must pay today with gift cards. What's the best response?",
+      "options": [
+        "Pay a small amount now to buy time",
+        "Ask whether they'll take a bank transfer instead of gift cards",
+        "Give your ID number so they can verify you",
+        "Hang up and call the agency's official number"
+      ],
+      "answer": 3,
+      "explain": "Real agencies don't demand gift cards or same-day payment. Disconnect and verify through an independent, official channel.",
+      "feedback": [
+        "Any payment tells a scammer you're a target.",
+        "The payment method isn't the problem; the caller isn't who they claim to be.",
+        "Never give personal details to an unverified caller.",
+        "Right: verify through a number you look up yourself."
+      ]
+    },
+    {
+      "id": "p19",
+      "module": "m6",
+      "difficulty": 3,
+      "type": "mcq",
+      "prompt": "A plan has a $500 deductible and 20% coinsurance. A covered bill is $3,000, and you're far from the out-of-pocket maximum. What do you pay?",
+      "options": [
+        "$500",
+        "$600",
+        "$1,000",
+        "$1,100"
+      ],
+      "answer": 2,
+      "explain": "$500 deductible + 20% of the remaining $2,500 ($500) = $1,000.",
+      "hint": "Apply the coinsurance only to the amount above the deductible.",
+      "feedback": [
+        "That's only the deductible. You also owe 20% of the rest.",
+        "$600 is 20% of the whole $3,000; the deductible comes first.",
+        "Right: $500 + 20% × $2,500 = $1,000.",
+        "$1,100 adds the deductible to 20% of the full $3,000."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Asset",
+      "definition": "Something you own that has money value, such as cash, investments or a car."
+    },
+    {
+      "term": "Liability",
+      "definition": "Money you owe, such as a loan, mortgage or credit card balance."
+    },
+    {
+      "term": "Net worth",
+      "definition": "Assets minus liabilities: a snapshot of where you stand financially."
+    },
+    {
+      "term": "Cash flow",
+      "definition": "Money coming in minus money going out over a period, usually a month."
+    },
+    {
+      "term": "Opportunity cost",
+      "definition": "The value of the best alternative you give up when you make a choice."
+    },
+    {
+      "term": "Inflation",
+      "definition": "The general rise in prices over time, which means each unit of money buys less."
+    },
+    {
+      "term": "Real return",
+      "definition": "Your return after accounting for inflation; roughly the nominal return minus the inflation rate."
+    },
+    {
+      "term": "Gross pay",
+      "definition": "Your earnings before taxes and any deductions."
+    },
+    {
+      "term": "Net pay",
+      "definition": "Take-home pay: what reaches your account after taxes and deductions."
+    },
+    {
+      "term": "50/30/20 rule",
+      "definition": "A budgeting guideline: about 50% of take-home pay to needs, 30% to wants, 20% to savings and extra debt payments."
+    },
+    {
+      "term": "Zero-based budget",
+      "definition": "A budget where every dollar of income is assigned a job, so income minus assignments equals zero."
+    },
+    {
+      "term": "Sinking fund",
+      "definition": "Money set aside monthly for a known future expense that doesn't arrive every month."
+    },
+    {
+      "term": "Pay yourself first",
+      "definition": "Moving money to savings as soon as you're paid, before spending on anything else."
+    },
+    {
+      "term": "Emergency fund",
+      "definition": "Cash kept for genuine surprises like job loss or urgent repairs, commonly 3–6 months of essential expenses."
+    },
+    {
+      "term": "Liquidity",
+      "definition": "How quickly and cheaply you can turn something into spendable cash."
+    },
+    {
+      "term": "APY",
+      "definition": "Annual percentage yield: what savings actually earn in a year, including the effect of compounding."
+    },
+    {
+      "term": "APR",
+      "definition": "Annual percentage rate: the yearly cost of borrowing, expressed as a percentage."
+    },
+    {
+      "term": "Principal",
+      "definition": "The amount borrowed or invested, not counting interest."
+    },
+    {
+      "term": "Compound interest",
+      "definition": "Interest calculated on both the original amount and the interest already added."
+    },
+    {
+      "term": "Minimum payment",
+      "definition": "The smallest payment a lender accepts each month; paying only this keeps debt around for years."
+    },
+    {
+      "term": "Penalty APR",
+      "definition": "A higher interest rate a card company can apply after a late payment, sometimes for months."
+    },
+    {
+      "term": "Debt avalanche",
+      "definition": "Paying extra on the highest-interest debt first; saves the most interest."
+    },
+    {
+      "term": "Debt snowball",
+      "definition": "Paying extra on the smallest balance first; gives quick wins that build motivation."
+    },
+    {
+      "term": "Credit score",
+      "definition": "A number that summarizes your credit report and predicts how likely you are to repay debt on time."
+    },
+    {
+      "term": "Credit utilization",
+      "definition": "Your credit card balances divided by your credit limits, shown as a percentage."
+    },
+    {
+      "term": "Diversification",
+      "definition": "Spreading money across many investments so no single one can do too much damage."
+    },
+    {
+      "term": "Index fund",
+      "definition": "A fund that aims to match the performance of a market index, such as a broad set of large companies, by holding its investments, usually at low cost."
+    },
+    {
+      "term": "Expense ratio",
+      "definition": "The yearly fee a fund charges, as a percentage of the money you have in it."
+    },
+    {
+      "term": "Premium",
+      "definition": "The regular price you pay to keep an insurance policy active."
+    },
+    {
+      "term": "Deductible",
+      "definition": "The amount you pay on a covered claim before your insurance starts paying."
+    },
+    {
+      "term": "Coinsurance",
+      "definition": "Your percentage share of a covered bill after the deductible, until you reach the out-of-pocket maximum."
+    },
+    {
+      "term": "Two-factor authentication (2FA)",
+      "definition": "A login that needs a second proof, such as a one-time code sent to your phone, in addition to your password."
+    }
+  ]
+}

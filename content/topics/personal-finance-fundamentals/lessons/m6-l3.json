@@ -1,0 +1,136 @@
+{
+  "id": "m6-l3",
+  "title": "Your money order of operations",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "You now have every piece: budgeting, saving, debt and investing. The hard part is deciding what to do **first** when each extra dollar could go to any of them.\n\nMany educators use a similar \"order of operations\". Its logic: keep the essentials covered, set up a small cushion so surprises don't become new debt, grab free money, clear expensive debt, then finish your safety net and build long-term wealth. Notice that the emergency fund appears twice: a small starter fund early, the full fund later."
+    },
+    {
+      "type": "text",
+      "md": "A common version, with the reason for each step:\n\n1. **Budget, and pay essentials and every minimum payment on time** — missed payments bring fees and credit damage.\n2. **Build a small starter emergency fund** (often around one month of essentials or $1,000) — so the next surprise doesn't land on a card.\n3. **Contribute enough to get any full employer match** — an instant 50–100% return on that money.\n4. **Pay off high-interest debt** such as credit cards — clearing a 25% card is like earning a guaranteed 25%.\n5. **Grow the emergency fund to 3–6 months of essential expenses** — real protection against job loss.\n6. **Invest more for retirement** — time and compounding do the heavy lifting.\n7. **Save for other goals and pay down low-interest debt** — a home deposit, a car, an earlier mortgage payoff."
+    },
+    {
+      "type": "order",
+      "prompt": "Using the reasons above, put these three steps in order.",
+      "items": [
+        "Build a small starter emergency fund",
+        "Pay off the 25% credit card",
+        "Grow the emergency fund to 3–6 months of essential expenses"
+      ],
+      "explain": "The starter fund comes first so a surprise doesn't go straight back onto the card. The full fund waits until the card is gone, because cash earning a few percent is worth less than wiping out a 25% debt."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "This is a framework, not a law. Reasonable people swap some steps, for example paying off very high-interest debt before taking the employer match. What matters is having a reason for your order and following it consistently."
+    },
+    {
+      "type": "example",
+      "problem": "Jordan takes home $3,500 a month. He has $200 in savings, a $2,500 credit card balance at 26% APR and a workplace plan with a 50% match up to 4% of pay. His budget leaves $500 a month spare. Where should the $500 go first?",
+      "steps": [
+        "Step 1 is done: his budget covers essentials and minimums.",
+        "Step 2: build a starter emergency fund, e.g. $1,000. At $500 a month, about two months (he already has $200).",
+        "Step 3: sign up to contribute 4% of pay to get the full match. That trims his take-home pay a little, so his spare money shrinks slightly.",
+        "Step 4: send the remaining spare money at the 26% card until it's gone.",
+        "Then step 5: build the fund toward 3–6 months of essentials."
+      ],
+      "answer": "Starter fund first, then capture the match, then attack the 26% card, then build the full emergency fund."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does the full 3–6 month emergency fund usually wait until high-interest debt is paid off?",
+      "options": [
+        "Once your debt is gone, you won't need an emergency fund at all",
+        "Savings accounts pay more interest after your debts are paid off",
+        "Holding cash at about 4% while owing 25% costs you; the starter fund covers small surprises",
+        "Lenders require you to clear all your card debt before they'll let you open a savings account"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Job loss and big repairs can happen with or without debt; the full fund still matters, it just comes a little later.",
+        "Your savings rate doesn't depend on whether you have other debts.",
+        "Right: every extra dollar on the card saves about 25 cents a year, far more than it earns in savings, and the starter fund handles smaller emergencies.",
+        "No such rule exists; you can open a savings account whatever debts you have."
+      ],
+      "explain": "The emergency fund is split on purpose. A small starter fund stops new card debt; the rest waits until the expensive debt is gone, because paying off 25% interest beats earning about 4% in savings.",
+      "hint": "Compare what a dollar earns in savings with what it saves on the card."
+    },
+    {
+      "type": "text",
+      "md": "Plans stick better when goals are specific. Turn a vague wish into a **SMART** goal:\n\n- **Specific** — what exactly?\n- **Measurable** — how much?\n- **Achievable** — does it fit your budget?\n- **Relevant** — does it matter to you?\n- **Time-bound** — by when?\n\n\"Save more\" becomes: \"Save $3,600 for my emergency fund by December 31 by automating $300 on the first of each month.\""
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which is the most SMART goal?",
+      "options": [
+        "Be better with money",
+        "Pay off debt soon",
+        "Pay off my $1,800 store card in 9 months by paying $200 a month on top of the minimum",
+        "Invest a lot when I can"
+      ],
+      "answer": 2,
+      "feedback": [
+        "No amount, no deadline, no plan.",
+        "Which debt? How soon? How much a month?",
+        "Right: specific debt, measurable amount, monthly plan and a deadline.",
+        "'A lot' and 'when I can' can't be measured or tracked."
+      ],
+      "explain": "SMART goals name an amount, a deadline and the action that gets you there."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Order of operations: essentials → starter fund → full match → high-interest debt → full emergency fund → more investing → other goals.",
+        "Each step protects the next; it's a framework, so adapt it with reasons.",
+        "SMART goals are specific, measurable, achievable, relevant and time-bound.",
+        "Automation turns a good plan into a habit."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "In the common order of operations, why does a starter emergency fund come before aggressively paying off credit card debt?",
+      "options": [
+        "Savings accounts pay more than cards charge",
+        "Without a buffer, the next surprise goes straight back onto the card",
+        "Paying a card off early hurts your credit score",
+        "Lenders require it"
+      ],
+      "answer": 1,
+      "explain": "A small cash cushion breaks the cycle of paying debt down only to run it up again with the next emergency.",
+      "hint": "What happens when your car breaks down and you have $0 in savings?",
+      "feedback": [
+        "Savings rates are usually far below card rates, so this isn't the reason.",
+        "Right: a buffer stops the next emergency from going straight back onto the card.",
+        "Paying a card down usually helps your score by lowering utilization.",
+        "Lenders don't require savings; the buffer is for your own protection."
+      ]
+    },
+    {
+      "type": "fill",
+      "prompt": "To save $2,400 in 8 months, a SMART plan would automate $___ a month.",
+      "blanks": [
+        [
+          "300",
+          "$300"
+        ]
+      ],
+      "explain": "2,400 ÷ 8 = $300 a month.",
+      "hint": "Divide the goal by the months available."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Why does the employer match usually come before paying off high-interest debt?",
+      "options": [
+        "A 50–100% match is an immediate return that beats even high card interest",
+        "Retirement accounts can be used to pay cards",
+        "Debt interest is tax-deductible",
+        "Employers require it"
+      ],
+      "answer": 0,
+      "explain": "A match adds 50 cents to a dollar (or more) on each contributed dollar right away, more than a year of 25% interest costs."
+    }
+  ]
+}
