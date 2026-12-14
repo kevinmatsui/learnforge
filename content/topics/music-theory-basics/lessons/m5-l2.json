@@ -1,0 +1,146 @@
+{
+  "id": "m5-l2",
+  "title": "Chords in a key and Roman numerals",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Take a major scale and build a triad on **every note**, using only that scale's notes. In C major (all white keys):\n\nC–E–G · D–F–A · E–G–B · F–A–C · G–B–D · A–C–E · B–D–F\n\nThese seven chords are the family a song in C major draws on most. Measure their 3rds and you'll find three major chords, three minor and one diminished."
+    },
+    {
+      "type": "text",
+      "md": "Musicians label these chords with **Roman numerals** for the scale degree of the root:\n\n| I | ii | iii | IV | V | vi | vii° |\n|---|---|---|---|---|---|---|\n| C | Dm | Em | F | G | Am | B° |\n\n- **Uppercase** = major. **Lowercase** = minor. **°** = diminished.\n\nThe big win: the pattern is the **same in every major key**. \"I–IV–V\" describes the same musical idea whether you play in C, G or E♭."
+    },
+    {
+      "type": "callout",
+      "variant": "key",
+      "md": "Memorize the pattern once: **Major, minor, minor, Major, Major, minor, diminished.** (I ii iii IV V vi vii°)"
+    },
+    {
+      "type": "example",
+      "problem": "List the seven triads of G major.",
+      "steps": [
+        "G major scale: G A B C D E F♯.",
+        "Build triads by skipping letters: G–B–D, A–C–E, B–D–F♯, C–E–G, D–F♯–A, E–G–B, F♯–A–C.",
+        "Apply the pattern: I major, ii minor, iii minor, IV major, V major, vi minor, vii° diminished."
+      ],
+      "answer": "G, Am, Bm, C, D, Em, F♯°."
+    },
+    {
+      "type": "order",
+      "prompt": "Put the chords of G major in order from I to vii°.",
+      "items": [
+        "G",
+        "Am",
+        "Bm",
+        "C",
+        "D",
+        "Em",
+        "F♯°"
+      ],
+      "explain": "They follow the scale G A B C D E F♯, with qualities Major, minor, minor, Major, Major, minor, diminished."
+    },
+    {
+      "type": "match",
+      "prompt": "In C major, match each Roman numeral to its chord.",
+      "pairs": [
+        [
+          "ii",
+          "D minor"
+        ],
+        [
+          "IV",
+          "F major"
+        ],
+        [
+          "V",
+          "G major"
+        ],
+        [
+          "vi",
+          "A minor"
+        ],
+        [
+          "vii°",
+          "B diminished"
+        ]
+      ],
+      "explain": "Count up the C major scale to find the root, then apply the quality pattern."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which chord is vi in F major?",
+      "options": [
+        "D minor",
+        "D major",
+        "A minor",
+        "B♭ major"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right: F G A B♭ C D, and vi is minor.",
+        "D is the right root, but vi is always minor in a major key.",
+        "A minor is iii in F major.",
+        "B♭ major is IV in F major."
+      ],
+      "explain": "F major: F G A B♭ C D E. The 6th note is D, and the vi chord D–F–A is minor.",
+      "hint": "Count six notes up the F major scale."
+    },
+    {
+      "type": "fill",
+      "prompt": "In D major, the IV chord is ___ major.",
+      "blanks": [
+        [
+          "G"
+        ]
+      ],
+      "explain": "D major: D E F♯ G. The 4th note is G, and IV is major: G–B–D."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Build a triad on each scale note to get the seven chords of a key.",
+        "Roman numerals name chords by scale degree: uppercase major, lowercase minor, ° diminished.",
+        "In every major key: I ii iii IV V vi vii°.",
+        "Numerals let you describe a progression once and play it in any key."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "In a major key, what quality is the iii chord?",
+      "options": [
+        "Major",
+        "Minor",
+        "Diminished",
+        "Augmented"
+      ],
+      "answer": 1,
+      "explain": "Lowercase numerals are minor. In C major, iii is E–G–B, E minor.",
+      "hint": "Is the numeral uppercase or lowercase?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is the V chord in A major?",
+      "options": [
+        "E minor",
+        "E major",
+        "D major",
+        "C♯ minor"
+      ],
+      "answer": 1,
+      "explain": "A major: A B C♯ D E. The 5th note is E, and V is major: E–G♯–B.",
+      "hint": "V is uppercase, so it's major."
+    },
+    {
+      "type": "fill",
+      "prompt": "In C major, the A minor chord is labeled with the Roman numeral ___.",
+      "blanks": [
+        [
+          "vi"
+        ]
+      ],
+      "explain": "A is the 6th note of C major, and the chord is minor, so lowercase: vi."
+    }
+  ]
+}

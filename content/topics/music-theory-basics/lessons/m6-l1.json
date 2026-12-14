@@ -1,0 +1,116 @@
+{
+  "id": "m6-l1",
+  "title": "Tension and release: chord function",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "The seven chords of a key aren't interchangeable. Each has a **job**, called its **function**, and there are three main jobs:\n\n- **Tonic** (I, and often vi): home. Stable, restful, sounds finished.\n- **Predominant** (IV and ii): moving away from home, setting up what's next. Also called subdominant.\n- **Dominant** (V, V7 and vii°): maximum tension. It sounds like a question that wants the tonic as its answer.\n\nA huge amount of music follows the same journey: **home → away → tension → home**."
+    },
+    {
+      "type": "diagram",
+      "mermaid": "flowchart LR\n  T[\"Tonic<br/>I, vi\"] --> PD[\"Predominant<br/>IV, ii\"]\n  PD --> D[\"Dominant<br/>V, V7, vii°\"]\n  D --> T\n  T -.->|\"shortcut\"| D",
+      "caption": "The usual flow of harmonic function. Phrases can skip the predominant and go straight from tonic to dominant, but dominant almost always heads back to tonic."
+    },
+    {
+      "type": "multi",
+      "prompt": "In C major, which chords have dominant function?",
+      "options": [
+        "G",
+        "G7",
+        "B°",
+        "F",
+        "Am"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "V (G), V7 (G7) and vii° (B–D–F) all contain B, the note a half step below C, which is why they pull home. F is predominant (IV); Am is a tonic substitute (vi).",
+      "hint": "Which chords are built on the 5th and 7th scale degrees?"
+    },
+    {
+      "type": "text",
+      "md": "Why does V pull so hard toward I? Look inside **G7** in C major: G–B–D–F.\n\n- **B** is the 7th scale degree, the **leading tone**. It sits a half step below C and wants to rise to it.\n- **F** sits a half step above E and wants to fall to it.\n- B and F are 6 half steps apart: the **tritone**, the unstable interval from Module 4.\n\nWhen G7 moves to C, B rises to C and F falls to E. The tritone dissolves into a stable major 3rd (C–E), and your ear hears *arrival*."
+    },
+    {
+      "type": "order",
+      "prompt": "Arrange these chords into a strong phrase in C major that ends at home. Each chord's root moves down a 5th (or up a 4th) to the next.",
+      "items": [
+        "Am (vi)",
+        "Dm (ii)",
+        "G7 (V7)",
+        "C (I)"
+      ],
+      "explain": "vi → ii → V → I: tonic substitute, predominant, dominant, tonic. Each root drops a 5th: A → D → G → C."
+    },
+    {
+      "type": "mcq",
+      "prompt": "What is the leading tone in D major?",
+      "options": [
+        "C",
+        "C♯",
+        "D♯",
+        "B"
+      ],
+      "answer": 1,
+      "feedback": [
+        "C natural isn't in D major, and it's a whole step below D.",
+        "Right: D major's 7th degree is C♯, a half step below D.",
+        "D♯ is above D, not below it.",
+        "B is the 6th degree."
+      ],
+      "explain": "D major: D E F♯ G A B C♯. The 7th degree, C♯, leads up to D.",
+      "hint": "It's the 7th note of the scale."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Tonic (I, vi) is home; predominant (IV, ii) moves away; dominant (V, V7, vii°) creates tension.",
+        "A typical phrase flows tonic → predominant → dominant → tonic.",
+        "The leading tone (degree 7) sits a half step below the tonic and pulls up to it.",
+        "V7 contains a tritone that resolves inward to the tonic chord."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "Which chord usually has predominant function?",
+      "options": [
+        "I",
+        "IV",
+        "V",
+        "V7"
+      ],
+      "answer": 1,
+      "explain": "IV (and ii) prepare the dominant. I is tonic; V and V7 are dominant.",
+      "hint": "Which chord sets up the dominant rather than being home or tension?"
+    },
+    {
+      "type": "fill",
+      "prompt": "The leading tone is the ___ degree of the major scale.",
+      "blanks": [
+        [
+          "7th",
+          "seventh",
+          "7"
+        ]
+      ],
+      "explain": "Degree 7 (ti) sits a half step below the tonic (do) and leads up to it."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Which two notes of G7 form the tritone that makes it pull toward C?",
+      "options": [
+        "G and D",
+        "B and F",
+        "G and B",
+        "D and F"
+      ],
+      "answer": 1,
+      "explain": "B to F is 6 half steps. B resolves up to C and F down to E.",
+      "hint": "Look for the pair 6 half steps apart."
+    }
+  ]
+}

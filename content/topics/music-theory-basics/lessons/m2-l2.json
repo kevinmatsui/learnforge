@@ -1,0 +1,124 @@
+{
+  "id": "m2-l2",
+  "title": "Measures and time signatures",
+  "blocks": [
+    {
+      "type": "text",
+      "md": "Beats are grouped into **measures** (also called **bars**), separated by vertical **bar lines**. Grouping makes music readable, like spaces between words, and tells you where the strong beats fall.\n\nAt the start of a piece, a **time signature** shows two stacked numbers:\n\n- **Top number:** how many beats are in each measure.\n- **Bottom number:** which note value gets one beat. 4 = quarter note, 8 = eighth note, 2 = half note."
+    },
+    {
+      "type": "text",
+      "md": "The meters you'll meet most:\n\n- **4/4:** four quarter-note beats per bar. By far the most common in pop and rock, and so common it's called **common time** (sometimes written as a C). Count *ONE two three four*, with beat 1 strongest.\n- **3/4:** three beats per bar, the **waltz**: *ONE two three, ONE two three*.\n- **2/4:** two beats per bar, the classic **march**: *ONE two, ONE two*."
+    },
+    {
+      "type": "text",
+      "md": "**6/8** is different. There are six eighth notes per bar, but they're grouped in two sets of three: *ONE two three FOUR five six*. So you feel **two big beats**, each splitting into three. That gives the rolling, lilting feel of many jigs and lullabies.\n\nMeters whose beats split into threes are called **compound**. Meters whose beats split into twos, like 2/4, 3/4 and 4/4, are called **simple**."
+    },
+    {
+      "type": "match",
+      "prompt": "Match each time signature to its description.",
+      "pairs": [
+        [
+          "4/4",
+          "Four quarter-note beats per bar (common time)"
+        ],
+        [
+          "3/4",
+          "Three quarter-note beats per bar (waltz)"
+        ],
+        [
+          "2/4",
+          "Two quarter-note beats per bar (march)"
+        ],
+        [
+          "6/8",
+          "Six eighth notes per bar, felt as two big beats"
+        ]
+      ],
+      "explain": "Read the top number as the beat count and the bottom as the note that gets a beat. 6/8 is the exception you feel in groups of three."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "md": "Count out loud. In 4/4, quarter notes are *1 2 3 4*; eighth notes are *1 & 2 & 3 & 4 &*. Saying the \"&\" (\"and\") between beats keeps your eighths even."
+    },
+    {
+      "type": "example",
+      "problem": "Which of these measures add up correctly in 3/4? (a) half + quarter, (b) four quarters, (c) quarter + four eighths.",
+      "steps": [
+        "3/4 needs exactly 3 quarter-note beats per measure.",
+        "(a) Half (2) + quarter (1) = 3 beats. Correct.",
+        "(b) 4 × 1 = 4 beats. One beat too many.",
+        "(c) Quarter (1) + four eighths (4 × ½ = 2) = 3 beats. Correct."
+      ],
+      "answer": "Measures (a) and (c) fit; (b) is too long for 3/4."
+    },
+    {
+      "type": "multi",
+      "prompt": "Which of these fill exactly one measure of 4/4?",
+      "options": [
+        "A whole note",
+        "Two half notes",
+        "Three quarter notes",
+        "A half note + four eighth notes",
+        "Eight sixteenth notes"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Whole = 4; 2 + 2 = 4; 2 + 4 × ½ = 4. Three quarters make only 3 beats, and eight sixteenths only 2.",
+      "hint": "Convert everything to beats and add."
+    },
+    {
+      "type": "recap",
+      "points": [
+        "Measures (bars) group beats; bar lines separate them.",
+        "Time signature: top = beats per bar, bottom = note value that gets a beat.",
+        "4/4 is common time; 3/4 is a waltz; 2/4 is a march.",
+        "6/8 is compound: six eighths felt as two beats of three."
+      ]
+    }
+  ],
+  "check": [
+    {
+      "type": "mcq",
+      "prompt": "In 3/4, what does the top number 3 tell you?",
+      "options": [
+        "There are 3 beats per measure",
+        "The piece has 3 sections",
+        "The third beat is the strongest",
+        "Each beat lasts 3 seconds"
+      ],
+      "answer": 0,
+      "explain": "The top number always counts beats per measure. In 3/4, beat 1 is the strongest.",
+      "hint": "The top number is about counting; the bottom number names a note value."
+    },
+    {
+      "type": "fill",
+      "prompt": "In 2/2 time, the ___ note gets one beat.",
+      "blanks": [
+        [
+          "half",
+          "half-note",
+          "1/2"
+        ]
+      ],
+      "explain": "A bottom number of 2 means the half note is the counting unit, so 2/2 has two half-note beats per measure.",
+      "hint": "The bottom number names the note value: 4 = quarter, 8 = eighth, so 2 = …?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "A 6/8 bar is usually felt as how many main beats?",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "8"
+      ],
+      "answer": 2,
+      "explain": "The six eighths group as 1-2-3 4-5-6: two big beats, each divided into three."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "m2-l1",
+  "title": "Beat, tempo and note values",
+  "blocks": [
+    { "type": "text", "md": "Under almost every song is a steady pulse called the **beat**: the thing you nod your head or tap your foot to.\n\nHow fast the beat goes is the **tempo**, measured in **beats per minute (BPM)**. At 60 BPM you get one beat per second, like the ticking of a clock. At 120 BPM, roughly a brisk marching pace, you get two beats per second. A metronome clicks at whatever BPM you set." },
+    { "type": "slider", "prompt": "Change the tempo and see how long each beat lasts. Seconds per beat = 60 ÷ BPM.", "var": { "name": "bpm", "min": 40, "max": 200, "step": 5, "initial": 60 }, "expr": "round(60000 / bpm) / 1000", "outputLabel": "Length of one beat", "unit": "s" },
+    { "type": "text", "md": "Notes don't have a fixed length in seconds. Their length is **relative to the beat**, and each note value is half the one before:\n\n- **Whole note:** hollow oval, no stem\n- **Half note:** hollow oval with a stem\n- **Quarter note:** filled oval with a stem\n- **Eighth note:** filled, stem, one flag\n- **Sixteenth note:** filled, stem, two flags\n\nIn most music the **quarter note gets one beat**. Then a whole note lasts 4 beats, a half note 2, an eighth ½ and a sixteenth ¼. Groups of eighths or sixteenths are often joined by **beams** instead of separate flags." },
+    { "type": "diagram", "mermaid": "flowchart LR\n  W[\"1 whole note<br/>4 beats\"] --> H[\"2 half notes<br/>2 beats each\"] --> Q[\"4 quarter notes<br/>1 beat each\"] --> E[\"8 eighth notes<br/>½ beat each\"] --> S[\"16 sixteenth notes<br/>¼ beat each\"]", "caption": "Each level splits every note into two. All five rows fill the same amount of time: 4 beats." },
+    { "type": "match", "prompt": "Match each look to its note value.", "pairs": [["Hollow oval, no stem", "Whole note"], ["Hollow oval with a stem", "Half note"], ["Filled oval with a stem", "Quarter note"], ["Filled oval, stem, one flag", "Eighth note"], ["Filled oval, stem, two flags", "Sixteenth note"]], "explain": "Hollow means long (whole and half); filled means a beat or less. Each flag halves the length again." },
+    { "type": "fill", "prompt": "One half note lasts as long as ___ eighth notes.", "blanks": [["4", "four"]], "explain": "A half note is 2 beats and an eighth note is ½ beat, so 2 ÷ ½ = 4.", "hint": "How many eighths fit in one quarter note? Then double it." },
+    { "type": "mcq", "prompt": "At 120 BPM, how long does one quarter-note beat last?", "options": ["0.5 seconds", "1 second", "2 seconds", "0.12 seconds"], "answer": 0, "feedback": ["Right: 60 ÷ 120 = 0.5 s.", "That's 60 BPM.", "That's 30 BPM: you divided the wrong way round.", "BPM isn't a decimal of a second; divide 60 by the BPM."], "explain": "There are 60 seconds in a minute shared among 120 beats: 0.5 s each." },
+    { "type": "recap", "points": ["The beat is the steady pulse; tempo is its speed in beats per minute.", "Seconds per beat = 60 ÷ BPM.", "Note values halve at each step: whole, half, quarter, eighth, sixteenth.", "With the quarter note as the beat: 4, 2, 1, ½ and ¼ beats."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "How many sixteenth notes fit in one quarter note?", "options": ["2", "4", "8", "16"], "answer": 1, "explain": "A quarter splits into 2 eighths, and each eighth into 2 sixteenths: 4 in total." },
+    { "type": "mcq", "prompt": "Tempo is usually measured in…", "options": ["Hertz (Hz)", "Beats per minute (BPM)", "Measures per second", "Notes per staff"], "answer": 1, "explain": "BPM counts beats in a minute. Hertz measures pitch (vibrations per second), not tempo.", "hint": "One of these measures pitch, not speed of the beat." },
+    { "type": "fill", "prompt": "At 60 BPM, a half note lasts ___ seconds.", "blanks": [["2", "two", "2.0"]], "explain": "At 60 BPM each beat is 1 second, and a half note is 2 beats." }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "m4-l2",
+  "title": "Interval quality: major, minor and perfect",
+  "blocks": [
+    { "type": "text", "md": "C–E and C–E♭ are both 3rds, but they sound very different: one bright, one dark. The **quality** captures that difference, and you find it by **counting half steps**.\n\nIntervals come in two families:\n\n- **Perfect:** unisons, 4ths, 5ths and octaves.\n- **Major or minor:** 2nds, 3rds, 6ths and 7ths. A **minor** interval is one half step smaller than the **major** one.\n\nA 5th is never called major, and a 3rd is never called perfect." },
+    { "type": "text", "md": "The sizes to know, in half steps:\n\n| Interval | Half steps | Example from C |\n|---|---|---|\n| Minor 2nd | 1 | C–D♭ |\n| Major 2nd | 2 | C–D |\n| Minor 3rd | 3 | C–E♭ |\n| Major 3rd | 4 | C–E |\n| Perfect 4th | 5 | C–F |\n| Tritone | 6 | C–F♯ |\n| Perfect 5th | 7 | C–G |\n| Minor 6th | 8 | C–A♭ |\n| Major 6th | 9 | C–A |\n| Minor 7th | 10 | C–B♭ |\n| Major 7th | 11 | C–B |\n| Octave | 12 | C–C |" },
+    { "type": "callout", "variant": "tip", "md": "Shortcut: in a **major scale**, every interval measured up from the tonic is **major or perfect**. C to D, E, F, G, A, B gives M2, M3, P4, P5, M6, M7. Lower the top note by a half step and a major interval becomes minor." },
+    { "type": "example", "problem": "What is the interval from E up to G?", "steps": ["Number: E (1), F (2), G (3). It's a 3rd.", "Size: E → F is 1 half step (a natural half step), F → F♯ is 2, F♯ → G is 3.", "A 3rd with 3 half steps is minor (major would be 4)."], "answer": "A minor 3rd." },
+    { "type": "match", "prompt": "Match each size to its interval.", "pairs": [["3 half steps", "Minor 3rd"], ["4 half steps", "Major 3rd"], ["5 half steps", "Perfect 4th"], ["7 half steps", "Perfect 5th"], ["10 half steps", "Minor 7th"], ["12 half steps", "Octave"]], "explain": "Anchor on the big three: major 3rd = 4, perfect 5th = 7, octave = 12. The rest sit around them." },
+    { "type": "text", "md": "Two more qualities complete the set. An **augmented** interval is a half step *larger* than major or perfect; a **diminished** interval is a half step *smaller* than minor or perfect.\n\nYou'll meet them most in the **tritone**, 6 half steps. Spelled C–F♯ it's an **augmented 4th**; spelled C–G♭ it's a **diminished 5th**. Same sound, different letters. It's famously tense and unstable, and Module 6 shows why that tension is useful." },
+    { "type": "slider", "prompt": "Every half step multiplies frequency by about 1.06. Slide through the intervals and watch the ratio to the lower note: 7 half steps lands very close to 3:2 (1.5), and 12 gives exactly 2.", "var": { "name": "n", "min": 0, "max": 12, "step": 1, "initial": 7 }, "expr": "round(1000 * 2^(n / 12)) / 1000", "outputLabel": "Frequency ratio (top ÷ bottom)", "unit": "" },
+    { "type": "flashcards", "cards": [
+      { "front": "\"Hap-py BIRTH-day\": the step from \"-py\" up to \"birth\"", "back": "Major 2nd (2 half steps)" },
+      { "front": "\"Here comes the bride\": the first two notes", "back": "Perfect 4th (5 half steps)" },
+      { "front": "\"Twin-kle, twin-kle\": the leap from the first \"twin\" to the second", "back": "Perfect 5th (7 half steps)" },
+      { "front": "\"Some-where over the rainbow\": the first two notes", "back": "Octave (12 half steps)" },
+      { "front": "The two-note \"dun-dun\" theme from the film Jaws", "back": "Minor 2nd (1 half step)" }
+    ] },
+    { "type": "mcq", "prompt": "What is the interval from D up to F♯?", "options": ["Minor 3rd", "Major 3rd", "Perfect 4th", "Major 2nd"], "answer": 1, "feedback": ["D up to F (no sharp) is the minor 3rd: 3 half steps.", "Right: D, E, F♯ is a 3rd, and D → F♯ spans 4 half steps.", "A 4th would be D up to G.", "A 2nd would be D up to E."], "explain": "Letters D E F = 3rd. Half steps: D–D♯–E–F–F♯ = 4. Major 3rd.", "hint": "Find the number first, then count half steps." },
+    { "type": "recap", "points": ["Interval number comes from letters; quality comes from half steps.", "Unisons, 4ths, 5ths and octaves are perfect; 2nds, 3rds, 6ths and 7ths are major or minor.", "Minor = major minus a half step. Augmented = a half step bigger; diminished = a half step smaller.", "Key sizes: M3 = 4, P4 = 5, P5 = 7, octave = 12 half steps."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "How many half steps are in a perfect 5th?", "options": ["5", "6", "7", "8"], "answer": 2, "explain": "C to G: C♯ D D♯ E F F♯ G is 7 half steps. 5 is a perfect 4th, 6 the tritone, 8 a minor 6th." },
+    { "type": "fill", "prompt": "C up to A♭ is a ___ 6th.", "blanks": [["minor", "m"]], "explain": "C to A is a major 6th (9 half steps). A♭ is a half step lower: 8 half steps, a minor 6th.", "hint": "C up to A (no flat) is major. What happens when the top note drops a half step?" },
+    { "type": "mcq", "prompt": "What is the interval from A up to C?", "options": ["Major 3rd", "Minor 3rd", "Major 2nd", "Perfect 4th"], "answer": 1, "explain": "A B C = 3rd. A → A♯ → B → C = 3 half steps. Minor 3rd: the relative minor relationship you met in Module 3." }
+  ]
+}

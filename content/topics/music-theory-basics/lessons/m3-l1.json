@@ -1,0 +1,21 @@
+{
+  "id": "m3-l1",
+  "title": "The major scale",
+  "blocks": [
+    { "type": "text", "md": "A **scale** is a set of notes in order, from a starting note up to its octave. The starting note is the **tonic**: the home base the scale keeps returning to.\n\nThe **major scale** is the familiar *do re mi fa sol la ti do* sound. The easiest one to see is **C major**: play every white key from C up to the next C. No sharps, no flats." },
+    { "type": "text", "md": "What makes it sound \"major\" isn't the notes themselves but the **pattern of steps** between them. Look at C major:\n\nC →(W) D →(W) E →(**H**) F →(W) G →(W) A →(W) B →(**H**) C\n\nThe half steps are E–F and B–C, the two natural half steps you learned earlier. The pattern is:\n\n**W W H W W W H**\n\nStart on *any* note, follow this pattern, and you get a major scale." },
+    { "type": "diagram", "mermaid": "flowchart LR\n  C1[\"C (1)\"] -->|W| D[\"D (2)\"] -->|W| E[\"E (3)\"] -->|H| F[\"F (4)\"] -->|W| G[\"G (5)\"] -->|W| A[\"A (6)\"] -->|W| B[\"B (7)\"] -->|H| C2[\"C (8)\"]", "caption": "The C major scale. Half steps fall between degrees 3–4 and 7–8; every other step is whole." },
+    { "type": "example", "problem": "Build a G major scale.", "steps": ["Start on G. Write the next six letters in order so each letter appears once: G A B C D E F G.", "G → A is a whole step (W). A → B is a whole step (W). Good.", "B → C is a half step (H). The pattern wants H here. Good.", "C → D (W), D → E (W). Good.", "E → F is only a half step, but the pattern needs W here. Raise F to F♯: E → F♯ is a whole step.", "F♯ → G is a half step (H), which is exactly what the last step needs."], "answer": "G major: G A B C D E F♯ G. One sharp." },
+    { "type": "order", "prompt": "Put the notes of the D major scale in order, starting from the tonic.", "items": ["D", "E", "F♯", "G", "A", "B", "C♯"], "explain": "Following W W H W W W H from D forces two sharps: F♯ (to keep E → F♯ whole) and C♯ (to keep B → C♯ whole and C♯ → D half)." },
+    { "type": "text", "md": "Each note of a scale has a **degree number**, 1 to 7, and a **solfège** syllable you can sing:\n\n| Degree | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|\n| Solfège | do | re | mi | fa | sol | la | ti |\n\nThe numbers work in every key: in G major, degree 3 is B; in C major it's E. The half steps always sit between **mi–fa** (3–4) and **ti–do** (7–8)." },
+    { "type": "callout", "variant": "key", "md": "Every letter appears **exactly once** in a major scale. That's why G major has F♯ rather than G♭: G♭ would give you two G's and no F." },
+    { "type": "fill", "prompt": "F major: F G A ___ C D E F.", "blanks": [["B♭", "Bb", "B flat", "B-flat"]], "explain": "A → B would be a whole step, but degrees 3–4 need a half step. Lower B to B♭.", "hint": "What kind of step belongs between degrees 3 and 4?" },
+    { "type": "mcq", "prompt": "What is the 7th note of the A major scale?", "options": ["G", "G♯", "A♭", "F♯"], "answer": 1, "feedback": ["G would make the 7 → 8 step a whole step; it needs to be a half step.", "Right: A B C♯ D E F♯ G♯ A.", "It's the same key as G♯, but A♭ would repeat the letter A. Each letter is used once.", "F♯ is the 6th degree."], "explain": "A major is A B C♯ D E F♯ G♯: three sharps." },
+    { "type": "recap", "points": ["A scale runs from its tonic up to the octave.", "Major scale pattern: W W H W W W H.", "Half steps fall between degrees 3–4 (mi–fa) and 7–8 (ti–do).", "Each letter appears once, so you choose sharps or flats to fit the pattern."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "Which pattern builds a major scale?", "options": ["W W H W W W H", "W H W W W H W", "H W W W H W W", "W W W H W W H"], "answer": 0, "explain": "Whole, whole, half, whole, whole, whole, half, as in C D E F G A B C." },
+    { "type": "mcq", "prompt": "Between which scale degrees do the half steps fall in a major scale?", "options": ["2–3 and 6–7", "3–4 and 7–8", "1–2 and 5–6", "4–5 and 7–8"], "answer": 1, "explain": "In C major they're E–F (3–4) and B–C (7–8), and the same degrees in every major key.", "hint": "Find E–F and B–C in the C major scale." },
+    { "type": "fill", "prompt": "In solfège, the 5th degree of the scale is sung as ___.", "blanks": [["sol", "so"]], "explain": "do (1), re (2), mi (3), fa (4), sol (5)." }
+  ]
+}

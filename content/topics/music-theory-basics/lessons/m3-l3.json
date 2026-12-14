@@ -1,0 +1,19 @@
+{
+  "id": "m3-l3",
+  "title": "Minor scales and relative keys",
+  "blocks": [
+    { "type": "text", "md": "To most Western listeners the **minor scale** sounds darker, sadder or more serious than the major. That's partly convention, but the cause is concrete: a different **step pattern**.\n\nThe **natural minor** pattern is:\n\n**W H W W H W W**\n\nThe easiest example is **A minor**: play every white key from A to the next A. A B C D E F G A. No sharps, no flats, the very same notes as C major, just starting from A." },
+    { "type": "callout", "variant": "key", "md": "A major key and a minor key that share a key signature are **relative** keys. The **relative minor** starts on the **6th degree** of the major scale, which is always **3 half steps below** the major tonic.\n\nC major ↔ A minor · G major ↔ E minor · F major ↔ D minor" },
+    { "type": "example", "problem": "Find the relative minor of D major and write out its scale.", "steps": ["D major is D E F♯ G A B C♯ (two sharps).", "The 6th degree is B. Check: 3 half steps below D is B (D → C♯ → C → B).", "Write B natural minor using the same two sharps: B C♯ D E F♯ G A B.", "Check the pattern: B–C♯ W, C♯–D H, D–E W, E–F♯ W, F♯–G H, G–A W, A–B W. That's W H W W H W W."], "answer": "B minor, which also has two sharps (F♯ and C♯)." },
+    { "type": "match", "prompt": "Match each major key to its relative minor.", "pairs": [["C major", "A minor"], ["G major", "E minor"], ["D major", "B minor"], ["F major", "D minor"], ["B♭ major", "G minor"]], "explain": "In each case the minor key starts on the major key's 6th degree and uses the same key signature." },
+    { "type": "multi", "prompt": "Which notes belong to the A natural minor scale?", "options": ["A", "C", "F♯", "G", "E", "G♯"], "answers": [0, 1, 3, 4], "explain": "A natural minor is A B C D E F G: all white keys. F♯ and G♯ aren't in it (though G♯ appears in A harmonic minor, coming next).", "hint": "It has the same notes as C major." },
+    { "type": "text", "md": "Natural minor has one weakness: its 7th note sits a **whole step** below the tonic (G → A in A minor), so the scale doesn't pull home as strongly as major does with its half step ti → do.\n\nThe fix is the **harmonic minor**: raise the 7th by a half step.\n\nA harmonic minor: A B C D E F **G♯** A\n\nNow G♯ leans hard into A. The side effect is a wide gap of **3 half steps** between F and G♯, which gives harmonic minor its distinctive, slightly exotic sound." },
+    { "type": "fill", "prompt": "E natural minor is E F♯ G A B C D E. E harmonic minor raises the 7th to ___.", "blanks": [["D♯", "D#", "D sharp", "D-sharp"]], "explain": "The 7th degree is D; raising it a half step gives D♯, a half step below E.", "hint": "Raise the 7th note by one half step." },
+    { "type": "recap", "points": ["Natural minor pattern: W H W W H W W.", "Relative major and minor keys share a key signature.", "The relative minor starts on the major scale's 6th degree, 3 half steps below the tonic.", "Harmonic minor raises the 7th a half step so it pulls strongly to the tonic."] }
+  ],
+  "check": [
+    { "type": "mcq", "prompt": "What is the relative minor of G major?", "options": ["G minor", "E minor", "D minor", "B minor"], "answer": 1, "explain": "G major's 6th degree is E (G A B C D E). E minor shares its one sharp, F♯.", "hint": "Count up to the 6th note of G major." },
+    { "type": "mcq", "prompt": "Which step pattern builds a natural minor scale?", "options": ["W W H W W W H", "W H W W H W W", "W H W W W H W", "H W W H W W W"], "answer": 1, "explain": "W H W W H W W, as in A B C D E F G A. The first option is the major scale." },
+    { "type": "fill", "prompt": "The 7th note of the A harmonic minor scale is ___.", "blanks": [["G♯", "G#", "G sharp", "G-sharp"]], "explain": "A natural minor's 7th is G; harmonic minor raises it to G♯." }
+  ]
+}
