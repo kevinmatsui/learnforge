@@ -171,6 +171,7 @@
 
   --animate-pop-in: pop-in 250ms var(--ease-spring) both;
   --animate-fade-up: fade-up 250ms var(--ease-out) both;
+  --animate-page-in: page-in 220ms var(--ease-out) backwards;
   --animate-shimmer: shimmer 1.6s linear infinite;
   --animate-flame: flame 2.4s ease-in-out infinite;
 
@@ -192,6 +193,12 @@
     to {
       opacity: 1;
       transform: translateY(0);
+    }
+  }
+  @keyframes page-in {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
     }
   }
   @keyframes shimmer {

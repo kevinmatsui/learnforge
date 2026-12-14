@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next'
-import Link from 'next/link'
-
-import { ThemeToggle } from '@/components/theme-toggle'
+import { MobileTabBar } from '@/components/shell/mobile-tab-bar'
+import { SiteFooter } from '@/components/shell/site-footer'
+import { SiteHeader } from '@/components/shell/site-header'
 import { Toaster } from '@/components/ui/toaster'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { cn } from '@/lib/utils'
@@ -19,6 +19,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
+  // Lets the tab bar pad for the iOS home indicator (env(safe-area-inset-bottom)).
+  viewportFit: 'cover',
   themeColor: [
     { media: '(prefers-color-scheme: light)', color: '#fcfcfd' },
     { media: '(prefers-color-scheme: dark)', color: '#121214' },
@@ -41,35 +43,16 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <TooltipProvider>
           <a
             href="#main"
-            className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-2.5 focus:left-3 focus:z-[60] focus:shadow-raised focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
           >
             Skip to content
           </a>
-          <header className="border-b border-border/70">
-            <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4 sm:px-6">
-              <Link
-                href="/"
-                className="flex items-center gap-2 rounded-md font-semibold tracking-tight focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-none"
-              >
-                <span
-                  aria-hidden
-                  className="grid size-7 place-items-center rounded-lg bg-primary text-sm font-bold text-primary-foreground"
-                >
-                  L
-                </span>
-                LearnForge
-              </Link>
-              <ThemeToggle />
-            </div>
-          </header>
-          <main id="main" className="flex-1">
+          <SiteHeader />
+          <main id="main" tabIndex={-1} className="flex-1 scroll-mt-14 outline-none">
             {children}
           </main>
-          <footer className="border-t border-border/70">
-            <div className="mx-auto max-w-5xl px-4 py-6 text-sm text-muted-foreground sm:px-6">
-              LearnForge prototype. Progress is saved on this device only.
-            </div>
-          </footer>
+          <SiteFooter />
+          <MobileTabBar />
           <Toaster />
         </TooltipProvider>
       </body>
